@@ -1,0 +1,2210 @@
+{
+  "id": "14",
+  "ctc_runs": [
+    {
+      "padding": 0.0,
+      "words": [
+        {
+          "word": "HE",
+          "normalized": "HE",
+          "char_start": 0,
+          "char_end": 2,
+          "start": 0.5025,
+          "end": 0.5625,
+          "score": 0.9531440138816833
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 3,
+          "char_end": 5,
+          "start": 0.6025,
+          "end": 0.6425,
+          "score": 0.6152225583791733
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 6,
+          "char_end": 9,
+          "start": 0.6825,
+          "end": 0.7425,
+          "score": 0.2542537947495778
+        },
+        {
+          "word": "CO",
+          "normalized": "CO",
+          "char_start": 10,
+          "char_end": 12,
+          "start": 0.7825,
+          "end": 0.8825,
+          "score": 0.9996829032897949
+        },
+        {
+          "word": "FOUNDER",
+          "normalized": "FOUNDER",
+          "char_start": 13,
+          "char_end": 20,
+          "start": 1.0225,
+          "end": 1.3225,
+          "score": 0.960331278187888
+        },
+        {
+          "word": "OF",
+          "normalized": "OF",
+          "char_start": 21,
+          "char_end": 23,
+          "start": 1.4025,
+          "end": 1.4425,
+          "score": 0.9996579885482788
+        },
+        {
+          "word": "ROSSEN",
+          "normalized": "ROSSEN",
+          "char_start": 24,
+          "char_end": 30,
+          "start": 1.5825,
+          "end": 1.9625,
+          "score": 0.6102050021290779
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 31,
+          "char_end": 34,
+          "start": 2.0425,
+          "end": 2.1025,
+          "score": 0.9937855203946432
+        },
+        {
+          "word": "VETTESE",
+          "normalized": "VETTESE",
+          "char_start": 35,
+          "char_end": 42,
+          "start": 2.1425,
+          "end": 2.4625,
+          "score": 0.6350832400577409
+        },
+        {
+          "word": "LIMITED",
+          "normalized": "LIMITED",
+          "char_start": 43,
+          "char_end": 50,
+          "start": 2.5425,
+          "end": 2.8425,
+          "score": 0.9778883031436375
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 51,
+          "char_end": 54,
+          "start": 3.2025,
+          "end": 3.2625,
+          "score": 0.9539389411608378
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 55,
+          "char_end": 58,
+          "start": 3.3225,
+          "end": 3.3825,
+          "score": 0.9849056998888651
+        },
+        {
+          "word": "FORMER",
+          "normalized": "FORMER",
+          "char_start": 59,
+          "char_end": 65,
+          "start": 3.4625,
+          "end": 3.7625,
+          "score": 0.9817387859026591
+        },
+        {
+          "word": "EXECUTIVE",
+          "normalized": "EXECUTIVE",
+          "char_start": 66,
+          "char_end": 75,
+          "start": 3.8225,
+          "end": 4.2425,
+          "score": 0.9814088609483507
+        },
+        {
+          "word": "DIRECTOR",
+          "normalized": "DIRECTOR",
+          "char_start": 76,
+          "char_end": 84,
+          "start": 4.2825,
+          "end": 4.6425,
+          "score": 0.9875966086983681
+        },
+        {
+          "word": "OF",
+          "normalized": "OF",
+          "char_start": 85,
+          "char_end": 87,
+          "start": 4.8425,
+          "end": 4.8825,
+          "score": 0.9996442496776581
+        },
+        {
+          "word": "UNIFORM",
+          "normalized": "UNIFORM",
+          "char_start": 88,
+          "char_end": 95,
+          "start": 5.0625,
+          "end": 5.4825,
+          "score": 0.9749722055026463
+        },
+        {
+          "word": "FINAL",
+          "normalized": "FINAL",
+          "char_start": 96,
+          "char_end": 101,
+          "start": 5.6425,
+          "end": 5.8825,
+          "score": 0.999422299861908
+        },
+        {
+          "word": "EXAMINATION",
+          "normalized": "EXAMINATION",
+          "char_start": 102,
+          "char_end": 113,
+          "start": 5.9425,
+          "end": 6.5225,
+          "score": 0.9661089940504595
+        },
+        {
+          "word": "UFE",
+          "normalized": "UFE",
+          "char_start": 115,
+          "char_end": 118,
+          "start": 6.6425,
+          "end": 6.8425,
+          "score": 0.4994699093488748
+        },
+        {
+          "word": "COURSES",
+          "normalized": "COURSES",
+          "char_start": 120,
+          "char_end": 127,
+          "start": 6.9625,
+          "end": 7.8625,
+          "score": 0.1431194032473775
+        },
+        {
+          "word": "AT",
+          "normalized": "AT",
+          "char_start": 128,
+          "char_end": 130,
+          "start": 8.2825,
+          "end": 8.3225,
+          "score": 0.9957253038883209
+        },
+        {
+          "word": "TORONTO'S",
+          "normalized": "TORONTOS",
+          "char_start": 131,
+          "char_end": 140,
+          "start": 8.3825,
+          "end": 8.7625,
+          "score": 0.799482678114954
+        },
+        {
+          "word": "YORK",
+          "normalized": "YORK",
+          "char_start": 141,
+          "char_end": 145,
+          "start": 8.8025,
+          "end": 8.9625,
+          "score": 0.9615718275308609
+        },
+        {
+          "word": "UNIVERSITY",
+          "normalized": "UNIVERSITY",
+          "char_start": 146,
+          "char_end": 156,
+          "start": 9.0625,
+          "end": 9.6025,
+          "score": 0.982075172662735
+        }
+      ],
+      "greedy": "HE'S A COFOUNDER OF RAWSEN AND VITESTE LIMITED AND THE FORMER EXECUTIVE DIRECTOR OF UNIFORM FINAL EXAMINATION COURSES U F AT TORONO'S YORK UNIVERSITY"
+    },
+    {
+      "padding": 0.5,
+      "words": [
+        {
+          "word": "HE",
+          "normalized": "HE",
+          "char_start": 0,
+          "char_end": 2,
+          "start": 0.5025,
+          "end": 0.5625,
+          "score": 0.8780996203422546
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 3,
+          "char_end": 5,
+          "start": 0.6025,
+          "end": 0.6425000000000001,
+          "score": 0.7068155854940414
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 6,
+          "char_end": 9,
+          "start": 0.6825000000000001,
+          "end": 0.7424999999999999,
+          "score": 0.16557276248931885
+        },
+        {
+          "word": "CO",
+          "normalized": "CO",
+          "char_start": 10,
+          "char_end": 12,
+          "start": 0.7825,
+          "end": 0.8825000000000001,
+          "score": 0.9997102320194244
+        },
+        {
+          "word": "FOUNDER",
+          "normalized": "FOUNDER",
+          "char_start": 13,
+          "char_end": 20,
+          "start": 1.0225,
+          "end": 1.3225,
+          "score": 0.9825197202818734
+        },
+        {
+          "word": "OF",
+          "normalized": "OF",
+          "char_start": 21,
+          "char_end": 23,
+          "start": 1.4025,
+          "end": 1.4625,
+          "score": 0.9096901714801788
+        },
+        {
+          "word": "ROSSEN",
+          "normalized": "ROSSEN",
+          "char_start": 24,
+          "char_end": 30,
+          "start": 1.5825,
+          "end": 1.9625,
+          "score": 0.6110302284359932
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 31,
+          "char_end": 34,
+          "start": 2.0425,
+          "end": 2.1025,
+          "score": 0.9888068636258444
+        },
+        {
+          "word": "VETTESE",
+          "normalized": "VETTESE",
+          "char_start": 35,
+          "char_end": 42,
+          "start": 2.1425,
+          "end": 2.4625,
+          "score": 0.6397820029939923
+        },
+        {
+          "word": "LIMITED",
+          "normalized": "LIMITED",
+          "char_start": 43,
+          "char_end": 50,
+          "start": 2.5425,
+          "end": 2.8425,
+          "score": 0.9830193604741778
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 51,
+          "char_end": 54,
+          "start": 3.2025,
+          "end": 3.2625,
+          "score": 0.9401076833407084
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 55,
+          "char_end": 58,
+          "start": 3.3225,
+          "end": 3.3825,
+          "score": 0.9865134954452515
+        },
+        {
+          "word": "FORMER",
+          "normalized": "FORMER",
+          "char_start": 59,
+          "char_end": 65,
+          "start": 3.4625,
+          "end": 3.7625,
+          "score": 0.967762957016627
+        },
+        {
+          "word": "EXECUTIVE",
+          "normalized": "EXECUTIVE",
+          "char_start": 66,
+          "char_end": 75,
+          "start": 3.8225,
+          "end": 4.2425,
+          "score": 0.9720015989409553
+        },
+        {
+          "word": "DIRECTOR",
+          "normalized": "DIRECTOR",
+          "char_start": 76,
+          "char_end": 84,
+          "start": 4.2825,
+          "end": 4.6425,
+          "score": 0.9744345173239708
+        },
+        {
+          "word": "OF",
+          "normalized": "OF",
+          "char_start": 85,
+          "char_end": 87,
+          "start": 4.8425,
+          "end": 4.8825,
+          "score": 0.9996669292449951
+        },
+        {
+          "word": "UNIFORM",
+          "normalized": "UNIFORM",
+          "char_start": 88,
+          "char_end": 95,
+          "start": 5.0625,
+          "end": 5.4825,
+          "score": 0.9730409809521267
+        },
+        {
+          "word": "FINAL",
+          "normalized": "FINAL",
+          "char_start": 96,
+          "char_end": 101,
+          "start": 5.6425,
+          "end": 5.8825,
+          "score": 0.9995591163635253
+        },
+        {
+          "word": "EXAMINATION",
+          "normalized": "EXAMINATION",
+          "char_start": 102,
+          "char_end": 113,
+          "start": 5.9425,
+          "end": 6.5225,
+          "score": 0.9713328697464683
+        },
+        {
+          "word": "UFE",
+          "normalized": "UFE",
+          "char_start": 115,
+          "char_end": 118,
+          "start": 6.6425,
+          "end": 6.8425,
+          "score": 0.49950043132853733
+        },
+        {
+          "word": "COURSES",
+          "normalized": "COURSES",
+          "char_start": 120,
+          "char_end": 127,
+          "start": 6.9625,
+          "end": 7.862500000000001,
+          "score": 0.1431712126353583
+        },
+        {
+          "word": "AT",
+          "normalized": "AT",
+          "char_start": 128,
+          "char_end": 130,
+          "start": 8.2825,
+          "end": 8.3225,
+          "score": 0.9962233304977417
+        },
+        {
+          "word": "TORONTO'S",
+          "normalized": "TORONTOS",
+          "char_start": 131,
+          "char_end": 140,
+          "start": 8.3825,
+          "end": 8.7625,
+          "score": 0.8044596913581094
+        },
+        {
+          "word": "YORK",
+          "normalized": "YORK",
+          "char_start": 141,
+          "char_end": 145,
+          "start": 8.8025,
+          "end": 8.9625,
+          "score": 0.9725412577390671
+        },
+        {
+          "word": "UNIVERSITY",
+          "normalized": "UNIVERSITY",
+          "char_start": 146,
+          "char_end": 156,
+          "start": 9.0625,
+          "end": 9.6025,
+          "score": 0.9794186651706696
+        }
+      ],
+      "greedy": "HE'S A COFOUNDER OF RAWSEN AND VITESTE LIMITED AND THE FORMER EXECUTIVE DIRECTOR OF UNIFORM FINAL EXAMINATION COURSES U F AT TORONNO'S YORK UNIVERSITY"
+    },
+    {
+      "padding": 1.0,
+      "words": [
+        {
+          "word": "HE",
+          "normalized": "HE",
+          "char_start": 0,
+          "char_end": 2,
+          "start": 0.5025,
+          "end": 0.5625,
+          "score": 0.9971252977848053
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 3,
+          "char_end": 5,
+          "start": 0.6025,
+          "end": 0.6425000000000001,
+          "score": 0.7008811682462692
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 6,
+          "char_end": 9,
+          "start": 0.6825000000000001,
+          "end": 0.7424999999999999,
+          "score": 0.1556872526804606
+        },
+        {
+          "word": "CO",
+          "normalized": "CO",
+          "char_start": 10,
+          "char_end": 12,
+          "start": 0.7825,
+          "end": 0.8825000000000001,
+          "score": 0.9997613430023193
+        },
+        {
+          "word": "FOUNDER",
+          "normalized": "FOUNDER",
+          "char_start": 13,
+          "char_end": 20,
+          "start": 1.0225,
+          "end": 1.3224999999999998,
+          "score": 0.9755997232028416
+        },
+        {
+          "word": "OF",
+          "normalized": "OF",
+          "char_start": 21,
+          "char_end": 23,
+          "start": 1.4024999999999999,
+          "end": 1.4625,
+          "score": 0.9563014805316925
+        },
+        {
+          "word": "ROSSEN",
+          "normalized": "ROSSEN",
+          "char_start": 24,
+          "char_end": 30,
+          "start": 1.5825,
+          "end": 1.9625,
+          "score": 0.6006833886106809
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 31,
+          "char_end": 34,
+          "start": 2.0425,
+          "end": 2.1025,
+          "score": 0.9860286315282186
+        },
+        {
+          "word": "VETTESE",
+          "normalized": "VETTESE",
+          "char_start": 35,
+          "char_end": 42,
+          "start": 2.1425,
+          "end": 2.4625,
+          "score": 0.6443947830370494
+        },
+        {
+          "word": "LIMITED",
+          "normalized": "LIMITED",
+          "char_start": 43,
+          "char_end": 50,
+          "start": 2.5425,
+          "end": 2.8425,
+          "score": 0.9745938692774091
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 51,
+          "char_end": 54,
+          "start": 3.2024999999999997,
+          "end": 3.2625,
+          "score": 0.9158514738082886
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 55,
+          "char_end": 58,
+          "start": 3.3225,
+          "end": 3.3825000000000003,
+          "score": 0.9898591637611389
+        },
+        {
+          "word": "FORMER",
+          "normalized": "FORMER",
+          "char_start": 59,
+          "char_end": 65,
+          "start": 3.4625000000000004,
+          "end": 3.7625,
+          "score": 0.9978360931078593
+        },
+        {
+          "word": "EXECUTIVE",
+          "normalized": "EXECUTIVE",
+          "char_start": 66,
+          "char_end": 75,
+          "start": 3.8225,
+          "end": 4.2425,
+          "score": 0.9510118365287781
+        },
+        {
+          "word": "DIRECTOR",
+          "normalized": "DIRECTOR",
+          "char_start": 76,
+          "char_end": 84,
+          "start": 4.2825,
+          "end": 4.6625,
+          "score": 0.9808643385767937
+        },
+        {
+          "word": "OF",
+          "normalized": "OF",
+          "char_start": 85,
+          "char_end": 87,
+          "start": 4.8425,
+          "end": 4.9025,
+          "score": 0.8736565411090851
+        },
+        {
+          "word": "UNIFORM",
+          "normalized": "UNIFORM",
+          "char_start": 88,
+          "char_end": 95,
+          "start": 5.0625,
+          "end": 5.4825,
+          "score": 0.9690920114517212
+        },
+        {
+          "word": "FINAL",
+          "normalized": "FINAL",
+          "char_start": 96,
+          "char_end": 101,
+          "start": 5.6425,
+          "end": 5.8825,
+          "score": 0.9995895504951477
+        },
+        {
+          "word": "EXAMINATION",
+          "normalized": "EXAMINATION",
+          "char_start": 102,
+          "char_end": 113,
+          "start": 5.9425,
+          "end": 6.5225,
+          "score": 0.9758611754937605
+        },
+        {
+          "word": "UFE",
+          "normalized": "UFE",
+          "char_start": 115,
+          "char_end": 118,
+          "start": 6.6425,
+          "end": 6.8425,
+          "score": 0.4998070266386776
+        },
+        {
+          "word": "COURSES",
+          "normalized": "COURSES",
+          "char_start": 120,
+          "char_end": 127,
+          "start": 6.9625,
+          "end": 7.862500000000001,
+          "score": 0.14309666026902182
+        },
+        {
+          "word": "AT",
+          "normalized": "AT",
+          "char_start": 128,
+          "char_end": 130,
+          "start": 8.2825,
+          "end": 8.3225,
+          "score": 0.9965477585792542
+        },
+        {
+          "word": "TORONTO'S",
+          "normalized": "TORONTOS",
+          "char_start": 131,
+          "char_end": 140,
+          "start": 8.3825,
+          "end": 8.7625,
+          "score": 0.7956073615286086
+        },
+        {
+          "word": "YORK",
+          "normalized": "YORK",
+          "char_start": 141,
+          "char_end": 145,
+          "start": 8.8025,
+          "end": 8.9625,
+          "score": 0.9596694558858871
+        },
+        {
+          "word": "UNIVERSITY",
+          "normalized": "UNIVERSITY",
+          "char_start": 146,
+          "char_end": 156,
+          "start": 9.0625,
+          "end": 9.6025,
+          "score": 0.9779212534427643
+        }
+      ],
+      "greedy": "HE'S A COFOUNDER OF RAWSEN AND VITESTE LIMITED AND THE FORMER EXECUTIVE DIRECTOR OF UNIFORM FINAL EXAMINATION COURSES U F AT TORONNO'S YORK UNIVERSITY"
+    }
+  ],
+  "alternatives": {
+    "reg": {
+      "whole_phrase": {
+        "status": "phrase_verified",
+        "word_status": "uncertain",
+        "audio_start": 2.4,
+        "audio_end": 4.1,
+        "frames": [
+          {
+            "position": "start",
+            "index": 72,
+            "pts": 2.4,
+            "absolute_pts": 2.4
+          },
+          {
+            "position": "mid",
+            "index": 97,
+            "pts": 3.233333,
+            "absolute_pts": 3.233333
+          },
+          {
+            "position": "end",
+            "index": 122,
+            "pts": 4.066667,
+            "absolute_pts": 4.066667
+          }
+        ],
+        "reasons": [],
+        "candidates": [
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              2.4,
+              4.1
+            ],
+            "interval": [
+              2.4,
+              4.1
+            ],
+            "words": [
+              {
+                "word": "LIMITED",
+                "normalized": "LIMITED",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 2.4,
+                "end": 2.78,
+                "probability": 0.7210602760314941,
+                "raw_start": 2.4,
+                "raw_end": 2.78
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 2.78,
+                "end": 3.26,
+                "probability": 0.6098501086235046,
+                "raw_start": 2.78,
+                "raw_end": 3.26
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 3.26,
+                "end": 3.36,
+                "probability": 0.9730029702186584,
+                "raw_start": 3.26,
+                "raw_end": 3.36
+              },
+              {
+                "word": "FORMER",
+                "normalized": "FORMER",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 3.36,
+                "end": 3.68,
+                "probability": 0.994959831237793,
+                "raw_start": 3.36,
+                "raw_end": 3.68
+              },
+              {
+                "word": "EXECUTIVE",
+                "normalized": "EXECUTIVE",
+                "char_start": 1,
+                "char_end": 10,
+                "start": 3.68,
+                "end": 4.1,
+                "probability": 0.6031073927879333,
+                "raw_start": 3.68,
+                "raw_end": 4.1
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              2.5425,
+              4.2425
+            ],
+            "ctc_mean_score": 0.9759761182088701,
+            "endpoint_delta": 0.14250000000000007,
+            "word_delta": 0.4225000000000003,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.7803961157798767
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              2.4,
+              4.1
+            ],
+            "interval": [
+              2.4,
+              4.1
+            ],
+            "words": [
+              {
+                "word": "LIMITED",
+                "normalized": "LIMITED",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 2.4,
+                "end": 2.78,
+                "probability": 0.7210602760314941,
+                "raw_start": 2.4,
+                "raw_end": 2.78
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 2.78,
+                "end": 3.26,
+                "probability": 0.6098501086235046,
+                "raw_start": 2.78,
+                "raw_end": 3.26
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 3.26,
+                "end": 3.36,
+                "probability": 0.9730029702186584,
+                "raw_start": 3.26,
+                "raw_end": 3.36
+              },
+              {
+                "word": "FORMER",
+                "normalized": "FORMER",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 3.36,
+                "end": 3.68,
+                "probability": 0.994959831237793,
+                "raw_start": 3.36,
+                "raw_end": 3.68
+              },
+              {
+                "word": "EXECUTIVE",
+                "normalized": "EXECUTIVE",
+                "char_start": 1,
+                "char_end": 10,
+                "start": 3.68,
+                "end": 4.1,
+                "probability": 0.6031073927879333,
+                "raw_start": 3.68,
+                "raw_end": 4.1
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              2.5425,
+              4.2425
+            ],
+            "ctc_mean_score": 0.969881019043544,
+            "endpoint_delta": 0.14250000000000007,
+            "word_delta": 0.4225000000000003,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.7803961157798767
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              2.4,
+              4.1
+            ],
+            "interval": [
+              2.4,
+              4.1
+            ],
+            "words": [
+              {
+                "word": "LIMITED",
+                "normalized": "LIMITED",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 2.4,
+                "end": 2.78,
+                "probability": 0.7210602760314941,
+                "raw_start": 2.4,
+                "raw_end": 2.78
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 2.78,
+                "end": 3.26,
+                "probability": 0.6098501086235046,
+                "raw_start": 2.78,
+                "raw_end": 3.26
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 3.26,
+                "end": 3.36,
+                "probability": 0.9730029702186584,
+                "raw_start": 3.26,
+                "raw_end": 3.36
+              },
+              {
+                "word": "FORMER",
+                "normalized": "FORMER",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 3.36,
+                "end": 3.68,
+                "probability": 0.994959831237793,
+                "raw_start": 3.36,
+                "raw_end": 3.68
+              },
+              {
+                "word": "EXECUTIVE",
+                "normalized": "EXECUTIVE",
+                "char_start": 1,
+                "char_end": 10,
+                "start": 3.68,
+                "end": 4.1,
+                "probability": 0.6031073927879333,
+                "raw_start": 3.68,
+                "raw_end": 4.1
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              2.5425,
+              4.2425
+            ],
+            "ctc_mean_score": 0.9658304872966947,
+            "endpoint_delta": 0.14250000000000007,
+            "word_delta": 0.4224999999999999,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.7803961157798767
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              2.4,
+              4.1
+            ],
+            "interval": [
+              2.4,
+              4.1
+            ],
+            "words": [
+              {
+                "word": "LIMITED",
+                "normalized": "LIMITED",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 2.4,
+                "end": 2.78,
+                "probability": 0.7205278277397156,
+                "raw_start": 2.4,
+                "raw_end": 2.78
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 2.78,
+                "end": 3.26,
+                "probability": 0.6296221017837524,
+                "raw_start": 2.78,
+                "raw_end": 3.26
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 3.26,
+                "end": 3.36,
+                "probability": 0.9754148721694946,
+                "raw_start": 3.26,
+                "raw_end": 3.36
+              },
+              {
+                "word": "FORMER",
+                "normalized": "FORMER",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 3.36,
+                "end": 3.66,
+                "probability": 0.9949736595153809,
+                "raw_start": 3.36,
+                "raw_end": 3.66
+              },
+              {
+                "word": "EXECUTIVE",
+                "normalized": "EXECUTIVE",
+                "char_start": 1,
+                "char_end": 10,
+                "start": 3.66,
+                "end": 4.1,
+                "probability": 0.6139189600944519,
+                "raw_start": 3.66,
+                "raw_end": 4.1
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              2.5425,
+              4.2425
+            ],
+            "ctc_mean_score": 0.9759761182088701,
+            "endpoint_delta": 0.14250000000000007,
+            "word_delta": 0.4225000000000003,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.7868914842605591
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              2.4,
+              4.1
+            ],
+            "interval": [
+              2.4,
+              4.1
+            ],
+            "words": [
+              {
+                "word": "LIMITED",
+                "normalized": "LIMITED",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 2.4,
+                "end": 2.78,
+                "probability": 0.7205278277397156,
+                "raw_start": 2.4,
+                "raw_end": 2.78
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 2.78,
+                "end": 3.26,
+                "probability": 0.6296221017837524,
+                "raw_start": 2.78,
+                "raw_end": 3.26
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 3.26,
+                "end": 3.36,
+                "probability": 0.9754148721694946,
+                "raw_start": 3.26,
+                "raw_end": 3.36
+              },
+              {
+                "word": "FORMER",
+                "normalized": "FORMER",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 3.36,
+                "end": 3.66,
+                "probability": 0.9949736595153809,
+                "raw_start": 3.36,
+                "raw_end": 3.66
+              },
+              {
+                "word": "EXECUTIVE",
+                "normalized": "EXECUTIVE",
+                "char_start": 1,
+                "char_end": 10,
+                "start": 3.66,
+                "end": 4.1,
+                "probability": 0.6139189600944519,
+                "raw_start": 3.66,
+                "raw_end": 4.1
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              2.5425,
+              4.2425
+            ],
+            "ctc_mean_score": 0.969881019043544,
+            "endpoint_delta": 0.14250000000000007,
+            "word_delta": 0.4225000000000003,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.7868914842605591
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              2.4,
+              4.1
+            ],
+            "interval": [
+              2.4,
+              4.1
+            ],
+            "words": [
+              {
+                "word": "LIMITED",
+                "normalized": "LIMITED",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 2.4,
+                "end": 2.78,
+                "probability": 0.7205278277397156,
+                "raw_start": 2.4,
+                "raw_end": 2.78
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 2.78,
+                "end": 3.26,
+                "probability": 0.6296221017837524,
+                "raw_start": 2.78,
+                "raw_end": 3.26
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 3.26,
+                "end": 3.36,
+                "probability": 0.9754148721694946,
+                "raw_start": 3.26,
+                "raw_end": 3.36
+              },
+              {
+                "word": "FORMER",
+                "normalized": "FORMER",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 3.36,
+                "end": 3.66,
+                "probability": 0.9949736595153809,
+                "raw_start": 3.36,
+                "raw_end": 3.66
+              },
+              {
+                "word": "EXECUTIVE",
+                "normalized": "EXECUTIVE",
+                "char_start": 1,
+                "char_end": 10,
+                "start": 3.66,
+                "end": 4.1,
+                "probability": 0.6139189600944519,
+                "raw_start": 3.66,
+                "raw_end": 4.1
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              2.5425,
+              4.2425
+            ],
+            "ctc_mean_score": 0.9658304872966947,
+            "endpoint_delta": 0.14250000000000007,
+            "word_delta": 0.4224999999999999,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.7868914842605591
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              2.4,
+              4.1
+            ],
+            "interval": [
+              2.4,
+              4.1
+            ],
+            "words": [
+              {
+                "word": "LIMITED",
+                "normalized": "LIMITED",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 2.4,
+                "end": 2.78,
+                "probability": 0.7684235572814941,
+                "raw_start": 2.4,
+                "raw_end": 2.78
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 2.78,
+                "end": 3.26,
+                "probability": 0.6426485180854797,
+                "raw_start": 2.78,
+                "raw_end": 3.26
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 3.26,
+                "end": 3.3600000000000003,
+                "probability": 0.9802083373069763,
+                "raw_start": 3.26,
+                "raw_end": 3.3600000000000003
+              },
+              {
+                "word": "FORMER",
+                "normalized": "FORMER",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 3.3600000000000003,
+                "end": 3.6799999999999997,
+                "probability": 0.9950621724128723,
+                "raw_start": 3.3600000000000003,
+                "raw_end": 3.6799999999999997
+              },
+              {
+                "word": "EXECUTIVE",
+                "normalized": "EXECUTIVE",
+                "char_start": 1,
+                "char_end": 10,
+                "start": 3.6799999999999997,
+                "end": 4.1,
+                "probability": 0.4165603816509247,
+                "raw_start": 3.6799999999999997,
+                "raw_end": 4.1
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              2.5425,
+              4.2425
+            ],
+            "ctc_mean_score": 0.9759761182088701,
+            "endpoint_delta": 0.14250000000000007,
+            "word_delta": 0.4225000000000003,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.7605805933475495
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              2.4,
+              4.1
+            ],
+            "interval": [
+              2.4,
+              4.1
+            ],
+            "words": [
+              {
+                "word": "LIMITED",
+                "normalized": "LIMITED",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 2.4,
+                "end": 2.78,
+                "probability": 0.7684235572814941,
+                "raw_start": 2.4,
+                "raw_end": 2.78
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 2.78,
+                "end": 3.26,
+                "probability": 0.6426485180854797,
+                "raw_start": 2.78,
+                "raw_end": 3.26
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 3.26,
+                "end": 3.3600000000000003,
+                "probability": 0.9802083373069763,
+                "raw_start": 3.26,
+                "raw_end": 3.3600000000000003
+              },
+              {
+                "word": "FORMER",
+                "normalized": "FORMER",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 3.3600000000000003,
+                "end": 3.6799999999999997,
+                "probability": 0.9950621724128723,
+                "raw_start": 3.3600000000000003,
+                "raw_end": 3.6799999999999997
+              },
+              {
+                "word": "EXECUTIVE",
+                "normalized": "EXECUTIVE",
+                "char_start": 1,
+                "char_end": 10,
+                "start": 3.6799999999999997,
+                "end": 4.1,
+                "probability": 0.4165603816509247,
+                "raw_start": 3.6799999999999997,
+                "raw_end": 4.1
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              2.5425,
+              4.2425
+            ],
+            "ctc_mean_score": 0.969881019043544,
+            "endpoint_delta": 0.14250000000000007,
+            "word_delta": 0.4225000000000003,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.7605805933475495
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              2.4,
+              4.1
+            ],
+            "interval": [
+              2.4,
+              4.1
+            ],
+            "words": [
+              {
+                "word": "LIMITED",
+                "normalized": "LIMITED",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 2.4,
+                "end": 2.78,
+                "probability": 0.7684235572814941,
+                "raw_start": 2.4,
+                "raw_end": 2.78
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 2.78,
+                "end": 3.26,
+                "probability": 0.6426485180854797,
+                "raw_start": 2.78,
+                "raw_end": 3.26
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 3.26,
+                "end": 3.3600000000000003,
+                "probability": 0.9802083373069763,
+                "raw_start": 3.26,
+                "raw_end": 3.3600000000000003
+              },
+              {
+                "word": "FORMER",
+                "normalized": "FORMER",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 3.3600000000000003,
+                "end": 3.6799999999999997,
+                "probability": 0.9950621724128723,
+                "raw_start": 3.3600000000000003,
+                "raw_end": 3.6799999999999997
+              },
+              {
+                "word": "EXECUTIVE",
+                "normalized": "EXECUTIVE",
+                "char_start": 1,
+                "char_end": 10,
+                "start": 3.6799999999999997,
+                "end": 4.1,
+                "probability": 0.4165603816509247,
+                "raw_start": 3.6799999999999997,
+                "raw_end": 4.1
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              2.5425,
+              4.2425
+            ],
+            "ctc_mean_score": 0.9658304872966947,
+            "endpoint_delta": 0.14250000000000007,
+            "word_delta": 0.4224999999999999,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.7605805933475495
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "stability_max_drift": 0.0,
+        "route": "whole_phrase",
+        "granularity": "phrase"
+      }
+    },
+    "cls": {
+      "whole_phrase": {
+        "status": "phrase_verified",
+        "word_status": "consistent",
+        "audio_start": 8.3,
+        "audio_end": 9.56,
+        "frames": [
+          {
+            "position": "start",
+            "index": 249,
+            "pts": 8.3,
+            "absolute_pts": 8.3
+          },
+          {
+            "position": "mid",
+            "index": 268,
+            "pts": 8.933333,
+            "absolute_pts": 8.933333
+          },
+          {
+            "position": "end",
+            "index": 286,
+            "pts": 9.533333,
+            "absolute_pts": 9.533333
+          }
+        ],
+        "reasons": [],
+        "candidates": [
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              8.3,
+              9.56
+            ],
+            "interval": [
+              8.3,
+              9.56
+            ],
+            "words": [
+              {
+                "word": "TORONTO'S",
+                "normalized": "TORONTOS",
+                "char_start": 1,
+                "char_end": 10,
+                "start": 8.3,
+                "end": 8.78,
+                "probability": 0.9661167860031128,
+                "raw_start": 8.3,
+                "raw_end": 8.78
+              },
+              {
+                "word": "YORK",
+                "normalized": "YORK",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 8.78,
+                "end": 8.94,
+                "probability": 0.9959737658500671,
+                "raw_start": 8.78,
+                "raw_end": 8.94
+              },
+              {
+                "word": "UNIVERSITY",
+                "normalized": "UNIVERSITY",
+                "char_start": 1,
+                "char_end": 11,
+                "start": 8.94,
+                "end": 9.56,
+                "probability": 0.9916327595710754,
+                "raw_start": 8.94,
+                "raw_end": 9.56
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              8.3825,
+              9.6025
+            ],
+            "ctc_mean_score": 0.9143765594361833,
+            "endpoint_delta": 0.08249999999999957,
+            "word_delta": 0.1225000000000005,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9845744371414185
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              8.3,
+              9.56
+            ],
+            "interval": [
+              8.3,
+              9.56
+            ],
+            "words": [
+              {
+                "word": "TORONTO'S",
+                "normalized": "TORONTOS",
+                "char_start": 1,
+                "char_end": 10,
+                "start": 8.3,
+                "end": 8.78,
+                "probability": 0.9661167860031128,
+                "raw_start": 8.3,
+                "raw_end": 8.78
+              },
+              {
+                "word": "YORK",
+                "normalized": "YORK",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 8.78,
+                "end": 8.94,
+                "probability": 0.9959737658500671,
+                "raw_start": 8.78,
+                "raw_end": 8.94
+              },
+              {
+                "word": "UNIVERSITY",
+                "normalized": "UNIVERSITY",
+                "char_start": 1,
+                "char_end": 11,
+                "start": 8.94,
+                "end": 9.56,
+                "probability": 0.9916327595710754,
+                "raw_start": 8.94,
+                "raw_end": 9.56
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              8.3825,
+              9.6025
+            ],
+            "ctc_mean_score": 0.918806538089282,
+            "endpoint_delta": 0.08249999999999957,
+            "word_delta": 0.1225000000000005,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9845744371414185
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              8.3,
+              9.56
+            ],
+            "interval": [
+              8.3,
+              9.56
+            ],
+            "words": [
+              {
+                "word": "TORONTO'S",
+                "normalized": "TORONTOS",
+                "char_start": 1,
+                "char_end": 10,
+                "start": 8.3,
+                "end": 8.78,
+                "probability": 0.9661167860031128,
+                "raw_start": 8.3,
+                "raw_end": 8.78
+              },
+              {
+                "word": "YORK",
+                "normalized": "YORK",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 8.78,
+                "end": 8.94,
+                "probability": 0.9959737658500671,
+                "raw_start": 8.78,
+                "raw_end": 8.94
+              },
+              {
+                "word": "UNIVERSITY",
+                "normalized": "UNIVERSITY",
+                "char_start": 1,
+                "char_end": 11,
+                "start": 8.94,
+                "end": 9.56,
+                "probability": 0.9916327595710754,
+                "raw_start": 8.94,
+                "raw_end": 9.56
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              8.3825,
+              9.6025
+            ],
+            "ctc_mean_score": 0.9110660236190866,
+            "endpoint_delta": 0.08249999999999957,
+            "word_delta": 0.1225000000000005,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9845744371414185
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              8.3,
+              9.56
+            ],
+            "interval": [
+              8.3,
+              9.56
+            ],
+            "words": [
+              {
+                "word": "TORONTO'S",
+                "normalized": "TORONTOS",
+                "char_start": 1,
+                "char_end": 10,
+                "start": 8.3,
+                "end": 8.78,
+                "probability": 0.9632932245731354,
+                "raw_start": 8.3,
+                "raw_end": 8.78
+              },
+              {
+                "word": "YORK",
+                "normalized": "YORK",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 8.78,
+                "end": 9.0,
+                "probability": 0.996073842048645,
+                "raw_start": 8.78,
+                "raw_end": 9.0
+              },
+              {
+                "word": "UNIVERSITY",
+                "normalized": "UNIVERSITY",
+                "char_start": 1,
+                "char_end": 11,
+                "start": 9.0,
+                "end": 9.56,
+                "probability": 0.9906344413757324,
+                "raw_start": 9.0,
+                "raw_end": 9.56
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              8.3825,
+              9.6025
+            ],
+            "ctc_mean_score": 0.9143765594361833,
+            "endpoint_delta": 0.08249999999999957,
+            "word_delta": 0.08249999999999957,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9833338359991709
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              8.3,
+              9.56
+            ],
+            "interval": [
+              8.3,
+              9.56
+            ],
+            "words": [
+              {
+                "word": "TORONTO'S",
+                "normalized": "TORONTOS",
+                "char_start": 1,
+                "char_end": 10,
+                "start": 8.3,
+                "end": 8.78,
+                "probability": 0.9632932245731354,
+                "raw_start": 8.3,
+                "raw_end": 8.78
+              },
+              {
+                "word": "YORK",
+                "normalized": "YORK",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 8.78,
+                "end": 9.0,
+                "probability": 0.996073842048645,
+                "raw_start": 8.78,
+                "raw_end": 9.0
+              },
+              {
+                "word": "UNIVERSITY",
+                "normalized": "UNIVERSITY",
+                "char_start": 1,
+                "char_end": 11,
+                "start": 9.0,
+                "end": 9.56,
+                "probability": 0.9906344413757324,
+                "raw_start": 9.0,
+                "raw_end": 9.56
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              8.3825,
+              9.6025
+            ],
+            "ctc_mean_score": 0.918806538089282,
+            "endpoint_delta": 0.08249999999999957,
+            "word_delta": 0.08249999999999957,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9833338359991709
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              8.3,
+              9.56
+            ],
+            "interval": [
+              8.3,
+              9.56
+            ],
+            "words": [
+              {
+                "word": "TORONTO'S",
+                "normalized": "TORONTOS",
+                "char_start": 1,
+                "char_end": 10,
+                "start": 8.3,
+                "end": 8.78,
+                "probability": 0.9632932245731354,
+                "raw_start": 8.3,
+                "raw_end": 8.78
+              },
+              {
+                "word": "YORK",
+                "normalized": "YORK",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 8.78,
+                "end": 9.0,
+                "probability": 0.996073842048645,
+                "raw_start": 8.78,
+                "raw_end": 9.0
+              },
+              {
+                "word": "UNIVERSITY",
+                "normalized": "UNIVERSITY",
+                "char_start": 1,
+                "char_end": 11,
+                "start": 9.0,
+                "end": 9.56,
+                "probability": 0.9906344413757324,
+                "raw_start": 9.0,
+                "raw_end": 9.56
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              8.3825,
+              9.6025
+            ],
+            "ctc_mean_score": 0.9110660236190866,
+            "endpoint_delta": 0.08249999999999957,
+            "word_delta": 0.08249999999999957,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9833338359991709
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              8.3,
+              9.58
+            ],
+            "interval": [
+              8.3,
+              9.58
+            ],
+            "words": [
+              {
+                "word": "TORONTO'S",
+                "normalized": "TORONTOS",
+                "char_start": 1,
+                "char_end": 10,
+                "start": 8.3,
+                "end": 8.78,
+                "probability": 0.9600776731967926,
+                "raw_start": 8.3,
+                "raw_end": 8.78
+              },
+              {
+                "word": "YORK",
+                "normalized": "YORK",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 8.78,
+                "end": 9.0,
+                "probability": 0.9960959553718567,
+                "raw_start": 8.78,
+                "raw_end": 9.0
+              },
+              {
+                "word": "UNIVERSITY",
+                "normalized": "UNIVERSITY",
+                "char_start": 1,
+                "char_end": 11,
+                "start": 9.0,
+                "end": 9.58,
+                "probability": 0.9913466572761536,
+                "raw_start": 9.0,
+                "raw_end": 9.58
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              8.3825,
+              9.6025
+            ],
+            "ctc_mean_score": 0.9143765594361833,
+            "endpoint_delta": 0.08249999999999957,
+            "word_delta": 0.08249999999999957,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9825067619482676
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              8.3,
+              9.58
+            ],
+            "interval": [
+              8.3,
+              9.58
+            ],
+            "words": [
+              {
+                "word": "TORONTO'S",
+                "normalized": "TORONTOS",
+                "char_start": 1,
+                "char_end": 10,
+                "start": 8.3,
+                "end": 8.78,
+                "probability": 0.9600776731967926,
+                "raw_start": 8.3,
+                "raw_end": 8.78
+              },
+              {
+                "word": "YORK",
+                "normalized": "YORK",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 8.78,
+                "end": 9.0,
+                "probability": 0.9960959553718567,
+                "raw_start": 8.78,
+                "raw_end": 9.0
+              },
+              {
+                "word": "UNIVERSITY",
+                "normalized": "UNIVERSITY",
+                "char_start": 1,
+                "char_end": 11,
+                "start": 9.0,
+                "end": 9.58,
+                "probability": 0.9913466572761536,
+                "raw_start": 9.0,
+                "raw_end": 9.58
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              8.3825,
+              9.6025
+            ],
+            "ctc_mean_score": 0.918806538089282,
+            "endpoint_delta": 0.08249999999999957,
+            "word_delta": 0.08249999999999957,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9825067619482676
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              8.3,
+              9.58
+            ],
+            "interval": [
+              8.3,
+              9.58
+            ],
+            "words": [
+              {
+                "word": "TORONTO'S",
+                "normalized": "TORONTOS",
+                "char_start": 1,
+                "char_end": 10,
+                "start": 8.3,
+                "end": 8.78,
+                "probability": 0.9600776731967926,
+                "raw_start": 8.3,
+                "raw_end": 8.78
+              },
+              {
+                "word": "YORK",
+                "normalized": "YORK",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 8.78,
+                "end": 9.0,
+                "probability": 0.9960959553718567,
+                "raw_start": 8.78,
+                "raw_end": 9.0
+              },
+              {
+                "word": "UNIVERSITY",
+                "normalized": "UNIVERSITY",
+                "char_start": 1,
+                "char_end": 11,
+                "start": 9.0,
+                "end": 9.58,
+                "probability": 0.9913466572761536,
+                "raw_start": 9.0,
+                "raw_end": 9.58
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              8.3825,
+              9.6025
+            ],
+            "ctc_mean_score": 0.9110660236190866,
+            "endpoint_delta": 0.08249999999999957,
+            "word_delta": 0.08249999999999957,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9825067619482676
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "stability_max_drift": 0.019999999999999574,
+        "route": "whole_phrase",
+        "granularity": "phrase"
+      }
+    }
+  }
+}

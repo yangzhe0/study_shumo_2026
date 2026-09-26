@@ -1,0 +1,3231 @@
+{
+  "id": "12",
+  "video_name": "12.mp4",
+  "video_sha256": "5d4da7ef7e6a4a344a2b9657fadfa2207c3565a9f7c1fb806e629c95b453aff3",
+  "feature_sha256": "5d003f471f20ac8d51553c3b217fc594075067a4c806fc07139839d681a97032",
+  "timeline": {
+    "origin": 0.0,
+    "audio_offset": 0.0,
+    "decoded_duration": 12.8745625,
+    "audio_pts_max_gap": 9.546485268650817e-07,
+    "decoded_duration_error": 2.754535147353465e-05,
+    "video_pts_monotonic": true,
+    "video_frames": 388,
+    "frame_rate_used": false,
+    "passed": true
+  },
+  "vad": [
+    [
+      0.514,
+      4.19
+    ],
+    [
+      4.546,
+      12.8745625
+    ]
+  ],
+  "ctc_words": [
+    {
+      "word": "OR",
+      "normalized": "OR",
+      "char_start": 0,
+      "char_end": 2,
+      "start": 0.5825,
+      "end": 0.6425,
+      "score": 0.9994795024394989
+    },
+    {
+      "word": "WORSE",
+      "normalized": "WORSE",
+      "char_start": 3,
+      "char_end": 8,
+      "start": 0.7225,
+      "end": 1.0625,
+      "score": 0.9928017020225525
+    },
+    {
+      "word": "AN",
+      "normalized": "AN",
+      "char_start": 10,
+      "char_end": 12,
+      "start": 1.1625,
+      "end": 1.2025,
+      "score": 0.9957658648490906
+    },
+    {
+      "word": "INDIVIDUAL",
+      "normalized": "INDIVIDUAL",
+      "char_start": 13,
+      "char_end": 23,
+      "start": 1.2625,
+      "end": 1.7425,
+      "score": 0.9954491198062897
+    },
+    {
+      "word": "PREVIOUSLY",
+      "normalized": "PREVIOUSLY",
+      "char_start": 24,
+      "char_end": 34,
+      "start": 1.9425,
+      "end": 2.4225,
+      "score": 0.9354805827140809
+    },
+    {
+      "word": "HAD",
+      "normalized": "HAD",
+      "char_start": 35,
+      "char_end": 38,
+      "start": 2.5025,
+      "end": 2.7025,
+      "score": 0.9987607796986898
+    },
+    {
+      "word": "GOOD",
+      "normalized": "GOOD",
+      "char_start": 39,
+      "char_end": 43,
+      "start": 2.8225,
+      "end": 2.9825,
+      "score": 0.9997073411941528
+    },
+    {
+      "word": "CREDIT",
+      "normalized": "CREDIT",
+      "char_start": 44,
+      "char_end": 50,
+      "start": 3.0825,
+      "end": 3.4025,
+      "score": 0.983140637477239
+    },
+    {
+      "word": "BUT",
+      "normalized": "BUT",
+      "char_start": 52,
+      "char_end": 55,
+      "start": 3.8825,
+      "end": 4.0425,
+      "score": 0.9992464184761047
+    },
+    {
+      "word": "USUALLY",
+      "normalized": "USUALLY",
+      "char_start": 56,
+      "char_end": 63,
+      "start": 4.6425,
+      "end": 4.8825,
+      "score": 0.994671276637486
+    },
+    {
+      "word": "BY",
+      "normalized": "BY",
+      "char_start": 64,
+      "char_end": 66,
+      "start": 5.1425,
+      "end": 5.2625,
+      "score": 0.9997150599956512
+    },
+    {
+      "word": "NO",
+      "normalized": "NO",
+      "char_start": 67,
+      "char_end": 69,
+      "start": 5.3825,
+      "end": 5.4625,
+      "score": 0.9999316334724426
+    },
+    {
+      "word": "FAULT",
+      "normalized": "FAULT",
+      "char_start": 70,
+      "char_end": 75,
+      "start": 5.5825,
+      "end": 5.7825,
+      "score": 0.9985965967178345
+    },
+    {
+      "word": "OF",
+      "normalized": "OF",
+      "char_start": 76,
+      "char_end": 78,
+      "start": 5.8625,
+      "end": 5.9025,
+      "score": 0.9481196701526642
+    },
+    {
+      "word": "THEIR",
+      "normalized": "THEIR",
+      "char_start": 79,
+      "char_end": 84,
+      "start": 5.9425,
+      "end": 6.1025,
+      "score": 0.9986015439033509
+    },
+    {
+      "word": "OWN",
+      "normalized": "OWN",
+      "char_start": 85,
+      "char_end": 88,
+      "start": 6.2625,
+      "end": 6.3825,
+      "score": 0.9866062005360922
+    },
+    {
+      "word": "OR",
+      "normalized": "OR",
+      "char_start": 90,
+      "char_end": 92,
+      "start": 6.9625,
+      "end": 7.0025,
+      "score": 0.9978459775447845
+    },
+    {
+      "word": "PERHAPS",
+      "normalized": "PERHAPS",
+      "char_start": 93,
+      "char_end": 100,
+      "start": 7.1025,
+      "end": 7.4825,
+      "score": 0.959945627621242
+    },
+    {
+      "word": "BY",
+      "normalized": "BY",
+      "char_start": 101,
+      "char_end": 103,
+      "start": 7.5625,
+      "end": 7.6825,
+      "score": 0.9995366334915161
+    },
+    {
+      "word": "FAULT",
+      "normalized": "FAULT",
+      "char_start": 104,
+      "char_end": 109,
+      "start": 7.8025,
+      "end": 8.0025,
+      "score": 0.9500127673149109
+    },
+    {
+      "word": "OF",
+      "normalized": "OF",
+      "char_start": 110,
+      "char_end": 112,
+      "start": 8.0825,
+      "end": 8.1225,
+      "score": 0.9944387674331665
+    },
+    {
+      "word": "THEIR",
+      "normalized": "THEIR",
+      "char_start": 113,
+      "char_end": 118,
+      "start": 8.1825,
+      "end": 8.3425,
+      "score": 0.9957362055778504
+    },
+    {
+      "word": "OWN",
+      "normalized": "OWN",
+      "char_start": 119,
+      "char_end": 122,
+      "start": 8.4625,
+      "end": 8.5425,
+      "score": 0.999714175860087
+    },
+    {
+      "word": "THEY",
+      "normalized": "THEY",
+      "char_start": 124,
+      "char_end": 128,
+      "start": 8.6625,
+      "end": 8.8225,
+      "score": 0.9482099562883377
+    },
+    {
+      "word": "HAVE",
+      "normalized": "HAVE",
+      "char_start": 129,
+      "char_end": 133,
+      "start": 8.8825,
+      "end": 9.0225,
+      "score": 0.9852593243122101
+    },
+    {
+      "word": "LET",
+      "normalized": "LET",
+      "char_start": 134,
+      "char_end": 137,
+      "start": 9.0825,
+      "end": 9.2225,
+      "score": 0.9719131787618002
+    },
+    {
+      "word": "THEIR",
+      "normalized": "THEIR",
+      "char_start": 138,
+      "char_end": 143,
+      "start": 9.2625,
+      "end": 9.4025,
+      "score": 0.9412970066070556
+    },
+    {
+      "word": "CREDIT",
+      "normalized": "CREDIT",
+      "char_start": 144,
+      "char_end": 150,
+      "start": 9.4825,
+      "end": 9.7625,
+      "score": 0.9907519817352295
+    },
+    {
+      "word": "SAG",
+      "normalized": "SAG",
+      "char_start": 151,
+      "char_end": 154,
+      "start": 9.9425,
+      "end": 10.3025,
+      "score": 0.7406338155269623
+    },
+    {
+      "word": "AND",
+      "normalized": "AND",
+      "char_start": 156,
+      "char_end": 159,
+      "start": 10.6225,
+      "end": 10.7425,
+      "score": 0.9987157781918844
+    },
+    {
+      "word": "CREDIT",
+      "normalized": "CREDIT",
+      "char_start": 160,
+      "char_end": 166,
+      "start": 11.1025,
+      "end": 11.3025,
+      "score": 0.6648063323421715
+    },
+    {
+      "word": "SCORES",
+      "normalized": "SCORES",
+      "char_start": 167,
+      "char_end": 173,
+      "start": 11.3225,
+      "end": 11.5825,
+      "score": 0.6631283034803346
+    },
+    {
+      "word": "IS",
+      "normalized": "IS",
+      "char_start": 174,
+      "char_end": 176,
+      "start": 11.6225,
+      "end": 11.6825,
+      "score": 0.4746290799230337
+    },
+    {
+      "word": "VERY",
+      "normalized": "VERY",
+      "char_start": 177,
+      "char_end": 181,
+      "start": 11.7425,
+      "end": 11.9425,
+      "score": 0.9169347137212753
+    },
+    {
+      "word": "LOW",
+      "normalized": "LOW",
+      "char_start": 182,
+      "char_end": 185,
+      "start": 12.0225,
+      "end": 12.2625,
+      "score": 0.9920295079549154
+    }
+  ],
+  "ctc_transcript": "OR WORSE AN INDIVIDUAL PREVIOUSLY HAD GOOD CREDIT BUT USUALLY BY NO FAULT OF THEIR OWN OR PERHAPS BY FAULT OF THEIR OWN THEY HAVE LET THEIR CREDIT SEG AND A CREDSCORES VERY LOW",
+  "asr_runs": [
+    {
+      "padding": 0.0,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 0.0,
+              "end": 3.32,
+              "text": " Or worse, an individual previously had good credit.",
+              "avg_logprob": -0.3098640282948812,
+              "no_speech_prob": 0.03576972708106041,
+              "compression_ratio": 1.4516129032258065,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Or",
+                  "start": 0.0,
+                  "end": 0.64,
+                  "probability": 0.14390960335731506
+                },
+                {
+                  "word": " worse,",
+                  "start": 0.64,
+                  "end": 1.04,
+                  "probability": 0.980970025062561
+                },
+                {
+                  "word": " an",
+                  "start": 1.14,
+                  "end": 1.2,
+                  "probability": 0.981616735458374
+                },
+                {
+                  "word": " individual",
+                  "start": 1.2,
+                  "end": 1.66,
+                  "probability": 0.9995274543762207
+                },
+                {
+                  "word": " previously",
+                  "start": 1.66,
+                  "end": 2.24,
+                  "probability": 0.9771382808685303
+                },
+                {
+                  "word": " had",
+                  "start": 2.24,
+                  "end": 2.66,
+                  "probability": 0.9950760006904602
+                },
+                {
+                  "word": " good",
+                  "start": 2.66,
+                  "end": 2.94,
+                  "probability": 0.9754531979560852
+                },
+                {
+                  "word": " credit.",
+                  "start": 2.94,
+                  "end": 3.32,
+                  "probability": 0.9921476244926453
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "start": 3.9,
+              "end": 7.96,
+              "text": " But usually by no fault of their own or perhaps by fault",
+              "avg_logprob": -0.3098640282948812,
+              "no_speech_prob": 0.03576972708106041,
+              "compression_ratio": 1.4516129032258065,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " But",
+                  "start": 3.9,
+                  "end": 4.02,
+                  "probability": 0.9544373154640198
+                },
+                {
+                  "word": " usually",
+                  "start": 4.02,
+                  "end": 4.8,
+                  "probability": 0.9723067879676819
+                },
+                {
+                  "word": " by",
+                  "start": 4.8,
+                  "end": 5.24,
+                  "probability": 0.9064746499061584
+                },
+                {
+                  "word": " no",
+                  "start": 5.24,
+                  "end": 5.46,
+                  "probability": 0.9882097244262695
+                },
+                {
+                  "word": " fault",
+                  "start": 5.46,
+                  "end": 5.7,
+                  "probability": 0.9477365612983704
+                },
+                {
+                  "word": " of",
+                  "start": 5.7,
+                  "end": 5.9,
+                  "probability": 0.978997528553009
+                },
+                {
+                  "word": " their",
+                  "start": 5.9,
+                  "end": 6.04,
+                  "probability": 0.9969183206558228
+                },
+                {
+                  "word": " own",
+                  "start": 6.04,
+                  "end": 6.4,
+                  "probability": 0.9954296350479126
+                },
+                {
+                  "word": " or",
+                  "start": 6.4,
+                  "end": 7.0,
+                  "probability": 0.26484763622283936
+                },
+                {
+                  "word": " perhaps",
+                  "start": 7.0,
+                  "end": 7.34,
+                  "probability": 0.9864386320114136
+                },
+                {
+                  "word": " by",
+                  "start": 7.34,
+                  "end": 7.68,
+                  "probability": 0.9894625544548035
+                },
+                {
+                  "word": " fault",
+                  "start": 7.68,
+                  "end": 7.96,
+                  "probability": 0.9852445125579834
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "start": 7.96,
+              "end": 10.76,
+              "text": " of their own they have let their credits sag and",
+              "avg_logprob": -0.3098640282948812,
+              "no_speech_prob": 0.03576972708106041,
+              "compression_ratio": 1.4516129032258065,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " of",
+                  "start": 7.96,
+                  "end": 8.12,
+                  "probability": 0.9957376718521118
+                },
+                {
+                  "word": " their",
+                  "start": 8.12,
+                  "end": 8.28,
+                  "probability": 0.996113657951355
+                },
+                {
+                  "word": " own",
+                  "start": 8.28,
+                  "end": 8.54,
+                  "probability": 0.997588038444519
+                },
+                {
+                  "word": " they",
+                  "start": 8.54,
+                  "end": 8.78,
+                  "probability": 0.2690622806549072
+                },
+                {
+                  "word": " have",
+                  "start": 8.78,
+                  "end": 8.96,
+                  "probability": 0.9918924570083618
+                },
+                {
+                  "word": " let",
+                  "start": 8.96,
+                  "end": 9.18,
+                  "probability": 0.4472157657146454
+                },
+                {
+                  "word": " their",
+                  "start": 9.18,
+                  "end": 9.36,
+                  "probability": 0.9941117167472839
+                },
+                {
+                  "word": " credits",
+                  "start": 9.36,
+                  "end": 9.66,
+                  "probability": 0.2051738202571869
+                },
+                {
+                  "word": " sag",
+                  "start": 9.66,
+                  "end": 10.14,
+                  "probability": 0.8242728114128113
+                },
+                {
+                  "word": " and",
+                  "start": 10.14,
+                  "end": 10.76,
+                  "probability": 0.7601512670516968
+                }
+              ]
+            },
+            {
+              "id": 4,
+              "start": 10.76,
+              "end": 12.2,
+              "text": " credit scores very low",
+              "avg_logprob": -0.3098640282948812,
+              "no_speech_prob": 0.03576972708106041,
+              "compression_ratio": 1.4516129032258065,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " credit",
+                  "start": 10.76,
+                  "end": 11.22,
+                  "probability": 0.6603361368179321
+                },
+                {
+                  "word": " scores",
+                  "start": 11.22,
+                  "end": 11.5,
+                  "probability": 0.7892961502075195
+                },
+                {
+                  "word": " very",
+                  "start": 11.5,
+                  "end": 11.88,
+                  "probability": 0.9887121915817261
+                },
+                {
+                  "word": " low",
+                  "start": 11.88,
+                  "end": 12.2,
+                  "probability": 0.9992043375968933
+                }
+              ]
+            }
+          ],
+          "asr_text": "Or worse, an individual previously had good credit. But usually by no fault of their own or perhaps by fault of their own they have let their credits sag and credit scores very low",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 34,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.4516129032258065
+          },
+          "language": "en",
+          "language_probability": 0.9992191791534424,
+          "all_language_probs": {
+            "en": 0.9992191791534424,
+            "la": 0.00014302482304628938,
+            "nn": 0.00014292036939878017,
+            "fr": 6.56507327221334e-05,
+            "cy": 5.749294359702617e-05,
+            "pt": 4.345568231656216e-05,
+            "ja": 3.3204305509570986e-05,
+            "de": 3.007441591762472e-05,
+            "ko": 2.868358205887489e-05,
+            "haw": 2.528851109673269e-05,
+            "br": 1.958517896127887e-05,
+            "es": 1.9327197151142173e-05,
+            "tr": 1.8343771444051526e-05,
+            "mi": 1.7005388144752942e-05,
+            "pl": 1.4502360500046052e-05,
+            "it": 1.355527729174355e-05,
+            "ru": 1.2500003322202247e-05,
+            "el": 1.127776522480417e-05,
+            "nl": 1.0191838555329014e-05,
+            "zh": 9.87233579508029e-06,
+            "vi": 7.44591352486168e-06,
+            "hu": 5.3537028179562185e-06,
+            "km": 4.530678324954351e-06,
+            "fi": 4.245354375598254e-06,
+            "jw": 4.057561000081478e-06,
+            "bo": 3.894619567290647e-06,
+            "sv": 3.558867092579021e-06,
+            "th": 3.212701358279446e-06,
+            "he": 2.2268379780143732e-06,
+            "ar": 2.087912434944883e-06,
+            "tl": 1.5908377690720954e-06,
+            "sn": 1.565214006404858e-06,
+            "hi": 1.4936601928638993e-06,
+            "sl": 1.3390717867878266e-06,
+            "ms": 1.2534508186945459e-06,
+            "fa": 1.1877284578076797e-06,
+            "id": 1.0259687996949651e-06,
+            "sw": 9.760851753526367e-07,
+            "cs": 9.626289738662308e-07,
+            "yi": 9.357959243061487e-07,
+            "ur": 8.79133267517318e-07,
+            "da": 8.637794053356629e-07,
+            "yo": 7.913417903182562e-07,
+            "bn": 7.486181630156352e-07,
+            "sa": 7.305689564418572e-07,
+            "my": 6.44370743430045e-07,
+            "si": 6.047590090929589e-07,
+            "ht": 5.991607281430333e-07,
+            "bg": 5.296259928400104e-07,
+            "af": 3.602698654958658e-07,
+            "ro": 3.60086431783202e-07,
+            "ta": 3.597672275645891e-07,
+            "gl": 3.492854432352033e-07,
+            "mn": 3.4809428939297504e-07,
+            "te": 3.4764642009577074e-07,
+            "uk": 3.347753079196991e-07,
+            "ml": 3.08308557350756e-07,
+            "hr": 2.8665587592513475e-07,
+            "lt": 2.861186203517718e-07,
+            "no": 2.633049689393374e-07,
+            "ca": 2.3356820122444333e-07,
+            "fo": 2.3182749941952352e-07,
+            "bs": 2.1932100935373455e-07,
+            "eu": 1.4935483250155812e-07,
+            "sk": 1.2252608883045468e-07,
+            "sr": 1.0875903200258108e-07,
+            "sq": 1.0044283271781751e-07,
+            "lv": 8.888174107823943e-08,
+            "pa": 7.741808616401613e-08,
+            "az": 7.506165644599605e-08,
+            "lo": 6.647761097156035e-08,
+            "oc": 6.033445032471718e-08,
+            "be": 5.186334561813055e-08,
+            "sd": 5.177103901132796e-08,
+            "mk": 4.562873456848138e-08,
+            "is": 4.3802124594094494e-08,
+            "ka": 3.8742481223152936e-08,
+            "ps": 2.698663159605985e-08,
+            "mt": 2.1884430267959942e-08,
+            "kn": 1.826647633151879e-08,
+            "mr": 1.7029769594500976e-08,
+            "hy": 1.6544682068797556e-08,
+            "ne": 1.4320441721338284e-08,
+            "am": 1.2112269409669807e-08,
+            "gu": 1.173900976425557e-08,
+            "et": 7.405098756407824e-09,
+            "kk": 6.915370054372261e-09,
+            "tg": 4.81919615324955e-09,
+            "lb": 4.256341945563236e-09,
+            "ln": 4.175163770270274e-09,
+            "so": 3.753100941139564e-09,
+            "tt": 3.0056004352019272e-09,
+            "as": 2.4655724129019063e-09,
+            "su": 1.6333500107990062e-09,
+            "ha": 8.01583188714261e-10,
+            "uz": 2.962022571662004e-10,
+            "ba": 2.700426549040458e-10,
+            "mg": 2.5736066056047946e-10,
+            "tk": 1.423885453988305e-10
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "OR",
+          "normalized": "OR",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.0,
+          "end": 0.64,
+          "probability": 0.14390960335731506
+        },
+        {
+          "word": "WORSE",
+          "normalized": "WORSE",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 0.64,
+          "end": 1.04,
+          "probability": 0.980970025062561
+        },
+        {
+          "word": "AN",
+          "normalized": "AN",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 1.14,
+          "end": 1.2,
+          "probability": 0.981616735458374
+        },
+        {
+          "word": "INDIVIDUAL",
+          "normalized": "INDIVIDUAL",
+          "char_start": 1,
+          "char_end": 11,
+          "start": 1.2,
+          "end": 1.66,
+          "probability": 0.9995274543762207
+        },
+        {
+          "word": "PREVIOUSLY",
+          "normalized": "PREVIOUSLY",
+          "char_start": 1,
+          "char_end": 11,
+          "start": 1.66,
+          "end": 2.24,
+          "probability": 0.9771382808685303
+        },
+        {
+          "word": "HAD",
+          "normalized": "HAD",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 2.24,
+          "end": 2.66,
+          "probability": 0.9950760006904602
+        },
+        {
+          "word": "GOOD",
+          "normalized": "GOOD",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.66,
+          "end": 2.94,
+          "probability": 0.9754531979560852
+        },
+        {
+          "word": "CREDIT",
+          "normalized": "CREDIT",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 2.94,
+          "end": 3.32,
+          "probability": 0.9921476244926453
+        },
+        {
+          "word": "BUT",
+          "normalized": "BUT",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 3.9,
+          "end": 4.02,
+          "probability": 0.9544373154640198
+        },
+        {
+          "word": "USUALLY",
+          "normalized": "USUALLY",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 4.02,
+          "end": 4.8,
+          "probability": 0.9723067879676819
+        },
+        {
+          "word": "BY",
+          "normalized": "BY",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 4.8,
+          "end": 5.24,
+          "probability": 0.9064746499061584
+        },
+        {
+          "word": "NO",
+          "normalized": "NO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 5.24,
+          "end": 5.46,
+          "probability": 0.9882097244262695
+        },
+        {
+          "word": "FAULT",
+          "normalized": "FAULT",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 5.46,
+          "end": 5.7,
+          "probability": 0.9477365612983704
+        },
+        {
+          "word": "OF",
+          "normalized": "OF",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 5.7,
+          "end": 5.9,
+          "probability": 0.978997528553009
+        },
+        {
+          "word": "THEIR",
+          "normalized": "THEIR",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 5.9,
+          "end": 6.04,
+          "probability": 0.9969183206558228
+        },
+        {
+          "word": "OWN",
+          "normalized": "OWN",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 6.04,
+          "end": 6.4,
+          "probability": 0.9954296350479126
+        },
+        {
+          "word": "OR",
+          "normalized": "OR",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 6.4,
+          "end": 7.0,
+          "probability": 0.26484763622283936
+        },
+        {
+          "word": "PERHAPS",
+          "normalized": "PERHAPS",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 7.0,
+          "end": 7.34,
+          "probability": 0.9864386320114136
+        },
+        {
+          "word": "BY",
+          "normalized": "BY",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 7.34,
+          "end": 7.68,
+          "probability": 0.9894625544548035
+        },
+        {
+          "word": "FAULT",
+          "normalized": "FAULT",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 7.68,
+          "end": 7.96,
+          "probability": 0.9852445125579834
+        },
+        {
+          "word": "OF",
+          "normalized": "OF",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 7.96,
+          "end": 8.12,
+          "probability": 0.9957376718521118
+        },
+        {
+          "word": "THEIR",
+          "normalized": "THEIR",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 8.12,
+          "end": 8.28,
+          "probability": 0.996113657951355
+        },
+        {
+          "word": "OWN",
+          "normalized": "OWN",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 8.28,
+          "end": 8.54,
+          "probability": 0.997588038444519
+        },
+        {
+          "word": "THEY",
+          "normalized": "THEY",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 8.54,
+          "end": 8.78,
+          "probability": 0.2690622806549072
+        },
+        {
+          "word": "HAVE",
+          "normalized": "HAVE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 8.78,
+          "end": 8.96,
+          "probability": 0.9918924570083618
+        },
+        {
+          "word": "LET",
+          "normalized": "LET",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 8.96,
+          "end": 9.18,
+          "probability": 0.4472157657146454
+        },
+        {
+          "word": "THEIR",
+          "normalized": "THEIR",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 9.18,
+          "end": 9.36,
+          "probability": 0.9941117167472839
+        },
+        {
+          "word": "CREDITS",
+          "normalized": "CREDITS",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 9.36,
+          "end": 9.66,
+          "probability": 0.2051738202571869
+        },
+        {
+          "word": "SAG",
+          "normalized": "SAG",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 9.66,
+          "end": 10.14,
+          "probability": 0.8242728114128113
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 10.14,
+          "end": 10.76,
+          "probability": 0.7601512670516968
+        },
+        {
+          "word": "CREDIT",
+          "normalized": "CREDIT",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 10.76,
+          "end": 11.22,
+          "probability": 0.6603361368179321
+        },
+        {
+          "word": "SCORES",
+          "normalized": "SCORES",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 11.22,
+          "end": 11.5,
+          "probability": 0.7892961502075195
+        },
+        {
+          "word": "VERY",
+          "normalized": "VERY",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 11.5,
+          "end": 11.88,
+          "probability": 0.9887121915817261
+        },
+        {
+          "word": "LOW",
+          "normalized": "LOW",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 11.88,
+          "end": 12.2,
+          "probability": 0.9992043375968933
+        }
+      ],
+      "text": "Or worse, an individual previously had good credit. But usually by no fault of their own or perhaps by fault of their own they have let their credits sag and credit scores very low",
+      "language": "en",
+      "language_probability": 0.9992191791534424
+    },
+    {
+      "padding": 0.5,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 0.5799999999999976,
+              "end": 6.4,
+              "text": " Or worse, an individual previously had good credit but usually by no fault of",
+              "avg_logprob": -0.2753317202840533,
+              "no_speech_prob": 0.055730320513248444,
+              "compression_ratio": 1.4134615384615385,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Or",
+                  "start": 0.5799999999999976,
+                  "end": 1.14,
+                  "probability": 0.40408167243003845
+                },
+                {
+                  "word": " worse,",
+                  "start": 1.14,
+                  "end": 1.52,
+                  "probability": 0.9729909300804138
+                },
+                {
+                  "word": " an",
+                  "start": 1.64,
+                  "end": 1.7,
+                  "probability": 0.9874229431152344
+                },
+                {
+                  "word": " individual",
+                  "start": 1.7,
+                  "end": 2.18,
+                  "probability": 0.9993185997009277
+                },
+                {
+                  "word": " previously",
+                  "start": 2.18,
+                  "end": 2.8,
+                  "probability": 0.9552016854286194
+                },
+                {
+                  "word": " had",
+                  "start": 2.8,
+                  "end": 3.14,
+                  "probability": 0.9938753247261047
+                },
+                {
+                  "word": " good",
+                  "start": 3.14,
+                  "end": 3.44,
+                  "probability": 0.9751987457275391
+                },
+                {
+                  "word": " credit",
+                  "start": 3.44,
+                  "end": 3.8,
+                  "probability": 0.9918157458305359
+                },
+                {
+                  "word": " but",
+                  "start": 3.8,
+                  "end": 4.5,
+                  "probability": 0.3108377754688263
+                },
+                {
+                  "word": " usually",
+                  "start": 4.5,
+                  "end": 5.3,
+                  "probability": 0.9183157682418823
+                },
+                {
+                  "word": " by",
+                  "start": 5.3,
+                  "end": 5.74,
+                  "probability": 0.9368225336074829
+                },
+                {
+                  "word": " no",
+                  "start": 5.74,
+                  "end": 5.96,
+                  "probability": 0.9912728667259216
+                },
+                {
+                  "word": " fault",
+                  "start": 5.96,
+                  "end": 6.22,
+                  "probability": 0.969362735748291
+                },
+                {
+                  "word": " of",
+                  "start": 6.22,
+                  "end": 6.4,
+                  "probability": 0.9775760173797607
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "start": 6.4,
+              "end": 10.14,
+              "text": " their own or perhaps by fault of their own they have led their credit",
+              "avg_logprob": -0.2753317202840533,
+              "no_speech_prob": 0.055730320513248444,
+              "compression_ratio": 1.4134615384615385,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " their",
+                  "start": 6.4,
+                  "end": 6.54,
+                  "probability": 0.996094286441803
+                },
+                {
+                  "word": " own",
+                  "start": 6.54,
+                  "end": 6.88,
+                  "probability": 0.9943729639053345
+                },
+                {
+                  "word": " or",
+                  "start": 6.88,
+                  "end": 7.48,
+                  "probability": 0.7657362222671509
+                },
+                {
+                  "word": " perhaps",
+                  "start": 7.48,
+                  "end": 7.86,
+                  "probability": 0.9907868504524231
+                },
+                {
+                  "word": " by",
+                  "start": 7.86,
+                  "end": 8.18,
+                  "probability": 0.9911233186721802
+                },
+                {
+                  "word": " fault",
+                  "start": 8.18,
+                  "end": 8.46,
+                  "probability": 0.9875240325927734
+                },
+                {
+                  "word": " of",
+                  "start": 8.46,
+                  "end": 8.62,
+                  "probability": 0.9962071180343628
+                },
+                {
+                  "word": " their",
+                  "start": 8.62,
+                  "end": 8.78,
+                  "probability": 0.9936906099319458
+                },
+                {
+                  "word": " own",
+                  "start": 8.78,
+                  "end": 9.04,
+                  "probability": 0.9957169890403748
+                },
+                {
+                  "word": " they",
+                  "start": 9.04,
+                  "end": 9.28,
+                  "probability": 0.3837616741657257
+                },
+                {
+                  "word": " have",
+                  "start": 9.28,
+                  "end": 9.46,
+                  "probability": 0.9933793544769287
+                },
+                {
+                  "word": " led",
+                  "start": 9.46,
+                  "end": 9.66,
+                  "probability": 0.5364830493927002
+                },
+                {
+                  "word": " their",
+                  "start": 9.66,
+                  "end": 9.86,
+                  "probability": 0.9902312159538269
+                },
+                {
+                  "word": " credit",
+                  "start": 9.86,
+                  "end": 10.14,
+                  "probability": 0.7869206070899963
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "start": 10.14,
+              "end": 12.72,
+              "text": " it's SAG and CRESCORE is very low.",
+              "avg_logprob": -0.8640910126268864,
+              "no_speech_prob": 0.12925253808498383,
+              "compression_ratio": 0.8095238095238095,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " it's",
+                  "start": 10.14,
+                  "end": 10.5,
+                  "probability": 0.32768248952925205
+                },
+                {
+                  "word": " SAG",
+                  "start": 10.5,
+                  "end": 10.86,
+                  "probability": 0.5576946064829826
+                },
+                {
+                  "word": " and",
+                  "start": 10.86,
+                  "end": 11.32,
+                  "probability": 0.8352553248405457
+                },
+                {
+                  "word": " CRESCORE",
+                  "start": 11.32,
+                  "end": 12.0,
+                  "probability": 0.40554095432162285
+                },
+                {
+                  "word": " is",
+                  "start": 12.0,
+                  "end": 12.2,
+                  "probability": 0.7979201674461365
+                },
+                {
+                  "word": " very",
+                  "start": 12.2,
+                  "end": 12.38,
+                  "probability": 0.9831474423408508
+                },
+                {
+                  "word": " low.",
+                  "start": 12.38,
+                  "end": 12.72,
+                  "probability": 0.9757620692253113
+                }
+              ]
+            }
+          ],
+          "asr_text": "Or worse, an individual previously had good credit but usually by no fault of their own or perhaps by fault of their own they have led their credit it's SAG and CRESCORE is very low.",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 35,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.4134615384615385
+          },
+          "language": "en",
+          "language_probability": 0.9972186088562012,
+          "all_language_probs": {
+            "en": 0.9972186088562012,
+            "nn": 0.00045236991718411446,
+            "la": 0.0003513638803269714,
+            "fr": 0.00030745918047614396,
+            "de": 0.00018103815091308206,
+            "cy": 0.0001799173332983628,
+            "pt": 0.0001447202084818855,
+            "ko": 0.00012932982644997537,
+            "ja": 9.519609739072621e-05,
+            "es": 8.872186299413443e-05,
+            "mi": 8.816584886517376e-05,
+            "nl": 8.489555330015719e-05,
+            "pl": 7.566394924651831e-05,
+            "ru": 7.56193621782586e-05,
+            "haw": 5.6718879932304844e-05,
+            "it": 5.4478066886076704e-05,
+            "br": 5.1236544095445424e-05,
+            "el": 5.036668153479695e-05,
+            "tr": 4.301681838114746e-05,
+            "vi": 4.186669320915826e-05,
+            "zh": 3.069969534408301e-05,
+            "km": 1.8737160644377582e-05,
+            "th": 1.381378297082847e-05,
+            "sv": 1.3372405192058068e-05,
+            "hu": 1.1544765584403649e-05,
+            "jw": 1.0222448509011883e-05,
+            "he": 1.0220274816674646e-05,
+            "fi": 9.889160537568387e-06,
+            "ar": 9.280850463255774e-06,
+            "bo": 8.122260624077171e-06,
+            "tl": 5.7494039538141806e-06,
+            "hi": 5.341679752746131e-06,
+            "sl": 5.266081643640064e-06,
+            "fa": 4.8590977712592576e-06,
+            "sn": 4.678566710936138e-06,
+            "da": 4.541417183645535e-06,
+            "cs": 4.252723101672018e-06,
+            "id": 4.025606358482037e-06,
+            "ms": 3.6146852835372556e-06,
+            "bg": 3.317328719276702e-06,
+            "ur": 3.2260397802019725e-06,
+            "yi": 2.9873403946112376e-06,
+            "sw": 2.7076616788690444e-06,
+            "bn": 2.510390004317742e-06,
+            "uk": 2.4946455141616752e-06,
+            "ml": 2.4546959593862994e-06,
+            "my": 2.385989546382916e-06,
+            "si": 2.1532503069465747e-06,
+            "ro": 2.04841830964142e-06,
+            "sa": 1.994740159716457e-06,
+            "yo": 1.9921415059798164e-06,
+            "af": 1.9836218143609585e-06,
+            "ht": 1.6941851299634436e-06,
+            "ta": 1.5277220200005104e-06,
+            "te": 1.5065909337863559e-06,
+            "gl": 1.4344792589326971e-06,
+            "ca": 1.2789563470505527e-06,
+            "mn": 1.2250693544046953e-06,
+            "hr": 1.2124005479563493e-06,
+            "no": 1.1853096566483146e-06,
+            "fo": 8.720776349946391e-07,
+            "lt": 7.984879175637616e-07,
+            "bs": 7.247325015669048e-07,
+            "sk": 6.549205409100978e-07,
+            "eu": 5.502732278728217e-07,
+            "lv": 4.5578894969366957e-07,
+            "sq": 4.1516562987453653e-07,
+            "sr": 4.123997996430262e-07,
+            "pa": 3.971282467318815e-07,
+            "az": 3.3938195542759786e-07,
+            "oc": 2.904618554566696e-07,
+            "be": 2.236363769725358e-07,
+            "sd": 2.1006070483053918e-07,
+            "lo": 2.0828034053010924e-07,
+            "ka": 1.9150554919633578e-07,
+            "mk": 1.887844547354689e-07,
+            "ps": 1.4652522395408596e-07,
+            "is": 1.3918553065650485e-07,
+            "mt": 8.241681825893465e-08,
+            "hy": 7.442800153967255e-08,
+            "kn": 7.062121909484631e-08,
+            "ne": 6.645165484542304e-08,
+            "mr": 6.618526526835922e-08,
+            "et": 4.495203143051185e-08,
+            "am": 3.7449670031719506e-08,
+            "gu": 3.324311848018624e-08,
+            "kk": 2.3117134873018585e-08,
+            "ln": 2.158011369601809e-08,
+            "tg": 1.6368602473448846e-08,
+            "lb": 1.5227938021666887e-08,
+            "as": 1.517841141662757e-08,
+            "so": 1.3002781074078484e-08,
+            "tt": 1.0304602504618288e-08,
+            "su": 4.576357071073289e-09,
+            "ha": 2.3364070678155713e-09,
+            "uz": 1.0842943209965483e-09,
+            "ba": 8.307407539653866e-10,
+            "mg": 7.728938600237711e-10,
+            "tk": 4.461663261068338e-10
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "OR",
+          "normalized": "OR",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.07999999999999763,
+          "end": 0.6399999999999999,
+          "probability": 0.40408167243003845
+        },
+        {
+          "word": "WORSE",
+          "normalized": "WORSE",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 0.6399999999999999,
+          "end": 1.02,
+          "probability": 0.9729909300804138
+        },
+        {
+          "word": "AN",
+          "normalized": "AN",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 1.14,
+          "end": 1.2,
+          "probability": 0.9874229431152344
+        },
+        {
+          "word": "INDIVIDUAL",
+          "normalized": "INDIVIDUAL",
+          "char_start": 1,
+          "char_end": 11,
+          "start": 1.2,
+          "end": 1.6800000000000002,
+          "probability": 0.9993185997009277
+        },
+        {
+          "word": "PREVIOUSLY",
+          "normalized": "PREVIOUSLY",
+          "char_start": 1,
+          "char_end": 11,
+          "start": 1.6800000000000002,
+          "end": 2.3,
+          "probability": 0.9552016854286194
+        },
+        {
+          "word": "HAD",
+          "normalized": "HAD",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 2.3,
+          "end": 2.64,
+          "probability": 0.9938753247261047
+        },
+        {
+          "word": "GOOD",
+          "normalized": "GOOD",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.64,
+          "end": 2.94,
+          "probability": 0.9751987457275391
+        },
+        {
+          "word": "CREDIT",
+          "normalized": "CREDIT",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 2.94,
+          "end": 3.3,
+          "probability": 0.9918157458305359
+        },
+        {
+          "word": "BUT",
+          "normalized": "BUT",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 3.3,
+          "end": 4.0,
+          "probability": 0.3108377754688263
+        },
+        {
+          "word": "USUALLY",
+          "normalized": "USUALLY",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 4.0,
+          "end": 4.8,
+          "probability": 0.9183157682418823
+        },
+        {
+          "word": "BY",
+          "normalized": "BY",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 4.8,
+          "end": 5.24,
+          "probability": 0.9368225336074829
+        },
+        {
+          "word": "NO",
+          "normalized": "NO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 5.24,
+          "end": 5.46,
+          "probability": 0.9912728667259216
+        },
+        {
+          "word": "FAULT",
+          "normalized": "FAULT",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 5.46,
+          "end": 5.72,
+          "probability": 0.969362735748291
+        },
+        {
+          "word": "OF",
+          "normalized": "OF",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 5.72,
+          "end": 5.9,
+          "probability": 0.9775760173797607
+        },
+        {
+          "word": "THEIR",
+          "normalized": "THEIR",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 5.9,
+          "end": 6.04,
+          "probability": 0.996094286441803
+        },
+        {
+          "word": "OWN",
+          "normalized": "OWN",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 6.04,
+          "end": 6.38,
+          "probability": 0.9943729639053345
+        },
+        {
+          "word": "OR",
+          "normalized": "OR",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 6.38,
+          "end": 6.98,
+          "probability": 0.7657362222671509
+        },
+        {
+          "word": "PERHAPS",
+          "normalized": "PERHAPS",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 6.98,
+          "end": 7.36,
+          "probability": 0.9907868504524231
+        },
+        {
+          "word": "BY",
+          "normalized": "BY",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 7.36,
+          "end": 7.68,
+          "probability": 0.9911233186721802
+        },
+        {
+          "word": "FAULT",
+          "normalized": "FAULT",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 7.68,
+          "end": 7.960000000000001,
+          "probability": 0.9875240325927734
+        },
+        {
+          "word": "OF",
+          "normalized": "OF",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 7.960000000000001,
+          "end": 8.12,
+          "probability": 0.9962071180343628
+        },
+        {
+          "word": "THEIR",
+          "normalized": "THEIR",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 8.12,
+          "end": 8.28,
+          "probability": 0.9936906099319458
+        },
+        {
+          "word": "OWN",
+          "normalized": "OWN",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 8.28,
+          "end": 8.54,
+          "probability": 0.9957169890403748
+        },
+        {
+          "word": "THEY",
+          "normalized": "THEY",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 8.54,
+          "end": 8.78,
+          "probability": 0.3837616741657257
+        },
+        {
+          "word": "HAVE",
+          "normalized": "HAVE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 8.78,
+          "end": 8.96,
+          "probability": 0.9933793544769287
+        },
+        {
+          "word": "LED",
+          "normalized": "LED",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 8.96,
+          "end": 9.16,
+          "probability": 0.5364830493927002
+        },
+        {
+          "word": "THEIR",
+          "normalized": "THEIR",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 9.16,
+          "end": 9.36,
+          "probability": 0.9902312159538269
+        },
+        {
+          "word": "CREDIT",
+          "normalized": "CREDIT",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 9.36,
+          "end": 9.64,
+          "probability": 0.7869206070899963
+        },
+        {
+          "word": "IT'S",
+          "normalized": "ITS",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 9.64,
+          "end": 10.0,
+          "probability": 0.32768248952925205
+        },
+        {
+          "word": "SAG",
+          "normalized": "SAG",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 10.0,
+          "end": 10.36,
+          "probability": 0.5576946064829826
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 10.36,
+          "end": 10.82,
+          "probability": 0.8352553248405457
+        },
+        {
+          "word": "CRESCORE",
+          "normalized": "CRESCORE",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 10.82,
+          "end": 11.5,
+          "probability": 0.40554095432162285
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 11.5,
+          "end": 11.7,
+          "probability": 0.7979201674461365
+        },
+        {
+          "word": "VERY",
+          "normalized": "VERY",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 11.7,
+          "end": 11.88,
+          "probability": 0.9831474423408508
+        },
+        {
+          "word": "LOW",
+          "normalized": "LOW",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 11.88,
+          "end": 12.22,
+          "probability": 0.9757620692253113
+        }
+      ],
+      "text": "Or worse, an individual previously had good credit but usually by no fault of their own or perhaps by fault of their own they have led their credit it's SAG and CRESCORE is very low.",
+      "language": "en",
+      "language_probability": 0.9972186088562012
+    },
+    {
+      "padding": 1.0,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 1.040000000000002,
+              "end": 4.32,
+              "text": " Or worse, an individual previously had good credit.",
+              "avg_logprob": -0.29975149294604425,
+              "no_speech_prob": 0.0807352215051651,
+              "compression_ratio": 1.456,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Or",
+                  "start": 1.040000000000002,
+                  "end": 1.64,
+                  "probability": 0.37001824378967285
+                },
+                {
+                  "word": " worse,",
+                  "start": 1.64,
+                  "end": 2.0,
+                  "probability": 0.972008228302002
+                },
+                {
+                  "word": " an",
+                  "start": 2.14,
+                  "end": 2.2,
+                  "probability": 0.9847418069839478
+                },
+                {
+                  "word": " individual",
+                  "start": 2.2,
+                  "end": 2.68,
+                  "probability": 0.9994394183158875
+                },
+                {
+                  "word": " previously",
+                  "start": 2.68,
+                  "end": 3.24,
+                  "probability": 0.9504759311676025
+                },
+                {
+                  "word": " had",
+                  "start": 3.24,
+                  "end": 3.64,
+                  "probability": 0.9928643703460693
+                },
+                {
+                  "word": " good",
+                  "start": 3.64,
+                  "end": 3.94,
+                  "probability": 0.97642582654953
+                },
+                {
+                  "word": " credit.",
+                  "start": 3.94,
+                  "end": 4.32,
+                  "probability": 0.9920246601104736
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "start": 4.9,
+              "end": 8.96,
+              "text": " But usually by no fault of their own or perhaps by fault",
+              "avg_logprob": -0.29975149294604425,
+              "no_speech_prob": 0.0807352215051651,
+              "compression_ratio": 1.456,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " But",
+                  "start": 4.9,
+                  "end": 5.0,
+                  "probability": 0.961026132106781
+                },
+                {
+                  "word": " usually",
+                  "start": 5.0,
+                  "end": 5.8,
+                  "probability": 0.9630984663963318
+                },
+                {
+                  "word": " by",
+                  "start": 5.8,
+                  "end": 6.24,
+                  "probability": 0.9036354422569275
+                },
+                {
+                  "word": " no",
+                  "start": 6.24,
+                  "end": 6.46,
+                  "probability": 0.9903550148010254
+                },
+                {
+                  "word": " fault",
+                  "start": 6.46,
+                  "end": 6.72,
+                  "probability": 0.9644787311553955
+                },
+                {
+                  "word": " of",
+                  "start": 6.72,
+                  "end": 6.9,
+                  "probability": 0.9805715084075928
+                },
+                {
+                  "word": " their",
+                  "start": 6.9,
+                  "end": 7.04,
+                  "probability": 0.9976300001144409
+                },
+                {
+                  "word": " own",
+                  "start": 7.04,
+                  "end": 7.38,
+                  "probability": 0.9951093792915344
+                },
+                {
+                  "word": " or",
+                  "start": 7.38,
+                  "end": 8.0,
+                  "probability": 0.5105537176132202
+                },
+                {
+                  "word": " perhaps",
+                  "start": 8.0,
+                  "end": 8.38,
+                  "probability": 0.9853708744049072
+                },
+                {
+                  "word": " by",
+                  "start": 8.38,
+                  "end": 8.68,
+                  "probability": 0.9907146692276001
+                },
+                {
+                  "word": " fault",
+                  "start": 8.68,
+                  "end": 8.96,
+                  "probability": 0.987024188041687
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "start": 8.96,
+              "end": 11.8,
+              "text": " of their own they have led their credits sag and",
+              "avg_logprob": -0.29975149294604425,
+              "no_speech_prob": 0.0807352215051651,
+              "compression_ratio": 1.456,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " of",
+                  "start": 8.96,
+                  "end": 9.12,
+                  "probability": 0.996004045009613
+                },
+                {
+                  "word": " their",
+                  "start": 9.12,
+                  "end": 9.28,
+                  "probability": 0.9940542578697205
+                },
+                {
+                  "word": " own",
+                  "start": 9.28,
+                  "end": 9.54,
+                  "probability": 0.9959696531295776
+                },
+                {
+                  "word": " they",
+                  "start": 9.54,
+                  "end": 9.78,
+                  "probability": 0.183277428150177
+                },
+                {
+                  "word": " have",
+                  "start": 9.78,
+                  "end": 9.96,
+                  "probability": 0.9887604713439941
+                },
+                {
+                  "word": " led",
+                  "start": 9.96,
+                  "end": 10.16,
+                  "probability": 0.5748635530471802
+                },
+                {
+                  "word": " their",
+                  "start": 10.16,
+                  "end": 10.36,
+                  "probability": 0.9933884143829346
+                },
+                {
+                  "word": " credits",
+                  "start": 10.36,
+                  "end": 10.66,
+                  "probability": 0.1557692289352417
+                },
+                {
+                  "word": " sag",
+                  "start": 10.66,
+                  "end": 11.14,
+                  "probability": 0.49427932500839233
+                },
+                {
+                  "word": " and",
+                  "start": 11.14,
+                  "end": 11.8,
+                  "probability": 0.8061018586158752
+                }
+              ]
+            },
+            {
+              "id": 4,
+              "start": 11.8,
+              "end": 13.22,
+              "text": " credit score is very low",
+              "avg_logprob": -0.29975149294604425,
+              "no_speech_prob": 0.0807352215051651,
+              "compression_ratio": 1.456,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " credit",
+                  "start": 11.8,
+                  "end": 12.22,
+                  "probability": 0.6014789342880249
+                },
+                {
+                  "word": " score",
+                  "start": 12.22,
+                  "end": 12.48,
+                  "probability": 0.15964733064174652
+                },
+                {
+                  "word": " is",
+                  "start": 12.48,
+                  "end": 12.68,
+                  "probability": 0.9625080227851868
+                },
+                {
+                  "word": " very",
+                  "start": 12.68,
+                  "end": 12.88,
+                  "probability": 0.9955553412437439
+                },
+                {
+                  "word": " low",
+                  "start": 12.88,
+                  "end": 13.22,
+                  "probability": 0.9995712637901306
+                }
+              ]
+            }
+          ],
+          "asr_text": "Or worse, an individual previously had good credit. But usually by no fault of their own or perhaps by fault of their own they have led their credits sag and credit score is very low",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 35,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.456
+          },
+          "language": "en",
+          "language_probability": 0.9968671202659607,
+          "all_language_probs": {
+            "en": 0.9968671202659607,
+            "nn": 0.0005062295822426677,
+            "la": 0.00044450638233684003,
+            "fr": 0.000272039178526029,
+            "pt": 0.00016763333405833691,
+            "cy": 0.0001568345760460943,
+            "ko": 0.00015303560940083116,
+            "pl": 0.0001430437550880015,
+            "de": 0.00012342695845291018,
+            "ja": 0.00012148606037953869,
+            "es": 0.00011888774315593764,
+            "mi": 0.00010092354932567105,
+            "ru": 8.965341112343594e-05,
+            "haw": 8.447594154858962e-05,
+            "nl": 6.92960384185426e-05,
+            "it": 6.663663953077048e-05,
+            "br": 6.185923120938241e-05,
+            "el": 5.833819886902347e-05,
+            "vi": 4.7957681090338156e-05,
+            "zh": 4.768377766595222e-05,
+            "tr": 4.747527418658137e-05,
+            "km": 2.576820224930998e-05,
+            "hu": 1.981396235350985e-05,
+            "th": 1.6953194062807597e-05,
+            "sv": 1.5450639693881385e-05,
+            "jw": 1.3355229384615086e-05,
+            "fi": 1.1519572581164539e-05,
+            "he": 1.067249286279548e-05,
+            "ar": 9.305625098932069e-06,
+            "tl": 9.004830644698814e-06,
+            "hi": 8.741817509871908e-06,
+            "bo": 7.94209790910827e-06,
+            "sl": 6.800470146117732e-06,
+            "fa": 6.524747732328251e-06,
+            "cs": 6.384510015777778e-06,
+            "ms": 5.965575837763026e-06,
+            "sn": 5.6431990742566995e-06,
+            "id": 5.615814188786317e-06,
+            "da": 4.226028977427632e-06,
+            "ur": 3.3911271657416364e-06,
+            "bg": 3.382564727871795e-06,
+            "yo": 3.3549326872162055e-06,
+            "my": 3.1475553896598285e-06,
+            "sw": 3.068528940275428e-06,
+            "yi": 2.9073173664073693e-06,
+            "bn": 2.9033801638433943e-06,
+            "hr": 2.711727347559645e-06,
+            "ro": 2.6573866307444405e-06,
+            "uk": 2.626534751470899e-06,
+            "si": 2.543652271924657e-06,
+            "sa": 2.3754098492645426e-06,
+            "ml": 2.2860767785459757e-06,
+            "ht": 2.249272029075655e-06,
+            "te": 2.239093191747088e-06,
+            "ta": 2.088667088173679e-06,
+            "gl": 1.8199948499386664e-06,
+            "af": 1.6927111801123829e-06,
+            "ca": 1.5011556797617231e-06,
+            "bs": 1.4592152410841663e-06,
+            "sk": 1.2006015595034114e-06,
+            "no": 1.1865088254126022e-06,
+            "mn": 1.0254033213641378e-06,
+            "fo": 9.739798088048701e-07,
+            "lt": 9.676433592176181e-07,
+            "sr": 7.522945679738768e-07,
+            "eu": 7.155206276365789e-07,
+            "sq": 5.724645006921492e-07,
+            "lv": 5.367169819692208e-07,
+            "az": 3.7679262732126517e-07,
+            "oc": 3.699416595281946e-07,
+            "be": 3.444363869675726e-07,
+            "pa": 3.062943108034233e-07,
+            "mk": 2.6223887061860296e-07,
+            "lo": 2.5243642198802263e-07,
+            "ka": 2.4252389607681835e-07,
+            "sd": 2.0477361317716714e-07,
+            "is": 1.7526764395370265e-07,
+            "ps": 1.3002916432469647e-07,
+            "hy": 9.198929973308623e-08,
+            "kn": 8.942067353245875e-08,
+            "mt": 8.58570246009549e-08,
+            "ne": 8.021796560342409e-08,
+            "mr": 7.480674213411476e-08,
+            "et": 4.949273701981838e-08,
+            "gu": 4.1517981941296966e-08,
+            "am": 3.761899236565114e-08,
+            "kk": 2.784473629446893e-08,
+            "ln": 2.6746118209075576e-08,
+            "as": 2.3083524425260293e-08,
+            "so": 1.8020827496911807e-08,
+            "tg": 1.8001657053901e-08,
+            "lb": 1.2861645970474456e-08,
+            "tt": 9.723490457247408e-09,
+            "su": 5.5280757749187615e-09,
+            "ha": 2.305922119916204e-09,
+            "uz": 1.1474540206890538e-09,
+            "ba": 8.645311688759705e-10,
+            "mg": 7.638459309511347e-10,
+            "tk": 4.924757268653934e-10
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "OR",
+          "normalized": "OR",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.040000000000002034,
+          "end": 0.6399999999999999,
+          "probability": 0.37001824378967285
+        },
+        {
+          "word": "WORSE",
+          "normalized": "WORSE",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 0.6399999999999999,
+          "end": 1.0,
+          "probability": 0.972008228302002
+        },
+        {
+          "word": "AN",
+          "normalized": "AN",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 1.1400000000000001,
+          "end": 1.2000000000000002,
+          "probability": 0.9847418069839478
+        },
+        {
+          "word": "INDIVIDUAL",
+          "normalized": "INDIVIDUAL",
+          "char_start": 1,
+          "char_end": 11,
+          "start": 1.2000000000000002,
+          "end": 1.6800000000000002,
+          "probability": 0.9994394183158875
+        },
+        {
+          "word": "PREVIOUSLY",
+          "normalized": "PREVIOUSLY",
+          "char_start": 1,
+          "char_end": 11,
+          "start": 1.6800000000000002,
+          "end": 2.24,
+          "probability": 0.9504759311676025
+        },
+        {
+          "word": "HAD",
+          "normalized": "HAD",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 2.24,
+          "end": 2.64,
+          "probability": 0.9928643703460693
+        },
+        {
+          "word": "GOOD",
+          "normalized": "GOOD",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.64,
+          "end": 2.94,
+          "probability": 0.97642582654953
+        },
+        {
+          "word": "CREDIT",
+          "normalized": "CREDIT",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 2.94,
+          "end": 3.3200000000000003,
+          "probability": 0.9920246601104736
+        },
+        {
+          "word": "BUT",
+          "normalized": "BUT",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 3.9000000000000004,
+          "end": 4.0,
+          "probability": 0.961026132106781
+        },
+        {
+          "word": "USUALLY",
+          "normalized": "USUALLY",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 4.0,
+          "end": 4.8,
+          "probability": 0.9630984663963318
+        },
+        {
+          "word": "BY",
+          "normalized": "BY",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 4.8,
+          "end": 5.24,
+          "probability": 0.9036354422569275
+        },
+        {
+          "word": "NO",
+          "normalized": "NO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 5.24,
+          "end": 5.46,
+          "probability": 0.9903550148010254
+        },
+        {
+          "word": "FAULT",
+          "normalized": "FAULT",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 5.46,
+          "end": 5.72,
+          "probability": 0.9644787311553955
+        },
+        {
+          "word": "OF",
+          "normalized": "OF",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 5.72,
+          "end": 5.9,
+          "probability": 0.9805715084075928
+        },
+        {
+          "word": "THEIR",
+          "normalized": "THEIR",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 5.9,
+          "end": 6.04,
+          "probability": 0.9976300001144409
+        },
+        {
+          "word": "OWN",
+          "normalized": "OWN",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 6.04,
+          "end": 6.38,
+          "probability": 0.9951093792915344
+        },
+        {
+          "word": "OR",
+          "normalized": "OR",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 6.38,
+          "end": 7.0,
+          "probability": 0.5105537176132202
+        },
+        {
+          "word": "PERHAPS",
+          "normalized": "PERHAPS",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 7.0,
+          "end": 7.380000000000001,
+          "probability": 0.9853708744049072
+        },
+        {
+          "word": "BY",
+          "normalized": "BY",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 7.380000000000001,
+          "end": 7.68,
+          "probability": 0.9907146692276001
+        },
+        {
+          "word": "FAULT",
+          "normalized": "FAULT",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 7.68,
+          "end": 7.960000000000001,
+          "probability": 0.987024188041687
+        },
+        {
+          "word": "OF",
+          "normalized": "OF",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 7.960000000000001,
+          "end": 8.12,
+          "probability": 0.996004045009613
+        },
+        {
+          "word": "THEIR",
+          "normalized": "THEIR",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 8.12,
+          "end": 8.28,
+          "probability": 0.9940542578697205
+        },
+        {
+          "word": "OWN",
+          "normalized": "OWN",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 8.28,
+          "end": 8.54,
+          "probability": 0.9959696531295776
+        },
+        {
+          "word": "THEY",
+          "normalized": "THEY",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 8.54,
+          "end": 8.78,
+          "probability": 0.183277428150177
+        },
+        {
+          "word": "HAVE",
+          "normalized": "HAVE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 8.78,
+          "end": 8.96,
+          "probability": 0.9887604713439941
+        },
+        {
+          "word": "LED",
+          "normalized": "LED",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 8.96,
+          "end": 9.16,
+          "probability": 0.5748635530471802
+        },
+        {
+          "word": "THEIR",
+          "normalized": "THEIR",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 9.16,
+          "end": 9.36,
+          "probability": 0.9933884143829346
+        },
+        {
+          "word": "CREDITS",
+          "normalized": "CREDITS",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 9.36,
+          "end": 9.66,
+          "probability": 0.1557692289352417
+        },
+        {
+          "word": "SAG",
+          "normalized": "SAG",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 9.66,
+          "end": 10.14,
+          "probability": 0.49427932500839233
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 10.14,
+          "end": 10.8,
+          "probability": 0.8061018586158752
+        },
+        {
+          "word": "CREDIT",
+          "normalized": "CREDIT",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 10.8,
+          "end": 11.22,
+          "probability": 0.6014789342880249
+        },
+        {
+          "word": "SCORE",
+          "normalized": "SCORE",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 11.22,
+          "end": 11.48,
+          "probability": 0.15964733064174652
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 11.48,
+          "end": 11.68,
+          "probability": 0.9625080227851868
+        },
+        {
+          "word": "VERY",
+          "normalized": "VERY",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 11.68,
+          "end": 11.88,
+          "probability": 0.9955553412437439
+        },
+        {
+          "word": "LOW",
+          "normalized": "LOW",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 11.88,
+          "end": 12.22,
+          "probability": 0.9995712637901306
+        }
+      ],
+      "text": "Or worse, an individual previously had good credit. But usually by no fault of their own or perhaps by fault of their own they have led their credits sag and credit score is very low",
+      "language": "en",
+      "language_probability": 0.9968671202659607
+    }
+  ],
+  "targets": {
+    "reg": {
+      "status": "unresolved",
+      "word_status": "not_verified",
+      "audio_start": null,
+      "audio_end": null,
+      "frames": [],
+      "reasons": [
+        "run_0:phrase_boundary_agreement",
+        "run_1:phrase_boundary_agreement"
+      ],
+      "candidates": [
+        {
+          "passed": false,
+          "reasons": [
+            "phrase_boundary_agreement"
+          ],
+          "raw_interval": [
+            7.34,
+            8.54
+          ],
+          "interval": [
+            7.34,
+            8.54
+          ],
+          "words": [
+            {
+              "word": "BY",
+              "normalized": "BY",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 7.34,
+              "end": 7.68,
+              "probability": 0.9894625544548035,
+              "raw_start": 7.34,
+              "raw_end": 7.68
+            },
+            {
+              "word": "FAULT",
+              "normalized": "FAULT",
+              "char_start": 1,
+              "char_end": 6,
+              "start": 7.68,
+              "end": 7.96,
+              "probability": 0.9852445125579834,
+              "raw_start": 7.68,
+              "raw_end": 7.96
+            },
+            {
+              "word": "OF",
+              "normalized": "OF",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 7.96,
+              "end": 8.12,
+              "probability": 0.9957376718521118,
+              "raw_start": 7.96,
+              "raw_end": 8.12
+            },
+            {
+              "word": "THEIR",
+              "normalized": "THEIR",
+              "char_start": 1,
+              "char_end": 6,
+              "start": 8.12,
+              "end": 8.28,
+              "probability": 0.996113657951355,
+              "raw_start": 8.12,
+              "raw_end": 8.28
+            },
+            {
+              "word": "OWN",
+              "normalized": "OWN",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 8.28,
+              "end": 8.54,
+              "probability": 0.997588038444519,
+              "raw_start": 8.28,
+              "raw_end": 8.54
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": false
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            7.5625,
+            8.5425
+          ],
+          "ctc_mean_score": 0.9878877099355062,
+          "endpoint_delta": 0.22250000000000014,
+          "word_delta": 0.22250000000000014,
+          "word_boundaries_consistent": false
+        },
+        {
+          "passed": false,
+          "reasons": [
+            "phrase_boundary_agreement"
+          ],
+          "raw_interval": [
+            7.36,
+            8.54
+          ],
+          "interval": [
+            7.36,
+            8.54
+          ],
+          "words": [
+            {
+              "word": "BY",
+              "normalized": "BY",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 7.36,
+              "end": 7.68,
+              "probability": 0.9911233186721802,
+              "raw_start": 7.36,
+              "raw_end": 7.68
+            },
+            {
+              "word": "FAULT",
+              "normalized": "FAULT",
+              "char_start": 1,
+              "char_end": 6,
+              "start": 7.68,
+              "end": 7.960000000000001,
+              "probability": 0.9875240325927734,
+              "raw_start": 7.68,
+              "raw_end": 7.960000000000001
+            },
+            {
+              "word": "OF",
+              "normalized": "OF",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 7.960000000000001,
+              "end": 8.12,
+              "probability": 0.9962071180343628,
+              "raw_start": 7.960000000000001,
+              "raw_end": 8.12
+            },
+            {
+              "word": "THEIR",
+              "normalized": "THEIR",
+              "char_start": 1,
+              "char_end": 6,
+              "start": 8.12,
+              "end": 8.28,
+              "probability": 0.9936906099319458,
+              "raw_start": 8.12,
+              "raw_end": 8.28
+            },
+            {
+              "word": "OWN",
+              "normalized": "OWN",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 8.28,
+              "end": 8.54,
+              "probability": 0.9957169890403748,
+              "raw_start": 8.28,
+              "raw_end": 8.54
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": false
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            7.5625,
+            8.5425
+          ],
+          "ctc_mean_score": 0.9878877099355062,
+          "endpoint_delta": 0.20249999999999968,
+          "word_delta": 0.20249999999999968,
+          "word_boundaries_consistent": false
+        },
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            7.380000000000001,
+            8.54
+          ],
+          "interval": [
+            7.380000000000001,
+            8.54
+          ],
+          "words": [
+            {
+              "word": "BY",
+              "normalized": "BY",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 7.380000000000001,
+              "end": 7.68,
+              "probability": 0.9907146692276001,
+              "raw_start": 7.380000000000001,
+              "raw_end": 7.68
+            },
+            {
+              "word": "FAULT",
+              "normalized": "FAULT",
+              "char_start": 1,
+              "char_end": 6,
+              "start": 7.68,
+              "end": 7.960000000000001,
+              "probability": 0.987024188041687,
+              "raw_start": 7.68,
+              "raw_end": 7.960000000000001
+            },
+            {
+              "word": "OF",
+              "normalized": "OF",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 7.960000000000001,
+              "end": 8.12,
+              "probability": 0.996004045009613,
+              "raw_start": 7.960000000000001,
+              "raw_end": 8.12
+            },
+            {
+              "word": "THEIR",
+              "normalized": "THEIR",
+              "char_start": 1,
+              "char_end": 6,
+              "start": 8.12,
+              "end": 8.28,
+              "probability": 0.9940542578697205,
+              "raw_start": 8.12,
+              "raw_end": 8.28
+            },
+            {
+              "word": "OWN",
+              "normalized": "OWN",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 8.28,
+              "end": 8.54,
+              "probability": 0.9959696531295776,
+              "raw_start": 8.28,
+              "raw_end": 8.54
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            7.5625,
+            8.5425
+          ],
+          "ctc_mean_score": 0.9878877099355062,
+          "endpoint_delta": 0.18249999999999922,
+          "word_delta": 0.182500000000001,
+          "word_boundaries_consistent": true
+        }
+      ],
+      "feature_row_source_time_verified": false,
+      "key_text": "by fault of their own",
+      "key_char_start": 101,
+      "key_char_end": 122,
+      "expanded_text": "by fault of their own",
+      "feature_positions": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    "cls": {
+      "status": "unresolved",
+      "word_status": "not_verified",
+      "audio_start": null,
+      "audio_end": null,
+      "frames": [],
+      "reasons": [
+        "run_0:target_text_missing_ambiguous_or_not_in_global_order",
+        "run_1:target_text_missing_ambiguous_or_not_in_global_order",
+        "run_2:target_text_missing_ambiguous_or_not_in_global_order"
+      ],
+      "candidates": [
+        {
+          "passed": false,
+          "reasons": [
+            "target_text_missing_ambiguous_or_not_in_global_order"
+          ],
+          "raw_interval": null,
+          "interval": null,
+          "words": [],
+          "checks": {},
+          "phrase_occurrences": 0
+        },
+        {
+          "passed": false,
+          "reasons": [
+            "target_text_missing_ambiguous_or_not_in_global_order"
+          ],
+          "raw_interval": null,
+          "interval": null,
+          "words": [],
+          "checks": {},
+          "phrase_occurrences": 0
+        },
+        {
+          "passed": false,
+          "reasons": [
+            "target_text_missing_ambiguous_or_not_in_global_order"
+          ],
+          "raw_interval": null,
+          "interval": null,
+          "words": [],
+          "checks": {},
+          "phrase_occurrences": 0
+        }
+      ],
+      "feature_row_source_time_verified": false,
+      "key_text": "let their credit sag",
+      "key_char_start": 134,
+      "key_char_end": 154,
+      "expanded_text": "let their credit sag",
+      "feature_positions": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ]
+    }
+  },
+  "token_verified": true,
+  "audio_rms": 0.046279702335596085,
+  "scope": "Automatically cross-checked semantic phrase, not original feature pooling time or human-verified accuracy",
+  "global_wer_diagnostic": 0.05714285714285714
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "formal_run": "Q3/runs/release_20260926_final",
+  "active_paper_written_by_sync": false,
+  "active_paper_changed_during_verification": true,
+  "active_paper_current_sha256": "9a1dce95b67ce8248e1b945c8210612eb03c22fcbc1ff5b0bc623ac085f33a04",
+  "paper_reference_matches": true,
+  "model_unchanged": true,
+  "normalizer_unchanged": true,
+  "current_result_files": 27,
+  "manifest_files": 292
+}

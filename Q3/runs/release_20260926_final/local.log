@@ -1,0 +1,81 @@
+Some weights of Wav2Vec2ForCTC were not initialized from the model checkpoint at /home/yz/数学建模比赛/weights/wav2vec2 and are newly initialized: ['wav2vec2.masked_spec_embed']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+LOCAL 01/reg
+{"id": "01", "target": "reg", "status": "unresolved", "reasons": ["run_0:phrase_boundary_agreement", "run_0:full_ctc_boundary_agreement", "run_1:phrase_boundary_agreement", "run_1:full_ctc_boundary_agreement", "run_2:phrase_boundary_agreement", "run_2:full_ctc_boundary_agreement", "run_3:phrase_boundary_agreement", "run_3:full_ctc_boundary_agreement"]}
+LOCAL 03/reg
+{"id": "03", "target": "reg", "status": "unresolved", "reasons": ["run_0:phrase_boundary_agreement", "run_0:full_ctc_boundary_agreement", "run_1:phrase_boundary_agreement", "run_1:full_ctc_boundary_agreement", "run_2:word_probability", "run_2:phrase_boundary_agreement", "run_2:full_ctc_boundary_agreement", "run_3:phrase_boundary_agreement", "run_3:full_ctc_boundary_agreement", "run_4:phrase_boundary_agreement", "run_4:full_ctc_boundary_agreement", "run_5:phrase_boundary_agreement", "run_5:full_ctc_boundary_agreement"]}
+LOCAL 06/cls
+{"id": "06", "target": "cls", "status": "unresolved", "reasons": ["run_0:target_text_missing_ambiguous_or_not_in_global_order", "run_1:target_text_missing_ambiguous_or_not_in_global_order", "run_2:word_probability", "run_3:word_probability", "run_4:target_text_missing_ambiguous_or_not_in_global_order", "run_5:target_text_missing_ambiguous_or_not_in_global_order"]}
+LOCAL 07/reg
+{"id": "07", "target": "reg", "status": "unresolved", "reasons": ["run_0:target_text_missing_ambiguous_or_not_in_global_order", "run_1:target_text_missing_ambiguous_or_not_in_global_order", "run_2:target_text_missing_ambiguous_or_not_in_global_order", "run_3:target_text_missing_ambiguous_or_not_in_global_order", "run_4:target_text_missing_ambiguous_or_not_in_global_order", "run_5:target_text_missing_ambiguous_or_not_in_global_order"]}
+LOCAL 07/cls
+{"id": "07", "target": "cls", "status": "unresolved", "reasons": ["run_0:target_text_missing_ambiguous_or_not_in_global_order", "run_1:target_text_missing_ambiguous_or_not_in_global_order", "run_2:target_text_missing_ambiguous_or_not_in_global_order", "run_3:target_text_missing_ambiguous_or_not_in_global_order", "run_4:target_text_missing_ambiguous_or_not_in_global_order", "run_5:target_text_missing_ambiguous_or_not_in_global_order"]}
+LOCAL 09/reg
+{"id": "09", "target": "reg", "status": "unresolved", "reasons": ["run_1:word_probability", "run_1:phrase_boundary_agreement", "run_1:full_ctc_boundary_agreement", "run_3:phrase_boundary_agreement", "run_3:full_ctc_boundary_agreement", "run_4:phrase_boundary_agreement", "run_4:full_ctc_boundary_agreement", "run_5:phrase_boundary_agreement", "run_5:full_ctc_boundary_agreement"]}
+LOCAL 09/cls
+{"id": "09", "target": "cls", "status": "unresolved", "reasons": ["run_1:word_probability", "run_1:phrase_boundary_agreement", "run_1:full_ctc_boundary_agreement", "run_3:phrase_boundary_agreement", "run_3:full_ctc_boundary_agreement", "run_4:phrase_boundary_agreement", "run_4:full_ctc_boundary_agreement", "run_5:phrase_boundary_agreement", "run_5:full_ctc_boundary_agreement"]}
+LOCAL 10/reg
+{"id": "10", "target": "reg", "status": "unresolved", "reasons": ["run_0:phrase_boundary_agreement", "run_1:phrase_boundary_agreement", "run_3:phrase_boundary_agreement"]}
+LOCAL 10/cls
+{"id": "10", "target": "cls", "status": "unresolved", "reasons": ["run_0:phrase_boundary_agreement", "run_1:phrase_boundary_agreement", "run_3:phrase_boundary_agreement"]}
+LOCAL 12/reg
+{"id": "12", "target": "reg", "status": "unresolved", "reasons": ["run_0:phrase_boundary_agreement", "run_0:full_ctc_boundary_agreement", "run_3:phrase_boundary_agreement", "run_3:full_ctc_boundary_agreement"]}
+LOCAL 12/cls
+{"id": "12", "target": "cls", "status": "unresolved", "reasons": ["run_0:target_text_missing_ambiguous_or_not_in_global_order", "run_1:target_text_missing_ambiguous_or_not_in_global_order", "run_2:target_text_missing_ambiguous_or_not_in_global_order", "run_3:target_text_missing_ambiguous_or_not_in_global_order", "run_4:target_text_missing_ambiguous_or_not_in_global_order", "run_5:target_text_missing_ambiguous_or_not_in_global_order"]}
+LOCAL 13/reg
+{"id": "13", "target": "reg", "status": "unresolved", "reasons": ["run_1:word_probability", "run_2:word_probability", "run_4:word_probability", "run_5:word_probability"]}
+LOCAL 13/cls
+{"id": "13", "target": "cls", "status": "unresolved", "reasons": ["run_0:target_text_missing_ambiguous_or_not_in_global_order", "run_1:word_probability", "run_1:phrase_boundary_agreement", "run_1:full_ctc_boundary_agreement", "run_1:full_ctc_mean_score", "run_2:word_probability", "run_2:full_ctc_mean_score", "run_3:word_probability", "run_3:full_ctc_mean_score", "run_4:target_text_missing_ambiguous_or_not_in_global_order", "run_5:target_text_missing_ambiguous_or_not_in_global_order"]}
+LOCAL 14/reg
+{"id": "14", "target": "reg", "status": "unresolved", "reasons": ["run_0:target_text_missing_ambiguous_or_not_in_global_order", "run_1:target_text_missing_ambiguous_or_not_in_global_order", "run_2:target_text_missing_ambiguous_or_not_in_global_order", "run_3:target_text_missing_ambiguous_or_not_in_global_order", "run_4:word_probability", "run_5:word_probability"]}
+LOCAL 15/reg
+{"id": "15", "target": "reg", "status": "unresolved", "reasons": ["run_0:target_text_missing_ambiguous_or_not_in_global_order", "run_1:target_text_missing_ambiguous_or_not_in_global_order", "run_2:target_text_missing_ambiguous_or_not_in_global_order", "run_3:target_text_missing_ambiguous_or_not_in_global_order", "run_4:target_text_missing_ambiguous_or_not_in_global_order", "run_5:target_text_missing_ambiguous_or_not_in_global_order"]}
+LOCAL 15/cls
+{"id": "15", "target": "cls", "status": "unresolved", "reasons": ["run_0:target_text_missing_ambiguous_or_not_in_global_order", "run_1:target_text_missing_ambiguous_or_not_in_global_order", "run_2:target_text_missing_ambiguous_or_not_in_global_order", "run_3:target_text_missing_ambiguous_or_not_in_global_order", "run_4:target_text_missing_ambiguous_or_not_in_global_order", "run_5:target_text_missing_ambiguous_or_not_in_global_order"]}
+LOCAL 16/reg
+{"id": "16", "target": "reg", "status": "unresolved", "reasons": ["run_0:target_text_missing_ambiguous_or_not_in_global_order", "run_1:target_text_missing_ambiguous_or_not_in_global_order", "run_2:target_text_missing_ambiguous_or_not_in_global_order", "run_3:target_text_missing_ambiguous_or_not_in_global_order", "run_4:target_text_missing_ambiguous_or_not_in_global_order", "run_5:target_text_missing_ambiguous_or_not_in_global_order"]}
+LOCAL 16/cls
+{"id": "16", "target": "cls", "status": "unresolved", "reasons": ["run_0:target_text_missing_ambiguous_or_not_in_global_order", "run_1:target_text_missing_ambiguous_or_not_in_global_order", "run_2:target_text_missing_ambiguous_or_not_in_global_order", "run_3:target_text_missing_ambiguous_or_not_in_global_order", "run_4:target_text_missing_ambiguous_or_not_in_global_order", "run_5:target_text_missing_ambiguous_or_not_in_global_order"]}
+LOCAL 17/reg
+{"id": "17", "target": "reg", "status": "unresolved", "reasons": ["run_0:target_text_missing_ambiguous_or_not_in_global_order", "run_1:target_text_missing_ambiguous_or_not_in_global_order", "run_2:target_text_missing_ambiguous_or_not_in_global_order", "run_3:word_probability", "run_4:word_probability", "run_5:word_probability"]}
+LOCAL 17/cls
+{"id": "17", "target": "cls", "status": "unresolved", "reasons": ["run_0:target_text_missing_ambiguous_or_not_in_global_order", "run_1:target_text_missing_ambiguous_or_not_in_global_order", "run_2:target_text_missing_ambiguous_or_not_in_global_order", "run_3:word_probability", "run_4:word_probability", "run_5:word_probability"]}
+LOCAL 18/reg
+{"id": "18", "target": "reg", "status": "unresolved", "reasons": ["run_0:phrase_boundary_agreement", "run_0:full_ctc_boundary_agreement", "run_1:phrase_boundary_agreement", "run_1:full_ctc_boundary_agreement", "run_2:phrase_boundary_agreement", "run_2:full_ctc_boundary_agreement", "run_4:phrase_boundary_agreement", "run_4:full_ctc_boundary_agreement"]}
+LOCAL 20/reg
+{"id": "20", "target": "reg", "status": "phrase_verified", "reasons": []}
+LOCAL 20/cls
+{"id": "20", "target": "cls", "status": "phrase_verified", "reasons": []}
+{
+  "status": "PASS",
+  "rows": 20,
+  "targets": 40,
+  "baseline_fields_unchanged": 180,
+  "frozen_reference_fields_checked": 0,
+  "target_statuses": {
+    "unresolved": 21,
+    "phrase_verified": 19
+  },
+  "newly_verified": [
+    "20/reg",
+    "20/cls"
+  ],
+  "required_media": {
+    "05": {
+      "reg": "phrase_verified",
+      "cls": "phrase_verified"
+    },
+    "13": {
+      "reg": "unresolved",
+      "cls": "unresolved"
+    },
+    "14": {
+      "reg": "unresolved",
+      "cls": "phrase_verified"
+    }
+  },
+  "new_weights": false,
+  "accuracy_measured": false,
+  "output_bytes": 5300377,
+  "elapsed_seconds": 66.8436734341085
+}

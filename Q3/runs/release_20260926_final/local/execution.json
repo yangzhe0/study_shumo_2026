@@ -1,0 +1,50 @@
+{
+  "seed": 42,
+  "media_root": "题目/E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/videos",
+  "versions": {
+    "torch": "2.7.1+cu128",
+    "torchaudio": "2.7.1+cu128",
+    "numpy": "1.26.4",
+    "transformers": "4.48.3",
+    "faster-whisper": "1.1.1",
+    "ctranslate2": "4.6.0"
+  },
+  "command": [
+    "/home/yz/数学建模比赛/Q3/local_recheck.py",
+    "--input",
+    "/home/yz/数学建模比赛/Q3/runs/release_20260926_final/whole",
+    "--output",
+    "/home/yz/数学建模比赛/Q3/runs/release_20260926_final/local"
+  ],
+  "python": "/home/yz/.conda/envs/MS/bin/python",
+  "base_run": "runs/release_20260926_final/whole",
+  "base_verification": {
+    "status": "PASS",
+    "rows": 20,
+    "targets": 40,
+    "baseline_fields_unchanged": 180,
+    "frozen_reference_fields_checked": 0,
+    "packaged_sources_verified": 58,
+    "target_statuses": {
+      "unresolved": 23,
+      "phrase_verified": 17
+    },
+    "required_media": {
+      "05": {
+        "reg": "phrase_verified",
+        "cls": "phrase_verified"
+      },
+      "13": {
+        "reg": "unresolved",
+        "cls": "unresolved"
+      },
+      "14": {
+        "reg": "unresolved",
+        "cls": "phrase_verified"
+      }
+    },
+    "output_bytes": 3456624,
+    "accuracy_measured": false,
+    "new_weights": false
+  }
+}

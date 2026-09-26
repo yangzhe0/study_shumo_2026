@@ -1,0 +1,2048 @@
+{
+  "id": "05",
+  "video_name": "05.mp4",
+  "video_sha256": "715d7c1dd52a78eac6c0a10cd78ba1c4f632dc778839c86fcf7a510ea4184420",
+  "feature_sha256": "c6948e101e25656832290edf03daaf400b9a566e912775193d5f3ecdf9388eec",
+  "timeline": {
+    "origin": 0.0,
+    "audio_offset": 0.0,
+    "decoded_duration": 6.014,
+    "audio_pts_max_gap": 9.546485264209925e-07,
+    "decoded_duration_error": 3.204535147460774e-05,
+    "video_pts_monotonic": true,
+    "video_frames": 183,
+    "frame_rate_used": false,
+    "passed": true
+  },
+  "vad": [
+    [
+      1.282,
+      2.942
+    ],
+    [
+      3.138,
+      5.566
+    ]
+  ],
+  "ctc_words": [
+    {
+      "word": "HI",
+      "normalized": "HI",
+      "char_start": 0,
+      "char_end": 2,
+      "start": 1.2625,
+      "end": 1.4625,
+      "score": 0.8092315196990967
+    },
+    {
+      "word": "MY",
+      "normalized": "MY",
+      "char_start": 4,
+      "char_end": 6,
+      "start": 1.9625,
+      "end": 2.0625,
+      "score": 0.9998335540294647
+    },
+    {
+      "word": "NAME",
+      "normalized": "NAME",
+      "char_start": 7,
+      "char_end": 11,
+      "start": 2.1225,
+      "end": 2.2425,
+      "score": 0.9955305755138397
+    },
+    {
+      "word": "IS",
+      "normalized": "IS",
+      "char_start": 12,
+      "char_end": 14,
+      "start": 2.3025,
+      "end": 2.3625,
+      "score": 0.502560518682003
+    },
+    {
+      "word": "CHLOE",
+      "normalized": "CHLOE",
+      "char_start": 15,
+      "char_end": 20,
+      "start": 2.4425,
+      "end": 2.7625,
+      "score": 0.8556832849979401
+    },
+    {
+      "word": "VIDEO",
+      "normalized": "VIDEO",
+      "char_start": 22,
+      "char_end": 27,
+      "start": 3.2225,
+      "end": 3.5225,
+      "score": 0.7657778140157461
+    },
+    {
+      "word": "MARKETER",
+      "normalized": "MARKETER",
+      "char_start": 28,
+      "char_end": 36,
+      "start": 3.6225,
+      "end": 4.0225,
+      "score": 0.9589807763695717
+    },
+    {
+      "word": "FOR",
+      "normalized": "FOR",
+      "char_start": 37,
+      "char_end": 40,
+      "start": 4.1625,
+      "end": 4.2625,
+      "score": 0.9993718067804972
+    },
+    {
+      "word": "RED",
+      "normalized": "RED",
+      "char_start": 41,
+      "char_end": 44,
+      "start": 4.3825,
+      "end": 4.5625,
+      "score": 0.9937394460042318
+    },
+    {
+      "word": "WAGON",
+      "normalized": "WAGON",
+      "char_start": 45,
+      "char_end": 50,
+      "start": 4.6425,
+      "end": 4.9225,
+      "score": 0.6735098034143447
+    },
+    {
+      "word": "MARKETING",
+      "normalized": "MARKETING",
+      "char_start": 51,
+      "char_end": 60,
+      "start": 4.9825,
+      "end": 5.4425,
+      "score": 0.9361625678009458
+    }
+  ],
+  "ctc_transcript": "HI MY NAME WAS CHLOEY VIDIO MARKETER FOR RED WEG IN MARKETING",
+  "asr_runs": [
+    {
+      "padding": 0.0,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 0.7599999999999996,
+              "end": 5.24,
+              "text": " Hi, my name is Clody. Video Marketer for Red Wagon Marketing.",
+              "avg_logprob": -0.5465251833200455,
+              "no_speech_prob": 0.16176444292068481,
+              "compression_ratio": 0.953125,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Hi,",
+                  "start": 0.7599999999999996,
+                  "end": 1.46,
+                  "probability": 0.8355186581611633
+                },
+                {
+                  "word": " my",
+                  "start": 1.8,
+                  "end": 2.06,
+                  "probability": 0.9663779735565186
+                },
+                {
+                  "word": " name",
+                  "start": 2.06,
+                  "end": 2.22,
+                  "probability": 0.9990111589431763
+                },
+                {
+                  "word": " is",
+                  "start": 2.22,
+                  "end": 2.38,
+                  "probability": 0.9901902675628662
+                },
+                {
+                  "word": " Clody.",
+                  "start": 2.38,
+                  "end": 2.76,
+                  "probability": 0.3675159513950348
+                },
+                {
+                  "word": " Video",
+                  "start": 3.22,
+                  "end": 3.5,
+                  "probability": 0.9284164309501648
+                },
+                {
+                  "word": " Marketer",
+                  "start": 3.5,
+                  "end": 4.0,
+                  "probability": 0.5615620166063309
+                },
+                {
+                  "word": " for",
+                  "start": 4.0,
+                  "end": 4.26,
+                  "probability": 0.9740538001060486
+                },
+                {
+                  "word": " Red",
+                  "start": 4.26,
+                  "end": 4.5,
+                  "probability": 0.7928059101104736
+                },
+                {
+                  "word": " Wagon",
+                  "start": 4.5,
+                  "end": 4.88,
+                  "probability": 0.671130508184433
+                },
+                {
+                  "word": " Marketing.",
+                  "start": 4.88,
+                  "end": 5.24,
+                  "probability": 0.955449640750885
+                }
+              ]
+            }
+          ],
+          "asr_text": "Hi, my name is Clody. Video Marketer for Red Wagon Marketing.",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 11,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 0.953125
+          },
+          "language": "en",
+          "language_probability": 0.9854720234870911,
+          "all_language_probs": {
+            "en": 0.9854720234870911,
+            "nn": 0.002890619682148099,
+            "cy": 0.0018719430081546307,
+            "de": 0.001296523492783308,
+            "ja": 0.0012904960894957185,
+            "ko": 0.0007746717892587185,
+            "es": 0.0005642569158226252,
+            "zh": 0.0005498895770870149,
+            "nl": 0.0005236095748841763,
+            "la": 0.0004584454873111099,
+            "pt": 0.0003464064502622932,
+            "pl": 0.00033940322464331985,
+            "it": 0.00031312319333665073,
+            "ru": 0.0003041694581042975,
+            "th": 0.00024338312505278736,
+            "haw": 0.00020530949404928833,
+            "km": 0.00020061242685187608,
+            "fr": 0.00019938961486332119,
+            "tr": 0.00018990921671502292,
+            "ar": 0.0001857289462350309,
+            "tl": 0.0001697549450909719,
+            "vi": 0.00016841832257341594,
+            "hi": 0.0001365470525342971,
+            "el": 0.00012793432688340545,
+            "ms": 0.0001232391077792272,
+            "fi": 9.105177014134824e-05,
+            "id": 7.979939982760698e-05,
+            "sv": 7.718426059000194e-05,
+            "mi": 7.643279241165146e-05,
+            "hu": 7.197027298389003e-05,
+            "he": 5.574440729105845e-05,
+            "jw": 4.653646101360209e-05,
+            "da": 4.1399147448828444e-05,
+            "br": 4.02817822759971e-05,
+            "si": 3.9377977373078465e-05,
+            "ur": 3.5731340176425874e-05,
+            "sw": 2.916785524575971e-05,
+            "sa": 2.7465310267871246e-05,
+            "sl": 2.5580156943760812e-05,
+            "sn": 2.290638440172188e-05,
+            "cs": 2.2523763618664816e-05,
+            "ta": 2.1550491510424763e-05,
+            "ml": 1.930083271872718e-05,
+            "yo": 1.9172963220626116e-05,
+            "ro": 1.7051599570550025e-05,
+            "te": 1.5307274225051515e-05,
+            "fa": 1.326896199316252e-05,
+            "uk": 1.3199394743423909e-05,
+            "bn": 1.2582512681547087e-05,
+            "af": 1.2530590538517572e-05,
+            "my": 1.2513190995377954e-05,
+            "bo": 1.1174768587807193e-05,
+            "ca": 1.0894804290728644e-05,
+            "sk": 1.0163435035792645e-05,
+            "no": 9.271810995414853e-06,
+            "yi": 6.850499175925506e-06,
+            "bg": 6.406014108506497e-06,
+            "lv": 5.949303158558905e-06,
+            "ht": 5.1115930546075106e-06,
+            "hr": 4.9015261538443156e-06,
+            "gl": 3.7798870380356675e-06,
+            "bs": 3.1509666769125033e-06,
+            "mn": 3.1120805488171754e-06,
+            "lt": 2.4996325009851716e-06,
+            "pa": 2.481199999238015e-06,
+            "eu": 2.4752489480306394e-06,
+            "ne": 2.3871048142609652e-06,
+            "be": 2.1893047232879326e-06,
+            "fo": 2.1000914784963243e-06,
+            "az": 2.0037875856360188e-06,
+            "is": 1.8722419099503895e-06,
+            "mt": 1.5784240758875967e-06,
+            "lo": 1.4976920965636964e-06,
+            "sr": 1.4796280538575957e-06,
+            "oc": 1.4626450592913898e-06,
+            "sd": 1.2810280622943537e-06,
+            "kn": 1.1903009635716444e-06,
+            "et": 1.1664815247058868e-06,
+            "sq": 9.531637488180422e-07,
+            "hy": 8.851970392242947e-07,
+            "ps": 7.196910019047209e-07,
+            "ka": 6.872272706459626e-07,
+            "mr": 5.543162728827156e-07,
+            "kk": 5.195315679884516e-07,
+            "am": 4.746991919546417e-07,
+            "mk": 4.4163232360006077e-07,
+            "gu": 3.511305806114251e-07,
+            "as": 1.2467592114262516e-07,
+            "ln": 1.0376866299566245e-07,
+            "so": 9.599448702601876e-08,
+            "lb": 8.52754382663079e-08,
+            "tg": 4.6777373086115404e-08,
+            "tt": 2.9150569957892003e-08,
+            "su": 2.1731022314952497e-08,
+            "ha": 9.020251212632502e-09,
+            "ba": 2.8922708672496356e-09,
+            "uz": 2.8044082611700105e-09,
+            "mg": 2.246513197690092e-09,
+            "tk": 1.8647283717143637e-09
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "HI",
+          "normalized": "HI",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.7599999999999996,
+          "end": 1.46,
+          "probability": 0.8355186581611633
+        },
+        {
+          "word": "MY",
+          "normalized": "MY",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 1.8,
+          "end": 2.06,
+          "probability": 0.9663779735565186
+        },
+        {
+          "word": "NAME",
+          "normalized": "NAME",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.06,
+          "end": 2.22,
+          "probability": 0.9990111589431763
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 2.22,
+          "end": 2.38,
+          "probability": 0.9901902675628662
+        },
+        {
+          "word": "CLODY",
+          "normalized": "CLODY",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 2.38,
+          "end": 2.76,
+          "probability": 0.3675159513950348
+        },
+        {
+          "word": "VIDEO",
+          "normalized": "VIDEO",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 3.22,
+          "end": 3.5,
+          "probability": 0.9284164309501648
+        },
+        {
+          "word": "MARKETER",
+          "normalized": "MARKETER",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 3.5,
+          "end": 4.0,
+          "probability": 0.5615620166063309
+        },
+        {
+          "word": "FOR",
+          "normalized": "FOR",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 4.0,
+          "end": 4.26,
+          "probability": 0.9740538001060486
+        },
+        {
+          "word": "RED",
+          "normalized": "RED",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 4.26,
+          "end": 4.5,
+          "probability": 0.7928059101104736
+        },
+        {
+          "word": "WAGON",
+          "normalized": "WAGON",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 4.5,
+          "end": 4.88,
+          "probability": 0.671130508184433
+        },
+        {
+          "word": "MARKETING",
+          "normalized": "MARKETING",
+          "char_start": 1,
+          "char_end": 10,
+          "start": 4.88,
+          "end": 5.24,
+          "probability": 0.955449640750885
+        }
+      ],
+      "text": "Hi, my name is Clody. Video Marketer for Red Wagon Marketing.",
+      "language": "en",
+      "language_probability": 0.9854720234870911
+    },
+    {
+      "padding": 0.5,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 1.3000000000000003,
+              "end": 5.74,
+              "text": " Hi, my name is Chloe. Video Marketer for Red Wagon Marketing.",
+              "avg_logprob": -0.5327186709956119,
+              "no_speech_prob": 0.127619668841362,
+              "compression_ratio": 0.953125,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Hi,",
+                  "start": 1.3000000000000003,
+                  "end": 1.96,
+                  "probability": 0.8178766965866089
+                },
+                {
+                  "word": " my",
+                  "start": 2.32,
+                  "end": 2.56,
+                  "probability": 0.9686138033866882
+                },
+                {
+                  "word": " name",
+                  "start": 2.56,
+                  "end": 2.72,
+                  "probability": 0.9988012313842773
+                },
+                {
+                  "word": " is",
+                  "start": 2.72,
+                  "end": 2.88,
+                  "probability": 0.9926398992538452
+                },
+                {
+                  "word": " Chloe.",
+                  "start": 2.88,
+                  "end": 3.08,
+                  "probability": 0.22363176941871643
+                },
+                {
+                  "word": " Video",
+                  "start": 3.7,
+                  "end": 4.0,
+                  "probability": 0.932619035243988
+                },
+                {
+                  "word": " Marketer",
+                  "start": 4.0,
+                  "end": 4.5,
+                  "probability": 0.5577860176563263
+                },
+                {
+                  "word": " for",
+                  "start": 4.5,
+                  "end": 4.76,
+                  "probability": 0.9816276431083679
+                },
+                {
+                  "word": " Red",
+                  "start": 4.76,
+                  "end": 5.0,
+                  "probability": 0.7460475564002991
+                },
+                {
+                  "word": " Wagon",
+                  "start": 5.0,
+                  "end": 5.38,
+                  "probability": 0.6905414760112762
+                },
+                {
+                  "word": " Marketing.",
+                  "start": 5.38,
+                  "end": 5.74,
+                  "probability": 0.9477316737174988
+                }
+              ]
+            }
+          ],
+          "asr_text": "Hi, my name is Chloe. Video Marketer for Red Wagon Marketing.",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 11,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 0.953125
+          },
+          "language": "en",
+          "language_probability": 0.9908304214477539,
+          "all_language_probs": {
+            "en": 0.9908304214477539,
+            "cy": 0.00211204937659204,
+            "nn": 0.001799179706722498,
+            "ja": 0.0006050603114999831,
+            "de": 0.0005594484973698854,
+            "es": 0.000399023323552683,
+            "ko": 0.00034925155341625214,
+            "la": 0.00033296653418801725,
+            "zh": 0.00032082456164062023,
+            "nl": 0.00031528997351415455,
+            "pl": 0.0002797750639729202,
+            "pt": 0.00021689225104637444,
+            "ru": 0.00018852445646189153,
+            "it": 0.0001711909717414528,
+            "vi": 0.0001451790303690359,
+            "km": 0.00013777782442048192,
+            "haw": 9.91757697192952e-05,
+            "fr": 9.348279127152637e-05,
+            "tr": 8.987348701339215e-05,
+            "th": 8.008049189811572e-05,
+            "el": 6.630047573707998e-05,
+            "mi": 6.235384353203699e-05,
+            "hi": 6.110525282565504e-05,
+            "ar": 6.088537702453323e-05,
+            "ms": 6.045317422831431e-05,
+            "sv": 5.945817974861711e-05,
+            "tl": 5.603954923572019e-05,
+            "fi": 3.557507443474606e-05,
+            "br": 3.0684568628203124e-05,
+            "hu": 2.920844235632103e-05,
+            "id": 2.7132029572385363e-05,
+            "he": 2.613794458738994e-05,
+            "jw": 2.494271393516101e-05,
+            "ur": 1.9002163753611967e-05,
+            "da": 1.8489172362023965e-05,
+            "sa": 1.724764661048539e-05,
+            "sw": 1.6719910490792245e-05,
+            "si": 1.54158151417505e-05,
+            "sl": 1.5025684660940897e-05,
+            "sn": 1.3556373232859187e-05,
+            "ta": 1.116410658141831e-05,
+            "ml": 1.104677085095318e-05,
+            "bo": 1.004871774057392e-05,
+            "af": 9.33597948460374e-06,
+            "bn": 9.232070624420885e-06,
+            "ro": 8.809689461486414e-06,
+            "cs": 8.766603968979325e-06,
+            "yo": 8.421157872362528e-06,
+            "my": 7.881155397626571e-06,
+            "fa": 7.182117769843899e-06,
+            "te": 6.6430507104087155e-06,
+            "uk": 6.256759661482647e-06,
+            "no": 4.755622285301797e-06,
+            "ca": 4.214272848912515e-06,
+            "yi": 4.1332264117954765e-06,
+            "sk": 3.9093206396501046e-06,
+            "ht": 3.6090407320443774e-06,
+            "gl": 3.4476381642889464e-06,
+            "bg": 3.1689969546278007e-06,
+            "mn": 2.3215145574795315e-06,
+            "hr": 2.0908848910039524e-06,
+            "lv": 1.8477493313184823e-06,
+            "bs": 1.7153776070699678e-06,
+            "eu": 1.7038928490364924e-06,
+            "be": 1.6920331518122111e-06,
+            "fo": 1.3816979844705202e-06,
+            "pa": 1.3703272543352796e-06,
+            "is": 1.2172088190709474e-06,
+            "ne": 1.1125880519102793e-06,
+            "az": 1.0522467164264526e-06,
+            "lt": 9.963954425984412e-07,
+            "mt": 9.281351935896964e-07,
+            "oc": 8.780688744991494e-07,
+            "lo": 7.64790968332818e-07,
+            "sr": 6.706083581775601e-07,
+            "sd": 6.61958495129511e-07,
+            "sq": 6.585790401913982e-07,
+            "kn": 5.002761440664472e-07,
+            "hy": 4.860287390329177e-07,
+            "ka": 4.401141495691263e-07,
+            "et": 4.160809510267427e-07,
+            "ps": 3.5157859201717656e-07,
+            "am": 2.634781992583157e-07,
+            "mr": 2.537053944706713e-07,
+            "gu": 2.4491998829034856e-07,
+            "kk": 2.2265304266966268e-07,
+            "mk": 2.1289856988460087e-07,
+            "as": 6.06863252983203e-08,
+            "ln": 5.5965440282079726e-08,
+            "lb": 4.88308735668852e-08,
+            "so": 4.236952122482762e-08,
+            "tg": 2.5302989925535257e-08,
+            "tt": 1.7569542265505333e-08,
+            "su": 1.0004582939870943e-08,
+            "ha": 5.128000690746148e-09,
+            "uz": 1.8020006598007399e-09,
+            "ba": 1.7891851333828868e-09,
+            "mg": 1.468958732431247e-09,
+            "tk": 1.1217232698257362e-09
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "HI",
+          "normalized": "HI",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.8000000000000003,
+          "end": 1.46,
+          "probability": 0.8178766965866089
+        },
+        {
+          "word": "MY",
+          "normalized": "MY",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 1.8199999999999998,
+          "end": 2.06,
+          "probability": 0.9686138033866882
+        },
+        {
+          "word": "NAME",
+          "normalized": "NAME",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.06,
+          "end": 2.22,
+          "probability": 0.9988012313842773
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 2.22,
+          "end": 2.38,
+          "probability": 0.9926398992538452
+        },
+        {
+          "word": "CHLOE",
+          "normalized": "CHLOE",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 2.38,
+          "end": 2.58,
+          "probability": 0.22363176941871643
+        },
+        {
+          "word": "VIDEO",
+          "normalized": "VIDEO",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 3.2,
+          "end": 3.5,
+          "probability": 0.932619035243988
+        },
+        {
+          "word": "MARKETER",
+          "normalized": "MARKETER",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 3.5,
+          "end": 4.0,
+          "probability": 0.5577860176563263
+        },
+        {
+          "word": "FOR",
+          "normalized": "FOR",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 4.0,
+          "end": 4.26,
+          "probability": 0.9816276431083679
+        },
+        {
+          "word": "RED",
+          "normalized": "RED",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 4.26,
+          "end": 4.5,
+          "probability": 0.7460475564002991
+        },
+        {
+          "word": "WAGON",
+          "normalized": "WAGON",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 4.5,
+          "end": 4.88,
+          "probability": 0.6905414760112762
+        },
+        {
+          "word": "MARKETING",
+          "normalized": "MARKETING",
+          "char_start": 1,
+          "char_end": 10,
+          "start": 4.88,
+          "end": 5.24,
+          "probability": 0.9477316737174988
+        }
+      ],
+      "text": "Hi, my name is Chloe. Video Marketer for Red Wagon Marketing.",
+      "language": "en",
+      "language_probability": 0.9908304214477539
+    },
+    {
+      "padding": 1.0,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 1.7000000000000002,
+              "end": 6.26,
+              "text": " Hi, my name is Clodie, video marketer for Red Wagon Marketing.",
+              "avg_logprob": -0.5490458756685257,
+              "no_speech_prob": 0.10482695698738098,
+              "compression_ratio": 0.9253731343283582,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Hi,",
+                  "start": 1.7000000000000002,
+                  "end": 2.46,
+                  "probability": 0.7973530888557434
+                },
+                {
+                  "word": " my",
+                  "start": 2.8,
+                  "end": 3.06,
+                  "probability": 0.9749470353126526
+                },
+                {
+                  "word": " name",
+                  "start": 3.06,
+                  "end": 3.22,
+                  "probability": 0.9987693428993225
+                },
+                {
+                  "word": " is",
+                  "start": 3.22,
+                  "end": 3.38,
+                  "probability": 0.9909634590148926
+                },
+                {
+                  "word": " Clodie,",
+                  "start": 3.38,
+                  "end": 3.76,
+                  "probability": 0.33915431797504425
+                },
+                {
+                  "word": " video",
+                  "start": 4.5,
+                  "end": 4.5,
+                  "probability": 0.7102101445198059
+                },
+                {
+                  "word": " marketer",
+                  "start": 4.5,
+                  "end": 5.02,
+                  "probability": 0.913014680147171
+                },
+                {
+                  "word": " for",
+                  "start": 5.02,
+                  "end": 5.26,
+                  "probability": 0.98973548412323
+                },
+                {
+                  "word": " Red",
+                  "start": 5.26,
+                  "end": 5.5,
+                  "probability": 0.40440303087234497
+                },
+                {
+                  "word": " Wagon",
+                  "start": 5.5,
+                  "end": 5.88,
+                  "probability": 0.6725996881723404
+                },
+                {
+                  "word": " Marketing.",
+                  "start": 5.88,
+                  "end": 6.26,
+                  "probability": 0.8485854864120483
+                }
+              ]
+            }
+          ],
+          "asr_text": "Hi, my name is Clodie, video marketer for Red Wagon Marketing.",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 11,
+            "invalid_word_timestamps": 1,
+            "max_compression_ratio": 0.9253731343283582
+          },
+          "language": "en",
+          "language_probability": 0.9917980432510376,
+          "all_language_probs": {
+            "en": 0.9917980432510376,
+            "cy": 0.0015549197560176253,
+            "nn": 0.0015209062257781625,
+            "de": 0.0006106832297518849,
+            "ja": 0.0005139507120475173,
+            "es": 0.00045187308569438756,
+            "ko": 0.00036627909867092967,
+            "zh": 0.0003454633988440037,
+            "nl": 0.00030639712349511683,
+            "la": 0.0002612147363834083,
+            "ru": 0.0002281621564179659,
+            "pt": 0.0002271887642564252,
+            "pl": 0.00020925777789670974,
+            "it": 0.00013940544158685952,
+            "km": 0.0001195953373098746,
+            "fr": 0.00010035472951130942,
+            "tr": 9.815874363994226e-05,
+            "vi": 9.267770656151697e-05,
+            "tl": 8.967345638666302e-05,
+            "haw": 8.926024020183831e-05,
+            "th": 7.583398110000417e-05,
+            "ar": 7.328543870244175e-05,
+            "mi": 6.717608630424365e-05,
+            "hi": 6.420595309464261e-05,
+            "el": 6.338045204756781e-05,
+            "ms": 5.884608981432393e-05,
+            "sv": 3.921079041901976e-05,
+            "id": 3.4928485547425225e-05,
+            "fi": 3.12927077175118e-05,
+            "hu": 2.818405846483074e-05,
+            "he": 2.66939041466685e-05,
+            "br": 2.4396224034717306e-05,
+            "jw": 2.4048893465078436e-05,
+            "da": 2.1479510905919597e-05,
+            "ur": 1.853144021879416e-05,
+            "sw": 1.7560952983330935e-05,
+            "sa": 1.6939788110903464e-05,
+            "si": 1.3833739103574771e-05,
+            "ta": 1.3435305845632683e-05,
+            "sl": 1.3434332686301786e-05,
+            "sn": 1.1864454791066237e-05,
+            "ml": 9.621322533348575e-06,
+            "ro": 9.12988070922438e-06,
+            "bo": 8.35166883916827e-06,
+            "af": 8.30800854600966e-06,
+            "bn": 7.575118161184946e-06,
+            "cs": 7.102117251633899e-06,
+            "yo": 7.0085320658108685e-06,
+            "my": 6.465360911533935e-06,
+            "te": 6.406084594345884e-06,
+            "fa": 6.3729121393407695e-06,
+            "uk": 6.086186203901889e-06,
+            "ca": 5.811518349219114e-06,
+            "sk": 4.976537184120389e-06,
+            "yi": 4.327469468989875e-06,
+            "bg": 4.261186859366717e-06,
+            "no": 3.9187775655591395e-06,
+            "gl": 3.1457859677175293e-06,
+            "ht": 2.8384376946632983e-06,
+            "lv": 2.043385848082835e-06,
+            "hr": 2.003448571485933e-06,
+            "mn": 1.9914418771804776e-06,
+            "be": 1.822221975089633e-06,
+            "bs": 1.5708699265815085e-06,
+            "pa": 1.478281888012134e-06,
+            "lt": 1.33297407955979e-06,
+            "eu": 1.2857678939326433e-06,
+            "ne": 1.2799138175978442e-06,
+            "fo": 1.2200148375995923e-06,
+            "az": 1.0337683988836943e-06,
+            "is": 9.469064821132633e-07,
+            "mt": 7.925254976726137e-07,
+            "oc": 7.702429343225958e-07,
+            "lo": 7.694580403949658e-07,
+            "kn": 7.189717621258751e-07,
+            "sd": 6.946212920411199e-07,
+            "sr": 6.770281970602809e-07,
+            "sq": 5.023048288421705e-07,
+            "et": 4.820411163564131e-07,
+            "hy": 4.572107172862161e-07,
+            "ka": 4.053305531215301e-07,
+            "ps": 3.385090963092807e-07,
+            "mr": 3.226477360840363e-07,
+            "mk": 2.687121423150529e-07,
+            "kk": 2.4812663923512446e-07,
+            "am": 2.4108479124151927e-07,
+            "gu": 2.3423345396622608e-07,
+            "as": 7.371937016387164e-08,
+            "ln": 5.7383807927635644e-08,
+            "lb": 5.0526509198789427e-08,
+            "so": 4.39749534564271e-08,
+            "tg": 3.049305519198242e-08,
+            "tt": 1.890048118013965e-08,
+            "su": 1.3240216922838499e-08,
+            "ha": 6.006168007388624e-09,
+            "ba": 1.981500519221413e-09,
+            "uz": 1.855711806442173e-09,
+            "mg": 1.6134208413731699e-09,
+            "tk": 1.2336880406138562e-09
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "HI",
+          "normalized": "HI",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.7000000000000002,
+          "end": 1.46,
+          "probability": 0.7973530888557434
+        },
+        {
+          "word": "MY",
+          "normalized": "MY",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 1.7999999999999998,
+          "end": 2.06,
+          "probability": 0.9749470353126526
+        },
+        {
+          "word": "NAME",
+          "normalized": "NAME",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.06,
+          "end": 2.22,
+          "probability": 0.9987693428993225
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 2.22,
+          "end": 2.38,
+          "probability": 0.9909634590148926
+        },
+        {
+          "word": "CLODIE",
+          "normalized": "CLODIE",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 2.38,
+          "end": 2.76,
+          "probability": 0.33915431797504425
+        },
+        {
+          "word": "VIDEO",
+          "normalized": "VIDEO",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 3.5,
+          "end": 3.5,
+          "probability": 0.7102101445198059
+        },
+        {
+          "word": "MARKETER",
+          "normalized": "MARKETER",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 3.5,
+          "end": 4.02,
+          "probability": 0.913014680147171
+        },
+        {
+          "word": "FOR",
+          "normalized": "FOR",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 4.02,
+          "end": 4.26,
+          "probability": 0.98973548412323
+        },
+        {
+          "word": "RED",
+          "normalized": "RED",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 4.26,
+          "end": 4.5,
+          "probability": 0.40440303087234497
+        },
+        {
+          "word": "WAGON",
+          "normalized": "WAGON",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 4.5,
+          "end": 4.88,
+          "probability": 0.6725996881723404
+        },
+        {
+          "word": "MARKETING",
+          "normalized": "MARKETING",
+          "char_start": 1,
+          "char_end": 10,
+          "start": 4.88,
+          "end": 5.26,
+          "probability": 0.8485854864120483
+        }
+      ],
+      "text": "Hi, my name is Clodie, video marketer for Red Wagon Marketing.",
+      "language": "en",
+      "language_probability": 0.9917980432510376
+    }
+  ],
+  "targets": {
+    "reg": {
+      "status": "phrase_verified",
+      "word_status": "consistent",
+      "audio_start": 1.282,
+      "audio_end": 2.38,
+      "frames": [
+        {
+          "position": "start",
+          "index": 39,
+          "pts": 1.3,
+          "absolute_pts": 1.3
+        },
+        {
+          "position": "mid",
+          "index": 55,
+          "pts": 1.833333,
+          "absolute_pts": 1.833333
+        },
+        {
+          "position": "end",
+          "index": 71,
+          "pts": 2.366667,
+          "absolute_pts": 2.366667
+        }
+      ],
+      "reasons": [],
+      "candidates": [
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            0.7599999999999996,
+            2.38
+          ],
+          "interval": [
+            1.282,
+            2.38
+          ],
+          "words": [
+            {
+              "word": "HI",
+              "normalized": "HI",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 1.282,
+              "end": 1.46,
+              "probability": 0.8355186581611633,
+              "raw_start": 0.7599999999999996,
+              "raw_end": 1.46
+            },
+            {
+              "word": "MY",
+              "normalized": "MY",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 1.8,
+              "end": 2.06,
+              "probability": 0.9663779735565186,
+              "raw_start": 1.8,
+              "raw_end": 2.06
+            },
+            {
+              "word": "NAME",
+              "normalized": "NAME",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 2.06,
+              "end": 2.22,
+              "probability": 0.9990111589431763,
+              "raw_start": 2.06,
+              "raw_end": 2.22
+            },
+            {
+              "word": "IS",
+              "normalized": "IS",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 2.22,
+              "end": 2.38,
+              "probability": 0.9901902675628662,
+              "raw_start": 2.22,
+              "raw_end": 2.38
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            1.2625,
+            2.3625
+          ],
+          "ctc_mean_score": 0.826789041981101,
+          "endpoint_delta": 0.019500000000000073,
+          "word_delta": 0.16249999999999987,
+          "word_boundaries_consistent": true
+        },
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            0.8000000000000003,
+            2.38
+          ],
+          "interval": [
+            1.282,
+            2.38
+          ],
+          "words": [
+            {
+              "word": "HI",
+              "normalized": "HI",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 1.282,
+              "end": 1.46,
+              "probability": 0.8178766965866089,
+              "raw_start": 0.8000000000000003,
+              "raw_end": 1.46
+            },
+            {
+              "word": "MY",
+              "normalized": "MY",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 1.8199999999999998,
+              "end": 2.06,
+              "probability": 0.9686138033866882,
+              "raw_start": 1.8199999999999998,
+              "raw_end": 2.06
+            },
+            {
+              "word": "NAME",
+              "normalized": "NAME",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 2.06,
+              "end": 2.22,
+              "probability": 0.9988012313842773,
+              "raw_start": 2.06,
+              "raw_end": 2.22
+            },
+            {
+              "word": "IS",
+              "normalized": "IS",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 2.22,
+              "end": 2.38,
+              "probability": 0.9926398992538452,
+              "raw_start": 2.22,
+              "raw_end": 2.38
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            1.2625,
+            2.3625
+          ],
+          "ctc_mean_score": 0.826789041981101,
+          "endpoint_delta": 0.019500000000000073,
+          "word_delta": 0.14250000000000007,
+          "word_boundaries_consistent": true
+        },
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            0.7000000000000002,
+            2.38
+          ],
+          "interval": [
+            1.282,
+            2.38
+          ],
+          "words": [
+            {
+              "word": "HI",
+              "normalized": "HI",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 1.282,
+              "end": 1.46,
+              "probability": 0.7973530888557434,
+              "raw_start": 0.7000000000000002,
+              "raw_end": 1.46
+            },
+            {
+              "word": "MY",
+              "normalized": "MY",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 1.7999999999999998,
+              "end": 2.06,
+              "probability": 0.9749470353126526,
+              "raw_start": 1.7999999999999998,
+              "raw_end": 2.06
+            },
+            {
+              "word": "NAME",
+              "normalized": "NAME",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 2.06,
+              "end": 2.22,
+              "probability": 0.9987693428993225,
+              "raw_start": 2.06,
+              "raw_end": 2.22
+            },
+            {
+              "word": "IS",
+              "normalized": "IS",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 2.22,
+              "end": 2.38,
+              "probability": 0.9909634590148926,
+              "raw_start": 2.22,
+              "raw_end": 2.38
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            1.2625,
+            2.3625
+          ],
+          "ctc_mean_score": 0.826789041981101,
+          "endpoint_delta": 0.019500000000000073,
+          "word_delta": 0.1625000000000001,
+          "word_boundaries_consistent": true
+        }
+      ],
+      "feature_row_source_time_verified": false,
+      "stability_max_drift": 0.0,
+      "key_text": "Hi, my name is",
+      "key_char_start": 0,
+      "key_char_end": 14,
+      "expanded_text": "Hi, my name is",
+      "feature_positions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "cls": {
+      "status": "phrase_verified",
+      "word_status": "consistent",
+      "audio_start": 1.282,
+      "audio_end": 2.38,
+      "frames": [
+        {
+          "position": "start",
+          "index": 39,
+          "pts": 1.3,
+          "absolute_pts": 1.3
+        },
+        {
+          "position": "mid",
+          "index": 55,
+          "pts": 1.833333,
+          "absolute_pts": 1.833333
+        },
+        {
+          "position": "end",
+          "index": 71,
+          "pts": 2.366667,
+          "absolute_pts": 2.366667
+        }
+      ],
+      "reasons": [],
+      "candidates": [
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            0.7599999999999996,
+            2.38
+          ],
+          "interval": [
+            1.282,
+            2.38
+          ],
+          "words": [
+            {
+              "word": "HI",
+              "normalized": "HI",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 1.282,
+              "end": 1.46,
+              "probability": 0.8355186581611633,
+              "raw_start": 0.7599999999999996,
+              "raw_end": 1.46
+            },
+            {
+              "word": "MY",
+              "normalized": "MY",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 1.8,
+              "end": 2.06,
+              "probability": 0.9663779735565186,
+              "raw_start": 1.8,
+              "raw_end": 2.06
+            },
+            {
+              "word": "NAME",
+              "normalized": "NAME",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 2.06,
+              "end": 2.22,
+              "probability": 0.9990111589431763,
+              "raw_start": 2.06,
+              "raw_end": 2.22
+            },
+            {
+              "word": "IS",
+              "normalized": "IS",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 2.22,
+              "end": 2.38,
+              "probability": 0.9901902675628662,
+              "raw_start": 2.22,
+              "raw_end": 2.38
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            1.2625,
+            2.3625
+          ],
+          "ctc_mean_score": 0.826789041981101,
+          "endpoint_delta": 0.019500000000000073,
+          "word_delta": 0.16249999999999987,
+          "word_boundaries_consistent": true
+        },
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            0.8000000000000003,
+            2.38
+          ],
+          "interval": [
+            1.282,
+            2.38
+          ],
+          "words": [
+            {
+              "word": "HI",
+              "normalized": "HI",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 1.282,
+              "end": 1.46,
+              "probability": 0.8178766965866089,
+              "raw_start": 0.8000000000000003,
+              "raw_end": 1.46
+            },
+            {
+              "word": "MY",
+              "normalized": "MY",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 1.8199999999999998,
+              "end": 2.06,
+              "probability": 0.9686138033866882,
+              "raw_start": 1.8199999999999998,
+              "raw_end": 2.06
+            },
+            {
+              "word": "NAME",
+              "normalized": "NAME",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 2.06,
+              "end": 2.22,
+              "probability": 0.9988012313842773,
+              "raw_start": 2.06,
+              "raw_end": 2.22
+            },
+            {
+              "word": "IS",
+              "normalized": "IS",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 2.22,
+              "end": 2.38,
+              "probability": 0.9926398992538452,
+              "raw_start": 2.22,
+              "raw_end": 2.38
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            1.2625,
+            2.3625
+          ],
+          "ctc_mean_score": 0.826789041981101,
+          "endpoint_delta": 0.019500000000000073,
+          "word_delta": 0.14250000000000007,
+          "word_boundaries_consistent": true
+        },
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            0.7000000000000002,
+            2.38
+          ],
+          "interval": [
+            1.282,
+            2.38
+          ],
+          "words": [
+            {
+              "word": "HI",
+              "normalized": "HI",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 1.282,
+              "end": 1.46,
+              "probability": 0.7973530888557434,
+              "raw_start": 0.7000000000000002,
+              "raw_end": 1.46
+            },
+            {
+              "word": "MY",
+              "normalized": "MY",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 1.7999999999999998,
+              "end": 2.06,
+              "probability": 0.9749470353126526,
+              "raw_start": 1.7999999999999998,
+              "raw_end": 2.06
+            },
+            {
+              "word": "NAME",
+              "normalized": "NAME",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 2.06,
+              "end": 2.22,
+              "probability": 0.9987693428993225,
+              "raw_start": 2.06,
+              "raw_end": 2.22
+            },
+            {
+              "word": "IS",
+              "normalized": "IS",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 2.22,
+              "end": 2.38,
+              "probability": 0.9909634590148926,
+              "raw_start": 2.22,
+              "raw_end": 2.38
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            1.2625,
+            2.3625
+          ],
+          "ctc_mean_score": 0.826789041981101,
+          "endpoint_delta": 0.019500000000000073,
+          "word_delta": 0.1625000000000001,
+          "word_boundaries_consistent": true
+        }
+      ],
+      "feature_row_source_time_verified": false,
+      "stability_max_drift": 0.0,
+      "key_text": "Hi, my name is",
+      "key_char_start": 0,
+      "key_char_end": 14,
+      "expanded_text": "Hi, my name is",
+      "feature_positions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "token_verified": true,
+  "audio_rms": 0.029164353385567665,
+  "scope": "Automatically cross-checked semantic phrase, not original feature pooling time or human-verified accuracy",
+  "global_wer_diagnostic": 0.09090909090909091
+}

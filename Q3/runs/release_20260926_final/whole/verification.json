@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "rows": 20,
+  "targets": 40,
+  "baseline_fields_unchanged": 180,
+  "frozen_reference_fields_checked": 0,
+  "packaged_sources_verified": 58,
+  "target_statuses": {
+    "unresolved": 23,
+    "phrase_verified": 17
+  },
+  "required_media": {
+    "05": {
+      "reg": "phrase_verified",
+      "cls": "phrase_verified"
+    },
+    "13": {
+      "reg": "unresolved",
+      "cls": "unresolved"
+    },
+    "14": {
+      "reg": "unresolved",
+      "cls": "phrase_verified"
+    }
+  },
+  "output_bytes": 3456005,
+  "accuracy_measured": false,
+  "new_weights": false,
+  "elapsed_seconds": 51.845080787315965
+}

@@ -1,0 +1,3703 @@
+{
+  "id": "17",
+  "ctc_runs": [
+    {
+      "padding": 0.0,
+      "words": [
+        {
+          "word": "APPLYING",
+          "normalized": "APPLYING",
+          "char_start": 0,
+          "char_end": 8,
+          "start": 0.6225,
+          "end": 1.0025,
+          "score": 0.6348878829739988
+        },
+        {
+          "word": "THESE",
+          "normalized": "THESE",
+          "char_start": 9,
+          "char_end": 14,
+          "start": 1.0825,
+          "end": 1.3025,
+          "score": 0.9985072374343872
+        },
+        {
+          "word": "FOUR",
+          "normalized": "FOUR",
+          "char_start": 15,
+          "char_end": 19,
+          "start": 1.4425,
+          "end": 1.6825,
+          "score": 0.9823268502950668
+        },
+        {
+          "word": "DESIGN",
+          "normalized": "DESIGN",
+          "char_start": 20,
+          "char_end": 26,
+          "start": 1.7625,
+          "end": 2.1225,
+          "score": 0.9915275971094767
+        },
+        {
+          "word": "CONCEPTS",
+          "normalized": "CONCEPTS",
+          "char_start": 27,
+          "char_end": 35,
+          "start": 2.2225,
+          "end": 2.7425,
+          "score": 0.9837558642029762
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 36,
+          "char_end": 38,
+          "start": 2.8225,
+          "end": 2.9025,
+          "score": 0.9998739957809448
+        },
+        {
+          "word": "YOUR",
+          "normalized": "YOUR",
+          "char_start": 39,
+          "char_end": 43,
+          "start": 2.9625,
+          "end": 3.0825,
+          "score": 0.9943836033344269
+        },
+        {
+          "word": "PRESENTATIONS",
+          "normalized": "PRESENTATIONS",
+          "char_start": 44,
+          "char_end": 57,
+          "start": 3.1225,
+          "end": 3.8225,
+          "score": 0.9919286737075219
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 58,
+          "char_end": 60,
+          "start": 4.3625,
+          "end": 4.4425,
+          "score": 0.9141154885292053
+        },
+        {
+          "word": "SIMPLE",
+          "normalized": "SIMPLE",
+          "char_start": 61,
+          "char_end": 67,
+          "start": 4.8025,
+          "end": 5.1025,
+          "score": 0.9928809106349945
+        },
+        {
+          "word": "EASY",
+          "normalized": "EASY",
+          "char_start": 69,
+          "char_end": 73,
+          "start": 5.6425,
+          "end": 5.8625,
+          "score": 0.9520914107561111
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 74,
+          "char_end": 77,
+          "start": 6.4225,
+          "end": 6.5425,
+          "score": 0.9994312326113383
+        },
+        {
+          "word": "WILL",
+          "normalized": "WILL",
+          "char_start": 78,
+          "char_end": 82,
+          "start": 6.8025,
+          "end": 6.9425,
+          "score": 0.9990046918392181
+        },
+        {
+          "word": "MAKE",
+          "normalized": "MAKE",
+          "char_start": 83,
+          "char_end": 87,
+          "start": 6.9825,
+          "end": 7.1025,
+          "score": 0.9999427199363708
+        },
+        {
+          "word": "PEOPLE",
+          "normalized": "PEOPLE",
+          "char_start": 88,
+          "char_end": 94,
+          "start": 7.1425,
+          "end": 7.3625,
+          "score": 0.9983943303426107
+        },
+        {
+          "word": "THINK",
+          "normalized": "THINK",
+          "char_start": 95,
+          "char_end": 100,
+          "start": 7.4425,
+          "end": 7.6025,
+          "score": 0.9998807787895203
+        },
+        {
+          "word": "YOU",
+          "normalized": "YOU",
+          "char_start": 101,
+          "char_end": 104,
+          "start": 7.7025,
+          "end": 7.7825,
+          "score": 0.9950694441795349
+        },
+        {
+          "word": "TURNED",
+          "normalized": "TURNED",
+          "char_start": 105,
+          "char_end": 111,
+          "start": 7.8425,
+          "end": 8.0425,
+          "score": 0.9369579454263052
+        },
+        {
+          "word": "INTO",
+          "normalized": "INTO",
+          "char_start": 112,
+          "char_end": 116,
+          "start": 8.0825,
+          "end": 8.2025,
+          "score": 0.9852919280529022
+        },
+        {
+          "word": "A",
+          "normalized": "A",
+          "char_start": 117,
+          "char_end": 118,
+          "start": 8.2425,
+          "end": 8.2625,
+          "score": 0.9938892126083374
+        },
+        {
+          "word": "DESIGN",
+          "normalized": "DESIGN",
+          "char_start": 119,
+          "char_end": 125,
+          "start": 8.3025,
+          "end": 8.6425,
+          "score": 0.9577823976675669
+        },
+        {
+          "word": "GURU",
+          "normalized": "GURU",
+          "char_start": 126,
+          "char_end": 130,
+          "start": 8.7425,
+          "end": 9.0225,
+          "score": 0.5577235026285052
+        }
+      ],
+      "greedy": "TY APPLY THESE FOUR DESIGN CONCEPTS TO YOUR PRESENTATIONS IS SIMPLE EASY AND WILL MAKE PEOPLE THINK YOU TURNED INTO A DESIGN GOROEW"
+    },
+    {
+      "padding": 0.5,
+      "words": [
+        {
+          "word": "APPLYING",
+          "normalized": "APPLYING",
+          "char_start": 0,
+          "char_end": 8,
+          "start": 0.6225,
+          "end": 1.0025,
+          "score": 0.6350284991785884
+        },
+        {
+          "word": "THESE",
+          "normalized": "THESE",
+          "char_start": 9,
+          "char_end": 14,
+          "start": 1.0825,
+          "end": 1.3025,
+          "score": 0.9923001885414123
+        },
+        {
+          "word": "FOUR",
+          "normalized": "FOUR",
+          "char_start": 15,
+          "char_end": 19,
+          "start": 1.4425,
+          "end": 1.6825,
+          "score": 0.934336245059967
+        },
+        {
+          "word": "DESIGN",
+          "normalized": "DESIGN",
+          "char_start": 20,
+          "char_end": 26,
+          "start": 1.7625000000000002,
+          "end": 2.1225,
+          "score": 0.9946501851081848
+        },
+        {
+          "word": "CONCEPTS",
+          "normalized": "CONCEPTS",
+          "char_start": 27,
+          "char_end": 35,
+          "start": 2.2225,
+          "end": 2.7425,
+          "score": 0.9848958104848862
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 36,
+          "char_end": 38,
+          "start": 2.8225,
+          "end": 2.9025,
+          "score": 0.9998781681060791
+        },
+        {
+          "word": "YOUR",
+          "normalized": "YOUR",
+          "char_start": 39,
+          "char_end": 43,
+          "start": 2.9625,
+          "end": 3.0825,
+          "score": 0.9908458143472672
+        },
+        {
+          "word": "PRESENTATIONS",
+          "normalized": "PRESENTATIONS",
+          "char_start": 44,
+          "char_end": 57,
+          "start": 3.1225,
+          "end": 3.8225,
+          "score": 0.9881801559374883
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 58,
+          "char_end": 60,
+          "start": 4.3425,
+          "end": 4.4425,
+          "score": 0.7993731796741486
+        },
+        {
+          "word": "SIMPLE",
+          "normalized": "SIMPLE",
+          "char_start": 61,
+          "char_end": 67,
+          "start": 4.8025,
+          "end": 5.1025,
+          "score": 0.9806783596674601
+        },
+        {
+          "word": "EASY",
+          "normalized": "EASY",
+          "char_start": 69,
+          "char_end": 73,
+          "start": 5.6225,
+          "end": 5.8625,
+          "score": 0.999163880944252
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 74,
+          "char_end": 77,
+          "start": 6.4225,
+          "end": 6.5425,
+          "score": 0.991551955540975
+        },
+        {
+          "word": "WILL",
+          "normalized": "WILL",
+          "char_start": 78,
+          "char_end": 82,
+          "start": 6.8025,
+          "end": 6.9425,
+          "score": 0.9987606853246689
+        },
+        {
+          "word": "MAKE",
+          "normalized": "MAKE",
+          "char_start": 83,
+          "char_end": 87,
+          "start": 6.9825,
+          "end": 7.1025,
+          "score": 0.9999057352542877
+        },
+        {
+          "word": "PEOPLE",
+          "normalized": "PEOPLE",
+          "char_start": 88,
+          "char_end": 94,
+          "start": 7.1425,
+          "end": 7.3625,
+          "score": 0.992988665898641
+        },
+        {
+          "word": "THINK",
+          "normalized": "THINK",
+          "char_start": 95,
+          "char_end": 100,
+          "start": 7.4425,
+          "end": 7.602499999999999,
+          "score": 0.9998941540718078
+        },
+        {
+          "word": "YOU",
+          "normalized": "YOU",
+          "char_start": 101,
+          "char_end": 104,
+          "start": 7.702500000000001,
+          "end": 7.782500000000001,
+          "score": 0.997327983379364
+        },
+        {
+          "word": "TURNED",
+          "normalized": "TURNED",
+          "char_start": 105,
+          "char_end": 111,
+          "start": 7.862500000000001,
+          "end": 8.0425,
+          "score": 0.9377223551273346
+        },
+        {
+          "word": "INTO",
+          "normalized": "INTO",
+          "char_start": 112,
+          "char_end": 116,
+          "start": 8.0825,
+          "end": 8.2025,
+          "score": 0.9957224428653717
+        },
+        {
+          "word": "A",
+          "normalized": "A",
+          "char_start": 117,
+          "char_end": 118,
+          "start": 8.2425,
+          "end": 8.2625,
+          "score": 0.9913926124572754
+        },
+        {
+          "word": "DESIGN",
+          "normalized": "DESIGN",
+          "char_start": 119,
+          "char_end": 125,
+          "start": 8.3025,
+          "end": 8.6425,
+          "score": 0.9561488628387451
+        },
+        {
+          "word": "GURU",
+          "normalized": "GURU",
+          "char_start": 126,
+          "char_end": 130,
+          "start": 8.7425,
+          "end": 9.0225,
+          "score": 0.5521386800683104
+        }
+      ],
+      "greedy": "APPLY THESE FOUR DESIGN CONCEPTS TO YOUR PRESENTATIONS IS SIMPLE EASY AND WILL MAKE PEOPLE THINK YOU TURNED INTO A DESIGN GOROE OR"
+    },
+    {
+      "padding": 1.0,
+      "words": [
+        {
+          "word": "APPLYING",
+          "normalized": "APPLYING",
+          "char_start": 0,
+          "char_end": 8,
+          "start": 0.6225,
+          "end": 1.0225,
+          "score": 0.6268199365586042
+        },
+        {
+          "word": "THESE",
+          "normalized": "THESE",
+          "char_start": 9,
+          "char_end": 14,
+          "start": 1.0825,
+          "end": 1.3025000000000002,
+          "score": 0.9923779368400574
+        },
+        {
+          "word": "FOUR",
+          "normalized": "FOUR",
+          "char_start": 15,
+          "char_end": 19,
+          "start": 1.4425,
+          "end": 1.6825,
+          "score": 0.9646847397089005
+        },
+        {
+          "word": "DESIGN",
+          "normalized": "DESIGN",
+          "char_start": 20,
+          "char_end": 26,
+          "start": 1.7625000000000002,
+          "end": 2.1225,
+          "score": 0.9828907450040182
+        },
+        {
+          "word": "CONCEPTS",
+          "normalized": "CONCEPTS",
+          "char_start": 27,
+          "char_end": 35,
+          "start": 2.2225,
+          "end": 2.7425,
+          "score": 0.9548899605870247
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 36,
+          "char_end": 38,
+          "start": 2.8225,
+          "end": 2.9025,
+          "score": 0.9998809099197388
+        },
+        {
+          "word": "YOUR",
+          "normalized": "YOUR",
+          "char_start": 39,
+          "char_end": 43,
+          "start": 2.9625,
+          "end": 3.0824999999999996,
+          "score": 0.9922405332326889
+        },
+        {
+          "word": "PRESENTATIONS",
+          "normalized": "PRESENTATIONS",
+          "char_start": 44,
+          "char_end": 57,
+          "start": 3.1224999999999996,
+          "end": 3.8225,
+          "score": 0.9945169870670025
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 58,
+          "char_end": 60,
+          "start": 4.3225,
+          "end": 4.4225,
+          "score": 0.8971520364284515
+        },
+        {
+          "word": "SIMPLE",
+          "normalized": "SIMPLE",
+          "char_start": 61,
+          "char_end": 67,
+          "start": 4.8025,
+          "end": 5.1025,
+          "score": 0.9996072848637899
+        },
+        {
+          "word": "EASY",
+          "normalized": "EASY",
+          "char_start": 69,
+          "char_end": 73,
+          "start": 5.6225,
+          "end": 5.8625,
+          "score": 0.9997297525405884
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 74,
+          "char_end": 77,
+          "start": 6.4425,
+          "end": 6.5425,
+          "score": 0.9940886497497559
+        },
+        {
+          "word": "WILL",
+          "normalized": "WILL",
+          "char_start": 78,
+          "char_end": 82,
+          "start": 6.8025,
+          "end": 6.9425,
+          "score": 0.9989045411348343
+        },
+        {
+          "word": "MAKE",
+          "normalized": "MAKE",
+          "char_start": 83,
+          "char_end": 87,
+          "start": 6.9825,
+          "end": 7.102499999999999,
+          "score": 0.9999049156904221
+        },
+        {
+          "word": "PEOPLE",
+          "normalized": "PEOPLE",
+          "char_start": 88,
+          "char_end": 94,
+          "start": 7.1425,
+          "end": 7.362500000000001,
+          "score": 0.9573778609434763
+        },
+        {
+          "word": "THINK",
+          "normalized": "THINK",
+          "char_start": 95,
+          "char_end": 100,
+          "start": 7.442500000000001,
+          "end": 7.602499999999999,
+          "score": 0.9999104142189026
+        },
+        {
+          "word": "YOU",
+          "normalized": "YOU",
+          "char_start": 101,
+          "char_end": 104,
+          "start": 7.702500000000001,
+          "end": 7.782500000000001,
+          "score": 0.9986463189125061
+        },
+        {
+          "word": "TURNED",
+          "normalized": "TURNED",
+          "char_start": 105,
+          "char_end": 111,
+          "start": 7.862500000000001,
+          "end": 8.0425,
+          "score": 0.9296830495198568
+        },
+        {
+          "word": "INTO",
+          "normalized": "INTO",
+          "char_start": 112,
+          "char_end": 116,
+          "start": 8.0825,
+          "end": 8.2025,
+          "score": 0.9961464554071426
+        },
+        {
+          "word": "A",
+          "normalized": "A",
+          "char_start": 117,
+          "char_end": 118,
+          "start": 8.2425,
+          "end": 8.2625,
+          "score": 0.9927492141723633
+        },
+        {
+          "word": "DESIGN",
+          "normalized": "DESIGN",
+          "char_start": 119,
+          "char_end": 125,
+          "start": 8.3025,
+          "end": 8.6425,
+          "score": 0.9876940747102102
+        },
+        {
+          "word": "GURU",
+          "normalized": "GURU",
+          "char_start": 126,
+          "char_end": 130,
+          "start": 8.7425,
+          "end": 9.0225,
+          "score": 0.565693931246642
+        }
+      ],
+      "greedy": "APPLY THESE FOUR DESIGN CONCEPTS TO YOUR PRESENTATIONS IS SIMPLE EASY AND WILL MAKE PEOPLE THINK YOU TURNED INTO A DESIGN GAROE OR"
+    }
+  ],
+  "alternatives": {
+    "reg": {
+      "whole_phrase": {
+        "status": "unresolved",
+        "word_status": "not_verified",
+        "audio_start": null,
+        "audio_end": null,
+        "frames": [],
+        "reasons": [
+          "run_3:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_4:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_5:target_text_missing_ambiguous_or_not_in_global_order"
+        ],
+        "candidates": [
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              5.42,
+              7.06
+            ],
+            "interval": [
+              5.538,
+              7.06
+            ],
+            "words": [
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.538,
+                "end": 5.8,
+                "probability": 0.9932357668876648,
+                "raw_start": 5.42,
+                "raw_end": 5.8
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.5,
+                "probability": 0.5421470403671265,
+                "raw_start": 5.8,
+                "raw_end": 6.5
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.5,
+                "end": 6.88,
+                "probability": 0.758128821849823,
+                "raw_start": 6.5,
+                "raw_end": 6.88
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.06,
+                "probability": 0.9951966404914856,
+                "raw_start": 6.88,
+                "raw_end": 7.06
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.6425,
+              7.1025
+            ],
+            "ctc_mean_score": 0.9876175137857596,
+            "endpoint_delta": 0.10449999999999982,
+            "word_delta": 0.6225000000000005,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.822177067399025
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              5.42,
+              7.06
+            ],
+            "interval": [
+              5.538,
+              7.06
+            ],
+            "words": [
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.538,
+                "end": 5.8,
+                "probability": 0.9932357668876648,
+                "raw_start": 5.42,
+                "raw_end": 5.8
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.5,
+                "probability": 0.5421470403671265,
+                "raw_start": 5.8,
+                "raw_end": 6.5
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.5,
+                "end": 6.88,
+                "probability": 0.758128821849823,
+                "raw_start": 6.5,
+                "raw_end": 6.88
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.06,
+                "probability": 0.9951966404914856,
+                "raw_start": 6.88,
+                "raw_end": 7.06
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.6225,
+              7.1025
+            ],
+            "ctc_mean_score": 0.9973455642660459,
+            "endpoint_delta": 0.08449999999999935,
+            "word_delta": 0.6225000000000005,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.822177067399025
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              5.42,
+              7.06
+            ],
+            "interval": [
+              5.538,
+              7.06
+            ],
+            "words": [
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.538,
+                "end": 5.8,
+                "probability": 0.9932357668876648,
+                "raw_start": 5.42,
+                "raw_end": 5.8
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.5,
+                "probability": 0.5421470403671265,
+                "raw_start": 5.8,
+                "raw_end": 6.5
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.5,
+                "end": 6.88,
+                "probability": 0.758128821849823,
+                "raw_start": 6.5,
+                "raw_end": 6.88
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.06,
+                "probability": 0.9951966404914856,
+                "raw_start": 6.88,
+                "raw_end": 7.06
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.6225,
+              7.102499999999999
+            ],
+            "ctc_mean_score": 0.9981569647789001,
+            "endpoint_delta": 0.08449999999999935,
+            "word_delta": 0.6425000000000001,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.822177067399025
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              5.42,
+              7.0600000000000005
+            ],
+            "interval": [
+              5.538,
+              7.0600000000000005
+            ],
+            "words": [
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.538,
+                "end": 5.8,
+                "probability": 0.9953847527503967,
+                "raw_start": 5.42,
+                "raw_end": 5.8
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.48,
+                "probability": 0.43897175788879395,
+                "raw_start": 5.8,
+                "raw_end": 6.48
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.48,
+                "end": 6.88,
+                "probability": 0.7298645973205566,
+                "raw_start": 6.48,
+                "raw_end": 6.88
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.0600000000000005,
+                "probability": 0.997104823589325,
+                "raw_start": 6.88,
+                "raw_end": 7.0600000000000005
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.6425,
+              7.1025
+            ],
+            "ctc_mean_score": 0.9876175137857596,
+            "endpoint_delta": 0.10449999999999982,
+            "word_delta": 0.6225000000000005,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.7903314828872681
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              5.42,
+              7.0600000000000005
+            ],
+            "interval": [
+              5.538,
+              7.0600000000000005
+            ],
+            "words": [
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.538,
+                "end": 5.8,
+                "probability": 0.9953847527503967,
+                "raw_start": 5.42,
+                "raw_end": 5.8
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.48,
+                "probability": 0.43897175788879395,
+                "raw_start": 5.8,
+                "raw_end": 6.48
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.48,
+                "end": 6.88,
+                "probability": 0.7298645973205566,
+                "raw_start": 6.48,
+                "raw_end": 6.88
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.0600000000000005,
+                "probability": 0.997104823589325,
+                "raw_start": 6.88,
+                "raw_end": 7.0600000000000005
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.6225,
+              7.1025
+            ],
+            "ctc_mean_score": 0.9973455642660459,
+            "endpoint_delta": 0.08449999999999935,
+            "word_delta": 0.6225000000000005,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.7903314828872681
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              5.42,
+              7.0600000000000005
+            ],
+            "interval": [
+              5.538,
+              7.0600000000000005
+            ],
+            "words": [
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.538,
+                "end": 5.8,
+                "probability": 0.9953847527503967,
+                "raw_start": 5.42,
+                "raw_end": 5.8
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.48,
+                "probability": 0.43897175788879395,
+                "raw_start": 5.8,
+                "raw_end": 6.48
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.48,
+                "end": 6.88,
+                "probability": 0.7298645973205566,
+                "raw_start": 6.48,
+                "raw_end": 6.88
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.0600000000000005,
+                "probability": 0.997104823589325,
+                "raw_start": 6.88,
+                "raw_end": 7.0600000000000005
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.6225,
+              7.102499999999999
+            ],
+            "ctc_mean_score": 0.9981569647789001,
+            "endpoint_delta": 0.08449999999999935,
+            "word_delta": 0.6425000000000001,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.7903314828872681
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "route": "whole_phrase",
+        "granularity": "phrase"
+      },
+      "local_phrase": {
+        "status": "unresolved",
+        "word_status": "not_verified",
+        "audio_start": null,
+        "audio_end": null,
+        "frames": [],
+        "reasons": [
+          "run_0:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_1:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_2:target_text_missing_ambiguous_or_not_in_global_order"
+        ],
+        "candidates": [
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              5.4425,
+              7.0425
+            ],
+            "interval": [
+              5.5325,
+              7.0425
+            ],
+            "words": [
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.5325,
+                "end": 5.8225,
+                "probability": 0.9904270172119141,
+                "raw_start": 5.4425,
+                "raw_end": 5.8225
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8225,
+                "end": 6.4225,
+                "probability": 0.39782485365867615,
+                "raw_start": 5.8225,
+                "raw_end": 6.4225
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.4225,
+                "end": 6.8625,
+                "probability": 0.6899187564849854,
+                "raw_start": 6.4225,
+                "raw_end": 6.8625
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.8625,
+                "end": 7.0425,
+                "probability": 0.9974699020385742,
+                "raw_start": 6.8625,
+                "raw_end": 7.0425
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true,
+              "all_full_acoustic_runs_agree": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.625,
+              7.105
+            ],
+            "ctc_mean_score": 0.9857911306122938,
+            "endpoint_delta": 0.09250000000000025,
+            "word_delta": 0.6025,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.7689101323485374
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              5.4425,
+              7.0425
+            ],
+            "interval": [
+              5.5325,
+              7.0425
+            ],
+            "words": [
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.5325,
+                "end": 5.8025,
+                "probability": 0.9092656970024109,
+                "raw_start": 5.4425,
+                "raw_end": 5.8025
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8025,
+                "end": 6.4425,
+                "probability": 0.4112612307071686,
+                "raw_start": 5.8025,
+                "raw_end": 6.4425
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.4425,
+                "end": 6.8825,
+                "probability": 0.6945634484291077,
+                "raw_start": 6.4425,
+                "raw_end": 6.8825
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.8825,
+                "end": 7.0425,
+                "probability": 0.9964340925216675,
+                "raw_start": 6.8825,
+                "raw_end": 7.0425
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true,
+              "all_full_acoustic_runs_agree": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.625,
+              7.105
+            ],
+            "ctc_mean_score": 0.9857911306122938,
+            "endpoint_delta": 0.09250000000000025,
+            "word_delta": 0.6224999999999996,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.7528811171650887
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              5.4425,
+              7.0425
+            ],
+            "interval": [
+              5.5325,
+              7.0425
+            ],
+            "words": [
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.5325,
+                "end": 5.8025,
+                "probability": 0.9102275371551514,
+                "raw_start": 5.4425,
+                "raw_end": 5.8025
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8025,
+                "end": 6.4425,
+                "probability": 0.443246990442276,
+                "raw_start": 5.8025,
+                "raw_end": 6.4425
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.4425,
+                "end": 6.8825,
+                "probability": 0.7238278985023499,
+                "raw_start": 6.4425,
+                "raw_end": 6.8825
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.8825,
+                "end": 7.0425,
+                "probability": 0.9965628981590271,
+                "raw_start": 6.8825,
+                "raw_end": 7.0425
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true,
+              "all_full_acoustic_runs_agree": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.625,
+              7.105
+            ],
+            "ctc_mean_score": 0.9857911306122938,
+            "endpoint_delta": 0.09250000000000025,
+            "word_delta": 0.6224999999999996,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.7684663310647011
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "route": "local_phrase",
+        "granularity": "phrase",
+        "distinct_crop_samples": [
+          [
+            87080,
+            124840
+          ],
+          [
+            73640,
+            134440
+          ]
+        ]
+      },
+      "bounded_context": {
+        "status": "unresolved",
+        "word_status": "not_verified",
+        "audio_start": null,
+        "audio_end": null,
+        "frames": [],
+        "reasons": [
+          "run_0:external_boundary_agreement",
+          "run_0:content_boundary_agreement",
+          "run_1:external_boundary_agreement",
+          "run_1:content_boundary_agreement",
+          "run_2:external_boundary_agreement",
+          "run_2:content_boundary_agreement",
+          "run_3:context_text_missing_or_ambiguous",
+          "run_4:context_text_missing_or_ambiguous",
+          "run_5:context_text_missing_or_ambiguous",
+          "run_6:external_boundary_agreement",
+          "run_6:content_boundary_agreement",
+          "run_7:external_boundary_agreement",
+          "run_7:content_boundary_agreement",
+          "run_8:external_boundary_agreement",
+          "run_8:content_boundary_agreement"
+        ],
+        "candidates": [
+          {
+            "passed": false,
+            "reasons": [
+              "external_boundary_agreement",
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": false,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              4.34,
+              7.32
+            ],
+            "ctc_interval": [
+              4.8025,
+              7.3625
+            ],
+            "words": [
+              {
+                "word": "SIMPLE",
+                "normalized": "SIMPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 4.34,
+                "end": 5.06,
+                "probability": 0.9578094482421875
+              },
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.42,
+                "end": 5.8,
+                "probability": 0.9932357668876648
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.5,
+                "probability": 0.5421470403671265
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.5,
+                "end": 6.88,
+                "probability": 0.758128821849823
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.06,
+                "probability": 0.9951966404914856
+              },
+              {
+                "word": "PEOPLE",
+                "normalized": "PEOPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 7.06,
+                "end": 7.32,
+                "probability": 0.993362307548523
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "EASY",
+              "MAKE"
+            ],
+            "external_anchors": [
+              "SIMPLE",
+              "PEOPLE"
+            ],
+            "endpoint_delta": 0.46250000000000036,
+            "anchor_delta": 0.46250000000000036,
+            "core_delta": 0.22250000000000014,
+            "target_candidate_interval": [
+              5.42,
+              7.06
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "external_boundary_agreement",
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": false,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              4.34,
+              7.32
+            ],
+            "ctc_interval": [
+              4.8025,
+              7.3625
+            ],
+            "words": [
+              {
+                "word": "SIMPLE",
+                "normalized": "SIMPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 4.34,
+                "end": 5.06,
+                "probability": 0.9578094482421875
+              },
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.42,
+                "end": 5.8,
+                "probability": 0.9932357668876648
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.5,
+                "probability": 0.5421470403671265
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.5,
+                "end": 6.88,
+                "probability": 0.758128821849823
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.06,
+                "probability": 0.9951966404914856
+              },
+              {
+                "word": "PEOPLE",
+                "normalized": "PEOPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 7.06,
+                "end": 7.32,
+                "probability": 0.993362307548523
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "EASY",
+              "MAKE"
+            ],
+            "external_anchors": [
+              "SIMPLE",
+              "PEOPLE"
+            ],
+            "endpoint_delta": 0.46250000000000036,
+            "anchor_delta": 0.46250000000000036,
+            "core_delta": 0.20249999999999968,
+            "target_candidate_interval": [
+              5.42,
+              7.06
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "external_boundary_agreement",
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": false,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              4.34,
+              7.32
+            ],
+            "ctc_interval": [
+              4.8025,
+              7.362500000000001
+            ],
+            "words": [
+              {
+                "word": "SIMPLE",
+                "normalized": "SIMPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 4.34,
+                "end": 5.06,
+                "probability": 0.9578094482421875
+              },
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.42,
+                "end": 5.8,
+                "probability": 0.9932357668876648
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.5,
+                "probability": 0.5421470403671265
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.5,
+                "end": 6.88,
+                "probability": 0.758128821849823
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.06,
+                "probability": 0.9951966404914856
+              },
+              {
+                "word": "PEOPLE",
+                "normalized": "PEOPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 7.06,
+                "end": 7.32,
+                "probability": 0.993362307548523
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "EASY",
+              "MAKE"
+            ],
+            "external_anchors": [
+              "SIMPLE",
+              "PEOPLE"
+            ],
+            "endpoint_delta": 0.46250000000000036,
+            "anchor_delta": 0.46250000000000036,
+            "core_delta": 0.20249999999999968,
+            "target_candidate_interval": [
+              5.42,
+              7.06
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "external_boundary_agreement",
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": false,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              4.34,
+              7.32
+            ],
+            "ctc_interval": [
+              4.8025,
+              7.3625
+            ],
+            "words": [
+              {
+                "word": "SIMPLE",
+                "normalized": "SIMPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 4.34,
+                "end": 5.06,
+                "probability": 0.9729968905448914
+              },
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.42,
+                "end": 5.8,
+                "probability": 0.9953847527503967
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.48,
+                "probability": 0.43897175788879395
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.48,
+                "end": 6.88,
+                "probability": 0.7298645973205566
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.0600000000000005,
+                "probability": 0.997104823589325
+              },
+              {
+                "word": "PEOPLE",
+                "normalized": "PEOPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 7.0600000000000005,
+                "end": 7.32,
+                "probability": 0.9959930181503296
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "EASY",
+              "MAKE"
+            ],
+            "external_anchors": [
+              "SIMPLE",
+              "PEOPLE"
+            ],
+            "endpoint_delta": 0.46250000000000036,
+            "anchor_delta": 0.46250000000000036,
+            "core_delta": 0.22250000000000014,
+            "target_candidate_interval": [
+              5.42,
+              7.0600000000000005
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "external_boundary_agreement",
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": false,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              4.34,
+              7.32
+            ],
+            "ctc_interval": [
+              4.8025,
+              7.3625
+            ],
+            "words": [
+              {
+                "word": "SIMPLE",
+                "normalized": "SIMPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 4.34,
+                "end": 5.06,
+                "probability": 0.9729968905448914
+              },
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.42,
+                "end": 5.8,
+                "probability": 0.9953847527503967
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.48,
+                "probability": 0.43897175788879395
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.48,
+                "end": 6.88,
+                "probability": 0.7298645973205566
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.0600000000000005,
+                "probability": 0.997104823589325
+              },
+              {
+                "word": "PEOPLE",
+                "normalized": "PEOPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 7.0600000000000005,
+                "end": 7.32,
+                "probability": 0.9959930181503296
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "EASY",
+              "MAKE"
+            ],
+            "external_anchors": [
+              "SIMPLE",
+              "PEOPLE"
+            ],
+            "endpoint_delta": 0.46250000000000036,
+            "anchor_delta": 0.46250000000000036,
+            "core_delta": 0.20249999999999968,
+            "target_candidate_interval": [
+              5.42,
+              7.0600000000000005
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "external_boundary_agreement",
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": false,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              4.34,
+              7.32
+            ],
+            "ctc_interval": [
+              4.8025,
+              7.362500000000001
+            ],
+            "words": [
+              {
+                "word": "SIMPLE",
+                "normalized": "SIMPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 4.34,
+                "end": 5.06,
+                "probability": 0.9729968905448914
+              },
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.42,
+                "end": 5.8,
+                "probability": 0.9953847527503967
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.48,
+                "probability": 0.43897175788879395
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.48,
+                "end": 6.88,
+                "probability": 0.7298645973205566
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.0600000000000005,
+                "probability": 0.997104823589325
+              },
+              {
+                "word": "PEOPLE",
+                "normalized": "PEOPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 7.0600000000000005,
+                "end": 7.32,
+                "probability": 0.9959930181503296
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "EASY",
+              "MAKE"
+            ],
+            "external_anchors": [
+              "SIMPLE",
+              "PEOPLE"
+            ],
+            "endpoint_delta": 0.46250000000000036,
+            "anchor_delta": 0.46250000000000036,
+            "core_delta": 0.20249999999999968,
+            "target_candidate_interval": [
+              5.42,
+              7.0600000000000005
+            ],
+            "original_target_precision_claimed": false
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "route": "bounded_context",
+        "granularity": "context"
+      }
+    },
+    "cls": {
+      "whole_phrase": {
+        "status": "unresolved",
+        "word_status": "not_verified",
+        "audio_start": null,
+        "audio_end": null,
+        "frames": [],
+        "reasons": [
+          "run_3:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_4:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_5:target_text_missing_ambiguous_or_not_in_global_order"
+        ],
+        "candidates": [
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              5.42,
+              7.06
+            ],
+            "interval": [
+              5.538,
+              7.06
+            ],
+            "words": [
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.538,
+                "end": 5.8,
+                "probability": 0.9932357668876648,
+                "raw_start": 5.42,
+                "raw_end": 5.8
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.5,
+                "probability": 0.5421470403671265,
+                "raw_start": 5.8,
+                "raw_end": 6.5
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.5,
+                "end": 6.88,
+                "probability": 0.758128821849823,
+                "raw_start": 6.5,
+                "raw_end": 6.88
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.06,
+                "probability": 0.9951966404914856,
+                "raw_start": 6.88,
+                "raw_end": 7.06
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.6425,
+              7.1025
+            ],
+            "ctc_mean_score": 0.9876175137857596,
+            "endpoint_delta": 0.10449999999999982,
+            "word_delta": 0.6225000000000005,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.822177067399025
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              5.42,
+              7.06
+            ],
+            "interval": [
+              5.538,
+              7.06
+            ],
+            "words": [
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.538,
+                "end": 5.8,
+                "probability": 0.9932357668876648,
+                "raw_start": 5.42,
+                "raw_end": 5.8
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.5,
+                "probability": 0.5421470403671265,
+                "raw_start": 5.8,
+                "raw_end": 6.5
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.5,
+                "end": 6.88,
+                "probability": 0.758128821849823,
+                "raw_start": 6.5,
+                "raw_end": 6.88
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.06,
+                "probability": 0.9951966404914856,
+                "raw_start": 6.88,
+                "raw_end": 7.06
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.6225,
+              7.1025
+            ],
+            "ctc_mean_score": 0.9973455642660459,
+            "endpoint_delta": 0.08449999999999935,
+            "word_delta": 0.6225000000000005,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.822177067399025
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              5.42,
+              7.06
+            ],
+            "interval": [
+              5.538,
+              7.06
+            ],
+            "words": [
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.538,
+                "end": 5.8,
+                "probability": 0.9932357668876648,
+                "raw_start": 5.42,
+                "raw_end": 5.8
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.5,
+                "probability": 0.5421470403671265,
+                "raw_start": 5.8,
+                "raw_end": 6.5
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.5,
+                "end": 6.88,
+                "probability": 0.758128821849823,
+                "raw_start": 6.5,
+                "raw_end": 6.88
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.06,
+                "probability": 0.9951966404914856,
+                "raw_start": 6.88,
+                "raw_end": 7.06
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.6225,
+              7.102499999999999
+            ],
+            "ctc_mean_score": 0.9981569647789001,
+            "endpoint_delta": 0.08449999999999935,
+            "word_delta": 0.6425000000000001,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.822177067399025
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              5.42,
+              7.0600000000000005
+            ],
+            "interval": [
+              5.538,
+              7.0600000000000005
+            ],
+            "words": [
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.538,
+                "end": 5.8,
+                "probability": 0.9953847527503967,
+                "raw_start": 5.42,
+                "raw_end": 5.8
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.48,
+                "probability": 0.43897175788879395,
+                "raw_start": 5.8,
+                "raw_end": 6.48
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.48,
+                "end": 6.88,
+                "probability": 0.7298645973205566,
+                "raw_start": 6.48,
+                "raw_end": 6.88
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.0600000000000005,
+                "probability": 0.997104823589325,
+                "raw_start": 6.88,
+                "raw_end": 7.0600000000000005
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.6425,
+              7.1025
+            ],
+            "ctc_mean_score": 0.9876175137857596,
+            "endpoint_delta": 0.10449999999999982,
+            "word_delta": 0.6225000000000005,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.7903314828872681
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              5.42,
+              7.0600000000000005
+            ],
+            "interval": [
+              5.538,
+              7.0600000000000005
+            ],
+            "words": [
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.538,
+                "end": 5.8,
+                "probability": 0.9953847527503967,
+                "raw_start": 5.42,
+                "raw_end": 5.8
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.48,
+                "probability": 0.43897175788879395,
+                "raw_start": 5.8,
+                "raw_end": 6.48
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.48,
+                "end": 6.88,
+                "probability": 0.7298645973205566,
+                "raw_start": 6.48,
+                "raw_end": 6.88
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.0600000000000005,
+                "probability": 0.997104823589325,
+                "raw_start": 6.88,
+                "raw_end": 7.0600000000000005
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.6225,
+              7.1025
+            ],
+            "ctc_mean_score": 0.9973455642660459,
+            "endpoint_delta": 0.08449999999999935,
+            "word_delta": 0.6225000000000005,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.7903314828872681
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              5.42,
+              7.0600000000000005
+            ],
+            "interval": [
+              5.538,
+              7.0600000000000005
+            ],
+            "words": [
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.538,
+                "end": 5.8,
+                "probability": 0.9953847527503967,
+                "raw_start": 5.42,
+                "raw_end": 5.8
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.48,
+                "probability": 0.43897175788879395,
+                "raw_start": 5.8,
+                "raw_end": 6.48
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.48,
+                "end": 6.88,
+                "probability": 0.7298645973205566,
+                "raw_start": 6.48,
+                "raw_end": 6.88
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.0600000000000005,
+                "probability": 0.997104823589325,
+                "raw_start": 6.88,
+                "raw_end": 7.0600000000000005
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.6225,
+              7.102499999999999
+            ],
+            "ctc_mean_score": 0.9981569647789001,
+            "endpoint_delta": 0.08449999999999935,
+            "word_delta": 0.6425000000000001,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.7903314828872681
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "route": "whole_phrase",
+        "granularity": "phrase"
+      },
+      "local_phrase": {
+        "status": "unresolved",
+        "word_status": "not_verified",
+        "audio_start": null,
+        "audio_end": null,
+        "frames": [],
+        "reasons": [
+          "run_0:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_1:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_2:target_text_missing_ambiguous_or_not_in_global_order"
+        ],
+        "candidates": [
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              5.4425,
+              7.0425
+            ],
+            "interval": [
+              5.5325,
+              7.0425
+            ],
+            "words": [
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.5325,
+                "end": 5.8225,
+                "probability": 0.9904270172119141,
+                "raw_start": 5.4425,
+                "raw_end": 5.8225
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8225,
+                "end": 6.4225,
+                "probability": 0.39782485365867615,
+                "raw_start": 5.8225,
+                "raw_end": 6.4225
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.4225,
+                "end": 6.8625,
+                "probability": 0.6899187564849854,
+                "raw_start": 6.4225,
+                "raw_end": 6.8625
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.8625,
+                "end": 7.0425,
+                "probability": 0.9974699020385742,
+                "raw_start": 6.8625,
+                "raw_end": 7.0425
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true,
+              "all_full_acoustic_runs_agree": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.625,
+              7.105
+            ],
+            "ctc_mean_score": 0.9857911306122938,
+            "endpoint_delta": 0.09250000000000025,
+            "word_delta": 0.6025,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.7689101323485374
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              5.4425,
+              7.0425
+            ],
+            "interval": [
+              5.5325,
+              7.0425
+            ],
+            "words": [
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.5325,
+                "end": 5.8025,
+                "probability": 0.9092656970024109,
+                "raw_start": 5.4425,
+                "raw_end": 5.8025
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8025,
+                "end": 6.4425,
+                "probability": 0.4112612307071686,
+                "raw_start": 5.8025,
+                "raw_end": 6.4425
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.4425,
+                "end": 6.8825,
+                "probability": 0.6945634484291077,
+                "raw_start": 6.4425,
+                "raw_end": 6.8825
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.8825,
+                "end": 7.0425,
+                "probability": 0.9964340925216675,
+                "raw_start": 6.8825,
+                "raw_end": 7.0425
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true,
+              "all_full_acoustic_runs_agree": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.625,
+              7.105
+            ],
+            "ctc_mean_score": 0.9857911306122938,
+            "endpoint_delta": 0.09250000000000025,
+            "word_delta": 0.6224999999999996,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.7528811171650887
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              5.4425,
+              7.0425
+            ],
+            "interval": [
+              5.5325,
+              7.0425
+            ],
+            "words": [
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.5325,
+                "end": 5.8025,
+                "probability": 0.9102275371551514,
+                "raw_start": 5.4425,
+                "raw_end": 5.8025
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8025,
+                "end": 6.4425,
+                "probability": 0.443246990442276,
+                "raw_start": 5.8025,
+                "raw_end": 6.4425
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.4425,
+                "end": 6.8825,
+                "probability": 0.7238278985023499,
+                "raw_start": 6.4425,
+                "raw_end": 6.8825
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.8825,
+                "end": 7.0425,
+                "probability": 0.9965628981590271,
+                "raw_start": 6.8825,
+                "raw_end": 7.0425
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true,
+              "all_full_acoustic_runs_agree": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.625,
+              7.105
+            ],
+            "ctc_mean_score": 0.9857911306122938,
+            "endpoint_delta": 0.09250000000000025,
+            "word_delta": 0.6224999999999996,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.7684663310647011
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "route": "local_phrase",
+        "granularity": "phrase",
+        "distinct_crop_samples": [
+          [
+            87080,
+            124840
+          ],
+          [
+            73640,
+            134440
+          ]
+        ]
+      },
+      "bounded_context": {
+        "status": "unresolved",
+        "word_status": "not_verified",
+        "audio_start": null,
+        "audio_end": null,
+        "frames": [],
+        "reasons": [
+          "run_0:external_boundary_agreement",
+          "run_0:content_boundary_agreement",
+          "run_1:external_boundary_agreement",
+          "run_1:content_boundary_agreement",
+          "run_2:external_boundary_agreement",
+          "run_2:content_boundary_agreement",
+          "run_3:context_text_missing_or_ambiguous",
+          "run_4:context_text_missing_or_ambiguous",
+          "run_5:context_text_missing_or_ambiguous",
+          "run_6:external_boundary_agreement",
+          "run_6:content_boundary_agreement",
+          "run_7:external_boundary_agreement",
+          "run_7:content_boundary_agreement",
+          "run_8:external_boundary_agreement",
+          "run_8:content_boundary_agreement"
+        ],
+        "candidates": [
+          {
+            "passed": false,
+            "reasons": [
+              "external_boundary_agreement",
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": false,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              4.34,
+              7.32
+            ],
+            "ctc_interval": [
+              4.8025,
+              7.3625
+            ],
+            "words": [
+              {
+                "word": "SIMPLE",
+                "normalized": "SIMPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 4.34,
+                "end": 5.06,
+                "probability": 0.9578094482421875
+              },
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.42,
+                "end": 5.8,
+                "probability": 0.9932357668876648
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.5,
+                "probability": 0.5421470403671265
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.5,
+                "end": 6.88,
+                "probability": 0.758128821849823
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.06,
+                "probability": 0.9951966404914856
+              },
+              {
+                "word": "PEOPLE",
+                "normalized": "PEOPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 7.06,
+                "end": 7.32,
+                "probability": 0.993362307548523
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "EASY",
+              "MAKE"
+            ],
+            "external_anchors": [
+              "SIMPLE",
+              "PEOPLE"
+            ],
+            "endpoint_delta": 0.46250000000000036,
+            "anchor_delta": 0.46250000000000036,
+            "core_delta": 0.22250000000000014,
+            "target_candidate_interval": [
+              5.42,
+              7.06
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "external_boundary_agreement",
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": false,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              4.34,
+              7.32
+            ],
+            "ctc_interval": [
+              4.8025,
+              7.3625
+            ],
+            "words": [
+              {
+                "word": "SIMPLE",
+                "normalized": "SIMPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 4.34,
+                "end": 5.06,
+                "probability": 0.9578094482421875
+              },
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.42,
+                "end": 5.8,
+                "probability": 0.9932357668876648
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.5,
+                "probability": 0.5421470403671265
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.5,
+                "end": 6.88,
+                "probability": 0.758128821849823
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.06,
+                "probability": 0.9951966404914856
+              },
+              {
+                "word": "PEOPLE",
+                "normalized": "PEOPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 7.06,
+                "end": 7.32,
+                "probability": 0.993362307548523
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "EASY",
+              "MAKE"
+            ],
+            "external_anchors": [
+              "SIMPLE",
+              "PEOPLE"
+            ],
+            "endpoint_delta": 0.46250000000000036,
+            "anchor_delta": 0.46250000000000036,
+            "core_delta": 0.20249999999999968,
+            "target_candidate_interval": [
+              5.42,
+              7.06
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "external_boundary_agreement",
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": false,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              4.34,
+              7.32
+            ],
+            "ctc_interval": [
+              4.8025,
+              7.362500000000001
+            ],
+            "words": [
+              {
+                "word": "SIMPLE",
+                "normalized": "SIMPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 4.34,
+                "end": 5.06,
+                "probability": 0.9578094482421875
+              },
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.42,
+                "end": 5.8,
+                "probability": 0.9932357668876648
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.5,
+                "probability": 0.5421470403671265
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.5,
+                "end": 6.88,
+                "probability": 0.758128821849823
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.06,
+                "probability": 0.9951966404914856
+              },
+              {
+                "word": "PEOPLE",
+                "normalized": "PEOPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 7.06,
+                "end": 7.32,
+                "probability": 0.993362307548523
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "EASY",
+              "MAKE"
+            ],
+            "external_anchors": [
+              "SIMPLE",
+              "PEOPLE"
+            ],
+            "endpoint_delta": 0.46250000000000036,
+            "anchor_delta": 0.46250000000000036,
+            "core_delta": 0.20249999999999968,
+            "target_candidate_interval": [
+              5.42,
+              7.06
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "external_boundary_agreement",
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": false,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              4.34,
+              7.32
+            ],
+            "ctc_interval": [
+              4.8025,
+              7.3625
+            ],
+            "words": [
+              {
+                "word": "SIMPLE",
+                "normalized": "SIMPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 4.34,
+                "end": 5.06,
+                "probability": 0.9729968905448914
+              },
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.42,
+                "end": 5.8,
+                "probability": 0.9953847527503967
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.48,
+                "probability": 0.43897175788879395
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.48,
+                "end": 6.88,
+                "probability": 0.7298645973205566
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.0600000000000005,
+                "probability": 0.997104823589325
+              },
+              {
+                "word": "PEOPLE",
+                "normalized": "PEOPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 7.0600000000000005,
+                "end": 7.32,
+                "probability": 0.9959930181503296
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "EASY",
+              "MAKE"
+            ],
+            "external_anchors": [
+              "SIMPLE",
+              "PEOPLE"
+            ],
+            "endpoint_delta": 0.46250000000000036,
+            "anchor_delta": 0.46250000000000036,
+            "core_delta": 0.22250000000000014,
+            "target_candidate_interval": [
+              5.42,
+              7.0600000000000005
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "external_boundary_agreement",
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": false,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              4.34,
+              7.32
+            ],
+            "ctc_interval": [
+              4.8025,
+              7.3625
+            ],
+            "words": [
+              {
+                "word": "SIMPLE",
+                "normalized": "SIMPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 4.34,
+                "end": 5.06,
+                "probability": 0.9729968905448914
+              },
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.42,
+                "end": 5.8,
+                "probability": 0.9953847527503967
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.48,
+                "probability": 0.43897175788879395
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.48,
+                "end": 6.88,
+                "probability": 0.7298645973205566
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.0600000000000005,
+                "probability": 0.997104823589325
+              },
+              {
+                "word": "PEOPLE",
+                "normalized": "PEOPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 7.0600000000000005,
+                "end": 7.32,
+                "probability": 0.9959930181503296
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "EASY",
+              "MAKE"
+            ],
+            "external_anchors": [
+              "SIMPLE",
+              "PEOPLE"
+            ],
+            "endpoint_delta": 0.46250000000000036,
+            "anchor_delta": 0.46250000000000036,
+            "core_delta": 0.20249999999999968,
+            "target_candidate_interval": [
+              5.42,
+              7.0600000000000005
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "external_boundary_agreement",
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": false,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              4.34,
+              7.32
+            ],
+            "ctc_interval": [
+              4.8025,
+              7.362500000000001
+            ],
+            "words": [
+              {
+                "word": "SIMPLE",
+                "normalized": "SIMPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 4.34,
+                "end": 5.06,
+                "probability": 0.9729968905448914
+              },
+              {
+                "word": "EASY",
+                "normalized": "EASY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.42,
+                "end": 5.8,
+                "probability": 0.9953847527503967
+              },
+              {
+                "word": "AND",
+                "normalized": "AND",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.8,
+                "end": 6.48,
+                "probability": 0.43897175788879395
+              },
+              {
+                "word": "WILL",
+                "normalized": "WILL",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.48,
+                "end": 6.88,
+                "probability": 0.7298645973205566
+              },
+              {
+                "word": "MAKE",
+                "normalized": "MAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.88,
+                "end": 7.0600000000000005,
+                "probability": 0.997104823589325
+              },
+              {
+                "word": "PEOPLE",
+                "normalized": "PEOPLE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 7.0600000000000005,
+                "end": 7.32,
+                "probability": 0.9959930181503296
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "EASY",
+              "MAKE"
+            ],
+            "external_anchors": [
+              "SIMPLE",
+              "PEOPLE"
+            ],
+            "endpoint_delta": 0.46250000000000036,
+            "anchor_delta": 0.46250000000000036,
+            "core_delta": 0.20249999999999968,
+            "target_candidate_interval": [
+              5.42,
+              7.0600000000000005
+            ],
+            "original_target_precision_claimed": false
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "route": "bounded_context",
+        "granularity": "context"
+      }
+    }
+  }
+}

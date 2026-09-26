@@ -359,3 +359,33 @@ python -m playwright install-deps chromium
 ## 配图工具补充（2026-09-26）
 
 已补装Seaborn、Graphviz Python接口、SciencePlots、adjustText、tslearn、SHAP、Captum、Plotly及其新增依赖，精确版本已并入上方安装清单。原有包版本保持不变。OpenCV使用现有opencv-contrib-python，不额外安装opencv-python-headless；系统Graphviz使用dot。配图规范位于根目录`E题科研配图统一规范.md`。安装记录与功能检查见根目录AGENTS.md。
+
+## Q3正式结果复验与重建
+
+在项目根目录按上方配置激活MS后执行。重建共用现有公共权重和官方附件4原视频，无新增模型或依赖。完整重建输出目录必须不存在。
+
+```bash
+python -B Q3/run.py verify
+python -B Q3/run.py verify-delivery
+python -B Q3/run.py token-map
+# 需要从原视频重新生成并发布正式结果时执行：
+python -B Q3/run.py deliver --rebuild-media --output Q3/runs/new_delivery
+```
+
+deliver完成预测、窗口复算、语音定位、真实PTS帧提取及证据校验后更新submission、config/current_delivery.json与工程MANIFEST；verify-delivery核验当前发布结果及其计算证据。`Q3_MEDIA_ROOT`可指定外部原视频目录；默认使用同级题目中的官方附件4目录。原视频和公共大权重无需复制进Q3。
+
+
+## Linux 下编译共享 LaTeX（2026 模板）
+
+使用系统 XeLaTeX、BibTeX、latexmk 和 TeX Live 自带 Fandol 字体；当前服务器已实测可用。仅编译主入口，不逐个编译 sections。以下命令等价替代模板 BAT 的编译步骤，构建缓存保留在 temp，不执行模板自带清理脚本。
+
+```bash
+cd /home/yz/数学建模比赛/latex
+latexmk -xelatex -interaction=nonstopmode -halt-on-error -outdir=/home/yz/temp/latex_2026_template_build E26108560180.tex
+cp /home/yz/temp/latex_2026_template_build/E26108560180.pdf E26108560180.pdf
+```
+
+上述主入口直接生成含身份封面、摘要、目录和正文的完整 PDF；不再单独编译封面。
+
+
+2026模板的“题目／摘要／关键词”标签使用中文隶书LiSu（18pt）。当前服务器字体位于`/usr/local/share/fonts/chinese/LiSu.ttf`，项目另保留`latex/LiSu.ttf`；新机器编译前需要安装此字体并刷新字体缓存。可用 `fc-match LiSu` 确认命中真正的LiSu。

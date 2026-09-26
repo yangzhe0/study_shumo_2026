@@ -1,0 +1,2086 @@
+{
+  "id": "02",
+  "video_name": "02.mp4",
+  "video_sha256": "6b651e908aefd86959f85b78f945f7d5a5d9e767eb4c095926e1df2ed9629ff9",
+  "feature_sha256": "88ed34a500bd7f11027ffc97205e23fdcde162b32bee9c447367b026b41608ac",
+  "timeline": {
+    "origin": 0.0,
+    "audio_offset": 0.0,
+    "decoded_duration": 3.328375,
+    "audio_pts_max_gap": 9.546485264209925e-07,
+    "decoded_duration_error": 8.045351473917606e-06,
+    "video_pts_monotonic": true,
+    "video_frames": 101,
+    "frame_rate_used": false,
+    "passed": true
+  },
+  "vad": [
+    [
+      0.482,
+      2.878
+    ]
+  ],
+  "ctc_words": [
+    {
+      "word": "WE",
+      "normalized": "WE",
+      "char_start": 0,
+      "char_end": 2,
+      "start": 0.4825,
+      "end": 0.5425,
+      "score": 0.9989727735519409
+    },
+    {
+      "word": "WANT",
+      "normalized": "WANT",
+      "char_start": 3,
+      "char_end": 7,
+      "start": 0.6025,
+      "end": 0.7025,
+      "score": 0.9976987838745117
+    },
+    {
+      "word": "TO",
+      "normalized": "TO",
+      "char_start": 8,
+      "char_end": 10,
+      "start": 0.7425,
+      "end": 0.7825,
+      "score": 0.9953497350215912
+    },
+    {
+      "word": "LIVE",
+      "normalized": "LIVE",
+      "char_start": 11,
+      "char_end": 15,
+      "start": 0.8225,
+      "end": 0.9425,
+      "score": 0.9994534999132156
+    },
+    {
+      "word": "BY",
+      "normalized": "BY",
+      "char_start": 16,
+      "char_end": 18,
+      "start": 0.9825,
+      "end": 1.0425,
+      "score": 0.9989393353462219
+    },
+    {
+      "word": "EACH",
+      "normalized": "EACH",
+      "char_start": 19,
+      "char_end": 23,
+      "start": 1.1025,
+      "end": 1.1825,
+      "score": 0.9999648332595825
+    },
+    {
+      "word": "OTHER'S",
+      "normalized": "OTHERS",
+      "char_start": 24,
+      "char_end": 31,
+      "start": 1.2425,
+      "end": 1.4225,
+      "score": 0.9951729008129665
+    },
+    {
+      "word": "HAPPINESS",
+      "normalized": "HAPPINESS",
+      "char_start": 32,
+      "char_end": 41,
+      "start": 1.4425,
+      "end": 1.8025,
+      "score": 0.964559707376692
+    },
+    {
+      "word": "NOT",
+      "normalized": "NOT",
+      "char_start": 44,
+      "char_end": 47,
+      "start": 1.8225,
+      "end": 1.9225,
+      "score": 0.9884095589319865
+    },
+    {
+      "word": "BY",
+      "normalized": "BY",
+      "char_start": 48,
+      "char_end": 50,
+      "start": 1.9825,
+      "end": 2.0425,
+      "score": 0.9946248233318329
+    },
+    {
+      "word": "EACH",
+      "normalized": "EACH",
+      "char_start": 51,
+      "char_end": 55,
+      "start": 2.1025,
+      "end": 2.2025,
+      "score": 0.9801885187625885
+    },
+    {
+      "word": "OTHER'S",
+      "normalized": "OTHERS",
+      "char_start": 56,
+      "char_end": 63,
+      "start": 2.2425,
+      "end": 2.4425,
+      "score": 0.9866545796394348
+    },
+    {
+      "word": "MISERY",
+      "normalized": "MISERY",
+      "char_start": 64,
+      "char_end": 70,
+      "start": 2.4825,
+      "end": 2.7625,
+      "score": 0.980790932973226
+    }
+  ],
+  "ctc_transcript": "WE WANT TO LIVE BY EACH OTHER'S HAPPINESS NOT BY EACH OTHER'S MISERY",
+  "asr_runs": [
+    {
+      "padding": 0.0,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 0.0,
+              "end": 2.68,
+              "text": " We want to live by each other's happiness, not by each other's misery.",
+              "avg_logprob": -0.26830806881189345,
+              "no_speech_prob": 0.06198948249220848,
+              "compression_ratio": 1.1111111111111112,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " We",
+                  "start": 0.0,
+                  "end": 0.58,
+                  "probability": 0.7689980864524841
+                },
+                {
+                  "word": " want",
+                  "start": 0.58,
+                  "end": 0.68,
+                  "probability": 0.9618490934371948
+                },
+                {
+                  "word": " to",
+                  "start": 0.68,
+                  "end": 0.78,
+                  "probability": 0.99692302942276
+                },
+                {
+                  "word": " live",
+                  "start": 0.78,
+                  "end": 0.9,
+                  "probability": 0.9926270842552185
+                },
+                {
+                  "word": " by",
+                  "start": 0.9,
+                  "end": 1.04,
+                  "probability": 0.9093042612075806
+                },
+                {
+                  "word": " each",
+                  "start": 1.04,
+                  "end": 1.2,
+                  "probability": 0.9901474118232727
+                },
+                {
+                  "word": " other's",
+                  "start": 1.2,
+                  "end": 1.44,
+                  "probability": 0.9536842703819275
+                },
+                {
+                  "word": " happiness,",
+                  "start": 1.44,
+                  "end": 1.66,
+                  "probability": 0.9827012419700623
+                },
+                {
+                  "word": " not",
+                  "start": 1.84,
+                  "end": 1.92,
+                  "probability": 0.9916600584983826
+                },
+                {
+                  "word": " by",
+                  "start": 1.92,
+                  "end": 2.06,
+                  "probability": 0.9913568496704102
+                },
+                {
+                  "word": " each",
+                  "start": 2.06,
+                  "end": 2.22,
+                  "probability": 0.987483024597168
+                },
+                {
+                  "word": " other's",
+                  "start": 2.22,
+                  "end": 2.44,
+                  "probability": 0.9179718792438507
+                },
+                {
+                  "word": " misery.",
+                  "start": 2.44,
+                  "end": 2.68,
+                  "probability": 0.9944941401481628
+                }
+              ]
+            }
+          ],
+          "asr_text": "We want to live by each other's happiness, not by each other's misery.",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 13,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.1111111111111112
+          },
+          "language": "en",
+          "language_probability": 0.980064332485199,
+          "all_language_probs": {
+            "en": 0.980064332485199,
+            "la": 0.004643348976969719,
+            "cy": 0.002428240841254592,
+            "it": 0.0013034265721216798,
+            "ja": 0.0012561820913106203,
+            "pt": 0.0011246681679040194,
+            "fr": 0.000978428521193564,
+            "el": 0.0008863905095495284,
+            "mi": 0.0007867849781177938,
+            "nn": 0.0007090068538673222,
+            "ru": 0.0006920994492247701,
+            "de": 0.0005533643998205662,
+            "pl": 0.0005038733361288905,
+            "hi": 0.00045962928561493754,
+            "nl": 0.0003994193102698773,
+            "es": 0.00039314664900302887,
+            "ur": 0.00025379363796673715,
+            "ko": 0.00025373167591169477,
+            "ms": 0.00018994222045876086,
+            "af": 0.00016092385340016335,
+            "bn": 0.0001487591362092644,
+            "ar": 0.00014648748037870973,
+            "haw": 0.00013291096547618508,
+            "zh": 0.00011171719233971089,
+            "gl": 9.992665582103655e-05,
+            "br": 9.804774163058028e-05,
+            "vi": 9.667496487963945e-05,
+            "sl": 8.106442692223936e-05,
+            "he": 7.348795770667493e-05,
+            "cs": 7.068980630720034e-05,
+            "tr": 6.609240517718717e-05,
+            "km": 6.501260213553905e-05,
+            "yi": 5.7672779803397134e-05,
+            "hu": 5.357607005862519e-05,
+            "bg": 5.240545215201564e-05,
+            "ro": 4.530035948846489e-05,
+            "th": 4.167899533058517e-05,
+            "ml": 3.871897206408903e-05,
+            "jw": 3.1288665923057124e-05,
+            "sn": 3.110254692728631e-05,
+            "tl": 2.759554081421811e-05,
+            "hr": 2.2507943867822178e-05,
+            "bo": 2.1476020265254192e-05,
+            "fa": 1.7462580217397772e-05,
+            "is": 1.6215451978496276e-05,
+            "fi": 1.6089645214378834e-05,
+            "sw": 1.5332858311012387e-05,
+            "da": 1.5253954188665375e-05,
+            "yo": 1.5237873412843328e-05,
+            "sa": 1.4650011507910676e-05,
+            "ta": 1.4476738215307705e-05,
+            "bs": 1.3779103937849868e-05,
+            "uk": 1.3474038496497087e-05,
+            "eu": 1.2351568329904694e-05,
+            "sq": 1.2022177543258294e-05,
+            "mn": 1.1960366464336403e-05,
+            "sd": 1.1114540029666387e-05,
+            "ca": 1.1028108929167502e-05,
+            "id": 1.09573666122742e-05,
+            "sv": 1.0788960025820415e-05,
+            "sk": 9.968769518309273e-06,
+            "oc": 9.847510227700695e-06,
+            "te": 8.490646905556787e-06,
+            "fo": 7.926207217678893e-06,
+            "mt": 7.56387544242898e-06,
+            "my": 7.337664555961965e-06,
+            "sr": 6.459232736233389e-06,
+            "si": 5.898087692912668e-06,
+            "ht": 5.313437668519327e-06,
+            "gu": 4.82078894492588e-06,
+            "ka": 4.333609012974193e-06,
+            "mk": 4.049430572194979e-06,
+            "pa": 3.971842488681432e-06,
+            "no": 3.92784249925171e-06,
+            "hy": 3.400933792363503e-06,
+            "lv": 3.4008951388386777e-06,
+            "mr": 3.223814246666734e-06,
+            "ne": 3.0166891065164236e-06,
+            "lt": 1.8444853822074947e-06,
+            "be": 1.825559252210951e-06,
+            "lo": 1.0877317890845006e-06,
+            "az": 1.0747579608505475e-06,
+            "kn": 1.061688749359746e-06,
+            "ps": 7.9058963819989e-07,
+            "kk": 4.790584284819488e-07,
+            "ln": 4.652687835005054e-07,
+            "et": 4.3402283722571156e-07,
+            "as": 2.527223443848925e-07,
+            "am": 1.8157861347845028e-07,
+            "tt": 1.647625822442933e-07,
+            "tg": 8.647406701811633e-08,
+            "so": 6.876610569861441e-08,
+            "lb": 3.962236405641306e-08,
+            "su": 3.213261479118046e-08,
+            "ha": 1.5055054092272258e-08,
+            "ba": 6.021013909673911e-09,
+            "tk": 4.99957053534672e-09,
+            "mg": 4.106256668023889e-09,
+            "uz": 3.32255201129783e-09
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "WE",
+          "normalized": "WE",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.0,
+          "end": 0.58,
+          "probability": 0.7689980864524841
+        },
+        {
+          "word": "WANT",
+          "normalized": "WANT",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 0.58,
+          "end": 0.68,
+          "probability": 0.9618490934371948
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.68,
+          "end": 0.78,
+          "probability": 0.99692302942276
+        },
+        {
+          "word": "LIVE",
+          "normalized": "LIVE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 0.78,
+          "end": 0.9,
+          "probability": 0.9926270842552185
+        },
+        {
+          "word": "BY",
+          "normalized": "BY",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.9,
+          "end": 1.04,
+          "probability": 0.9093042612075806
+        },
+        {
+          "word": "EACH",
+          "normalized": "EACH",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.04,
+          "end": 1.2,
+          "probability": 0.9901474118232727
+        },
+        {
+          "word": "OTHER'S",
+          "normalized": "OTHERS",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 1.2,
+          "end": 1.44,
+          "probability": 0.9536842703819275
+        },
+        {
+          "word": "HAPPINESS",
+          "normalized": "HAPPINESS",
+          "char_start": 1,
+          "char_end": 10,
+          "start": 1.44,
+          "end": 1.66,
+          "probability": 0.9827012419700623
+        },
+        {
+          "word": "NOT",
+          "normalized": "NOT",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 1.84,
+          "end": 1.92,
+          "probability": 0.9916600584983826
+        },
+        {
+          "word": "BY",
+          "normalized": "BY",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 1.92,
+          "end": 2.06,
+          "probability": 0.9913568496704102
+        },
+        {
+          "word": "EACH",
+          "normalized": "EACH",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.06,
+          "end": 2.22,
+          "probability": 0.987483024597168
+        },
+        {
+          "word": "OTHER'S",
+          "normalized": "OTHERS",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 2.22,
+          "end": 2.44,
+          "probability": 0.9179718792438507
+        },
+        {
+          "word": "MISERY",
+          "normalized": "MISERY",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 2.44,
+          "end": 2.68,
+          "probability": 0.9944941401481628
+        }
+      ],
+      "text": "We want to live by each other's happiness, not by each other's misery.",
+      "language": "en",
+      "language_probability": 0.980064332485199
+    },
+    {
+      "padding": 0.5,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 0.7599999999999998,
+              "end": 3.18,
+              "text": " We want to live by each other's happiness, not by each other's misery.",
+              "avg_logprob": -0.307830011844635,
+              "no_speech_prob": 0.07840776443481445,
+              "compression_ratio": 1.1111111111111112,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " We",
+                  "start": 0.7599999999999998,
+                  "end": 1.08,
+                  "probability": 0.7703982591629028
+                },
+                {
+                  "word": " want",
+                  "start": 1.08,
+                  "end": 1.18,
+                  "probability": 0.9643939137458801
+                },
+                {
+                  "word": " to",
+                  "start": 1.18,
+                  "end": 1.28,
+                  "probability": 0.9947237968444824
+                },
+                {
+                  "word": " live",
+                  "start": 1.28,
+                  "end": 1.4,
+                  "probability": 0.9912350177764893
+                },
+                {
+                  "word": " by",
+                  "start": 1.4,
+                  "end": 1.54,
+                  "probability": 0.9129157066345215
+                },
+                {
+                  "word": " each",
+                  "start": 1.54,
+                  "end": 1.7,
+                  "probability": 0.9891921877861023
+                },
+                {
+                  "word": " other's",
+                  "start": 1.7,
+                  "end": 1.94,
+                  "probability": 0.9263627231121063
+                },
+                {
+                  "word": " happiness,",
+                  "start": 1.94,
+                  "end": 2.16,
+                  "probability": 0.9822236895561218
+                },
+                {
+                  "word": " not",
+                  "start": 2.34,
+                  "end": 2.42,
+                  "probability": 0.9890235662460327
+                },
+                {
+                  "word": " by",
+                  "start": 2.42,
+                  "end": 2.56,
+                  "probability": 0.9914047718048096
+                },
+                {
+                  "word": " each",
+                  "start": 2.56,
+                  "end": 2.72,
+                  "probability": 0.9903094172477722
+                },
+                {
+                  "word": " other's",
+                  "start": 2.72,
+                  "end": 2.94,
+                  "probability": 0.9435286223888397
+                },
+                {
+                  "word": " misery.",
+                  "start": 2.94,
+                  "end": 3.18,
+                  "probability": 0.9940056800842285
+                }
+              ]
+            }
+          ],
+          "asr_text": "We want to live by each other's happiness, not by each other's misery.",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 13,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.1111111111111112
+          },
+          "language": "en",
+          "language_probability": 0.9496855735778809,
+          "all_language_probs": {
+            "en": 0.9496855735778809,
+            "la": 0.013797090388834476,
+            "cy": 0.008291998878121376,
+            "nn": 0.002785216784104705,
+            "ja": 0.0025056495796889067,
+            "it": 0.0020714974962174892,
+            "ru": 0.0019487180979922414,
+            "pt": 0.0018487733323127031,
+            "el": 0.001824537175707519,
+            "de": 0.0016998189967125654,
+            "mi": 0.0016529395943507552,
+            "fr": 0.001616015681065619,
+            "pl": 0.0014466901775449514,
+            "es": 0.0011600671568885446,
+            "nl": 0.0006077554426155984,
+            "hi": 0.0005728488904424012,
+            "ko": 0.0004986756248399615,
+            "ar": 0.0004447757382877171,
+            "ms": 0.00041406447417102754,
+            "ur": 0.0004056338802911341,
+            "haw": 0.00039082043804228306,
+            "af": 0.0003523274208419025,
+            "zh": 0.0003261467791162431,
+            "bn": 0.00031767203472554684,
+            "km": 0.00026880501536652446,
+            "br": 0.00026120050461031497,
+            "vi": 0.0002592142845969647,
+            "gl": 0.00020103459246456623,
+            "th": 0.00016417090955656022,
+            "jw": 0.00015701359370723367,
+            "sl": 0.00014023866970092058,
+            "ml": 0.00013504151138477027,
+            "cs": 0.00011125991295557469,
+            "sn": 0.00010778899013530463,
+            "hu": 0.00010269566701026633,
+            "tr": 8.931854972615838e-05,
+            "yi": 8.702238119440153e-05,
+            "fi": 7.704551535425708e-05,
+            "he": 7.115502376109362e-05,
+            "sa": 6.634597957599908e-05,
+            "tl": 6.303114059846848e-05,
+            "ro": 6.176368333399296e-05,
+            "bg": 5.888733721803874e-05,
+            "ta": 5.848404543939978e-05,
+            "bo": 5.000616511097178e-05,
+            "is": 4.58584472653456e-05,
+            "da": 4.518525383900851e-05,
+            "fa": 4.05647988372948e-05,
+            "te": 3.885599289787933e-05,
+            "mn": 3.6344194086268544e-05,
+            "hr": 3.5660039429785684e-05,
+            "sw": 3.532072878442705e-05,
+            "sv": 3.1767034670338035e-05,
+            "yo": 3.055612251046114e-05,
+            "eu": 3.0031655114726163e-05,
+            "id": 2.9455199182848446e-05,
+            "uk": 2.775816392386332e-05,
+            "fo": 2.3679387595620938e-05,
+            "oc": 2.351178954995703e-05,
+            "bs": 2.3486085410695523e-05,
+            "my": 2.220542955910787e-05,
+            "sk": 2.0271212633815594e-05,
+            "si": 1.991727367567364e-05,
+            "sq": 1.7755315639078617e-05,
+            "ca": 1.706720831862185e-05,
+            "sd": 1.6862546544871293e-05,
+            "mt": 1.6448189853690565e-05,
+            "lv": 1.2281869203434326e-05,
+            "sr": 1.0803953955473844e-05,
+            "ht": 9.323071935796179e-06,
+            "ka": 8.46272632770706e-06,
+            "ne": 8.026963769225404e-06,
+            "no": 8.018754670047201e-06,
+            "hy": 7.792995347699616e-06,
+            "pa": 7.6218702815822326e-06,
+            "be": 6.534251497214427e-06,
+            "gu": 5.255723863228923e-06,
+            "lt": 4.902462478639791e-06,
+            "mk": 4.625323981599649e-06,
+            "mr": 4.2839060370170046e-06,
+            "lo": 3.702754611367709e-06,
+            "kn": 2.355994411118445e-06,
+            "az": 2.245187488369993e-06,
+            "ps": 2.0218128611304564e-06,
+            "et": 1.9125043309031753e-06,
+            "kk": 1.3769707720712177e-06,
+            "ln": 8.376749178751197e-07,
+            "as": 6.888239454383438e-07,
+            "am": 6.402605094990577e-07,
+            "tt": 2.957008859993948e-07,
+            "so": 2.1160579422030423e-07,
+            "tg": 1.922120986819209e-07,
+            "lb": 1.3071350224436173e-07,
+            "su": 1.1405374067408047e-07,
+            "ha": 3.951652161049424e-08,
+            "ba": 1.2421648598603952e-08,
+            "mg": 1.079543032744823e-08,
+            "tk": 1.0263670802146407e-08,
+            "uz": 1.0084754364925175e-08
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "WE",
+          "normalized": "WE",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.2599999999999998,
+          "end": 0.5800000000000001,
+          "probability": 0.7703982591629028
+        },
+        {
+          "word": "WANT",
+          "normalized": "WANT",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 0.5800000000000001,
+          "end": 0.6799999999999999,
+          "probability": 0.9643939137458801
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.6799999999999999,
+          "end": 0.78,
+          "probability": 0.9947237968444824
+        },
+        {
+          "word": "LIVE",
+          "normalized": "LIVE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 0.78,
+          "end": 0.8999999999999999,
+          "probability": 0.9912350177764893
+        },
+        {
+          "word": "BY",
+          "normalized": "BY",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.8999999999999999,
+          "end": 1.04,
+          "probability": 0.9129157066345215
+        },
+        {
+          "word": "EACH",
+          "normalized": "EACH",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.04,
+          "end": 1.2,
+          "probability": 0.9891921877861023
+        },
+        {
+          "word": "OTHER'S",
+          "normalized": "OTHERS",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 1.2,
+          "end": 1.44,
+          "probability": 0.9263627231121063
+        },
+        {
+          "word": "HAPPINESS",
+          "normalized": "HAPPINESS",
+          "char_start": 1,
+          "char_end": 10,
+          "start": 1.44,
+          "end": 1.6600000000000001,
+          "probability": 0.9822236895561218
+        },
+        {
+          "word": "NOT",
+          "normalized": "NOT",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 1.8399999999999999,
+          "end": 1.92,
+          "probability": 0.9890235662460327
+        },
+        {
+          "word": "BY",
+          "normalized": "BY",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 1.92,
+          "end": 2.06,
+          "probability": 0.9914047718048096
+        },
+        {
+          "word": "EACH",
+          "normalized": "EACH",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.06,
+          "end": 2.22,
+          "probability": 0.9903094172477722
+        },
+        {
+          "word": "OTHER'S",
+          "normalized": "OTHERS",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 2.22,
+          "end": 2.44,
+          "probability": 0.9435286223888397
+        },
+        {
+          "word": "MISERY",
+          "normalized": "MISERY",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 2.44,
+          "end": 2.68,
+          "probability": 0.9940056800842285
+        }
+      ],
+      "text": "We want to live by each other's happiness, not by each other's misery.",
+      "language": "en",
+      "language_probability": 0.9496855735778809
+    },
+    {
+      "padding": 1.0,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 1.2399999999999998,
+              "end": 3.68,
+              "text": " We want to live by each other's happiness, not by each other's misery.",
+              "avg_logprob": -0.30926838517189026,
+              "no_speech_prob": 0.09930812567472458,
+              "compression_ratio": 1.1111111111111112,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " We",
+                  "start": 1.2399999999999998,
+                  "end": 1.56,
+                  "probability": 0.7871471047401428
+                },
+                {
+                  "word": " want",
+                  "start": 1.56,
+                  "end": 1.68,
+                  "probability": 0.9676958322525024
+                },
+                {
+                  "word": " to",
+                  "start": 1.68,
+                  "end": 1.8,
+                  "probability": 0.9935274720191956
+                },
+                {
+                  "word": " live",
+                  "start": 1.8,
+                  "end": 1.9,
+                  "probability": 0.9923612475395203
+                },
+                {
+                  "word": " by",
+                  "start": 1.9,
+                  "end": 2.04,
+                  "probability": 0.9296817779541016
+                },
+                {
+                  "word": " each",
+                  "start": 2.04,
+                  "end": 2.2,
+                  "probability": 0.987650990486145
+                },
+                {
+                  "word": " other's",
+                  "start": 2.2,
+                  "end": 2.44,
+                  "probability": 0.9406567811965942
+                },
+                {
+                  "word": " happiness,",
+                  "start": 2.44,
+                  "end": 2.66,
+                  "probability": 0.9814600944519043
+                },
+                {
+                  "word": " not",
+                  "start": 2.84,
+                  "end": 2.92,
+                  "probability": 0.9889894127845764
+                },
+                {
+                  "word": " by",
+                  "start": 2.92,
+                  "end": 3.06,
+                  "probability": 0.9903920888900757
+                },
+                {
+                  "word": " each",
+                  "start": 3.06,
+                  "end": 3.22,
+                  "probability": 0.9890763759613037
+                },
+                {
+                  "word": " other's",
+                  "start": 3.22,
+                  "end": 3.44,
+                  "probability": 0.9533966779708862
+                },
+                {
+                  "word": " misery.",
+                  "start": 3.44,
+                  "end": 3.68,
+                  "probability": 0.9957913160324097
+                }
+              ]
+            }
+          ],
+          "asr_text": "We want to live by each other's happiness, not by each other's misery.",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 13,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.1111111111111112
+          },
+          "language": "en",
+          "language_probability": 0.9585049152374268,
+          "all_language_probs": {
+            "en": 0.9585049152374268,
+            "la": 0.010844639502465725,
+            "cy": 0.006044170819222927,
+            "nn": 0.0028720449190586805,
+            "ru": 0.002292555756866932,
+            "ja": 0.002114867325872183,
+            "it": 0.001583942910656333,
+            "pt": 0.001556558534502983,
+            "de": 0.0015026259934529662,
+            "fr": 0.0013087227707728744,
+            "el": 0.0011151244398206472,
+            "es": 0.0011123629519715905,
+            "pl": 0.0010435102740302682,
+            "mi": 0.0008867168216966093,
+            "nl": 0.0005452712648548186,
+            "hi": 0.0005190476076677442,
+            "ko": 0.0004466297395993024,
+            "ar": 0.00042771900189109147,
+            "haw": 0.000406004925025627,
+            "ms": 0.00039933514199219644,
+            "km": 0.0003723764093592763,
+            "zh": 0.0003702047688420862,
+            "br": 0.00028828857466578484,
+            "ur": 0.0002839690714608878,
+            "vi": 0.0002814500767271966,
+            "th": 0.00023178094124887139,
+            "af": 0.00020279416639823467,
+            "bn": 0.00018966200877912343,
+            "gl": 0.00017776989261619747,
+            "jw": 0.0001772834948496893,
+            "ml": 0.00012622555368579924,
+            "tl": 0.00011671450192807242,
+            "sl": 0.00011321402416797355,
+            "cs": 0.00011030797031708062,
+            "hu": 9.905648767016828e-05,
+            "sn": 8.65203037392348e-05,
+            "he": 8.416288619628176e-05,
+            "tr": 8.223309851018712e-05,
+            "ro": 7.257972174556926e-05,
+            "yi": 7.253765943460166e-05,
+            "bg": 6.624132220167667e-05,
+            "sa": 6.567170203197747e-05,
+            "fi": 5.080720438854769e-05,
+            "te": 4.4131287722848356e-05,
+            "fa": 4.3764186557382345e-05,
+            "ta": 4.155190981691703e-05,
+            "hr": 3.714189733727835e-05,
+            "mn": 3.687395292217843e-05,
+            "is": 3.6357603676151484e-05,
+            "bo": 3.328403545310721e-05,
+            "id": 3.204804306733422e-05,
+            "da": 3.0860974220559e-05,
+            "sv": 2.8771684810635634e-05,
+            "yo": 2.7686168323270977e-05,
+            "eu": 2.7238897018833086e-05,
+            "oc": 2.5299797925981693e-05,
+            "my": 2.431382927170489e-05,
+            "fo": 2.3464295736630447e-05,
+            "bs": 2.2821852326160297e-05,
+            "uk": 2.2723817892256193e-05,
+            "sw": 1.953317223524209e-05,
+            "si": 1.787836299627088e-05,
+            "ca": 1.7833423044066876e-05,
+            "sq": 1.5621992133674212e-05,
+            "sd": 1.4812117115070578e-05,
+            "mt": 1.4158616977510974e-05,
+            "sk": 1.2731500646623317e-05,
+            "sr": 9.637941730034072e-06,
+            "lv": 9.452004633203615e-06,
+            "ht": 8.412408533331472e-06,
+            "ka": 8.117795005091466e-06,
+            "no": 7.996682143129874e-06,
+            "hy": 7.2043239924823865e-06,
+            "ne": 6.639289495069534e-06,
+            "pa": 6.336130354611669e-06,
+            "be": 5.4230590649240185e-06,
+            "lo": 4.158606316195801e-06,
+            "mr": 4.150178938289173e-06,
+            "lt": 4.122129666939145e-06,
+            "mk": 3.5419807318248786e-06,
+            "gu": 3.467052465566667e-06,
+            "kn": 2.812131469909218e-06,
+            "ps": 2.1394180294009857e-06,
+            "et": 1.5956769630065537e-06,
+            "az": 1.4367757330546738e-06,
+            "kk": 1.1490752740428434e-06,
+            "ln": 8.10221365554753e-07,
+            "as": 5.560540898841282e-07,
+            "am": 5.388905606196204e-07,
+            "so": 2.17154365600436e-07,
+            "tt": 1.8782411359552498e-07,
+            "tg": 1.5650741147510416e-07,
+            "lb": 9.207082740658734e-08,
+            "su": 8.162376730069809e-08,
+            "ha": 2.6727528634751252e-08,
+            "ba": 8.035658360938669e-09,
+            "tk": 7.022836534531507e-09,
+            "mg": 6.67042820978736e-09,
+            "uz": 5.900267385783309e-09
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "WE",
+          "normalized": "WE",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.23999999999999977,
+          "end": 0.56,
+          "probability": 0.7871471047401428
+        },
+        {
+          "word": "WANT",
+          "normalized": "WANT",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 0.56,
+          "end": 0.6799999999999999,
+          "probability": 0.9676958322525024
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.6799999999999999,
+          "end": 0.8,
+          "probability": 0.9935274720191956
+        },
+        {
+          "word": "LIVE",
+          "normalized": "LIVE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 0.8,
+          "end": 0.8999999999999999,
+          "probability": 0.9923612475395203
+        },
+        {
+          "word": "BY",
+          "normalized": "BY",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.8999999999999999,
+          "end": 1.04,
+          "probability": 0.9296817779541016
+        },
+        {
+          "word": "EACH",
+          "normalized": "EACH",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.04,
+          "end": 1.2000000000000002,
+          "probability": 0.987650990486145
+        },
+        {
+          "word": "OTHER'S",
+          "normalized": "OTHERS",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 1.2000000000000002,
+          "end": 1.44,
+          "probability": 0.9406567811965942
+        },
+        {
+          "word": "HAPPINESS",
+          "normalized": "HAPPINESS",
+          "char_start": 1,
+          "char_end": 10,
+          "start": 1.44,
+          "end": 1.6600000000000001,
+          "probability": 0.9814600944519043
+        },
+        {
+          "word": "NOT",
+          "normalized": "NOT",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 1.8399999999999999,
+          "end": 1.92,
+          "probability": 0.9889894127845764
+        },
+        {
+          "word": "BY",
+          "normalized": "BY",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 1.92,
+          "end": 2.06,
+          "probability": 0.9903920888900757
+        },
+        {
+          "word": "EACH",
+          "normalized": "EACH",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.06,
+          "end": 2.22,
+          "probability": 0.9890763759613037
+        },
+        {
+          "word": "OTHER'S",
+          "normalized": "OTHERS",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 2.22,
+          "end": 2.44,
+          "probability": 0.9533966779708862
+        },
+        {
+          "word": "MISERY",
+          "normalized": "MISERY",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 2.44,
+          "end": 2.68,
+          "probability": 0.9957913160324097
+        }
+      ],
+      "text": "We want to live by each other's happiness, not by each other's misery.",
+      "language": "en",
+      "language_probability": 0.9585049152374268
+    }
+  ],
+  "targets": {
+    "reg": {
+      "status": "phrase_verified",
+      "word_status": "consistent",
+      "audio_start": 2.06,
+      "audio_end": 2.68,
+      "frames": [
+        {
+          "position": "start",
+          "index": 62,
+          "pts": 2.066667,
+          "absolute_pts": 2.066667
+        },
+        {
+          "position": "mid",
+          "index": 71,
+          "pts": 2.366667,
+          "absolute_pts": 2.366667
+        },
+        {
+          "position": "end",
+          "index": 80,
+          "pts": 2.666667,
+          "absolute_pts": 2.666667
+        }
+      ],
+      "reasons": [],
+      "candidates": [
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            2.06,
+            2.68
+          ],
+          "interval": [
+            2.06,
+            2.68
+          ],
+          "words": [
+            {
+              "word": "EACH",
+              "normalized": "EACH",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 2.06,
+              "end": 2.22,
+              "probability": 0.987483024597168,
+              "raw_start": 2.06,
+              "raw_end": 2.22
+            },
+            {
+              "word": "OTHER'S",
+              "normalized": "OTHERS",
+              "char_start": 1,
+              "char_end": 8,
+              "start": 2.22,
+              "end": 2.44,
+              "probability": 0.9179718792438507,
+              "raw_start": 2.22,
+              "raw_end": 2.44
+            },
+            {
+              "word": "MISERY",
+              "normalized": "MISERY",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 2.44,
+              "end": 2.68,
+              "probability": 0.9944941401481628,
+              "raw_start": 2.44,
+              "raw_end": 2.68
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            2.1025,
+            2.7625
+          ],
+          "ctc_mean_score": 0.9825446771250831,
+          "endpoint_delta": 0.08250000000000002,
+          "word_delta": 0.08250000000000002,
+          "word_boundaries_consistent": true
+        },
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            2.06,
+            2.68
+          ],
+          "interval": [
+            2.06,
+            2.68
+          ],
+          "words": [
+            {
+              "word": "EACH",
+              "normalized": "EACH",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 2.06,
+              "end": 2.22,
+              "probability": 0.9903094172477722,
+              "raw_start": 2.06,
+              "raw_end": 2.22
+            },
+            {
+              "word": "OTHER'S",
+              "normalized": "OTHERS",
+              "char_start": 1,
+              "char_end": 8,
+              "start": 2.22,
+              "end": 2.44,
+              "probability": 0.9435286223888397,
+              "raw_start": 2.22,
+              "raw_end": 2.44
+            },
+            {
+              "word": "MISERY",
+              "normalized": "MISERY",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 2.44,
+              "end": 2.68,
+              "probability": 0.9940056800842285,
+              "raw_start": 2.44,
+              "raw_end": 2.68
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            2.1025,
+            2.7625
+          ],
+          "ctc_mean_score": 0.9825446771250831,
+          "endpoint_delta": 0.08250000000000002,
+          "word_delta": 0.08250000000000002,
+          "word_boundaries_consistent": true
+        },
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            2.06,
+            2.68
+          ],
+          "interval": [
+            2.06,
+            2.68
+          ],
+          "words": [
+            {
+              "word": "EACH",
+              "normalized": "EACH",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 2.06,
+              "end": 2.22,
+              "probability": 0.9890763759613037,
+              "raw_start": 2.06,
+              "raw_end": 2.22
+            },
+            {
+              "word": "OTHER'S",
+              "normalized": "OTHERS",
+              "char_start": 1,
+              "char_end": 8,
+              "start": 2.22,
+              "end": 2.44,
+              "probability": 0.9533966779708862,
+              "raw_start": 2.22,
+              "raw_end": 2.44
+            },
+            {
+              "word": "MISERY",
+              "normalized": "MISERY",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 2.44,
+              "end": 2.68,
+              "probability": 0.9957913160324097,
+              "raw_start": 2.44,
+              "raw_end": 2.68
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            2.1025,
+            2.7625
+          ],
+          "ctc_mean_score": 0.9825446771250831,
+          "endpoint_delta": 0.08250000000000002,
+          "word_delta": 0.08250000000000002,
+          "word_boundaries_consistent": true
+        }
+      ],
+      "feature_row_source_time_verified": false,
+      "stability_max_drift": 0.0,
+      "key_text": "each other’s misery",
+      "key_char_start": 51,
+      "key_char_end": 70,
+      "expanded_text": "each other’s misery",
+      "feature_positions": [
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    "cls": {
+      "status": "phrase_verified",
+      "word_status": "consistent",
+      "audio_start": 1.2,
+      "audio_end": 1.92,
+      "frames": [
+        {
+          "position": "start",
+          "index": 36,
+          "pts": 1.2,
+          "absolute_pts": 1.2
+        },
+        {
+          "position": "mid",
+          "index": 47,
+          "pts": 1.566667,
+          "absolute_pts": 1.566667
+        },
+        {
+          "position": "end",
+          "index": 57,
+          "pts": 1.9,
+          "absolute_pts": 1.9
+        }
+      ],
+      "reasons": [],
+      "candidates": [
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            1.2,
+            1.92
+          ],
+          "interval": [
+            1.2,
+            1.92
+          ],
+          "words": [
+            {
+              "word": "OTHER'S",
+              "normalized": "OTHERS",
+              "char_start": 1,
+              "char_end": 8,
+              "start": 1.2,
+              "end": 1.44,
+              "probability": 0.9536842703819275,
+              "raw_start": 1.2,
+              "raw_end": 1.44
+            },
+            {
+              "word": "HAPPINESS",
+              "normalized": "HAPPINESS",
+              "char_start": 1,
+              "char_end": 10,
+              "start": 1.44,
+              "end": 1.66,
+              "probability": 0.9827012419700623,
+              "raw_start": 1.44,
+              "raw_end": 1.66
+            },
+            {
+              "word": "NOT",
+              "normalized": "NOT",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 1.84,
+              "end": 1.92,
+              "probability": 0.9916600584983826,
+              "raw_start": 1.84,
+              "raw_end": 1.92
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            1.2425,
+            1.9225
+          ],
+          "ctc_mean_score": 0.9827140557072149,
+          "endpoint_delta": 0.04249999999999998,
+          "word_delta": 0.14250000000000007,
+          "word_boundaries_consistent": true
+        },
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            1.2,
+            1.92
+          ],
+          "interval": [
+            1.2,
+            1.92
+          ],
+          "words": [
+            {
+              "word": "OTHER'S",
+              "normalized": "OTHERS",
+              "char_start": 1,
+              "char_end": 8,
+              "start": 1.2,
+              "end": 1.44,
+              "probability": 0.9263627231121063,
+              "raw_start": 1.2,
+              "raw_end": 1.44
+            },
+            {
+              "word": "HAPPINESS",
+              "normalized": "HAPPINESS",
+              "char_start": 1,
+              "char_end": 10,
+              "start": 1.44,
+              "end": 1.6600000000000001,
+              "probability": 0.9822236895561218,
+              "raw_start": 1.44,
+              "raw_end": 1.6600000000000001
+            },
+            {
+              "word": "NOT",
+              "normalized": "NOT",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 1.8399999999999999,
+              "end": 1.92,
+              "probability": 0.9890235662460327,
+              "raw_start": 1.8399999999999999,
+              "raw_end": 1.92
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            1.2425,
+            1.9225
+          ],
+          "ctc_mean_score": 0.9827140557072149,
+          "endpoint_delta": 0.04249999999999998,
+          "word_delta": 0.14249999999999985,
+          "word_boundaries_consistent": true
+        },
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            1.2000000000000002,
+            1.92
+          ],
+          "interval": [
+            1.2000000000000002,
+            1.92
+          ],
+          "words": [
+            {
+              "word": "OTHER'S",
+              "normalized": "OTHERS",
+              "char_start": 1,
+              "char_end": 8,
+              "start": 1.2000000000000002,
+              "end": 1.44,
+              "probability": 0.9406567811965942,
+              "raw_start": 1.2000000000000002,
+              "raw_end": 1.44
+            },
+            {
+              "word": "HAPPINESS",
+              "normalized": "HAPPINESS",
+              "char_start": 1,
+              "char_end": 10,
+              "start": 1.44,
+              "end": 1.6600000000000001,
+              "probability": 0.9814600944519043,
+              "raw_start": 1.44,
+              "raw_end": 1.6600000000000001
+            },
+            {
+              "word": "NOT",
+              "normalized": "NOT",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 1.8399999999999999,
+              "end": 1.92,
+              "probability": 0.9889894127845764,
+              "raw_start": 1.8399999999999999,
+              "raw_end": 1.92
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            1.2425,
+            1.9225
+          ],
+          "ctc_mean_score": 0.9827140557072149,
+          "endpoint_delta": 0.04249999999999976,
+          "word_delta": 0.14249999999999985,
+          "word_boundaries_consistent": true
+        }
+      ],
+      "feature_row_source_time_verified": false,
+      "stability_max_drift": 2.220446049250313e-16,
+      "key_text": "’s happiness - not",
+      "key_char_start": 29,
+      "key_char_end": 47,
+      "expanded_text": "other’s happiness - not",
+      "feature_positions": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  },
+  "token_verified": true,
+  "audio_rms": 0.016876544803380966,
+  "scope": "Automatically cross-checked semantic phrase, not original feature pooling time or human-verified accuracy",
+  "global_wer_diagnostic": 0.0
+}

@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "checks": 14,
+  "tests": [
+    {
+      "name": "actual_target_localized",
+      "passed": true
+    },
+    {
+      "name": "reject_negation_NOT",
+      "passed": true
+    },
+    {
+      "name": "reject_negation_CANT",
+      "passed": true
+    },
+    {
+      "name": "reject_negation_DONT",
+      "passed": true
+    },
+    {
+      "name": "reject_negation_WONT",
+      "passed": true
+    },
+    {
+      "name": "reject_negation_NEVER",
+      "passed": true
+    },
+    {
+      "name": "reject_negation_CANNOT",
+      "passed": true
+    },
+    {
+      "name": "reject_missing_endpoint",
+      "passed": true
+    },
+    {
+      "name": "reject_duplicate_anchors",
+      "passed": true
+    },
+    {
+      "name": "reject_shifted_blind_audio",
+      "passed": true
+    },
+    {
+      "name": "reject_wrong_asr_times",
+      "passed": true
+    },
+    {
+      "name": "requires_verified_enclosing_context",
+      "passed": true
+    },
+    {
+      "name": "nonzero_audio_offset_preserves_sample_location",
+      "passed": true
+    },
+    {
+      "name": "nonzero_offset_preserves_frame_indices",
+      "passed": true
+    }
+  ],
+  "script_sha256": "1516929a1c3013d2e230a6d659395e33ab69c4d4a294d0b9304a5058fa899ba4"
+}

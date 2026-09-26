@@ -1,0 +1,2647 @@
+{
+  "id": "01",
+  "video_name": "01.mp4",
+  "video_sha256": "3057e24aee7a48fcf15bd618b663bd7f0d061fb8893286c458986a7e1c6d17cf",
+  "feature_sha256": "5a08410ee779863238edcf349556a2f8e10490a70e02fc95001a64f6c8d17452",
+  "timeline": {
+    "origin": 0.0,
+    "audio_offset": 0.0,
+    "decoded_duration": 8.982,
+    "audio_pts_max_gap": 9.546485268650817e-07,
+    "decoded_duration_error": 5.029478456819447e-06,
+    "video_pts_monotonic": true,
+    "video_frames": 270,
+    "frame_rate_used": false,
+    "passed": true
+  },
+  "vad": [
+    [
+      0.482,
+      5.854
+    ],
+    [
+      6.146,
+      8.51
+    ]
+  ],
+  "ctc_words": [
+    {
+      "word": "REPLACING",
+      "normalized": "REPLACING",
+      "char_start": 0,
+      "char_end": 9,
+      "start": 0.5025,
+      "end": 0.9425,
+      "score": 0.9865238666534424
+    },
+    {
+      "word": "THESE",
+      "normalized": "THESE",
+      "char_start": 10,
+      "char_end": 15,
+      "start": 1.0025,
+      "end": 1.1425,
+      "score": 0.9753164887428284
+    },
+    {
+      "word": "WEAR",
+      "normalized": "WEAR",
+      "char_start": 16,
+      "char_end": 20,
+      "start": 1.2225,
+      "end": 1.4025,
+      "score": 0.7288306318223476
+    },
+    {
+      "word": "COMPONENTS",
+      "normalized": "COMPONENTS",
+      "char_start": 21,
+      "char_end": 31,
+      "start": 1.4825,
+      "end": 1.9625,
+      "score": 0.9920918583869934
+    },
+    {
+      "word": "WHEN",
+      "normalized": "WHEN",
+      "char_start": 32,
+      "char_end": 36,
+      "start": 1.9825,
+      "end": 2.1025,
+      "score": 0.9793553948402405
+    },
+    {
+      "word": "REPLACING",
+      "normalized": "REPLACING",
+      "char_start": 37,
+      "char_end": 46,
+      "start": 2.1625,
+      "end": 2.5825,
+      "score": 0.9981588986184862
+    },
+    {
+      "word": "THE",
+      "normalized": "THE",
+      "char_start": 47,
+      "char_end": 50,
+      "start": 2.6225,
+      "end": 2.6825,
+      "score": 0.9161575635274252
+    },
+    {
+      "word": "TIMING",
+      "normalized": "TIMING",
+      "char_start": 51,
+      "char_end": 57,
+      "start": 2.7225,
+      "end": 3.0025,
+      "score": 0.5458901971578598
+    },
+    {
+      "word": "BELT",
+      "normalized": "BELT",
+      "char_start": 58,
+      "char_end": 62,
+      "start": 3.0425,
+      "end": 3.2225,
+      "score": 0.9996218234300613
+    },
+    {
+      "word": "IS",
+      "normalized": "IS",
+      "char_start": 63,
+      "char_end": 65,
+      "start": 3.6025,
+      "end": 3.6825,
+      "score": 0.9539488852024078
+    },
+    {
+      "word": "ESSENTIAL",
+      "normalized": "ESSENTIAL",
+      "char_start": 66,
+      "char_end": 75,
+      "start": 3.7825,
+      "end": 4.2625,
+      "score": 0.9996177554130554
+    },
+    {
+      "word": "TO",
+      "normalized": "TO",
+      "char_start": 76,
+      "char_end": 78,
+      "start": 4.4425,
+      "end": 4.5225,
+      "score": 0.9999344944953918
+    },
+    {
+      "word": "ENSURING",
+      "normalized": "ENSURING",
+      "char_start": 79,
+      "char_end": 87,
+      "start": 4.6425,
+      "end": 5.0225,
+      "score": 0.9048301316797733
+    },
+    {
+      "word": "THE",
+      "normalized": "THE",
+      "char_start": 88,
+      "char_end": 91,
+      "start": 5.1025,
+      "end": 5.1825,
+      "score": 0.9852915008862814
+    },
+    {
+      "word": "NEW",
+      "normalized": "NEW",
+      "char_start": 92,
+      "char_end": 95,
+      "start": 5.2425,
+      "end": 5.3625,
+      "score": 0.9994192322095236
+    },
+    {
+      "word": "BELT",
+      "normalized": "BELT",
+      "char_start": 96,
+      "char_end": 100,
+      "start": 5.4825,
+      "end": 5.7025,
+      "score": 0.9986501485109329
+    },
+    {
+      "word": "PERFORMS",
+      "normalized": "PERFORMS",
+      "char_start": 101,
+      "char_end": 109,
+      "start": 6.1625,
+      "end": 6.7025,
+      "score": 0.9700966030359268
+    },
+    {
+      "word": "TO",
+      "normalized": "TO",
+      "char_start": 110,
+      "char_end": 112,
+      "start": 6.8425,
+      "end": 6.9225,
+      "score": 0.9999057650566101
+    },
+    {
+      "word": "ITS",
+      "normalized": "ITS",
+      "char_start": 113,
+      "char_end": 116,
+      "start": 7.0425,
+      "end": 7.1425,
+      "score": 0.9889439940452576
+    },
+    {
+      "word": "MILEAGE",
+      "normalized": "MILEAGE",
+      "char_start": 117,
+      "char_end": 124,
+      "start": 7.2425,
+      "end": 7.6225,
+      "score": 0.6609486644821507
+    },
+    {
+      "word": "REQUIREMENTS",
+      "normalized": "REQUIREMENTS",
+      "char_start": 125,
+      "char_end": 137,
+      "start": 7.6825,
+      "end": 8.2625,
+      "score": 0.9767849097649256
+    }
+  ],
+  "ctc_transcript": "REPLACING THESE WARE COMPONENTS WHEN REPLACING THE TYMY BELT IS ESSENTIAL TO INSURING THE NEW BELT PERFORMS TO ITS MILAGE REQUIREMENTS",
+  "asr_runs": [
+    {
+      "padding": 0.0,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 0.0,
+              "end": 4.94,
+              "text": " Replacing these wear components when replacing the timing belt is essential to ensuring",
+              "avg_logprob": -0.2185608521103859,
+              "no_speech_prob": 0.02502783201634884,
+              "compression_ratio": 1.1917808219178083,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Replacing",
+                  "start": 0.0,
+                  "end": 0.88,
+                  "probability": 0.9180400967597961
+                },
+                {
+                  "word": " these",
+                  "start": 0.88,
+                  "end": 1.16,
+                  "probability": 0.992996871471405
+                },
+                {
+                  "word": " wear",
+                  "start": 1.16,
+                  "end": 1.34,
+                  "probability": 0.5530703067779541
+                },
+                {
+                  "word": " components",
+                  "start": 1.34,
+                  "end": 1.84,
+                  "probability": 0.9907111525535583
+                },
+                {
+                  "word": " when",
+                  "start": 1.84,
+                  "end": 2.08,
+                  "probability": 0.9553188681602478
+                },
+                {
+                  "word": " replacing",
+                  "start": 2.08,
+                  "end": 2.5,
+                  "probability": 0.9977014660835266
+                },
+                {
+                  "word": " the",
+                  "start": 2.5,
+                  "end": 2.7,
+                  "probability": 0.5568170547485352
+                },
+                {
+                  "word": " timing",
+                  "start": 2.7,
+                  "end": 2.9,
+                  "probability": 0.9955809712409973
+                },
+                {
+                  "word": " belt",
+                  "start": 2.9,
+                  "end": 3.16,
+                  "probability": 0.9945658445358276
+                },
+                {
+                  "word": " is",
+                  "start": 3.16,
+                  "end": 3.66,
+                  "probability": 0.9475274085998535
+                },
+                {
+                  "word": " essential",
+                  "start": 3.66,
+                  "end": 4.2,
+                  "probability": 0.997044026851654
+                },
+                {
+                  "word": " to",
+                  "start": 4.2,
+                  "end": 4.52,
+                  "probability": 0.9903685450553894
+                },
+                {
+                  "word": " ensuring",
+                  "start": 4.52,
+                  "end": 4.94,
+                  "probability": 0.9534139633178711
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "start": 4.94,
+              "end": 8.1,
+              "text": " the new belt performs to its mileage requirements.",
+              "avg_logprob": -0.4924553831418355,
+              "no_speech_prob": 0.02940968982875347,
+              "compression_ratio": 0.9090909090909091,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " the",
+                  "start": 4.94,
+                  "end": 5.16,
+                  "probability": 0.5251906514167786
+                },
+                {
+                  "word": " new",
+                  "start": 5.16,
+                  "end": 5.38,
+                  "probability": 0.9573764204978943
+                },
+                {
+                  "word": " belt",
+                  "start": 5.38,
+                  "end": 5.72,
+                  "probability": 0.9745974540710449
+                },
+                {
+                  "word": " performs",
+                  "start": 5.72,
+                  "end": 6.48,
+                  "probability": 0.9239649772644043
+                },
+                {
+                  "word": " to",
+                  "start": 6.48,
+                  "end": 6.94,
+                  "probability": 0.9800942540168762
+                },
+                {
+                  "word": " its",
+                  "start": 6.94,
+                  "end": 7.14,
+                  "probability": 0.8776293992996216
+                },
+                {
+                  "word": " mileage",
+                  "start": 7.14,
+                  "end": 7.5,
+                  "probability": 0.9935052394866943
+                },
+                {
+                  "word": " requirements.",
+                  "start": 7.5,
+                  "end": 8.1,
+                  "probability": 0.9844694137573242
+                }
+              ]
+            }
+          ],
+          "asr_text": "Replacing these wear components when replacing the timing belt is essential to ensuring the new belt performs to its mileage requirements.",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 21,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.1917808219178083
+          },
+          "language": "en",
+          "language_probability": 0.9950790405273438,
+          "all_language_probs": {
+            "en": 0.9950790405273438,
+            "nn": 0.003539340803399682,
+            "ja": 0.00035441890941001475,
+            "cy": 0.0002605447662062943,
+            "de": 0.00016164577391464263,
+            "zh": 0.00010872521670535207,
+            "la": 0.00010259848204441369,
+            "haw": 5.889836393180303e-05,
+            "ru": 3.75762210751418e-05,
+            "ko": 3.6299210478318855e-05,
+            "jw": 3.153342186124064e-05,
+            "br": 2.464934004819952e-05,
+            "id": 2.0739629690069705e-05,
+            "pt": 1.7999547708313912e-05,
+            "fr": 1.7508129531051964e-05,
+            "ms": 1.6617086657788604e-05,
+            "es": 1.6274298104690388e-05,
+            "km": 1.5712843378423713e-05,
+            "th": 1.2093328223272692e-05,
+            "it": 7.923053090053145e-06,
+            "sa": 6.934904831723543e-06,
+            "da": 6.675825716229156e-06,
+            "sv": 6.492882675956935e-06,
+            "nl": 6.462131295847939e-06,
+            "tl": 5.664408490702044e-06,
+            "pl": 4.814147814613534e-06,
+            "fi": 4.460799573280383e-06,
+            "ar": 3.320160885778023e-06,
+            "si": 2.816085952872527e-06,
+            "mi": 2.5340195861645043e-06,
+            "my": 2.461911435602815e-06,
+            "bo": 2.3384366159007186e-06,
+            "vi": 2.2440428892878117e-06,
+            "sw": 1.919041778819519e-06,
+            "tr": 1.9080121091974434e-06,
+            "sn": 1.7549861013321788e-06,
+            "bn": 1.3311005204741377e-06,
+            "yi": 1.3226400596977328e-06,
+            "hi": 1.276409534511913e-06,
+            "no": 1.0354724508943036e-06,
+            "ta": 8.645625371173082e-07,
+            "mn": 8.465792120659899e-07,
+            "yo": 8.202416097446985e-07,
+            "he": 8.199804142350331e-07,
+            "af": 8.084002729447093e-07,
+            "eu": 7.620015480824804e-07,
+            "sl": 6.631448741245549e-07,
+            "te": 6.499037112916994e-07,
+            "ur": 6.321228624983632e-07,
+            "cs": 5.929953772465524e-07,
+            "bg": 3.610121837027691e-07,
+            "el": 3.5699414979717403e-07,
+            "uk": 3.3937669741135323e-07,
+            "hu": 3.364858969234774e-07,
+            "ht": 3.2366352797907894e-07,
+            "fa": 3.036628584140999e-07,
+            "lt": 2.88924326241613e-07,
+            "gl": 2.738688635872677e-07,
+            "hr": 2.4128081577146077e-07,
+            "ml": 2.2595722271034901e-07,
+            "ro": 1.734072583303714e-07,
+            "sk": 1.611436033499558e-07,
+            "bs": 1.5355782068127155e-07,
+            "pa": 1.3072762783394865e-07,
+            "kn": 1.2019683026665007e-07,
+            "mt": 9.606488760027787e-08,
+            "oc": 8.919408145402485e-08,
+            "sd": 7.986511008084562e-08,
+            "sr": 7.640648647111448e-08,
+            "is": 6.728087953433715e-08,
+            "lo": 6.719059797433147e-08,
+            "sq": 6.238840200012419e-08,
+            "lv": 5.5597137560425836e-08,
+            "fo": 4.990191726506055e-08,
+            "ne": 4.9776815558288945e-08,
+            "ps": 3.4943493432137984e-08,
+            "ca": 3.408653626024716e-08,
+            "be": 3.373706647380459e-08,
+            "am": 2.8222318704251848e-08,
+            "az": 2.796010178940378e-08,
+            "mk": 2.439458590686172e-08,
+            "gu": 1.9740006962365442e-08,
+            "hy": 1.2940578386633206e-08,
+            "mr": 1.2237297397632574e-08,
+            "et": 1.165252605517253e-08,
+            "kk": 7.3782575604752765e-09,
+            "ka": 6.017985665351944e-09,
+            "ln": 4.393708064043267e-09,
+            "lb": 3.93020238576014e-09,
+            "so": 3.708245044364844e-09,
+            "tg": 3.6335399133946567e-09,
+            "su": 3.3294174084375072e-09,
+            "as": 2.729650727673061e-09,
+            "tt": 1.953899042561602e-09,
+            "ha": 8.754977298686129e-10,
+            "uz": 3.910616552804669e-10,
+            "ba": 2.0702327352406513e-10,
+            "mg": 2.049574537865695e-10,
+            "tk": 1.646116160047839e-10
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "REPLACING",
+          "normalized": "REPLACING",
+          "char_start": 1,
+          "char_end": 10,
+          "start": 0.0,
+          "end": 0.88,
+          "probability": 0.9180400967597961
+        },
+        {
+          "word": "THESE",
+          "normalized": "THESE",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 0.88,
+          "end": 1.16,
+          "probability": 0.992996871471405
+        },
+        {
+          "word": "WEAR",
+          "normalized": "WEAR",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.16,
+          "end": 1.34,
+          "probability": 0.5530703067779541
+        },
+        {
+          "word": "COMPONENTS",
+          "normalized": "COMPONENTS",
+          "char_start": 1,
+          "char_end": 11,
+          "start": 1.34,
+          "end": 1.84,
+          "probability": 0.9907111525535583
+        },
+        {
+          "word": "WHEN",
+          "normalized": "WHEN",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.84,
+          "end": 2.08,
+          "probability": 0.9553188681602478
+        },
+        {
+          "word": "REPLACING",
+          "normalized": "REPLACING",
+          "char_start": 1,
+          "char_end": 10,
+          "start": 2.08,
+          "end": 2.5,
+          "probability": 0.9977014660835266
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 2.5,
+          "end": 2.7,
+          "probability": 0.5568170547485352
+        },
+        {
+          "word": "TIMING",
+          "normalized": "TIMING",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 2.7,
+          "end": 2.9,
+          "probability": 0.9955809712409973
+        },
+        {
+          "word": "BELT",
+          "normalized": "BELT",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.9,
+          "end": 3.16,
+          "probability": 0.9945658445358276
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 3.16,
+          "end": 3.66,
+          "probability": 0.9475274085998535
+        },
+        {
+          "word": "ESSENTIAL",
+          "normalized": "ESSENTIAL",
+          "char_start": 1,
+          "char_end": 10,
+          "start": 3.66,
+          "end": 4.2,
+          "probability": 0.997044026851654
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 4.2,
+          "end": 4.52,
+          "probability": 0.9903685450553894
+        },
+        {
+          "word": "ENSURING",
+          "normalized": "ENSURING",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 4.52,
+          "end": 4.94,
+          "probability": 0.9534139633178711
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 4.94,
+          "end": 5.16,
+          "probability": 0.5251906514167786
+        },
+        {
+          "word": "NEW",
+          "normalized": "NEW",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 5.16,
+          "end": 5.38,
+          "probability": 0.9573764204978943
+        },
+        {
+          "word": "BELT",
+          "normalized": "BELT",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 5.38,
+          "end": 5.72,
+          "probability": 0.9745974540710449
+        },
+        {
+          "word": "PERFORMS",
+          "normalized": "PERFORMS",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 5.72,
+          "end": 6.48,
+          "probability": 0.9239649772644043
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 6.48,
+          "end": 6.94,
+          "probability": 0.9800942540168762
+        },
+        {
+          "word": "ITS",
+          "normalized": "ITS",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 6.94,
+          "end": 7.14,
+          "probability": 0.8776293992996216
+        },
+        {
+          "word": "MILEAGE",
+          "normalized": "MILEAGE",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 7.14,
+          "end": 7.5,
+          "probability": 0.9935052394866943
+        },
+        {
+          "word": "REQUIREMENTS",
+          "normalized": "REQUIREMENTS",
+          "char_start": 1,
+          "char_end": 13,
+          "start": 7.5,
+          "end": 8.1,
+          "probability": 0.9844694137573242
+        }
+      ],
+      "text": "Replacing these wear components when replacing the timing belt is essential to ensuring the new belt performs to its mileage requirements.",
+      "language": "en",
+      "language_probability": 0.9950790405273438
+    },
+    {
+      "padding": 0.5,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 0.0,
+              "end": 5.04,
+              "text": " Replacing these wear components when replacing the timing belt is essential to",
+              "avg_logprob": -0.2513240384204047,
+              "no_speech_prob": 0.02900310605764389,
+              "compression_ratio": 1.3663366336633664,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Replacing",
+                  "start": 0.0,
+                  "end": 1.38,
+                  "probability": 0.9405934512615204
+                },
+                {
+                  "word": " these",
+                  "start": 1.38,
+                  "end": 1.66,
+                  "probability": 0.9955590963363647
+                },
+                {
+                  "word": " wear",
+                  "start": 1.66,
+                  "end": 1.86,
+                  "probability": 0.4908715486526489
+                },
+                {
+                  "word": " components",
+                  "start": 1.86,
+                  "end": 2.34,
+                  "probability": 0.9921616911888123
+                },
+                {
+                  "word": " when",
+                  "start": 2.34,
+                  "end": 2.58,
+                  "probability": 0.974509596824646
+                },
+                {
+                  "word": " replacing",
+                  "start": 2.58,
+                  "end": 2.98,
+                  "probability": 0.9980903267860413
+                },
+                {
+                  "word": " the",
+                  "start": 2.98,
+                  "end": 3.18,
+                  "probability": 0.6468265652656555
+                },
+                {
+                  "word": " timing",
+                  "start": 3.18,
+                  "end": 3.4,
+                  "probability": 0.9954225420951843
+                },
+                {
+                  "word": " belt",
+                  "start": 3.4,
+                  "end": 3.68,
+                  "probability": 0.9930024743080139
+                },
+                {
+                  "word": " is",
+                  "start": 3.68,
+                  "end": 4.16,
+                  "probability": 0.9710313677787781
+                },
+                {
+                  "word": " essential",
+                  "start": 4.16,
+                  "end": 4.68,
+                  "probability": 0.9983343482017517
+                },
+                {
+                  "word": " to",
+                  "start": 4.68,
+                  "end": 5.04,
+                  "probability": 0.9916440844535828
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "start": 5.04,
+              "end": 8.6,
+              "text": " ensuring the new belt performs to its mileage requirements.",
+              "avg_logprob": -0.2513240384204047,
+              "no_speech_prob": 0.02900310605764389,
+              "compression_ratio": 1.3663366336633664,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " ensuring",
+                  "start": 5.04,
+                  "end": 5.42,
+                  "probability": 0.964414656162262
+                },
+                {
+                  "word": " the",
+                  "start": 5.42,
+                  "end": 5.68,
+                  "probability": 0.9897039532661438
+                },
+                {
+                  "word": " new",
+                  "start": 5.68,
+                  "end": 5.86,
+                  "probability": 0.9866156578063965
+                },
+                {
+                  "word": " belt",
+                  "start": 5.86,
+                  "end": 6.26,
+                  "probability": 0.9939513206481934
+                },
+                {
+                  "word": " performs",
+                  "start": 6.26,
+                  "end": 6.96,
+                  "probability": 0.9804627895355225
+                },
+                {
+                  "word": " to",
+                  "start": 6.96,
+                  "end": 7.44,
+                  "probability": 0.993744432926178
+                },
+                {
+                  "word": " its",
+                  "start": 7.44,
+                  "end": 7.64,
+                  "probability": 0.857090950012207
+                },
+                {
+                  "word": " mileage",
+                  "start": 7.64,
+                  "end": 8.0,
+                  "probability": 0.985628604888916
+                },
+                {
+                  "word": " requirements.",
+                  "start": 8.0,
+                  "end": 8.6,
+                  "probability": 0.9942208528518677
+                }
+              ]
+            }
+          ],
+          "asr_text": "Replacing these wear components when replacing the timing belt is essential to ensuring the new belt performs to its mileage requirements.",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 21,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.3663366336633664
+          },
+          "language": "en",
+          "language_probability": 0.9945238828659058,
+          "all_language_probs": {
+            "en": 0.9945238828659058,
+            "nn": 0.0037180613726377487,
+            "cy": 0.00040459042065776885,
+            "ja": 0.00038306580972857773,
+            "zh": 0.0001961324887815863,
+            "de": 0.0001475183671573177,
+            "la": 0.00010355098493164405,
+            "haw": 6.670151196885854e-05,
+            "ru": 6.143841164885089e-05,
+            "jw": 4.7176818043226376e-05,
+            "ko": 3.8249028875725344e-05,
+            "id": 3.555694274837151e-05,
+            "br": 2.7956006306339987e-05,
+            "es": 2.6837331461138092e-05,
+            "fr": 2.393681825196836e-05,
+            "pt": 2.3488932129112072e-05,
+            "ms": 2.2865451683173887e-05,
+            "km": 2.21677910303697e-05,
+            "th": 1.2992038136871997e-05,
+            "it": 1.1109871593362186e-05,
+            "pl": 1.022685319185257e-05,
+            "sv": 9.454594874114264e-06,
+            "tl": 8.542435352865141e-06,
+            "sa": 7.981287126312964e-06,
+            "nl": 7.831237780919764e-06,
+            "da": 7.013071353867417e-06,
+            "fi": 5.0995254241570365e-06,
+            "si": 4.2755109461722896e-06,
+            "ar": 3.7508277728193207e-06,
+            "my": 3.253329168728669e-06,
+            "vi": 3.0907390282663982e-06,
+            "mi": 2.6715358671935974e-06,
+            "bo": 2.3572263216919964e-06,
+            "sn": 2.3027837414701935e-06,
+            "sw": 2.2376166270987596e-06,
+            "tr": 2.211650780736818e-06,
+            "ta": 1.4703898614243371e-06,
+            "yi": 1.339313371317985e-06,
+            "bn": 1.3076645473120152e-06,
+            "yo": 1.2678586926995195e-06,
+            "hi": 1.2581720056914492e-06,
+            "no": 9.904953230943647e-07,
+            "eu": 9.454869882574712e-07,
+            "te": 9.376256002724404e-07,
+            "af": 9.335408890365215e-07,
+            "mn": 8.694590292179782e-07,
+            "he": 7.915804758340528e-07,
+            "ur": 7.893287374827196e-07,
+            "sl": 7.081478656800755e-07,
+            "cs": 6.809593173784378e-07,
+            "bg": 5.340692155186844e-07,
+            "uk": 5.197315431360039e-07,
+            "el": 5.125353368384822e-07,
+            "ht": 4.673163118695811e-07,
+            "ml": 4.334376910719584e-07,
+            "hu": 3.6484530596681e-07,
+            "fa": 3.2550715900470095e-07,
+            "gl": 3.2192451726587024e-07,
+            "hr": 2.5695226213429123e-07,
+            "lt": 2.5473269715803326e-07,
+            "ro": 2.2026765122973302e-07,
+            "sk": 2.1797733040784806e-07,
+            "bs": 1.782703691333154e-07,
+            "pa": 1.7413475461580674e-07,
+            "kn": 1.4496222888737975e-07,
+            "mt": 1.2089601852949272e-07,
+            "oc": 1.2036004193305416e-07,
+            "sr": 8.887387537015456e-08,
+            "sd": 8.347558377863606e-08,
+            "sq": 8.052657562984677e-08,
+            "is": 7.870320217762128e-08,
+            "lo": 6.984576828017452e-08,
+            "fo": 6.644523153909176e-08,
+            "ne": 6.631381666011293e-08,
+            "ca": 6.414422415446097e-08,
+            "lv": 5.58545032447455e-08,
+            "be": 4.546632936808237e-08,
+            "ps": 3.8702346216723527e-08,
+            "am": 3.075443544275913e-08,
+            "az": 2.8445212407746112e-08,
+            "mk": 2.7736557939306294e-08,
+            "gu": 1.9389847949469186e-08,
+            "hy": 1.7127153029150577e-08,
+            "et": 1.7041582367482988e-08,
+            "mr": 1.2437985752455916e-08,
+            "kk": 6.998575940997398e-09,
+            "ln": 6.190846058018451e-09,
+            "ka": 5.582412310189966e-09,
+            "so": 4.297846079026613e-09,
+            "lb": 3.6872938036225378e-09,
+            "su": 3.3535434429410316e-09,
+            "tg": 3.2356006762768175e-09,
+            "as": 3.023629790988025e-09,
+            "tt": 1.8054228112518445e-09,
+            "ha": 8.87728057730186e-10,
+            "uz": 3.4702452023083197e-10,
+            "ba": 1.8695768544407798e-10,
+            "mg": 1.8641574395239502e-10,
+            "tk": 1.4448155172264165e-10
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "REPLACING",
+          "normalized": "REPLACING",
+          "char_start": 1,
+          "char_end": 10,
+          "start": -0.5,
+          "end": 0.8799999999999999,
+          "probability": 0.9405934512615204
+        },
+        {
+          "word": "THESE",
+          "normalized": "THESE",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 0.8799999999999999,
+          "end": 1.16,
+          "probability": 0.9955590963363647
+        },
+        {
+          "word": "WEAR",
+          "normalized": "WEAR",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.16,
+          "end": 1.36,
+          "probability": 0.4908715486526489
+        },
+        {
+          "word": "COMPONENTS",
+          "normalized": "COMPONENTS",
+          "char_start": 1,
+          "char_end": 11,
+          "start": 1.36,
+          "end": 1.8399999999999999,
+          "probability": 0.9921616911888123
+        },
+        {
+          "word": "WHEN",
+          "normalized": "WHEN",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.8399999999999999,
+          "end": 2.08,
+          "probability": 0.974509596824646
+        },
+        {
+          "word": "REPLACING",
+          "normalized": "REPLACING",
+          "char_start": 1,
+          "char_end": 10,
+          "start": 2.08,
+          "end": 2.48,
+          "probability": 0.9980903267860413
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 2.48,
+          "end": 2.68,
+          "probability": 0.6468265652656555
+        },
+        {
+          "word": "TIMING",
+          "normalized": "TIMING",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 2.68,
+          "end": 2.9,
+          "probability": 0.9954225420951843
+        },
+        {
+          "word": "BELT",
+          "normalized": "BELT",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.9,
+          "end": 3.18,
+          "probability": 0.9930024743080139
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 3.18,
+          "end": 3.66,
+          "probability": 0.9710313677787781
+        },
+        {
+          "word": "ESSENTIAL",
+          "normalized": "ESSENTIAL",
+          "char_start": 1,
+          "char_end": 10,
+          "start": 3.66,
+          "end": 4.18,
+          "probability": 0.9983343482017517
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 4.18,
+          "end": 4.54,
+          "probability": 0.9916440844535828
+        },
+        {
+          "word": "ENSURING",
+          "normalized": "ENSURING",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 4.54,
+          "end": 4.92,
+          "probability": 0.964414656162262
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 4.92,
+          "end": 5.18,
+          "probability": 0.9897039532661438
+        },
+        {
+          "word": "NEW",
+          "normalized": "NEW",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 5.18,
+          "end": 5.36,
+          "probability": 0.9866156578063965
+        },
+        {
+          "word": "BELT",
+          "normalized": "BELT",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 5.36,
+          "end": 5.76,
+          "probability": 0.9939513206481934
+        },
+        {
+          "word": "PERFORMS",
+          "normalized": "PERFORMS",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 5.76,
+          "end": 6.46,
+          "probability": 0.9804627895355225
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 6.46,
+          "end": 6.94,
+          "probability": 0.993744432926178
+        },
+        {
+          "word": "ITS",
+          "normalized": "ITS",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 6.94,
+          "end": 7.14,
+          "probability": 0.857090950012207
+        },
+        {
+          "word": "MILEAGE",
+          "normalized": "MILEAGE",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 7.14,
+          "end": 7.5,
+          "probability": 0.985628604888916
+        },
+        {
+          "word": "REQUIREMENTS",
+          "normalized": "REQUIREMENTS",
+          "char_start": 1,
+          "char_end": 13,
+          "start": 7.5,
+          "end": 8.1,
+          "probability": 0.9942208528518677
+        }
+      ],
+      "text": "Replacing these wear components when replacing the timing belt is essential to ensuring the new belt performs to its mileage requirements.",
+      "language": "en",
+      "language_probability": 0.9945238828659058
+    },
+    {
+      "padding": 1.0,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 1.1399999999999995,
+              "end": 5.92,
+              "text": " Replacing these wear components when replacing the timing belt is essential to ensuring",
+              "avg_logprob": -0.2078907291094462,
+              "no_speech_prob": 0.034164320677518845,
+              "compression_ratio": 1.1917808219178083,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Replacing",
+                  "start": 1.1399999999999995,
+                  "end": 1.86,
+                  "probability": 0.9526286721229553
+                },
+                {
+                  "word": " these",
+                  "start": 1.86,
+                  "end": 2.16,
+                  "probability": 0.9951971173286438
+                },
+                {
+                  "word": " wear",
+                  "start": 2.16,
+                  "end": 2.36,
+                  "probability": 0.5207686424255371
+                },
+                {
+                  "word": " components",
+                  "start": 2.36,
+                  "end": 2.84,
+                  "probability": 0.9913193583488464
+                },
+                {
+                  "word": " when",
+                  "start": 2.84,
+                  "end": 3.08,
+                  "probability": 0.9716293811798096
+                },
+                {
+                  "word": " replacing",
+                  "start": 3.08,
+                  "end": 3.5,
+                  "probability": 0.9980387091636658
+                },
+                {
+                  "word": " the",
+                  "start": 3.5,
+                  "end": 3.68,
+                  "probability": 0.7009978294372559
+                },
+                {
+                  "word": " timing",
+                  "start": 3.68,
+                  "end": 3.9,
+                  "probability": 0.995623767375946
+                },
+                {
+                  "word": " belt",
+                  "start": 3.9,
+                  "end": 4.18,
+                  "probability": 0.9960592985153198
+                },
+                {
+                  "word": " is",
+                  "start": 4.18,
+                  "end": 4.66,
+                  "probability": 0.9637492299079895
+                },
+                {
+                  "word": " essential",
+                  "start": 4.66,
+                  "end": 5.18,
+                  "probability": 0.9977630376815796
+                },
+                {
+                  "word": " to",
+                  "start": 5.18,
+                  "end": 5.54,
+                  "probability": 0.9931163787841797
+                },
+                {
+                  "word": " ensuring",
+                  "start": 5.54,
+                  "end": 5.92,
+                  "probability": 0.9550153017044067
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "start": 5.92,
+              "end": 9.1,
+              "text": " the new belt performs to its mileage requirements.",
+              "avg_logprob": -0.49752482275168103,
+              "no_speech_prob": 0.048751894384622574,
+              "compression_ratio": 0.9090909090909091,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " the",
+                  "start": 5.92,
+                  "end": 6.16,
+                  "probability": 0.4762733280658722
+                },
+                {
+                  "word": " new",
+                  "start": 6.16,
+                  "end": 6.38,
+                  "probability": 0.9559813141822815
+                },
+                {
+                  "word": " belt",
+                  "start": 6.38,
+                  "end": 6.7,
+                  "probability": 0.9699143767356873
+                },
+                {
+                  "word": " performs",
+                  "start": 6.7,
+                  "end": 7.48,
+                  "probability": 0.941409707069397
+                },
+                {
+                  "word": " to",
+                  "start": 7.48,
+                  "end": 7.94,
+                  "probability": 0.9835402369499207
+                },
+                {
+                  "word": " its",
+                  "start": 7.94,
+                  "end": 8.14,
+                  "probability": 0.814792811870575
+                },
+                {
+                  "word": " mileage",
+                  "start": 8.14,
+                  "end": 8.5,
+                  "probability": 0.9922147393226624
+                },
+                {
+                  "word": " requirements.",
+                  "start": 8.5,
+                  "end": 9.1,
+                  "probability": 0.9906163811683655
+                }
+              ]
+            }
+          ],
+          "asr_text": "Replacing these wear components when replacing the timing belt is essential to ensuring the new belt performs to its mileage requirements.",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 21,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.1917808219178083
+          },
+          "language": "en",
+          "language_probability": 0.9933725595474243,
+          "all_language_probs": {
+            "en": 0.9933725595474243,
+            "nn": 0.004754753317683935,
+            "cy": 0.0004215345543343574,
+            "ja": 0.00041307631181553006,
+            "zh": 0.0002484341966919601,
+            "de": 0.00015541084576398134,
+            "la": 9.35994612518698e-05,
+            "ru": 7.049589476082474e-05,
+            "haw": 6.664679676759988e-05,
+            "jw": 5.1851387979695573e-05,
+            "br": 3.652284067356959e-05,
+            "ko": 3.283150726929307e-05,
+            "id": 3.174016092089005e-05,
+            "fr": 2.8221425964147784e-05,
+            "km": 2.586823575256858e-05,
+            "ms": 2.4174451027647592e-05,
+            "pt": 2.3294793209061027e-05,
+            "es": 2.103201040881686e-05,
+            "th": 1.6384588889195584e-05,
+            "pl": 9.708872312330641e-06,
+            "sv": 9.603377293387894e-06,
+            "tl": 9.450028301216662e-06,
+            "it": 8.963282198237721e-06,
+            "nl": 8.60144427861087e-06,
+            "sa": 7.932558219181374e-06,
+            "fi": 6.035952083038865e-06,
+            "da": 5.3114908951101825e-06,
+            "si": 4.5608621803694405e-06,
+            "my": 3.878823918057606e-06,
+            "vi": 3.6292726690589916e-06,
+            "ar": 2.9650595934072044e-06,
+            "sn": 2.5935707981261658e-06,
+            "bo": 2.337643309147097e-06,
+            "mi": 2.3277259515452897e-06,
+            "tr": 2.0454883724596584e-06,
+            "sw": 1.800232212190167e-06,
+            "bn": 1.4821517879681778e-06,
+            "yi": 1.3483412431014585e-06,
+            "hi": 1.1703045856847893e-06,
+            "te": 1.1417889709264273e-06,
+            "yo": 1.132960733229993e-06,
+            "ta": 1.0638533467499656e-06,
+            "no": 1.047451746671868e-06,
+            "eu": 1.0343505891796667e-06,
+            "mn": 8.648010521028482e-07,
+            "af": 7.978858320711879e-07,
+            "cs": 7.886879416219017e-07,
+            "sl": 7.497295086977829e-07,
+            "ur": 6.45416605493665e-07,
+            "uk": 5.488513465934375e-07,
+            "he": 5.343002271729347e-07,
+            "bg": 4.952197514285217e-07,
+            "ht": 4.7422406623809366e-07,
+            "hu": 4.414032446220517e-07,
+            "fa": 4.095418546512519e-07,
+            "el": 4.0749029039943707e-07,
+            "gl": 3.4698348372330656e-07,
+            "ml": 3.1519144272351696e-07,
+            "hr": 2.806388010867522e-07,
+            "lt": 2.8063425361324335e-07,
+            "bs": 1.861283180915052e-07,
+            "sk": 1.842321637468558e-07,
+            "ro": 1.8081065888964076e-07,
+            "pa": 1.5234905959005118e-07,
+            "kn": 1.4484562882444152e-07,
+            "oc": 1.316158346753582e-07,
+            "mt": 1.1910928776615037e-07,
+            "sq": 8.376373727969622e-08,
+            "sr": 7.951629754643363e-08,
+            "sd": 7.832503001736768e-08,
+            "lo": 7.598693230193021e-08,
+            "is": 6.68583552965174e-08,
+            "ne": 5.854838391883277e-08,
+            "fo": 5.698229088579865e-08,
+            "ca": 5.620456988708611e-08,
+            "lv": 5.4954035988430405e-08,
+            "be": 5.1749839968806555e-08,
+            "ps": 3.73100732531384e-08,
+            "az": 3.085324351559393e-08,
+            "mk": 2.5610699339040366e-08,
+            "am": 2.3858778064322905e-08,
+            "gu": 2.0580619874976946e-08,
+            "hy": 1.6312128536810633e-08,
+            "et": 1.6272725389399056e-08,
+            "mr": 1.1047847969791746e-08,
+            "kk": 6.7812173654147045e-09,
+            "ln": 6.09304917631448e-09,
+            "ka": 5.05747532741907e-09,
+            "as": 3.7122160900793233e-09,
+            "so": 3.7000362773653706e-09,
+            "tg": 3.6379441681333446e-09,
+            "lb": 3.580593599394888e-09,
+            "su": 2.7130624413729265e-09,
+            "tt": 1.95171323547072e-09,
+            "ha": 7.796068235421671e-10,
+            "uz": 3.544652626974454e-10,
+            "ba": 1.7765966475735695e-10,
+            "mg": 1.7337511981629916e-10,
+            "tk": 1.3774296980795242e-10
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "REPLACING",
+          "normalized": "REPLACING",
+          "char_start": 1,
+          "char_end": 10,
+          "start": 0.13999999999999946,
+          "end": 0.8600000000000001,
+          "probability": 0.9526286721229553
+        },
+        {
+          "word": "THESE",
+          "normalized": "THESE",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 0.8600000000000001,
+          "end": 1.1600000000000001,
+          "probability": 0.9951971173286438
+        },
+        {
+          "word": "WEAR",
+          "normalized": "WEAR",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.1600000000000001,
+          "end": 1.3599999999999999,
+          "probability": 0.5207686424255371
+        },
+        {
+          "word": "COMPONENTS",
+          "normalized": "COMPONENTS",
+          "char_start": 1,
+          "char_end": 11,
+          "start": 1.3599999999999999,
+          "end": 1.8399999999999999,
+          "probability": 0.9913193583488464
+        },
+        {
+          "word": "WHEN",
+          "normalized": "WHEN",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.8399999999999999,
+          "end": 2.08,
+          "probability": 0.9716293811798096
+        },
+        {
+          "word": "REPLACING",
+          "normalized": "REPLACING",
+          "char_start": 1,
+          "char_end": 10,
+          "start": 2.08,
+          "end": 2.5,
+          "probability": 0.9980387091636658
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 2.5,
+          "end": 2.68,
+          "probability": 0.7009978294372559
+        },
+        {
+          "word": "TIMING",
+          "normalized": "TIMING",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 2.68,
+          "end": 2.9,
+          "probability": 0.995623767375946
+        },
+        {
+          "word": "BELT",
+          "normalized": "BELT",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.9,
+          "end": 3.1799999999999997,
+          "probability": 0.9960592985153198
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 3.1799999999999997,
+          "end": 3.66,
+          "probability": 0.9637492299079895
+        },
+        {
+          "word": "ESSENTIAL",
+          "normalized": "ESSENTIAL",
+          "char_start": 1,
+          "char_end": 10,
+          "start": 3.66,
+          "end": 4.18,
+          "probability": 0.9977630376815796
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 4.18,
+          "end": 4.54,
+          "probability": 0.9931163787841797
+        },
+        {
+          "word": "ENSURING",
+          "normalized": "ENSURING",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 4.54,
+          "end": 4.92,
+          "probability": 0.9550153017044067
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 4.92,
+          "end": 5.16,
+          "probability": 0.4762733280658722
+        },
+        {
+          "word": "NEW",
+          "normalized": "NEW",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 5.16,
+          "end": 5.38,
+          "probability": 0.9559813141822815
+        },
+        {
+          "word": "BELT",
+          "normalized": "BELT",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 5.38,
+          "end": 5.7,
+          "probability": 0.9699143767356873
+        },
+        {
+          "word": "PERFORMS",
+          "normalized": "PERFORMS",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 5.7,
+          "end": 6.48,
+          "probability": 0.941409707069397
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 6.48,
+          "end": 6.94,
+          "probability": 0.9835402369499207
+        },
+        {
+          "word": "ITS",
+          "normalized": "ITS",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 6.94,
+          "end": 7.140000000000001,
+          "probability": 0.814792811870575
+        },
+        {
+          "word": "MILEAGE",
+          "normalized": "MILEAGE",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 7.140000000000001,
+          "end": 7.5,
+          "probability": 0.9922147393226624
+        },
+        {
+          "word": "REQUIREMENTS",
+          "normalized": "REQUIREMENTS",
+          "char_start": 1,
+          "char_end": 13,
+          "start": 7.5,
+          "end": 8.1,
+          "probability": 0.9906163811683655
+        }
+      ],
+      "text": "Replacing these wear components when replacing the timing belt is essential to ensuring the new belt performs to its mileage requirements.",
+      "language": "en",
+      "language_probability": 0.9933725595474243
+    }
+  ],
+  "targets": {
+    "reg": {
+      "status": "unresolved",
+      "word_status": "not_verified",
+      "audio_start": null,
+      "audio_end": null,
+      "frames": [],
+      "reasons": [
+        "run_0:phrase_boundary_agreement",
+        "run_1:phrase_boundary_agreement",
+        "run_2:phrase_boundary_agreement"
+      ],
+      "candidates": [
+        {
+          "passed": false,
+          "reasons": [
+            "phrase_boundary_agreement"
+          ],
+          "raw_interval": [
+            5.72,
+            7.5
+          ],
+          "interval": [
+            5.72,
+            7.5
+          ],
+          "words": [
+            {
+              "word": "PERFORMS",
+              "normalized": "PERFORMS",
+              "char_start": 1,
+              "char_end": 9,
+              "start": 5.72,
+              "end": 6.48,
+              "probability": 0.9239649772644043,
+              "raw_start": 5.72,
+              "raw_end": 6.48
+            },
+            {
+              "word": "TO",
+              "normalized": "TO",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 6.48,
+              "end": 6.94,
+              "probability": 0.9800942540168762,
+              "raw_start": 6.48,
+              "raw_end": 6.94
+            },
+            {
+              "word": "ITS",
+              "normalized": "ITS",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 6.94,
+              "end": 7.14,
+              "probability": 0.8776293992996216,
+              "raw_start": 6.94,
+              "raw_end": 7.14
+            },
+            {
+              "word": "MILEAGE",
+              "normalized": "MILEAGE",
+              "char_start": 1,
+              "char_end": 8,
+              "start": 7.14,
+              "end": 7.5,
+              "probability": 0.9935052394866943,
+              "raw_start": 7.14,
+              "raw_end": 7.5
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": false
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            6.1625,
+            7.6225
+          ],
+          "ctc_mean_score": 0.9049737566549862,
+          "endpoint_delta": 0.4424999999999999,
+          "word_delta": 0.4424999999999999,
+          "word_boundaries_consistent": false
+        },
+        {
+          "passed": false,
+          "reasons": [
+            "phrase_boundary_agreement"
+          ],
+          "raw_interval": [
+            5.76,
+            7.5
+          ],
+          "interval": [
+            5.76,
+            7.5
+          ],
+          "words": [
+            {
+              "word": "PERFORMS",
+              "normalized": "PERFORMS",
+              "char_start": 1,
+              "char_end": 9,
+              "start": 5.76,
+              "end": 6.46,
+              "probability": 0.9804627895355225,
+              "raw_start": 5.76,
+              "raw_end": 6.46
+            },
+            {
+              "word": "TO",
+              "normalized": "TO",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 6.46,
+              "end": 6.94,
+              "probability": 0.993744432926178,
+              "raw_start": 6.46,
+              "raw_end": 6.94
+            },
+            {
+              "word": "ITS",
+              "normalized": "ITS",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 6.94,
+              "end": 7.14,
+              "probability": 0.857090950012207,
+              "raw_start": 6.94,
+              "raw_end": 7.14
+            },
+            {
+              "word": "MILEAGE",
+              "normalized": "MILEAGE",
+              "char_start": 1,
+              "char_end": 8,
+              "start": 7.14,
+              "end": 7.5,
+              "probability": 0.985628604888916,
+              "raw_start": 7.14,
+              "raw_end": 7.5
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": false
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            6.1625,
+            7.6225
+          ],
+          "ctc_mean_score": 0.9049737566549862,
+          "endpoint_delta": 0.40249999999999986,
+          "word_delta": 0.40249999999999986,
+          "word_boundaries_consistent": false
+        },
+        {
+          "passed": false,
+          "reasons": [
+            "phrase_boundary_agreement"
+          ],
+          "raw_interval": [
+            5.7,
+            7.5
+          ],
+          "interval": [
+            5.7,
+            7.5
+          ],
+          "words": [
+            {
+              "word": "PERFORMS",
+              "normalized": "PERFORMS",
+              "char_start": 1,
+              "char_end": 9,
+              "start": 5.7,
+              "end": 6.48,
+              "probability": 0.941409707069397,
+              "raw_start": 5.7,
+              "raw_end": 6.48
+            },
+            {
+              "word": "TO",
+              "normalized": "TO",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 6.48,
+              "end": 6.94,
+              "probability": 0.9835402369499207,
+              "raw_start": 6.48,
+              "raw_end": 6.94
+            },
+            {
+              "word": "ITS",
+              "normalized": "ITS",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 6.94,
+              "end": 7.140000000000001,
+              "probability": 0.814792811870575,
+              "raw_start": 6.94,
+              "raw_end": 7.140000000000001
+            },
+            {
+              "word": "MILEAGE",
+              "normalized": "MILEAGE",
+              "char_start": 1,
+              "char_end": 8,
+              "start": 7.140000000000001,
+              "end": 7.5,
+              "probability": 0.9922147393226624,
+              "raw_start": 7.140000000000001,
+              "raw_end": 7.5
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": false
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            6.1625,
+            7.6225
+          ],
+          "ctc_mean_score": 0.9049737566549862,
+          "endpoint_delta": 0.46249999999999947,
+          "word_delta": 0.46249999999999947,
+          "word_boundaries_consistent": false
+        }
+      ],
+      "feature_row_source_time_verified": false,
+      "key_text": "performs to its mileage",
+      "key_char_start": 101,
+      "key_char_end": 124,
+      "expanded_text": "performs to its mileage",
+      "feature_positions": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    "cls": {
+      "status": "phrase_verified",
+      "word_status": "uncertain",
+      "audio_start": 2.5,
+      "audio_end": 4.2,
+      "frames": [
+        {
+          "position": "start",
+          "index": 75,
+          "pts": 2.5,
+          "absolute_pts": 2.5
+        },
+        {
+          "position": "mid",
+          "index": 100,
+          "pts": 3.333333,
+          "absolute_pts": 3.333333
+        },
+        {
+          "position": "end",
+          "index": 125,
+          "pts": 4.166667,
+          "absolute_pts": 4.166667
+        }
+      ],
+      "reasons": [],
+      "candidates": [
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            2.5,
+            4.2
+          ],
+          "interval": [
+            2.5,
+            4.2
+          ],
+          "words": [
+            {
+              "word": "THE",
+              "normalized": "THE",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 2.5,
+              "end": 2.7,
+              "probability": 0.5568170547485352,
+              "raw_start": 2.5,
+              "raw_end": 2.7
+            },
+            {
+              "word": "TIMING",
+              "normalized": "TIMING",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 2.7,
+              "end": 2.9,
+              "probability": 0.9955809712409973,
+              "raw_start": 2.7,
+              "raw_end": 2.9
+            },
+            {
+              "word": "BELT",
+              "normalized": "BELT",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 2.9,
+              "end": 3.16,
+              "probability": 0.9945658445358276,
+              "raw_start": 2.9,
+              "raw_end": 3.16
+            },
+            {
+              "word": "IS",
+              "normalized": "IS",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 3.16,
+              "end": 3.66,
+              "probability": 0.9475274085998535,
+              "raw_start": 3.16,
+              "raw_end": 3.66
+            },
+            {
+              "word": "ESSENTIAL",
+              "normalized": "ESSENTIAL",
+              "char_start": 1,
+              "char_end": 10,
+              "start": 3.66,
+              "end": 4.2,
+              "probability": 0.997044026851654,
+              "raw_start": 3.66,
+              "raw_end": 4.2
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            2.6225,
+            4.2625
+          ],
+          "ctc_mean_score": 0.883047244946162,
+          "endpoint_delta": 0.12250000000000005,
+          "word_delta": 0.4424999999999999,
+          "word_boundaries_consistent": false
+        },
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            2.48,
+            4.18
+          ],
+          "interval": [
+            2.48,
+            4.18
+          ],
+          "words": [
+            {
+              "word": "THE",
+              "normalized": "THE",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 2.48,
+              "end": 2.68,
+              "probability": 0.6468265652656555,
+              "raw_start": 2.48,
+              "raw_end": 2.68
+            },
+            {
+              "word": "TIMING",
+              "normalized": "TIMING",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 2.68,
+              "end": 2.9,
+              "probability": 0.9954225420951843,
+              "raw_start": 2.68,
+              "raw_end": 2.9
+            },
+            {
+              "word": "BELT",
+              "normalized": "BELT",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 2.9,
+              "end": 3.18,
+              "probability": 0.9930024743080139,
+              "raw_start": 2.9,
+              "raw_end": 3.18
+            },
+            {
+              "word": "IS",
+              "normalized": "IS",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 3.18,
+              "end": 3.66,
+              "probability": 0.9710313677787781,
+              "raw_start": 3.18,
+              "raw_end": 3.66
+            },
+            {
+              "word": "ESSENTIAL",
+              "normalized": "ESSENTIAL",
+              "char_start": 1,
+              "char_end": 10,
+              "start": 3.66,
+              "end": 4.18,
+              "probability": 0.9983343482017517,
+              "raw_start": 3.66,
+              "raw_end": 4.18
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            2.6225,
+            4.2625
+          ],
+          "ctc_mean_score": 0.883047244946162,
+          "endpoint_delta": 0.14250000000000007,
+          "word_delta": 0.4224999999999999,
+          "word_boundaries_consistent": false
+        },
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            2.5,
+            4.18
+          ],
+          "interval": [
+            2.5,
+            4.18
+          ],
+          "words": [
+            {
+              "word": "THE",
+              "normalized": "THE",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 2.5,
+              "end": 2.68,
+              "probability": 0.7009978294372559,
+              "raw_start": 2.5,
+              "raw_end": 2.68
+            },
+            {
+              "word": "TIMING",
+              "normalized": "TIMING",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 2.68,
+              "end": 2.9,
+              "probability": 0.995623767375946,
+              "raw_start": 2.68,
+              "raw_end": 2.9
+            },
+            {
+              "word": "BELT",
+              "normalized": "BELT",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 2.9,
+              "end": 3.1799999999999997,
+              "probability": 0.9960592985153198,
+              "raw_start": 2.9,
+              "raw_end": 3.1799999999999997
+            },
+            {
+              "word": "IS",
+              "normalized": "IS",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 3.1799999999999997,
+              "end": 3.66,
+              "probability": 0.9637492299079895,
+              "raw_start": 3.1799999999999997,
+              "raw_end": 3.66
+            },
+            {
+              "word": "ESSENTIAL",
+              "normalized": "ESSENTIAL",
+              "char_start": 1,
+              "char_end": 10,
+              "start": 3.66,
+              "end": 4.18,
+              "probability": 0.9977630376815796,
+              "raw_start": 3.66,
+              "raw_end": 4.18
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            2.6225,
+            4.2625
+          ],
+          "ctc_mean_score": 0.883047244946162,
+          "endpoint_delta": 0.12250000000000005,
+          "word_delta": 0.4225000000000003,
+          "word_boundaries_consistent": false
+        }
+      ],
+      "feature_row_source_time_verified": false,
+      "stability_max_drift": 0.020000000000000462,
+      "key_text": "the timing belt is essential",
+      "key_char_start": 47,
+      "key_char_end": 75,
+      "expanded_text": "the timing belt is essential",
+      "feature_positions": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    }
+  },
+  "token_verified": true,
+  "audio_rms": 0.030333079397678375,
+  "scope": "Automatically cross-checked semantic phrase, not original feature pooling time or human-verified accuracy",
+  "global_wer_diagnostic": 0.0
+}

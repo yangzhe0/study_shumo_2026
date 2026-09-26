@@ -1,0 +1,50 @@
+% !TEX program = xelatex
+\documentclass[bwprint,fontset=fandol]{gmcmthesis}
+\usepackage{microtype}
+\usepackage{bookmark}
+\usepackage{placeins}
+\usepackage{needspace}
+\usepackage{etoolbox}
+\usepackage{xurl}
+\setcitestyle{numbers,super,square,sort&compress}
+\pdfstringdefDisableCommands{\def\thinskip{}\def\quad{ }}
+\hypersetup{hypertexnames=false,hidelinks,pdftitle={E题数学建模论文},pdfauthor={},pdfsubject={统一论文工作稿}}
+\setmonofont{Latin Modern Mono}[Scale=0.88]
+\lstset{basicstyle=\small\ttfamily}
+\setlength{\emergencystretch}{2em}
+\setlength{\LTpre}{8pt}
+\setlength{\LTpost}{10pt}
+\setcounter{topnumber}{3}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.7}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\passthrough}[1]{#1}
+\setcounter{tocdepth}{3}
+\setlength{\cftsubsecnumwidth}{2.6em}
+\setlength{\cftsubsubsecnumwidth}{3.4em}
+% Compatibility fixes for the supplied 2026 template on Linux.
+\makeatletter
+% The workspace class opens its preface conditional but omits the closing fi.
+\patchcmd{\ge@maketitle}{\makenametitle}{\fi\makenametitle}{}{\PackageError{q1}{Template preface patch failed}{Check the workspace class.}}
+\makeatother
+% Keep page transitions in the section files; avoid the class's extra null page.
+\renewcommand{\endabstract}{\endquotation\par}
+
+\input{metadata}
+\AtBeginDocument{\songti\zihao{-4}\linespread{1.35}\selectfont}
+\begin{document}
+\maketitle
+\input{sections/abstract}
+\pagestyle{plain}
+\maketoc
+\clearpage
+\input{sections/frontmatter}
+\input{sections/q1}
+\input{sections/q2}
+\input{sections/q3}
+\input{sections/discussion}
+\clearpage
+\bibliographystyle{gmcm}
+\bibliography{references}
+\end{document}

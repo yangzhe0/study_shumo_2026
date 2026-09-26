@@ -1,0 +1,11 @@
+{
+  "media_evidence": "runs/release_20260926/refined",
+  "media_rebuilt": true,
+  "command": [
+    "run.py",
+    "deliver",
+    "--rebuild-media",
+    "--output",
+    "runs/release_20260926"
+  ]
+}

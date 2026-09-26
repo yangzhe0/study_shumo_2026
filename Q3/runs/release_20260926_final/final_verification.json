@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "manifest_files": 292,
+  "preserved_import_sources": 181,
+  "prediction": {
+    "n": 20,
+    "device": "cuda",
+    "max_strength_error": 0.0,
+    "max_probability_error": 0.0,
+    "classes_match": true
+  },
+  "evidence": {
+    "valid": {
+      "n": 728,
+      "permutation_shapley": "passed",
+      "best_windows_and_effective_iou": "passed"
+    },
+    "attachment4": {
+      "n": 20,
+      "permutation_shapley": "passed",
+      "best_windows_and_effective_iou": "passed"
+    },
+    "original_attachment4_columns_preserved": 129,
+    "status": "passed",
+    "scope": "frozen Shapley/IG and window attribution; current media is checked by verify-delivery"
+  },
+  "delivery": {
+    "status": "PASS",
+    "fresh_inference_rows": 20,
+    "selected_windows_recomputed": 40,
+    "text_spans_verified": 40,
+    "required_media_targets": 6,
+    "raw_audio_clips_verified": 6,
+    "decoded_video_frames": 18,
+    "html_cards": 20,
+    "official_feature_pooling_times_recovered": false,
+    "manual_timestamp_accuracy_measured": false,
+    "source_model_unchanged": true,
+    "published_files": 27,
+    "run": "runs/release_20260926_final"
+  }
+}

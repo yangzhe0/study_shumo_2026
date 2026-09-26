@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "tests": [
+    {
+      "mutation": "seconds",
+      "rejected": true
+    },
+    {
+      "mutation": "sample_range",
+      "rejected": true
+    }
+  ],
+  "actual_artifacts_modified": false
+}

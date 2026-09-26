@@ -1,0 +1,83 @@
+Some weights of Wav2Vec2ForCTC were not initialized from the model checkpoint at /home/yz/数学建模比赛/weights/wav2vec2 and are newly initialized: ['wav2vec2.masked_spec_embed']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+{"id": "01", "status": {"reg": "unresolved", "cls": "phrase_verified"}, "interval": {"reg": [null, null], "cls": [2.5, 4.2]}}
+{"id": "02", "status": {"reg": "phrase_verified", "cls": "phrase_verified"}, "interval": {"reg": [2.06, 2.68], "cls": [1.2, 1.92]}}
+{"id": "03", "status": {"reg": "unresolved", "cls": "phrase_verified"}, "interval": {"reg": [null, null], "cls": [4.98, 6.44]}}
+{"id": "04", "status": {"reg": "phrase_verified", "cls": "phrase_verified"}, "interval": {"reg": [2.06, 2.82], "cls": [2.06, 2.82]}}
+{"id": "05", "status": {"reg": "phrase_verified", "cls": "phrase_verified"}, "interval": {"reg": [1.282, 2.38], "cls": [1.282, 2.38]}}
+{"id": "06", "status": {"reg": "phrase_verified", "cls": "unresolved"}, "interval": {"reg": [0.6, 1.36], "cls": [null, null]}}
+{"id": "07", "status": {"reg": "unresolved", "cls": "unresolved"}, "interval": {"reg": [null, null], "cls": [null, null]}}
+{"id": "08", "status": {"reg": "phrase_verified", "cls": "phrase_verified"}, "interval": {"reg": [1.94, 4.1], "cls": [0.66, 1.72]}}
+{"id": "09", "status": {"reg": "unresolved", "cls": "unresolved"}, "interval": {"reg": [null, null], "cls": [null, null]}}
+{"id": "10", "status": {"reg": "unresolved", "cls": "unresolved"}, "interval": {"reg": [null, null], "cls": [null, null]}}
+{"id": "11", "status": {"reg": "phrase_verified", "cls": "unresolved"}, "interval": {"reg": [0.78, 3.62], "cls": [null, null]}}
+{"id": "12", "status": {"reg": "unresolved", "cls": "unresolved"}, "interval": {"reg": [null, null], "cls": [null, null]}}
+{"id": "13", "status": {"reg": "phrase_verified", "cls": "context_verified"}, "interval": {"reg": [0.1, 1.2], "cls": [3.98, 6.0825]}}
+{"id": "14", "status": {"reg": "phrase_verified", "cls": "phrase_verified"}, "interval": {"reg": [2.4, 4.1], "cls": [8.3, 9.56]}}
+{"id": "15", "status": {"reg": "unresolved", "cls": "unresolved"}, "interval": {"reg": [null, null], "cls": [null, null]}}
+{"id": "16", "status": {"reg": "unresolved", "cls": "unresolved"}, "interval": {"reg": [null, null], "cls": [null, null]}}
+{"id": "17", "status": {"reg": "unresolved", "cls": "unresolved"}, "interval": {"reg": [null, null], "cls": [null, null]}}
+{"id": "18", "status": {"reg": "unresolved", "cls": "phrase_verified"}, "interval": {"reg": [null, null], "cls": [0.64, 1.92]}}
+{"id": "19", "status": {"reg": "phrase_verified", "cls": "phrase_verified"}, "interval": {"reg": [9.04, 10.76], "cls": [9.04, 10.76]}}
+{"id": "20", "status": {"reg": "phrase_verified", "cls": "phrase_verified"}, "interval": {"reg": [8.9825, 9.6225], "cls": [0.64, 1.54]}}
+{
+  "status": "PASS",
+  "rows": 20,
+  "targets": 40,
+  "target_statuses": {
+    "unresolved": 19,
+    "phrase_verified": 20,
+    "context_verified": 1
+  },
+  "required_media": {
+    "05": {
+      "reg": {
+        "status": "phrase_verified",
+        "granularity": "phrase",
+        "start": 1.282,
+        "end": 2.38
+      },
+      "cls": {
+        "status": "phrase_verified",
+        "granularity": "phrase",
+        "start": 1.282,
+        "end": 2.38
+      }
+    },
+    "13": {
+      "reg": {
+        "status": "phrase_verified",
+        "granularity": "phrase",
+        "start": 0.1,
+        "end": 1.2
+      },
+      "cls": {
+        "status": "context_verified",
+        "granularity": "context",
+        "start": 3.98,
+        "end": 6.0825
+      }
+    },
+    "14": {
+      "reg": {
+        "status": "phrase_verified",
+        "granularity": "phrase",
+        "start": 2.4,
+        "end": 4.1
+      },
+      "cls": {
+        "status": "phrase_verified",
+        "granularity": "phrase",
+        "start": 8.3,
+        "end": 9.56
+      }
+    }
+  },
+  "baseline_fields_unchanged": 180,
+  "frozen_reference_fields_checked": 0,
+  "wrong_audio_controls": 40,
+  "false_acceptances_in_controls": 0,
+  "accuracy_measured": false,
+  "new_weights": false,
+  "elapsed_seconds": 58.072684882208705
+}

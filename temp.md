@@ -119,3 +119,76 @@
 - `latex/sections/frontmatter.tex` → `/home/yz/temp/前置正文完善_20260926T121356Z/frontmatter.tex`（前置正文完善前备份，当前文件继续使用）。
 
 - `latex/main.pdf` → `/home/yz/temp/前置正文完善_20260926T121356Z/main.pdf`（前置正文完善前备份，当前文件继续使用）。
+
+- `latex/` → `/home/yz/temp/全文改写_20260926T122101Z/latex/`（全文改写前快照，当前目录继续使用）。
+
+- `/home/yz/数学建模比赛/Q3_temp` → `/home/yz/temp/Q3_temp_20260926T133546Z`（1041个文件、4个符号链接；整目录原位重命名迁移，目录项、文件对象、大小、修改时间及链接目标一致；用于回查历史核验与实验材料）。
+
+- `/home/yz/数学建模比赛/复核报告` → `/home/yz/temp/复核报告_20260926T133546Z`（6651个文件、0个符号链接；整目录原位重命名迁移，目录项、文件对象、大小、修改时间及链接目标一致；用于回查历史核验与实验材料）。
+
+- 模板切换前完整备份：`/home/yz/数学建模比赛/latex` → `/home/yz/temp/latex_模板切换_20260926T140010Z`（工作目录保留）。
+- 旧排版覆盖文件：`/home/yz/数学建模比赛/latex/layout.tex` → `/home/yz/temp/latex_模板切换_20260926T140010Z/unused_layout.tex`；main.tex已取消引用。
+
+- 规范调整前完整备份：`/home/yz/数学建模比赛/latex` → `/home/yz/temp/latex_规范调整_20260926T140548Z`。
+- `/home/yz/数学建模比赛/latex/main.tex` → `/home/yz/temp/latex_规范调整_20260926T140548Z/archived_main.tex`。
+- `/home/yz/数学建模比赛/latex/main.pdf` → `/home/yz/temp/latex_规范调整_20260926T140548Z/archived_main.pdf`。
+- `/home/yz/数学建模比赛/latex/main.aux` → `/home/yz/temp/latex_规范调整_20260926T140548Z/archived_main.aux`。
+- `/home/yz/数学建模比赛/latex/main.log` → `/home/yz/temp/latex_规范调整_20260926T140548Z/archived_main.log`。
+- `/home/yz/数学建模比赛/latex/main.synctex.gz` → `/home/yz/temp/latex_规范调整_20260926T140548Z/archived_main.synctex.gz`。
+- `/home/yz/数学建模比赛/latex/template_compat.tex` → `/home/yz/temp/latex_规范调整_20260926T140548Z/archived_template_compat.tex`。
+
+- 恢复模板封面前的PDF副本：`/home/yz/数学建模比赛/latex/E26108560180.pdf` → `/home/yz/temp/latex_template_check_20260926/prior_without_cover.pdf`（原位已更新为含封面的版本）。
+
+- 排版调整前PDF副本：`/home/yz/数学建模比赛/latex/E26108560180.pdf` → `/home/yz/temp/latex_typography_20260926/before.pdf`（原位已更新）。
+
+- 恢复图宽及增大行距前的PDF副本：`/home/yz/数学建模比赛/latex/E26108560180.pdf` → `/home/yz/temp/latex_spacing_20260926/before.pdf`（原位已更新）。
+
+- 表注字体统一前的PDF副本：`/home/yz/数学建模比赛/latex/E26108560180.pdf` → `/home/yz/temp/latex_table_caption_20260926/before.pdf`（原位已更新）。
+
+- 引用上标修正前的PDF副本：`/home/yz/数学建模比赛/latex/E26108560180.pdf` → `/home/yz/temp/latex_citation_superscript_20260926/before.pdf`（原位已更新）。
+
+
+- LaTeX 推送前整理：当前主稿及正式图保留；以下独立旧封面、旧模板资源、候选/预览图和编译缓存移出工作目录。
+- `/home/yz/数学建模比赛/latex/封面.tex` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/封面.tex`。
+- `/home/yz/数学建模比赛/latex/封面.pdf` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/封面.pdf`。
+- `/home/yz/数学建模比赛/latex/figures/logo.pdf` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/logo.pdf`。
+- `/home/yz/数学建模比赛/latex/figures/title.pdf` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/title.pdf`。
+- `/home/yz/数学建模比赛/latex/figures/Q2/contact_sheet.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q2/contact_sheet.png`。
+- `/home/yz/数学建模比赛/latex/figures/Q1/token_to_word_candidates` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q1/token_to_word_candidates`。
+- `/home/yz/数学建模比赛/latex/figures/Q1/token_to_word_E_insert.json` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q1/token_to_word_E_insert.json`。
+- `/home/yz/数学建模比赛/latex/E26108560180.aux` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/E26108560180.aux`。
+- `/home/yz/数学建模比赛/latex/E26108560180.bbl` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/E26108560180.bbl`。
+- `/home/yz/数学建模比赛/latex/E26108560180.blg` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/E26108560180.blg`。
+- `/home/yz/数学建模比赛/latex/E26108560180.fdb_latexmk` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/E26108560180.fdb_latexmk`。
+- `/home/yz/数学建模比赛/latex/E26108560180.fls` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/E26108560180.fls`。
+- `/home/yz/数学建模比赛/latex/E26108560180.log` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/E26108560180.log`。
+- `/home/yz/数学建模比赛/latex/E26108560180.toc` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/E26108560180.toc`。
+- `/home/yz/数学建模比赛/latex/E26108560180.xdv` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/E26108560180.xdv`。
+- `/home/yz/数学建模比赛/latex/大纲/outline.aux` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/大纲/outline.aux`。
+- `/home/yz/数学建模比赛/latex/大纲/outline.fdb_latexmk` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/大纲/outline.fdb_latexmk`。
+- `/home/yz/数学建模比赛/latex/大纲/outline.fls` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/大纲/outline.fls`。
+- `/home/yz/数学建模比赛/latex/大纲/outline.log` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/大纲/outline.log`。
+- `/home/yz/数学建模比赛/latex/大纲/outline.out` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/大纲/outline.out`。
+- `/home/yz/数学建模比赛/latex/大纲/outline.xdv` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/大纲/outline.xdv`。
+
+- LaTeX 当前主稿及`sections copy`未引用的生成图副本已归档；绘图源仍在各问工程，正式正文引用图保留。
+- `/home/yz/数学建模比赛/latex/figures/Q2/08_missing_position.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q2/08_missing_position.png`。
+- `/home/yz/数学建模比赛/latex/figures/Q2/14_paired_mask_example.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q2/14_paired_mask_example.png`。
+- `/home/yz/数学建模比赛/latex/figures/common/task_overview.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/common/task_overview.png`。
+- `/home/yz/数学建模比赛/latex/figures/common/data_roles.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/common/data_roles.png`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/q3_method_overview_v2.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q3/q3_method_overview_v2.png`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/modality_effects_preview.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q3/modality_effects_preview.png`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/q3_m3_architecture_v2.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q3/q3_m3_architecture_v2.png`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/figure_B_local_dual_preview.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q3/figure_B_local_dual_preview.png`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/validation_errors.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q3/validation_errors.png`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/case_local_importance_preview.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q3/case_local_importance_preview.png`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/case_local_importance.pdf` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q3/case_local_importance.pdf`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/figure_B_local_dual.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q3/figure_B_local_dual.png`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/figure_A_modality_dual.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q3/figure_A_modality_dual.png`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/validation_errors.pdf` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q3/validation_errors.pdf`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/validation_errors_preview.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q3/validation_errors_preview.png`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/modality_effects.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q3/modality_effects.png`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/figure_C_validation_consistency_preview.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q3/figure_C_validation_consistency_preview.png`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/case_local_importance.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q3/case_local_importance.png`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/figure_C_validation_consistency.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q3/figure_C_validation_consistency.png`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/figure_A_modality_dual_preview.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q3/figure_A_modality_dual_preview.png`。

@@ -1,0 +1,252 @@
+{
+  "tested": 40,
+  "false_acceptances": 0,
+  "acoustic_evaluated": 38,
+  "length_rejected": 2,
+  "results": [
+    {
+      "official_id": "01",
+      "audio_id": "02",
+      "target": "reg",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "01",
+      "audio_id": "02",
+      "target": "cls",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "02",
+      "audio_id": "03",
+      "target": "reg",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "02",
+      "audio_id": "03",
+      "target": "cls",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "03",
+      "audio_id": "04",
+      "target": "reg",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "03",
+      "audio_id": "04",
+      "target": "cls",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "04",
+      "audio_id": "05",
+      "target": "reg",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "04",
+      "audio_id": "05",
+      "target": "cls",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "05",
+      "audio_id": "06",
+      "target": "reg",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "05",
+      "audio_id": "06",
+      "target": "cls",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "06",
+      "audio_id": "07",
+      "target": "reg",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "06",
+      "audio_id": "07",
+      "target": "cls",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "07",
+      "audio_id": "08",
+      "target": "reg",
+      "status": "unresolved",
+      "rejection": "ctc_length_infeasible",
+      "detail": "targets length is too long for CTC. Found log_probs length: 245, targets length: 335, and number of repeats: 12"
+    },
+    {
+      "official_id": "07",
+      "audio_id": "08",
+      "target": "cls",
+      "status": "unresolved",
+      "rejection": "ctc_length_infeasible",
+      "detail": "targets length is too long for CTC. Found log_probs length: 245, targets length: 335, and number of repeats: 12"
+    },
+    {
+      "official_id": "08",
+      "audio_id": "09",
+      "target": "reg",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "08",
+      "audio_id": "09",
+      "target": "cls",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "09",
+      "audio_id": "10",
+      "target": "reg",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "09",
+      "audio_id": "10",
+      "target": "cls",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "10",
+      "audio_id": "11",
+      "target": "reg",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "10",
+      "audio_id": "11",
+      "target": "cls",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "11",
+      "audio_id": "12",
+      "target": "reg",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "11",
+      "audio_id": "12",
+      "target": "cls",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "12",
+      "audio_id": "13",
+      "target": "reg",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "12",
+      "audio_id": "13",
+      "target": "cls",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "13",
+      "audio_id": "14",
+      "target": "reg",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "13",
+      "audio_id": "14",
+      "target": "cls",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "14",
+      "audio_id": "15",
+      "target": "reg",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "14",
+      "audio_id": "15",
+      "target": "cls",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "15",
+      "audio_id": "16",
+      "target": "reg",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "15",
+      "audio_id": "16",
+      "target": "cls",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "16",
+      "audio_id": "17",
+      "target": "reg",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "16",
+      "audio_id": "17",
+      "target": "cls",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "17",
+      "audio_id": "18",
+      "target": "reg",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "17",
+      "audio_id": "18",
+      "target": "cls",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "18",
+      "audio_id": "19",
+      "target": "reg",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "18",
+      "audio_id": "19",
+      "target": "cls",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "19",
+      "audio_id": "20",
+      "target": "reg",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "19",
+      "audio_id": "20",
+      "target": "cls",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "20",
+      "audio_id": "01",
+      "target": "reg",
+      "status": "unresolved"
+    },
+    {
+      "official_id": "20",
+      "audio_id": "01",
+      "target": "cls",
+      "status": "unresolved"
+    }
+  ]
+}

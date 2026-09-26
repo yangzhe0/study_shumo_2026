@@ -1,0 +1,37 @@
+{
+  "schema_version": "q1-config/2.0",
+  "window_sec": 0.5,
+  "time_unit": "integer_microseconds",
+  "presentation_policy": "honor_edit_list",
+  "official_text_policy": "immutable; ASR diagnostics only",
+  "threshold_status": "engineering_defaults_not_human_calibrated",
+  "quality": {
+    "min_speech_sec": 0.12,
+    "language_confident": 0.8,
+    "english_candidate": 0.5,
+    "asr_mean_word_probability": 0.6,
+    "asr_low_word_probability": 0.35,
+    "asr_avg_logprob_min": -1.0,
+    "asr_compression_ratio_max": 2.4,
+    "clip_fraction_max": 0.05,
+    "official_match_normal": 0.8,
+    "official_match_mismatch": 0.5,
+    "extra_word_fraction": 0.15,
+    "min_extra_words": 2
+  },
+  "alignment": {
+    "min_word_probability": 0.5,
+    "min_contiguous_matched_units": 2,
+    "min_vad_overlap_fraction": 0.1,
+    "ctc_comparison_tolerance_sec": 0.25
+  },
+  "vision": {
+    "sampling": "all_native_decoded_frames_with_original_PTS",
+    "feature": "468_landmarks_centered_and_scaled_per_frame",
+    "blur_laplacian_variance_min": 4.0,
+    "brightness_min": 8.0,
+    "brightness_max": 247.0,
+    "quality_proxy_resolution": [160, 90],
+    "threshold_status": "global_frame_proxies_not_calibrated_face_occlusion_detection"
+  }
+}

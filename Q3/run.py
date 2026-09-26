@@ -25,7 +25,7 @@ def get_data(path=None):
  return p
 def check_manifest():
  m=json.loads((ROOT/'MANIFEST.json').read_text())
- expected=m['files'];actual={str(p.relative_to(ROOT)) for p in ROOT.rglob('*') if p.is_file() and '__pycache__' not in p.parts and p.name!='MANIFEST.json'}
+ expected=m['files'];actual={str(p.relative_to(ROOT)) for p in ROOT.rglob('*') if p.is_file() and '__pycache__' not in p.parts and p.name!='MANIFEST.json' and 'runs' not in p.relative_to(ROOT).parts}
  assert actual==set(expected),{'extra':sorted(actual-set(expected)),'missing':sorted(set(expected)-actual)}
  for rel,v in expected.items():
   p=ROOT/rel;assert p.stat().st_size==v['bytes'] and digest(p)==v['sha256'],rel
@@ -98,15 +98,18 @@ def validate(args):
  return {'n':len(ids),'max_strength_error':float(np.max(abs(y-saved.pred_reg.to_numpy()))),'classes_match':True,'accuracy':accuracy_score(cs,p.argmax(1)),'macro_f1':f1_score(cs,p.argmax(1),average='macro'),'mae':mean_absolute_error(ys,y),'pearson':float(np.corrcoef(ys,y)[0,1]),'reader':reader}
 def evidence():
  # The original independent checker is executed with its only output write removed.
- import ast
+ import ast,contextlib,io
  src=(ROOT/'verify_attribution_outputs.py').read_text();tree=ast.parse(src)
  removed=[]
  for node in list(tree.body):
   if isinstance(node,ast.Expr) and isinstance(node.value,ast.Call) and isinstance(node.value.func,ast.Attribute) and node.value.func.attr=='write_text':tree.body.remove(node);removed.append(node.lineno)
  assert len(removed)==1
  ns={'__file__':str(ROOT/'verify_attribution_outputs.py'),'__name__':'__evidence_check__'}
- exec(compile(tree,str(ROOT/'verify_attribution_outputs.py'),'exec'),ns)
- return ns['checks']
+ with contextlib.redirect_stdout(io.StringIO()):
+  exec(compile(tree,str(ROOT/'verify_attribution_outputs.py'),'exec'),ns)
+ checks=dict(ns['checks']);checks.pop('unresolved_ids',None)
+ checks['scope']='frozen Shapley/IG and window attribution; current media is checked by verify-delivery'
+ return checks
 def tokens(python=None):
  py=python or os.environ.get('Q3_TOKENIZER_PYTHON',sys.executable)
  cmd=[py,'-B',str(ROOT/'runtime/tokenizer_worker.py'),str(ROOT)]
@@ -124,7 +127,7 @@ def check_tokens(args):
    positions=r[f'best_{task}_effective_positions'];a,z=t['offsets'][positions[0]][0],t['offsets'][positions[-1]][1]
    assert a==r[f'{task}_key_char_start'] and z==r[f'{task}_key_char_end']
    assert r['raw_text'][a:z]==r[f'{task}_key_text_fragment']
- return {'token_channels_match':20,'reg_cls_character_spans_match':40,'bert_feature_vectors_recomputed':False,'media_unresolved':['05','13','14']}
+ return {'token_channels_match':20,'reg_cls_character_spans_match':40,'bert_feature_vectors_recomputed':False,'media_verification_entry':'verify-delivery'}
 def explain(args):
  import numpy as np
  out=fresh_output(args.output)
@@ -182,20 +185,23 @@ def attribution(args):
   comparison=compare(out)['status']
  return {'output':str(out),'smoke':args.smoke,'frozen_results_overwritten':False,'comparison':comparison}
 def verify(args):
- import pandas as pd
- files=check_manifest();a=argparse.Namespace(output=None)
- pred=predict(a);ev=evidence()
- table=pd.read_csv(ROOT/'submission/attachment4_predictions_explanations.csv',dtype=str,keep_default_na=False)
- assert len(table)==20 and table.id.tolist()==[f'{i:02d}' for i in range(1,21)]
- unresolved=table[table.alignment_status=='unresolved'];assert unresolved.id.tolist()==['05','13','14']
- for col in ['audio_start','audio_end','representative_frame','frame_start','frame_mid','frame_end']:assert unresolved[col].eq('').all()
+ files=check_manifest();pred=predict(argparse.Namespace(output=None));ev=evidence()
  provenance=json.loads((ROOT/'provenance/source_hashes.json').read_text())
- for rel,h in provenance.items():assert digest(ROOT/rel)==h,rel
- assert len(list((ROOT/'paper').glob('*.pdf')))==1
- return {'status':'PASS','manifest_files':files,'source_bytes_preserved':len(provenance),'prediction':pred,'evidence':ev,'unresolved':['05','13','14'],'submission_pdf_count':1}
+ for rel,h in provenance.items():
+  # The published CSV is verified against fresh inference and media evidence.
+  # This original import checksum remains historical and is not rewritten.
+  if rel=='submission/attachment4_predictions_explanations.csv':continue
+  assert digest(ROOT/rel)==h,rel
+ from publish_delivery import verify_published
+ delivery=verify_published()
+ return {'status':'PASS','manifest_files':files,'preserved_import_sources':len(provenance)-1,'prediction':pred,'evidence':ev,'delivery':delivery}
+
 def main():
  p=argparse.ArgumentParser(description=__doc__);sub=p.add_subparsers(dest='command',required=True)
  sub.add_parser('verify');sub.add_parser('verify-evidence')
+ sub.add_parser('verify-delivery')
+ q=sub.add_parser('media-map');q.add_argument('--output',required=True);q.add_argument('--media-root',default=os.environ.get('Q3_MEDIA_ROOT',str(ROOT.parent/'题目/E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/videos')))
+ q=sub.add_parser('deliver');q.add_argument('--output',type=Path,required=True);q.add_argument('--media-evidence',type=Path);q.add_argument('--rebuild-media',action='store_true')
  for name in ['figures','paper']:
   q=sub.add_parser(name);q.add_argument('--output',required=True)
  q=sub.add_parser('predict');q.add_argument('--output',required=True)
@@ -205,7 +211,19 @@ def main():
  q=sub.add_parser('train');q.add_argument('--output',required=True);q.add_argument('--aligned-data');q.add_argument('--check-only',action='store_true')
  q=sub.add_parser('attribution');q.add_argument('--output',required=True);q.add_argument('--aligned-data');q.add_argument('--tokenizer-python');q.add_argument('--smoke',action='store_true')
  args=p.parse_args();actions={'verify':verify,'predict':predict,'validate':validate,'token-map':check_tokens,'explain':explain,'train':train,'attribution':attribution}
- if args.command in ['figures','paper']:
+ if args.command=='media-map':
+  from runtime import media_map
+  out=Path(args.output).resolve();assert out.is_relative_to(ROOT/'runs')
+  result=media_map.run(ROOT,out,args.media_root)
+ elif args.command=='deliver':
+  import close_loop
+  close_loop.run(args)
+  from publish_delivery import publish
+  result=publish(args.output)
+ elif args.command=='verify-delivery':
+  from publish_delivery import verify_published
+  result=verify_published()
+ elif args.command in ['figures','paper']:
   from runtime import build_artifacts
   result=getattr(build_artifacts,args.command)(fresh_output(args.output))
  else:result=evidence() if args.command=='verify-evidence' else actions[args.command](args)

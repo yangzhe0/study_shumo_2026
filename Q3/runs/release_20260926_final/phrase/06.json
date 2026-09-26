@@ -1,0 +1,2786 @@
+{
+  "id": "06",
+  "ctc_runs": [
+    {
+      "padding": 0.0,
+      "words": [
+        {
+          "word": "IF",
+          "normalized": "IF",
+          "char_start": 0,
+          "char_end": 2,
+          "start": 0.5425,
+          "end": 0.6025,
+          "score": 0.942188948392868
+        },
+        {
+          "word": "YOU'RE",
+          "normalized": "YOURE",
+          "char_start": 3,
+          "char_end": 9,
+          "start": 0.6225,
+          "end": 0.7625,
+          "score": 0.741630032658577
+        },
+        {
+          "word": "A",
+          "normalized": "A",
+          "char_start": 10,
+          "char_end": 11,
+          "start": 0.7825,
+          "end": 0.8025,
+          "score": 0.0029674319084733725
+        },
+        {
+          "word": "FAN",
+          "normalized": "FAN",
+          "char_start": 12,
+          "char_end": 15,
+          "start": 0.8225,
+          "end": 0.9425,
+          "score": 0.6299533140457546
+        },
+        {
+          "word": "OF",
+          "normalized": "OF",
+          "char_start": 16,
+          "char_end": 18,
+          "start": 1.0225,
+          "end": 1.0625,
+          "score": 0.8890816867351532
+        },
+        {
+          "word": "DANCING",
+          "normalized": "DANCING",
+          "char_start": 19,
+          "char_end": 26,
+          "start": 1.1025,
+          "end": 1.4825,
+          "score": 0.9856137207576207
+        },
+        {
+          "word": "IN",
+          "normalized": "IN",
+          "char_start": 27,
+          "char_end": 29,
+          "start": 1.5425,
+          "end": 1.5825,
+          "score": 0.9207930862903595
+        },
+        {
+          "word": "THAT",
+          "normalized": "THAT",
+          "char_start": 30,
+          "char_end": 34,
+          "start": 1.6425,
+          "end": 1.7825,
+          "score": 0.986186295747757
+        },
+        {
+          "word": "SENSE",
+          "normalized": "SENSE",
+          "char_start": 35,
+          "char_end": 40,
+          "start": 1.8425,
+          "end": 2.0825,
+          "score": 0.9342051148414612
+        },
+        {
+          "word": "JUST",
+          "normalized": "JUST",
+          "char_start": 42,
+          "char_end": 46,
+          "start": 2.1425,
+          "end": 2.3025,
+          "score": 0.9875518679618835
+        },
+        {
+          "word": "LIKE",
+          "normalized": "LIKE",
+          "char_start": 47,
+          "char_end": 51,
+          "start": 2.3425,
+          "end": 2.4625,
+          "score": 0.9981816411018372
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 52,
+          "char_end": 54,
+          "start": 2.5225,
+          "end": 2.5825,
+          "score": 0.7285630851984024
+        },
+        {
+          "word": "WATCH",
+          "normalized": "WATCH",
+          "char_start": 55,
+          "char_end": 60,
+          "start": 2.6625,
+          "end": 2.8625,
+          "score": 0.990760338306427
+        },
+        {
+          "word": "PEOPLE",
+          "normalized": "PEOPLE",
+          "char_start": 61,
+          "char_end": 67,
+          "start": 2.9425,
+          "end": 3.1625,
+          "score": 0.9598485430081686
+        },
+        {
+          "word": "DANCE",
+          "normalized": "DANCE",
+          "char_start": 68,
+          "char_end": 73,
+          "start": 3.2225,
+          "end": 3.5225,
+          "score": 0.9995192885398865
+        },
+        {
+          "word": "SEE",
+          "normalized": "SEE",
+          "char_start": 75,
+          "char_end": 78,
+          "start": 3.7225,
+          "end": 3.8625,
+          "score": 0.9910667339960734
+        },
+        {
+          "word": "IMPRESSIVE",
+          "normalized": "IMPRESSIVE",
+          "char_start": 79,
+          "char_end": 89,
+          "start": 3.9625,
+          "end": 4.4025,
+          "score": 0.9568000555038452
+        },
+        {
+          "word": "DANCE",
+          "normalized": "DANCE",
+          "char_start": 90,
+          "char_end": 95,
+          "start": 4.4625,
+          "end": 4.7025,
+          "score": 0.9420898199081421
+        },
+        {
+          "word": "MOVES",
+          "normalized": "MOVES",
+          "char_start": 96,
+          "char_end": 101,
+          "start": 4.8425,
+          "end": 5.1225,
+          "score": 0.9583696365356446
+        },
+        {
+          "word": "THEN",
+          "normalized": "THEN",
+          "char_start": 102,
+          "char_end": 106,
+          "start": 5.5825,
+          "end": 5.6825,
+          "score": 0.5046100539620966
+        },
+        {
+          "word": "YOU",
+          "normalized": "YOU",
+          "char_start": 107,
+          "char_end": 110,
+          "start": 5.7225,
+          "end": 5.7825,
+          "score": 0.998295783996582
+        },
+        {
+          "word": "MIGHT",
+          "normalized": "MIGHT",
+          "char_start": 111,
+          "char_end": 116,
+          "start": 5.8225,
+          "end": 5.9625,
+          "score": 0.9924289345741272
+        },
+        {
+          "word": "WANT",
+          "normalized": "WANT",
+          "char_start": 117,
+          "char_end": 121,
+          "start": 5.9825,
+          "end": 6.0825,
+          "score": 0.6324629571317928
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 122,
+          "char_end": 124,
+          "start": 6.1025,
+          "end": 6.1425,
+          "score": 0.477310797438804
+        },
+        {
+          "word": "CHECK",
+          "normalized": "CHECK",
+          "char_start": 125,
+          "char_end": 130,
+          "start": 6.1625,
+          "end": 6.2825,
+          "score": 0.18850959117989988
+        },
+        {
+          "word": "OUT",
+          "normalized": "OUT",
+          "char_start": 131,
+          "char_end": 134,
+          "start": 6.3225,
+          "end": 6.3825,
+          "score": 0.03199962666258216
+        },
+        {
+          "word": "THIS",
+          "normalized": "THIS",
+          "char_start": 135,
+          "char_end": 139,
+          "start": 6.4025,
+          "end": 6.4825,
+          "score": 0.05265090428292751
+        },
+        {
+          "word": "MOVIE",
+          "normalized": "MOVIE",
+          "char_start": 140,
+          "char_end": 145,
+          "start": 6.5425,
+          "end": 6.7225,
+          "score": 0.22555376812815667
+        },
+        {
+          "word": "SOLELY",
+          "normalized": "SOLELY",
+          "char_start": 146,
+          "char_end": 152,
+          "start": 6.8025,
+          "end": 7.1225,
+          "score": 0.9829185704390208
+        },
+        {
+          "word": "FOR",
+          "normalized": "FOR",
+          "char_start": 153,
+          "char_end": 156,
+          "start": 7.2225,
+          "end": 7.3225,
+          "score": 0.9982829093933105
+        },
+        {
+          "word": "THAT",
+          "normalized": "THAT",
+          "char_start": 157,
+          "char_end": 161,
+          "start": 7.3825,
+          "end": 7.6425,
+          "score": 0.8223227113485336
+        }
+      ],
+      "greedy": "IF YOU'RE FAN OF DANCING IN THAT SENSE JUST LIKE THE WATCH PEOPLE DANCE SEE IMPRESSIVE DANCE MOVES THAT YOU MIGHT WANT COHAVE Y SOLELY FOR THAT"
+    },
+    {
+      "padding": 0.5,
+      "words": [
+        {
+          "word": "IF",
+          "normalized": "IF",
+          "char_start": 0,
+          "char_end": 2,
+          "start": 0.5625,
+          "end": 0.6025,
+          "score": 0.9957954287528992
+        },
+        {
+          "word": "YOU'RE",
+          "normalized": "YOURE",
+          "char_start": 3,
+          "char_end": 9,
+          "start": 0.6225,
+          "end": 0.7625,
+          "score": 0.665998600384531
+        },
+        {
+          "word": "A",
+          "normalized": "A",
+          "char_start": 10,
+          "char_end": 11,
+          "start": 0.7825,
+          "end": 0.8025,
+          "score": 0.0012851824285462499
+        },
+        {
+          "word": "FAN",
+          "normalized": "FAN",
+          "char_start": 12,
+          "char_end": 15,
+          "start": 0.8225,
+          "end": 0.9424999999999999,
+          "score": 0.6276153135889521
+        },
+        {
+          "word": "OF",
+          "normalized": "OF",
+          "char_start": 16,
+          "char_end": 18,
+          "start": 1.0225,
+          "end": 1.0625,
+          "score": 0.870464026927948
+        },
+        {
+          "word": "DANCING",
+          "normalized": "DANCING",
+          "char_start": 19,
+          "char_end": 26,
+          "start": 1.1225,
+          "end": 1.4825,
+          "score": 0.9736368826457432
+        },
+        {
+          "word": "IN",
+          "normalized": "IN",
+          "char_start": 27,
+          "char_end": 29,
+          "start": 1.5425,
+          "end": 1.5825,
+          "score": 0.8768341541290283
+        },
+        {
+          "word": "THAT",
+          "normalized": "THAT",
+          "char_start": 30,
+          "char_end": 34,
+          "start": 1.6425,
+          "end": 1.7825000000000002,
+          "score": 0.9573485553264618
+        },
+        {
+          "word": "SENSE",
+          "normalized": "SENSE",
+          "char_start": 35,
+          "char_end": 40,
+          "start": 1.8424999999999998,
+          "end": 2.0825,
+          "score": 0.9241473793983459
+        },
+        {
+          "word": "JUST",
+          "normalized": "JUST",
+          "char_start": 42,
+          "char_end": 46,
+          "start": 2.1425,
+          "end": 2.3025,
+          "score": 0.9816116243600845
+        },
+        {
+          "word": "LIKE",
+          "normalized": "LIKE",
+          "char_start": 47,
+          "char_end": 51,
+          "start": 2.3425,
+          "end": 2.4625,
+          "score": 0.9985487163066864
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 52,
+          "char_end": 54,
+          "start": 2.5225,
+          "end": 2.5825,
+          "score": 0.7048788666725159
+        },
+        {
+          "word": "WATCH",
+          "normalized": "WATCH",
+          "char_start": 55,
+          "char_end": 60,
+          "start": 2.6625,
+          "end": 2.8625,
+          "score": 0.985564136505127
+        },
+        {
+          "word": "PEOPLE",
+          "normalized": "PEOPLE",
+          "char_start": 61,
+          "char_end": 67,
+          "start": 2.9425,
+          "end": 3.1625,
+          "score": 0.9998144507408142
+        },
+        {
+          "word": "DANCE",
+          "normalized": "DANCE",
+          "char_start": 68,
+          "char_end": 73,
+          "start": 3.2225,
+          "end": 3.5225,
+          "score": 0.9994339346885681
+        },
+        {
+          "word": "SEE",
+          "normalized": "SEE",
+          "char_start": 75,
+          "char_end": 78,
+          "start": 3.7225,
+          "end": 3.8625,
+          "score": 0.9915162126223246
+        },
+        {
+          "word": "IMPRESSIVE",
+          "normalized": "IMPRESSIVE",
+          "char_start": 79,
+          "char_end": 89,
+          "start": 3.9625000000000004,
+          "end": 4.4025,
+          "score": 0.9652912199497223
+        },
+        {
+          "word": "DANCE",
+          "normalized": "DANCE",
+          "char_start": 90,
+          "char_end": 95,
+          "start": 4.4625,
+          "end": 4.7025,
+          "score": 0.9627278208732605
+        },
+        {
+          "word": "MOVES",
+          "normalized": "MOVES",
+          "char_start": 96,
+          "char_end": 101,
+          "start": 4.8425,
+          "end": 5.1225,
+          "score": 0.9654058337211608
+        },
+        {
+          "word": "THEN",
+          "normalized": "THEN",
+          "char_start": 102,
+          "char_end": 106,
+          "start": 5.5825,
+          "end": 5.6825,
+          "score": 0.5088591384701431
+        },
+        {
+          "word": "YOU",
+          "normalized": "YOU",
+          "char_start": 107,
+          "char_end": 110,
+          "start": 5.7225,
+          "end": 5.7825,
+          "score": 0.9959495266278585
+        },
+        {
+          "word": "MIGHT",
+          "normalized": "MIGHT",
+          "char_start": 111,
+          "char_end": 116,
+          "start": 5.8225,
+          "end": 5.9625,
+          "score": 0.9931092381477356
+        },
+        {
+          "word": "WANT",
+          "normalized": "WANT",
+          "char_start": 117,
+          "char_end": 121,
+          "start": 6.0025,
+          "end": 6.1225,
+          "score": 0.947892352938652
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 122,
+          "char_end": 124,
+          "start": 6.1625,
+          "end": 6.2225,
+          "score": 0.21598201990127563
+        },
+        {
+          "word": "CHECK",
+          "normalized": "CHECK",
+          "char_start": 125,
+          "char_end": 130,
+          "start": 6.2825,
+          "end": 6.4025,
+          "score": 0.15245576961897314
+        },
+        {
+          "word": "OUT",
+          "normalized": "OUT",
+          "char_start": 131,
+          "char_end": 134,
+          "start": 6.4225,
+          "end": 6.4825,
+          "score": 0.004996831218401591
+        },
+        {
+          "word": "THIS",
+          "normalized": "THIS",
+          "char_start": 135,
+          "char_end": 139,
+          "start": 6.5425,
+          "end": 6.6225,
+          "score": 0.015677442446758505
+        },
+        {
+          "word": "MOVIE",
+          "normalized": "MOVIE",
+          "char_start": 140,
+          "char_end": 145,
+          "start": 6.6425,
+          "end": 6.7425,
+          "score": 0.030815637309569866
+        },
+        {
+          "word": "SOLELY",
+          "normalized": "SOLELY",
+          "char_start": 146,
+          "char_end": 152,
+          "start": 6.8025,
+          "end": 7.1225,
+          "score": 0.9846061567465464
+        },
+        {
+          "word": "FOR",
+          "normalized": "FOR",
+          "char_start": 153,
+          "char_end": 156,
+          "start": 7.2225,
+          "end": 7.3225,
+          "score": 0.9973836739857992
+        },
+        {
+          "word": "THAT",
+          "normalized": "THAT",
+          "char_start": 157,
+          "char_end": 161,
+          "start": 7.3825,
+          "end": 7.6425,
+          "score": 0.8220306485891342
+        }
+      ],
+      "greedy": "IF YOURE FAN OF DANCING IN THAT SENSE JUST LIKE THE WATCH PEOPLE DANCE SEE IMPRESSIVE DANCE MOVES THAT YOU MIGHT WANT CHHAVE MY SOLELY FOR THAT THE"
+    },
+    {
+      "padding": 1.0,
+      "words": [
+        {
+          "word": "IF",
+          "normalized": "IF",
+          "char_start": 0,
+          "char_end": 2,
+          "start": 0.5625,
+          "end": 0.6025,
+          "score": 0.9958676099777222
+        },
+        {
+          "word": "YOU'RE",
+          "normalized": "YOURE",
+          "char_start": 3,
+          "char_end": 9,
+          "start": 0.6225,
+          "end": 0.7825,
+          "score": 0.7746681123971939
+        },
+        {
+          "word": "A",
+          "normalized": "A",
+          "char_start": 10,
+          "char_end": 11,
+          "start": 0.8025,
+          "end": 0.8225,
+          "score": 1.2137253179389518e-05
+        },
+        {
+          "word": "FAN",
+          "normalized": "FAN",
+          "char_start": 12,
+          "char_end": 15,
+          "start": 0.8425,
+          "end": 0.9424999999999999,
+          "score": 0.6208991636328088
+        },
+        {
+          "word": "OF",
+          "normalized": "OF",
+          "char_start": 16,
+          "char_end": 18,
+          "start": 1.0225,
+          "end": 1.0625,
+          "score": 0.8638152480125427
+        },
+        {
+          "word": "DANCING",
+          "normalized": "DANCING",
+          "char_start": 19,
+          "char_end": 26,
+          "start": 1.1225,
+          "end": 1.4825,
+          "score": 0.9996579119137355
+        },
+        {
+          "word": "IN",
+          "normalized": "IN",
+          "char_start": 27,
+          "char_end": 29,
+          "start": 1.5425,
+          "end": 1.5825,
+          "score": 0.8142769634723663
+        },
+        {
+          "word": "THAT",
+          "normalized": "THAT",
+          "char_start": 30,
+          "char_end": 34,
+          "start": 1.6425,
+          "end": 1.7825000000000002,
+          "score": 0.9906193017959595
+        },
+        {
+          "word": "SENSE",
+          "normalized": "SENSE",
+          "char_start": 35,
+          "char_end": 40,
+          "start": 1.8424999999999998,
+          "end": 2.0825,
+          "score": 0.9100918054580689
+        },
+        {
+          "word": "JUST",
+          "normalized": "JUST",
+          "char_start": 42,
+          "char_end": 46,
+          "start": 2.1425,
+          "end": 2.3025,
+          "score": 0.9812376201152802
+        },
+        {
+          "word": "LIKE",
+          "normalized": "LIKE",
+          "char_start": 47,
+          "char_end": 51,
+          "start": 2.3425,
+          "end": 2.4625,
+          "score": 0.9986166656017303
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 52,
+          "char_end": 54,
+          "start": 2.5225,
+          "end": 2.5825,
+          "score": 0.6874291449785233
+        },
+        {
+          "word": "WATCH",
+          "normalized": "WATCH",
+          "char_start": 55,
+          "char_end": 60,
+          "start": 2.6625,
+          "end": 2.8625,
+          "score": 0.9785657405853272
+        },
+        {
+          "word": "PEOPLE",
+          "normalized": "PEOPLE",
+          "char_start": 61,
+          "char_end": 67,
+          "start": 2.9425,
+          "end": 3.1624999999999996,
+          "score": 0.9998192091782888
+        },
+        {
+          "word": "DANCE",
+          "normalized": "DANCE",
+          "char_start": 68,
+          "char_end": 73,
+          "start": 3.2225,
+          "end": 3.5225,
+          "score": 0.9993571281433106
+        },
+        {
+          "word": "SEE",
+          "normalized": "SEE",
+          "char_start": 75,
+          "char_end": 78,
+          "start": 3.7225,
+          "end": 3.8625,
+          "score": 0.9916648467381796
+        },
+        {
+          "word": "IMPRESSIVE",
+          "normalized": "IMPRESSIVE",
+          "char_start": 79,
+          "char_end": 89,
+          "start": 3.9625000000000004,
+          "end": 4.4025,
+          "score": 0.955040431022644
+        },
+        {
+          "word": "DANCE",
+          "normalized": "DANCE",
+          "char_start": 90,
+          "char_end": 95,
+          "start": 4.4625,
+          "end": 4.7025,
+          "score": 0.9750500440597534
+        },
+        {
+          "word": "MOVES",
+          "normalized": "MOVES",
+          "char_start": 96,
+          "char_end": 101,
+          "start": 4.8425,
+          "end": 5.1225,
+          "score": 0.9650625348091125
+        },
+        {
+          "word": "THEN",
+          "normalized": "THEN",
+          "char_start": 102,
+          "char_end": 106,
+          "start": 5.5825,
+          "end": 5.6825,
+          "score": 0.5107692973688245
+        },
+        {
+          "word": "YOU",
+          "normalized": "YOU",
+          "char_start": 107,
+          "char_end": 110,
+          "start": 5.7225,
+          "end": 5.7825,
+          "score": 0.9952906171480814
+        },
+        {
+          "word": "MIGHT",
+          "normalized": "MIGHT",
+          "char_start": 111,
+          "char_end": 116,
+          "start": 5.8225,
+          "end": 5.9625,
+          "score": 0.9919908523559571
+        },
+        {
+          "word": "WANT",
+          "normalized": "WANT",
+          "char_start": 117,
+          "char_end": 121,
+          "start": 6.0025,
+          "end": 6.1225,
+          "score": 0.9683567136526108
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 122,
+          "char_end": 124,
+          "start": 6.1625,
+          "end": 6.2225,
+          "score": 0.19465645402669907
+        },
+        {
+          "word": "CHECK",
+          "normalized": "CHECK",
+          "char_start": 125,
+          "char_end": 130,
+          "start": 6.2825,
+          "end": 6.4025,
+          "score": 0.15124670416116714
+        },
+        {
+          "word": "OUT",
+          "normalized": "OUT",
+          "char_start": 131,
+          "char_end": 134,
+          "start": 6.4225,
+          "end": 6.4825,
+          "score": 0.004069188493303955
+        },
+        {
+          "word": "THIS",
+          "normalized": "THIS",
+          "char_start": 135,
+          "char_end": 139,
+          "start": 6.5425,
+          "end": 6.6225,
+          "score": 0.0163073768853792
+        },
+        {
+          "word": "MOVIE",
+          "normalized": "MOVIE",
+          "char_start": 140,
+          "char_end": 145,
+          "start": 6.6425,
+          "end": 6.7425,
+          "score": 0.04092746484093368
+        },
+        {
+          "word": "SOLELY",
+          "normalized": "SOLELY",
+          "char_start": 146,
+          "char_end": 152,
+          "start": 6.8025,
+          "end": 7.1225000000000005,
+          "score": 0.9850688974062601
+        },
+        {
+          "word": "FOR",
+          "normalized": "FOR",
+          "char_start": 153,
+          "char_end": 156,
+          "start": 7.2225,
+          "end": 7.3225,
+          "score": 0.9970904390017191
+        },
+        {
+          "word": "THAT",
+          "normalized": "THAT",
+          "char_start": 157,
+          "char_end": 161,
+          "start": 7.3825,
+          "end": 7.6425,
+          "score": 0.8322214558720589
+        }
+      ],
+      "greedy": "IF YOURE FAN OF DANCING IN THAT SENSE JUST LIKE THE WATCH PEOPLE DANCE SEE IMPRESSIVE DANCE MOVES THAT YOU MIGHT WANT CH HAVE MVY SOLELY FOR THAT"
+    }
+  ],
+  "alternatives": {
+    "reg": {
+      "whole_phrase": {
+        "status": "phrase_verified",
+        "word_status": "uncertain",
+        "audio_start": 0.6,
+        "audio_end": 1.36,
+        "frames": [
+          {
+            "position": "start",
+            "index": 18,
+            "pts": 0.6,
+            "absolute_pts": 0.6
+          },
+          {
+            "position": "mid",
+            "index": 29,
+            "pts": 0.966667,
+            "absolute_pts": 0.966667
+          },
+          {
+            "position": "end",
+            "index": 40,
+            "pts": 1.333333,
+            "absolute_pts": 1.333333
+          }
+        ],
+        "reasons": [],
+        "candidates": [
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              0.6,
+              1.36
+            ],
+            "interval": [
+              0.6,
+              1.36
+            ],
+            "words": [
+              {
+                "word": "YOU'RE",
+                "normalized": "YOURE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 0.6,
+                "end": 0.72,
+                "probability": 0.8969703912734985,
+                "raw_start": 0.6,
+                "raw_end": 0.72
+              },
+              {
+                "word": "A",
+                "normalized": "A",
+                "char_start": 1,
+                "char_end": 2,
+                "start": 0.72,
+                "end": 0.8,
+                "probability": 0.9550058245658875,
+                "raw_start": 0.72,
+                "raw_end": 0.8
+              },
+              {
+                "word": "FAN",
+                "normalized": "FAN",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 0.8,
+                "end": 0.92,
+                "probability": 0.9984729886054993,
+                "raw_start": 0.8,
+                "raw_end": 0.92
+              },
+              {
+                "word": "OF",
+                "normalized": "OF",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 0.92,
+                "end": 1.06,
+                "probability": 0.9944169521331787,
+                "raw_start": 0.92,
+                "raw_end": 1.06
+              },
+              {
+                "word": "DANCING",
+                "normalized": "DANCING",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 1.06,
+                "end": 1.36,
+                "probability": 0.9444960951805115,
+                "raw_start": 1.06,
+                "raw_end": 1.36
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              0.6225,
+              1.4825
+            ],
+            "ctc_mean_score": 0.6498492372211158,
+            "endpoint_delta": 0.12249999999999983,
+            "word_delta": 0.12249999999999983,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.9578724503517151
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              0.6,
+              1.36
+            ],
+            "interval": [
+              0.6,
+              1.36
+            ],
+            "words": [
+              {
+                "word": "YOU'RE",
+                "normalized": "YOURE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 0.6,
+                "end": 0.72,
+                "probability": 0.8969703912734985,
+                "raw_start": 0.6,
+                "raw_end": 0.72
+              },
+              {
+                "word": "A",
+                "normalized": "A",
+                "char_start": 1,
+                "char_end": 2,
+                "start": 0.72,
+                "end": 0.8,
+                "probability": 0.9550058245658875,
+                "raw_start": 0.72,
+                "raw_end": 0.8
+              },
+              {
+                "word": "FAN",
+                "normalized": "FAN",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 0.8,
+                "end": 0.92,
+                "probability": 0.9984729886054993,
+                "raw_start": 0.8,
+                "raw_end": 0.92
+              },
+              {
+                "word": "OF",
+                "normalized": "OF",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 0.92,
+                "end": 1.06,
+                "probability": 0.9944169521331787,
+                "raw_start": 0.92,
+                "raw_end": 1.06
+              },
+              {
+                "word": "DANCING",
+                "normalized": "DANCING",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 1.06,
+                "end": 1.36,
+                "probability": 0.9444960951805115,
+                "raw_start": 1.06,
+                "raw_end": 1.36
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              0.6225,
+              1.4825
+            ],
+            "ctc_mean_score": 0.6278000011951441,
+            "endpoint_delta": 0.12249999999999983,
+            "word_delta": 0.12249999999999983,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.9578724503517151
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              0.6,
+              1.36
+            ],
+            "interval": [
+              0.6,
+              1.36
+            ],
+            "words": [
+              {
+                "word": "YOU'RE",
+                "normalized": "YOURE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 0.6,
+                "end": 0.72,
+                "probability": 0.8969703912734985,
+                "raw_start": 0.6,
+                "raw_end": 0.72
+              },
+              {
+                "word": "A",
+                "normalized": "A",
+                "char_start": 1,
+                "char_end": 2,
+                "start": 0.72,
+                "end": 0.8,
+                "probability": 0.9550058245658875,
+                "raw_start": 0.72,
+                "raw_end": 0.8
+              },
+              {
+                "word": "FAN",
+                "normalized": "FAN",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 0.8,
+                "end": 0.92,
+                "probability": 0.9984729886054993,
+                "raw_start": 0.8,
+                "raw_end": 0.92
+              },
+              {
+                "word": "OF",
+                "normalized": "OF",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 0.92,
+                "end": 1.06,
+                "probability": 0.9944169521331787,
+                "raw_start": 0.92,
+                "raw_end": 1.06
+              },
+              {
+                "word": "DANCING",
+                "normalized": "DANCING",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 1.06,
+                "end": 1.36,
+                "probability": 0.9444960951805115,
+                "raw_start": 1.06,
+                "raw_end": 1.36
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              0.6225,
+              1.4825
+            ],
+            "ctc_mean_score": 0.6518105146418921,
+            "endpoint_delta": 0.12249999999999983,
+            "word_delta": 0.12249999999999983,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.9578724503517151
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              0.6200000000000001,
+              1.34
+            ],
+            "interval": [
+              0.6200000000000001,
+              1.34
+            ],
+            "words": [
+              {
+                "word": "YOU'RE",
+                "normalized": "YOURE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 0.6200000000000001,
+                "end": 0.72,
+                "probability": 0.8706369400024414,
+                "raw_start": 0.6200000000000001,
+                "raw_end": 0.72
+              },
+              {
+                "word": "A",
+                "normalized": "A",
+                "char_start": 1,
+                "char_end": 2,
+                "start": 0.72,
+                "end": 0.8,
+                "probability": 0.9663686156272888,
+                "raw_start": 0.72,
+                "raw_end": 0.8
+              },
+              {
+                "word": "FAN",
+                "normalized": "FAN",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 0.8,
+                "end": 0.9199999999999999,
+                "probability": 0.9984070658683777,
+                "raw_start": 0.8,
+                "raw_end": 0.9199999999999999
+              },
+              {
+                "word": "OF",
+                "normalized": "OF",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 0.9199999999999999,
+                "end": 1.06,
+                "probability": 0.9961589574813843,
+                "raw_start": 0.9199999999999999,
+                "raw_end": 1.06
+              },
+              {
+                "word": "DANCING",
+                "normalized": "DANCING",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 1.06,
+                "end": 1.34,
+                "probability": 0.9508682489395142,
+                "raw_start": 1.06,
+                "raw_end": 1.34
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              0.6225,
+              1.4825
+            ],
+            "ctc_mean_score": 0.6498492372211158,
+            "endpoint_delta": 0.14249999999999985,
+            "word_delta": 0.14249999999999985,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.9564879655838012
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              0.6200000000000001,
+              1.34
+            ],
+            "interval": [
+              0.6200000000000001,
+              1.34
+            ],
+            "words": [
+              {
+                "word": "YOU'RE",
+                "normalized": "YOURE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 0.6200000000000001,
+                "end": 0.72,
+                "probability": 0.8706369400024414,
+                "raw_start": 0.6200000000000001,
+                "raw_end": 0.72
+              },
+              {
+                "word": "A",
+                "normalized": "A",
+                "char_start": 1,
+                "char_end": 2,
+                "start": 0.72,
+                "end": 0.8,
+                "probability": 0.9663686156272888,
+                "raw_start": 0.72,
+                "raw_end": 0.8
+              },
+              {
+                "word": "FAN",
+                "normalized": "FAN",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 0.8,
+                "end": 0.9199999999999999,
+                "probability": 0.9984070658683777,
+                "raw_start": 0.8,
+                "raw_end": 0.9199999999999999
+              },
+              {
+                "word": "OF",
+                "normalized": "OF",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 0.9199999999999999,
+                "end": 1.06,
+                "probability": 0.9961589574813843,
+                "raw_start": 0.9199999999999999,
+                "raw_end": 1.06
+              },
+              {
+                "word": "DANCING",
+                "normalized": "DANCING",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 1.06,
+                "end": 1.34,
+                "probability": 0.9508682489395142,
+                "raw_start": 1.06,
+                "raw_end": 1.34
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              0.6225,
+              1.4825
+            ],
+            "ctc_mean_score": 0.6278000011951441,
+            "endpoint_delta": 0.14249999999999985,
+            "word_delta": 0.14249999999999985,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.9564879655838012
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              0.6200000000000001,
+              1.34
+            ],
+            "interval": [
+              0.6200000000000001,
+              1.34
+            ],
+            "words": [
+              {
+                "word": "YOU'RE",
+                "normalized": "YOURE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 0.6200000000000001,
+                "end": 0.72,
+                "probability": 0.8706369400024414,
+                "raw_start": 0.6200000000000001,
+                "raw_end": 0.72
+              },
+              {
+                "word": "A",
+                "normalized": "A",
+                "char_start": 1,
+                "char_end": 2,
+                "start": 0.72,
+                "end": 0.8,
+                "probability": 0.9663686156272888,
+                "raw_start": 0.72,
+                "raw_end": 0.8
+              },
+              {
+                "word": "FAN",
+                "normalized": "FAN",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 0.8,
+                "end": 0.9199999999999999,
+                "probability": 0.9984070658683777,
+                "raw_start": 0.8,
+                "raw_end": 0.9199999999999999
+              },
+              {
+                "word": "OF",
+                "normalized": "OF",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 0.9199999999999999,
+                "end": 1.06,
+                "probability": 0.9961589574813843,
+                "raw_start": 0.9199999999999999,
+                "raw_end": 1.06
+              },
+              {
+                "word": "DANCING",
+                "normalized": "DANCING",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 1.06,
+                "end": 1.34,
+                "probability": 0.9508682489395142,
+                "raw_start": 1.06,
+                "raw_end": 1.34
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              0.6225,
+              1.4825
+            ],
+            "ctc_mean_score": 0.6518105146418921,
+            "endpoint_delta": 0.14249999999999985,
+            "word_delta": 0.14249999999999985,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.9564879655838012
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              0.6200000000000001,
+              1.3599999999999999
+            ],
+            "interval": [
+              0.6200000000000001,
+              1.3599999999999999
+            ],
+            "words": [
+              {
+                "word": "YOU'RE",
+                "normalized": "YOURE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 0.6200000000000001,
+                "end": 0.72,
+                "probability": 0.9028133451938629,
+                "raw_start": 0.6200000000000001,
+                "raw_end": 0.72
+              },
+              {
+                "word": "A",
+                "normalized": "A",
+                "char_start": 1,
+                "char_end": 2,
+                "start": 0.72,
+                "end": 0.8,
+                "probability": 0.9556318521499634,
+                "raw_start": 0.72,
+                "raw_end": 0.8
+              },
+              {
+                "word": "FAN",
+                "normalized": "FAN",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 0.8,
+                "end": 0.9199999999999999,
+                "probability": 0.9985207915306091,
+                "raw_start": 0.8,
+                "raw_end": 0.9199999999999999
+              },
+              {
+                "word": "OF",
+                "normalized": "OF",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 0.9199999999999999,
+                "end": 1.06,
+                "probability": 0.9958368539810181,
+                "raw_start": 0.9199999999999999,
+                "raw_end": 1.06
+              },
+              {
+                "word": "DANCING",
+                "normalized": "DANCING",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 1.06,
+                "end": 1.3599999999999999,
+                "probability": 0.9489110708236694,
+                "raw_start": 1.06,
+                "raw_end": 1.3599999999999999
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              0.6225,
+              1.4825
+            ],
+            "ctc_mean_score": 0.6498492372211158,
+            "endpoint_delta": 0.12250000000000005,
+            "word_delta": 0.12250000000000005,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.9603427827358246
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              0.6200000000000001,
+              1.3599999999999999
+            ],
+            "interval": [
+              0.6200000000000001,
+              1.3599999999999999
+            ],
+            "words": [
+              {
+                "word": "YOU'RE",
+                "normalized": "YOURE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 0.6200000000000001,
+                "end": 0.72,
+                "probability": 0.9028133451938629,
+                "raw_start": 0.6200000000000001,
+                "raw_end": 0.72
+              },
+              {
+                "word": "A",
+                "normalized": "A",
+                "char_start": 1,
+                "char_end": 2,
+                "start": 0.72,
+                "end": 0.8,
+                "probability": 0.9556318521499634,
+                "raw_start": 0.72,
+                "raw_end": 0.8
+              },
+              {
+                "word": "FAN",
+                "normalized": "FAN",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 0.8,
+                "end": 0.9199999999999999,
+                "probability": 0.9985207915306091,
+                "raw_start": 0.8,
+                "raw_end": 0.9199999999999999
+              },
+              {
+                "word": "OF",
+                "normalized": "OF",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 0.9199999999999999,
+                "end": 1.06,
+                "probability": 0.9958368539810181,
+                "raw_start": 0.9199999999999999,
+                "raw_end": 1.06
+              },
+              {
+                "word": "DANCING",
+                "normalized": "DANCING",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 1.06,
+                "end": 1.3599999999999999,
+                "probability": 0.9489110708236694,
+                "raw_start": 1.06,
+                "raw_end": 1.3599999999999999
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              0.6225,
+              1.4825
+            ],
+            "ctc_mean_score": 0.6278000011951441,
+            "endpoint_delta": 0.12250000000000005,
+            "word_delta": 0.12250000000000005,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.9603427827358246
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              0.6200000000000001,
+              1.3599999999999999
+            ],
+            "interval": [
+              0.6200000000000001,
+              1.3599999999999999
+            ],
+            "words": [
+              {
+                "word": "YOU'RE",
+                "normalized": "YOURE",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 0.6200000000000001,
+                "end": 0.72,
+                "probability": 0.9028133451938629,
+                "raw_start": 0.6200000000000001,
+                "raw_end": 0.72
+              },
+              {
+                "word": "A",
+                "normalized": "A",
+                "char_start": 1,
+                "char_end": 2,
+                "start": 0.72,
+                "end": 0.8,
+                "probability": 0.9556318521499634,
+                "raw_start": 0.72,
+                "raw_end": 0.8
+              },
+              {
+                "word": "FAN",
+                "normalized": "FAN",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 0.8,
+                "end": 0.9199999999999999,
+                "probability": 0.9985207915306091,
+                "raw_start": 0.8,
+                "raw_end": 0.9199999999999999
+              },
+              {
+                "word": "OF",
+                "normalized": "OF",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 0.9199999999999999,
+                "end": 1.06,
+                "probability": 0.9958368539810181,
+                "raw_start": 0.9199999999999999,
+                "raw_end": 1.06
+              },
+              {
+                "word": "DANCING",
+                "normalized": "DANCING",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 1.06,
+                "end": 1.3599999999999999,
+                "probability": 0.9489110708236694,
+                "raw_start": 1.06,
+                "raw_end": 1.3599999999999999
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              0.6225,
+              1.4825
+            ],
+            "ctc_mean_score": 0.6518105146418921,
+            "endpoint_delta": 0.12250000000000005,
+            "word_delta": 0.12250000000000005,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.9603427827358246
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "stability_max_drift": 0.02000000000000013,
+        "route": "whole_phrase",
+        "granularity": "phrase"
+      }
+    },
+    "cls": {
+      "whole_phrase": {
+        "status": "unresolved",
+        "word_status": "not_verified",
+        "audio_start": null,
+        "audio_end": null,
+        "frames": [],
+        "reasons": [
+          "run_3:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_4:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_5:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_6:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_7:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_8:target_text_missing_ambiguous_or_not_in_global_order"
+        ],
+        "candidates": [
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              3.86,
+              5.78
+            ],
+            "interval": [
+              3.86,
+              5.78
+            ],
+            "words": [
+              {
+                "word": "IMPRESSIVE",
+                "normalized": "IMPRESSIVE",
+                "char_start": 1,
+                "char_end": 11,
+                "start": 3.86,
+                "end": 4.28,
+                "probability": 0.9105216860771179,
+                "raw_start": 3.86,
+                "raw_end": 4.28
+              },
+              {
+                "word": "DANCE",
+                "normalized": "DANCE",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 4.28,
+                "end": 4.68,
+                "probability": 0.9847397804260254,
+                "raw_start": 4.28,
+                "raw_end": 4.68
+              },
+              {
+                "word": "MOVES",
+                "normalized": "MOVES",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 4.68,
+                "end": 5.12,
+                "probability": 0.9961609840393066,
+                "raw_start": 4.68,
+                "raw_end": 5.12
+              },
+              {
+                "word": "THEN",
+                "normalized": "THEN",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.44,
+                "end": 5.66,
+                "probability": 0.755602240562439,
+                "raw_start": 5.44,
+                "raw_end": 5.66
+              },
+              {
+                "word": "YOU",
+                "normalized": "YOU",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.66,
+                "end": 5.78,
+                "probability": 0.965560793876648,
+                "raw_start": 5.66,
+                "raw_end": 5.78
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              3.9625,
+              5.7825
+            ],
+            "ctc_mean_score": 0.8720330699812621,
+            "endpoint_delta": 0.10250000000000004,
+            "word_delta": 0.1825000000000001,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9225170969963074
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              3.86,
+              5.78
+            ],
+            "interval": [
+              3.86,
+              5.78
+            ],
+            "words": [
+              {
+                "word": "IMPRESSIVE",
+                "normalized": "IMPRESSIVE",
+                "char_start": 1,
+                "char_end": 11,
+                "start": 3.86,
+                "end": 4.28,
+                "probability": 0.9105216860771179,
+                "raw_start": 3.86,
+                "raw_end": 4.28
+              },
+              {
+                "word": "DANCE",
+                "normalized": "DANCE",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 4.28,
+                "end": 4.68,
+                "probability": 0.9847397804260254,
+                "raw_start": 4.28,
+                "raw_end": 4.68
+              },
+              {
+                "word": "MOVES",
+                "normalized": "MOVES",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 4.68,
+                "end": 5.12,
+                "probability": 0.9961609840393066,
+                "raw_start": 4.68,
+                "raw_end": 5.12
+              },
+              {
+                "word": "THEN",
+                "normalized": "THEN",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.44,
+                "end": 5.66,
+                "probability": 0.755602240562439,
+                "raw_start": 5.44,
+                "raw_end": 5.66
+              },
+              {
+                "word": "YOU",
+                "normalized": "YOU",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.66,
+                "end": 5.78,
+                "probability": 0.965560793876648,
+                "raw_start": 5.66,
+                "raw_end": 5.78
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              3.9625000000000004,
+              5.7825
+            ],
+            "ctc_mean_score": 0.8796467079284289,
+            "endpoint_delta": 0.10250000000000048,
+            "word_delta": 0.1825000000000001,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9225170969963074
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              3.86,
+              5.78
+            ],
+            "interval": [
+              3.86,
+              5.78
+            ],
+            "words": [
+              {
+                "word": "IMPRESSIVE",
+                "normalized": "IMPRESSIVE",
+                "char_start": 1,
+                "char_end": 11,
+                "start": 3.86,
+                "end": 4.28,
+                "probability": 0.9105216860771179,
+                "raw_start": 3.86,
+                "raw_end": 4.28
+              },
+              {
+                "word": "DANCE",
+                "normalized": "DANCE",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 4.28,
+                "end": 4.68,
+                "probability": 0.9847397804260254,
+                "raw_start": 4.28,
+                "raw_end": 4.68
+              },
+              {
+                "word": "MOVES",
+                "normalized": "MOVES",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 4.68,
+                "end": 5.12,
+                "probability": 0.9961609840393066,
+                "raw_start": 4.68,
+                "raw_end": 5.12
+              },
+              {
+                "word": "THEN",
+                "normalized": "THEN",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.44,
+                "end": 5.66,
+                "probability": 0.755602240562439,
+                "raw_start": 5.44,
+                "raw_end": 5.66
+              },
+              {
+                "word": "YOU",
+                "normalized": "YOU",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.66,
+                "end": 5.78,
+                "probability": 0.965560793876648,
+                "raw_start": 5.66,
+                "raw_end": 5.78
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              3.9625000000000004,
+              5.7825
+            ],
+            "ctc_mean_score": 0.8802425848816832,
+            "endpoint_delta": 0.10250000000000048,
+            "word_delta": 0.1825000000000001,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9225170969963074
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "route": "whole_phrase",
+        "granularity": "phrase"
+      },
+      "local_phrase": {
+        "status": "unresolved",
+        "word_status": "not_verified",
+        "audio_start": null,
+        "audio_end": null,
+        "frames": [],
+        "reasons": [
+          "run_0:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_1:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_4:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_5:target_text_missing_ambiguous_or_not_in_global_order"
+        ],
+        "candidates": [
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              3.8625,
+              5.7825
+            ],
+            "interval": [
+              3.8625,
+              5.7825
+            ],
+            "words": [
+              {
+                "word": "IMPRESSIVE",
+                "normalized": "IMPRESSIVE",
+                "char_start": 1,
+                "char_end": 11,
+                "start": 3.8625,
+                "end": 4.2825,
+                "probability": 0.7876766920089722,
+                "raw_start": 3.8625,
+                "raw_end": 4.2825
+              },
+              {
+                "word": "DANCE",
+                "normalized": "DANCE",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 4.2825,
+                "end": 4.6625,
+                "probability": 0.990724503993988,
+                "raw_start": 4.2825,
+                "raw_end": 4.6625
+              },
+              {
+                "word": "MOVES",
+                "normalized": "MOVES",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 4.6625,
+                "end": 5.1225000000000005,
+                "probability": 0.9938739538192749,
+                "raw_start": 4.6625,
+                "raw_end": 5.1225000000000005
+              },
+              {
+                "word": "THEN",
+                "normalized": "THEN",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.4625,
+                "end": 5.6825,
+                "probability": 0.26011866331100464,
+                "raw_start": 5.4625,
+                "raw_end": 5.6825
+              },
+              {
+                "word": "YOU",
+                "normalized": "YOU",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.6825,
+                "end": 5.7825,
+                "probability": 0.9613170027732849,
+                "raw_start": 5.6825,
+                "raw_end": 5.7825
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true,
+              "all_full_acoustic_runs_agree": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              3.965,
+              5.785
+            ],
+            "ctc_mean_score": 0.8802293589866409,
+            "endpoint_delta": 0.10250000000000004,
+            "word_delta": 0.1825000000000001,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.798742163181305
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              3.8425000000000002,
+              5.782500000000001
+            ],
+            "interval": [
+              3.8425000000000002,
+              5.782500000000001
+            ],
+            "words": [
+              {
+                "word": "IMPRESSIVE",
+                "normalized": "IMPRESSIVE",
+                "char_start": 1,
+                "char_end": 11,
+                "start": 3.8425000000000002,
+                "end": 4.282500000000001,
+                "probability": 0.969950795173645,
+                "raw_start": 3.8425000000000002,
+                "raw_end": 4.282500000000001
+              },
+              {
+                "word": "DANCE",
+                "normalized": "DANCE",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 4.282500000000001,
+                "end": 4.6825,
+                "probability": 0.9809582829475403,
+                "raw_start": 4.282500000000001,
+                "raw_end": 4.6825
+              },
+              {
+                "word": "MOVES",
+                "normalized": "MOVES",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 4.6825,
+                "end": 5.1425,
+                "probability": 0.9933311343193054,
+                "raw_start": 4.6825,
+                "raw_end": 5.1425
+              },
+              {
+                "word": "THEN",
+                "normalized": "THEN",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.1425,
+                "end": 5.6625,
+                "probability": 0.3085097372531891,
+                "raw_start": 5.1425,
+                "raw_end": 5.6625
+              },
+              {
+                "word": "YOU",
+                "normalized": "YOU",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.6625,
+                "end": 5.782500000000001,
+                "probability": 0.9720110297203064,
+                "raw_start": 5.6625,
+                "raw_end": 5.782500000000001
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true,
+              "all_full_acoustic_runs_agree": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              3.965,
+              5.785
+            ],
+            "ctc_mean_score": 0.874914686336415,
+            "endpoint_delta": 0.12249999999999961,
+            "word_delta": 0.4424999999999999,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.8449521958827972
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "route": "local_phrase",
+        "granularity": "phrase",
+        "distinct_crop_samples": [
+          [
+            48360,
+            103720
+          ],
+          [
+            43880,
+            110760
+          ]
+        ]
+      },
+      "bounded_context": {
+        "status": "unresolved",
+        "word_status": "not_verified",
+        "audio_start": null,
+        "audio_end": null,
+        "frames": [],
+        "reasons": [
+          "run_3:context_text_missing_or_ambiguous",
+          "run_4:context_text_missing_or_ambiguous",
+          "run_5:context_text_missing_or_ambiguous",
+          "run_6:context_text_missing_or_ambiguous",
+          "run_7:context_text_missing_or_ambiguous",
+          "run_8:context_text_missing_or_ambiguous"
+        ],
+        "candidates": [
+          {
+            "passed": true,
+            "reasons": [],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": true,
+              "content_boundary_agreement": true,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              3.74,
+              5.9
+            ],
+            "ctc_interval": [
+              3.7225,
+              5.9625
+            ],
+            "words": [
+              {
+                "word": "SEE",
+                "normalized": "SEE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 3.74,
+                "end": 3.86,
+                "probability": 0.9903665781021118
+              },
+              {
+                "word": "IMPRESSIVE",
+                "normalized": "IMPRESSIVE",
+                "char_start": 1,
+                "char_end": 11,
+                "start": 3.86,
+                "end": 4.28,
+                "probability": 0.9105216860771179
+              },
+              {
+                "word": "DANCE",
+                "normalized": "DANCE",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 4.28,
+                "end": 4.68,
+                "probability": 0.9847397804260254
+              },
+              {
+                "word": "MOVES",
+                "normalized": "MOVES",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 4.68,
+                "end": 5.12,
+                "probability": 0.9961609840393066
+              },
+              {
+                "word": "THEN",
+                "normalized": "THEN",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.44,
+                "end": 5.66,
+                "probability": 0.755602240562439
+              },
+              {
+                "word": "YOU",
+                "normalized": "YOU",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.66,
+                "end": 5.78,
+                "probability": 0.965560793876648
+              },
+              {
+                "word": "MIGHT",
+                "normalized": "MIGHT",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 5.78,
+                "end": 5.9,
+                "probability": 0.9829394817352295
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "IMPRESSIVE",
+              "DANCE",
+              "MOVES",
+              "THEN"
+            ],
+            "external_anchors": [
+              "SEE",
+              "MIGHT"
+            ],
+            "endpoint_delta": 0.0625,
+            "anchor_delta": 0.0625,
+            "core_delta": 0.1825000000000001,
+            "target_candidate_interval": [
+              3.86,
+              5.78
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": true,
+              "content_boundary_agreement": true,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              3.74,
+              5.9
+            ],
+            "ctc_interval": [
+              3.7225,
+              5.9625
+            ],
+            "words": [
+              {
+                "word": "SEE",
+                "normalized": "SEE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 3.74,
+                "end": 3.86,
+                "probability": 0.9903665781021118
+              },
+              {
+                "word": "IMPRESSIVE",
+                "normalized": "IMPRESSIVE",
+                "char_start": 1,
+                "char_end": 11,
+                "start": 3.86,
+                "end": 4.28,
+                "probability": 0.9105216860771179
+              },
+              {
+                "word": "DANCE",
+                "normalized": "DANCE",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 4.28,
+                "end": 4.68,
+                "probability": 0.9847397804260254
+              },
+              {
+                "word": "MOVES",
+                "normalized": "MOVES",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 4.68,
+                "end": 5.12,
+                "probability": 0.9961609840393066
+              },
+              {
+                "word": "THEN",
+                "normalized": "THEN",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.44,
+                "end": 5.66,
+                "probability": 0.755602240562439
+              },
+              {
+                "word": "YOU",
+                "normalized": "YOU",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.66,
+                "end": 5.78,
+                "probability": 0.965560793876648
+              },
+              {
+                "word": "MIGHT",
+                "normalized": "MIGHT",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 5.78,
+                "end": 5.9,
+                "probability": 0.9829394817352295
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "IMPRESSIVE",
+              "DANCE",
+              "MOVES",
+              "THEN"
+            ],
+            "external_anchors": [
+              "SEE",
+              "MIGHT"
+            ],
+            "endpoint_delta": 0.0625,
+            "anchor_delta": 0.0625,
+            "core_delta": 0.1825000000000001,
+            "target_candidate_interval": [
+              3.86,
+              5.78
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": true,
+              "content_boundary_agreement": true,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              3.74,
+              5.9
+            ],
+            "ctc_interval": [
+              3.7225,
+              5.9625
+            ],
+            "words": [
+              {
+                "word": "SEE",
+                "normalized": "SEE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 3.74,
+                "end": 3.86,
+                "probability": 0.9903665781021118
+              },
+              {
+                "word": "IMPRESSIVE",
+                "normalized": "IMPRESSIVE",
+                "char_start": 1,
+                "char_end": 11,
+                "start": 3.86,
+                "end": 4.28,
+                "probability": 0.9105216860771179
+              },
+              {
+                "word": "DANCE",
+                "normalized": "DANCE",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 4.28,
+                "end": 4.68,
+                "probability": 0.9847397804260254
+              },
+              {
+                "word": "MOVES",
+                "normalized": "MOVES",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 4.68,
+                "end": 5.12,
+                "probability": 0.9961609840393066
+              },
+              {
+                "word": "THEN",
+                "normalized": "THEN",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.44,
+                "end": 5.66,
+                "probability": 0.755602240562439
+              },
+              {
+                "word": "YOU",
+                "normalized": "YOU",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 5.66,
+                "end": 5.78,
+                "probability": 0.965560793876648
+              },
+              {
+                "word": "MIGHT",
+                "normalized": "MIGHT",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 5.78,
+                "end": 5.9,
+                "probability": 0.9829394817352295
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "IMPRESSIVE",
+              "DANCE",
+              "MOVES",
+              "THEN"
+            ],
+            "external_anchors": [
+              "SEE",
+              "MIGHT"
+            ],
+            "endpoint_delta": 0.0625,
+            "anchor_delta": 0.0625,
+            "core_delta": 0.1825000000000001,
+            "target_candidate_interval": [
+              3.86,
+              5.78
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "route": "bounded_context",
+        "granularity": "context"
+      }
+    }
+  }
+}

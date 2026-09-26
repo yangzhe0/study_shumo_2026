@@ -1,0 +1,2594 @@
+{
+  "id": "04",
+  "video_name": "04.mp4",
+  "video_sha256": "766db8dc32508b8f7f8faaa47656e0eedc8d1707b809fe8235db1e74e15d3369",
+  "feature_sha256": "f7d7291b6ed0050ad3fd439bd3f85ce6fafb230a6399366a76e0b52f017bf4a7",
+  "timeline": {
+    "origin": 0.0,
+    "audio_offset": 0.0,
+    "decoded_duration": 6.847,
+    "audio_pts_max_gap": 9.546485264209925e-07,
+    "decoded_duration_error": 7.08843537378101e-06,
+    "video_pts_monotonic": true,
+    "video_frames": 207,
+    "frame_rate_used": false,
+    "passed": true
+  },
+  "vad": [
+    [
+      0.45,
+      6.462
+    ],
+    [
+      6.658,
+      6.847
+    ]
+  ],
+  "ctc_words": [
+    {
+      "word": "IF",
+      "normalized": "IF",
+      "char_start": 0,
+      "char_end": 2,
+      "start": 0.5025,
+      "end": 0.5425,
+      "score": 0.9998526275157928
+    },
+    {
+      "word": "I",
+      "normalized": "I",
+      "char_start": 3,
+      "char_end": 4,
+      "start": 0.6225,
+      "end": 0.6425,
+      "score": 0.9997228980064392
+    },
+    {
+      "word": "BLOW",
+      "normalized": "BLOW",
+      "char_start": 5,
+      "char_end": 9,
+      "start": 0.7425,
+      "end": 0.9625,
+      "score": 0.8691310584545135
+    },
+    {
+      "word": "IT",
+      "normalized": "IT",
+      "char_start": 10,
+      "char_end": 12,
+      "start": 1.0225,
+      "end": 1.0625,
+      "score": 0.5413134396076202
+    },
+    {
+      "word": "AT",
+      "normalized": "AT",
+      "char_start": 13,
+      "char_end": 15,
+      "start": 1.1025,
+      "end": 1.1425,
+      "score": 0.9906840622425079
+    },
+    {
+      "word": "THE",
+      "normalized": "THE",
+      "char_start": 16,
+      "char_end": 19,
+      "start": 1.1825,
+      "end": 1.2425,
+      "score": 0.9919439554214478
+    },
+    {
+      "word": "TEAM",
+      "normalized": "TEAM",
+      "char_start": 20,
+      "char_end": 24,
+      "start": 1.2825,
+      "end": 1.4425,
+      "score": 0.9921782463788986
+    },
+    {
+      "word": "EXERCISE",
+      "normalized": "EXERCISE",
+      "char_start": 25,
+      "char_end": 33,
+      "start": 1.5425,
+      "end": 1.9625,
+      "score": 0.9748641476035118
+    },
+    {
+      "word": "SHOULD",
+      "normalized": "SHOULD",
+      "char_start": 35,
+      "char_end": 41,
+      "start": 2.1825,
+      "end": 2.3425,
+      "score": 0.981510212024053
+    },
+    {
+      "word": "I",
+      "normalized": "I",
+      "char_start": 42,
+      "char_end": 43,
+      "start": 2.3825,
+      "end": 2.4025,
+      "score": 0.9996510744094849
+    },
+    {
+      "word": "KISS",
+      "normalized": "KISS",
+      "char_start": 44,
+      "char_end": 48,
+      "start": 2.4825,
+      "end": 2.6625,
+      "score": 0.999709740281105
+    },
+    {
+      "word": "MY",
+      "normalized": "MY",
+      "char_start": 49,
+      "char_end": 51,
+      "start": 2.7425,
+      "end": 2.8025,
+      "score": 0.9997332096099854
+    },
+    {
+      "word": "CHANCES",
+      "normalized": "CHANCES",
+      "char_start": 52,
+      "char_end": 59,
+      "start": 2.9025,
+      "end": 3.2425,
+      "score": 0.993669467312949
+    },
+    {
+      "word": "OF",
+      "normalized": "OF",
+      "char_start": 60,
+      "char_end": 62,
+      "start": 3.3025,
+      "end": 3.3425,
+      "score": 0.9980930387973785
+    },
+    {
+      "word": "CHEERING",
+      "normalized": "CHEERING",
+      "char_start": 63,
+      "char_end": 71,
+      "start": 3.4025,
+      "end": 3.6825,
+      "score": 0.9918372854590416
+    },
+    {
+      "word": "GO",
+      "normalized": "GO",
+      "char_start": 73,
+      "char_end": 75,
+      "start": 3.7825,
+      "end": 3.8825,
+      "score": 0.7876998484134674
+    },
+    {
+      "word": "BLUE",
+      "normalized": "BLUE",
+      "char_start": 76,
+      "char_end": 80,
+      "start": 4.0425,
+      "end": 4.2625,
+      "score": 0.9799939692020416
+    },
+    {
+      "word": "GOODBYE",
+      "normalized": "GOODBYE",
+      "char_start": 82,
+      "char_end": 89,
+      "start": 4.4825,
+      "end": 4.9625,
+      "score": 0.9060442703110831
+    },
+    {
+      "word": "ABSOLUTELY",
+      "normalized": "ABSOLUTELY",
+      "char_start": 92,
+      "char_end": 102,
+      "start": 5.4425,
+      "end": 5.9425,
+      "score": 0.9931598484516144
+    },
+    {
+      "word": "NOT",
+      "normalized": "NOT",
+      "char_start": 103,
+      "char_end": 106,
+      "start": 6.0225,
+      "end": 6.2425,
+      "score": 0.9901829759279887
+    }
+  ],
+  "ctc_transcript": "IF I GLOW IT AT THE TEAM EXERCISE SHOULD I KISS MY CHANCES OF CHEERING GO BLUE GOOD BYE ABSOLUTELY NOT THERE",
+  "asr_runs": [
+    {
+      "padding": 0.0,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 0.0,
+              "end": 4.2,
+              "text": " If I blow it at the team exercise, should I kiss my chances of cheering go blue?",
+              "avg_logprob": -0.375565069337045,
+              "no_speech_prob": 0.24013970792293549,
+              "compression_ratio": 1.09375,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " If",
+                  "start": 0.0,
+                  "end": 0.54,
+                  "probability": 0.7008036375045776
+                },
+                {
+                  "word": " I",
+                  "start": 0.54,
+                  "end": 0.64,
+                  "probability": 0.9799463152885437
+                },
+                {
+                  "word": " blow",
+                  "start": 0.64,
+                  "end": 0.9,
+                  "probability": 0.8642873764038086
+                },
+                {
+                  "word": " it",
+                  "start": 0.9,
+                  "end": 1.06,
+                  "probability": 0.9762416481971741
+                },
+                {
+                  "word": " at",
+                  "start": 1.06,
+                  "end": 1.14,
+                  "probability": 0.9411224126815796
+                },
+                {
+                  "word": " the",
+                  "start": 1.14,
+                  "end": 1.24,
+                  "probability": 0.9909231066703796
+                },
+                {
+                  "word": " team",
+                  "start": 1.24,
+                  "end": 1.42,
+                  "probability": 0.9546661972999573
+                },
+                {
+                  "word": " exercise,",
+                  "start": 1.42,
+                  "end": 1.94,
+                  "probability": 0.9593873620033264
+                },
+                {
+                  "word": " should",
+                  "start": 2.06,
+                  "end": 2.28,
+                  "probability": 0.9595605731010437
+                },
+                {
+                  "word": " I",
+                  "start": 2.28,
+                  "end": 2.4,
+                  "probability": 0.9963292479515076
+                },
+                {
+                  "word": " kiss",
+                  "start": 2.4,
+                  "end": 2.6,
+                  "probability": 0.9941270351409912
+                },
+                {
+                  "word": " my",
+                  "start": 2.6,
+                  "end": 2.82,
+                  "probability": 0.9957167506217957
+                },
+                {
+                  "word": " chances",
+                  "start": 2.82,
+                  "end": 3.18,
+                  "probability": 0.9880931973457336
+                },
+                {
+                  "word": " of",
+                  "start": 3.18,
+                  "end": 3.36,
+                  "probability": 0.9893748760223389
+                },
+                {
+                  "word": " cheering",
+                  "start": 3.36,
+                  "end": 3.6,
+                  "probability": 0.8784299492835999
+                },
+                {
+                  "word": " go",
+                  "start": 3.6,
+                  "end": 3.92,
+                  "probability": 0.3258466124534607
+                },
+                {
+                  "word": " blue?",
+                  "start": 3.92,
+                  "end": 4.2,
+                  "probability": 0.8686974048614502
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "start": 4.48,
+              "end": 4.82,
+              "text": " Goodbye.",
+              "avg_logprob": -0.375565069337045,
+              "no_speech_prob": 0.24013970792293549,
+              "compression_ratio": 1.09375,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Goodbye.",
+                  "start": 4.48,
+                  "end": 4.82,
+                  "probability": 0.8116225004196167
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "start": 5.3,
+              "end": 6.18,
+              "text": " Absolutely not!",
+              "avg_logprob": -0.375565069337045,
+              "no_speech_prob": 0.24013970792293549,
+              "compression_ratio": 1.09375,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Absolutely",
+                  "start": 5.3,
+                  "end": 5.72,
+                  "probability": 0.9141215085983276
+                },
+                {
+                  "word": " not!",
+                  "start": 5.72,
+                  "end": 6.18,
+                  "probability": 0.9843783974647522
+                }
+              ]
+            }
+          ],
+          "asr_text": "If I blow it at the team exercise, should I kiss my chances of cheering go blue? Goodbye. Absolutely not!",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 20,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.09375
+          },
+          "language": "en",
+          "language_probability": 0.9945130348205566,
+          "all_language_probs": {
+            "en": 0.9945130348205566,
+            "ko": 0.001251190435141325,
+            "ja": 0.001104055787436664,
+            "zh": 0.0004085984837729484,
+            "pt": 0.00034833879908546805,
+            "de": 0.0003139281179755926,
+            "fr": 0.00021303152607288212,
+            "th": 0.00016984126705210656,
+            "tl": 0.00014947244198992848,
+            "ru": 0.0001477386394981295,
+            "nn": 0.00014310663391370326,
+            "vi": 0.00012867915211245418,
+            "es": 0.00012058283027727157,
+            "it": 0.00011606804037000984,
+            "cy": 0.00011121585703222081,
+            "pl": 9.245705587090924e-05,
+            "la": 9.218307241098955e-05,
+            "haw": 7.312016532523558e-05,
+            "ar": 6.814710650360212e-05,
+            "tr": 6.592086720047519e-05,
+            "ms": 5.089492697152309e-05,
+            "id": 4.330115552875213e-05,
+            "hi": 4.18429117416963e-05,
+            "nl": 3.887380808009766e-05,
+            "mi": 2.260735163872596e-05,
+            "km": 1.9573915778892115e-05,
+            "sv": 1.79055095941294e-05,
+            "hu": 1.4767897482670378e-05,
+            "fi": 1.2814405636163428e-05,
+            "ur": 1.0162583748751786e-05,
+            "el": 8.75942441780353e-06,
+            "no": 8.598608474130742e-06,
+            "ta": 8.23528171167709e-06,
+            "jw": 6.424540060834261e-06,
+            "sn": 5.246998171060113e-06,
+            "cs": 5.101362148707267e-06,
+            "he": 4.916629677609308e-06,
+            "br": 4.162597633694531e-06,
+            "da": 3.846496383630438e-06,
+            "ca": 3.4570546176837524e-06,
+            "ro": 2.8515955818875227e-06,
+            "te": 2.7756179861171404e-06,
+            "yo": 2.4501052848791005e-06,
+            "bn": 2.278547754031024e-06,
+            "si": 2.2381768758350518e-06,
+            "sa": 1.8608673144626664e-06,
+            "my": 1.8122008214049856e-06,
+            "ht": 1.768235165400256e-06,
+            "ml": 1.7583222415851196e-06,
+            "sl": 1.719995452731382e-06,
+            "yi": 1.376131422148319e-06,
+            "bo": 1.3510393728211056e-06,
+            "hr": 1.20261950087297e-06,
+            "fa": 1.1833424196083797e-06,
+            "eu": 9.263392257707892e-07,
+            "mn": 8.858727369442931e-07,
+            "sw": 8.751245559324161e-07,
+            "be": 7.733368647677707e-07,
+            "uk": 7.697535124862043e-07,
+            "ne": 7.008297302490973e-07,
+            "gl": 6.093032993703673e-07,
+            "sk": 6.035771775714238e-07,
+            "bs": 5.876742648069921e-07,
+            "af": 5.734294177273114e-07,
+            "is": 4.7005289616208756e-07,
+            "lv": 4.415704779603402e-07,
+            "bg": 4.173928402906313e-07,
+            "lo": 2.8882331548629736e-07,
+            "mt": 2.886501420107379e-07,
+            "hy": 2.647979044922977e-07,
+            "lt": 2.59725055684612e-07,
+            "fo": 1.6514199785433448e-07,
+            "mr": 1.611711724081033e-07,
+            "kk": 1.5387216478757182e-07,
+            "pa": 1.4794834157783043e-07,
+            "az": 1.434399621302873e-07,
+            "oc": 1.4328395536722383e-07,
+            "sq": 1.035274834748634e-07,
+            "et": 1.0207067902001654e-07,
+            "sr": 9.339665751895154e-08,
+            "ps": 8.840054732672797e-08,
+            "gu": 8.104032644951076e-08,
+            "kn": 7.45295167803306e-08,
+            "ka": 6.302777677547056e-08,
+            "sd": 6.016895071070394e-08,
+            "mk": 4.65038247909888e-08,
+            "am": 2.9395961220757272e-08,
+            "as": 2.515684371928728e-08,
+            "ln": 1.3033884194157963e-08,
+            "so": 9.019926139330892e-09,
+            "lb": 7.696925763411855e-09,
+            "tg": 3.0381879234653297e-09,
+            "su": 2.741681548457109e-09,
+            "tt": 2.4236317397452467e-09,
+            "ha": 1.0195189137363059e-09,
+            "uz": 6.48975762018722e-10,
+            "ba": 5.12147879661029e-10,
+            "tk": 3.3501804108659883e-10,
+            "mg": 2.589589098711542e-10
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "IF",
+          "normalized": "IF",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.0,
+          "end": 0.54,
+          "probability": 0.7008036375045776
+        },
+        {
+          "word": "I",
+          "normalized": "I",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 0.54,
+          "end": 0.64,
+          "probability": 0.9799463152885437
+        },
+        {
+          "word": "BLOW",
+          "normalized": "BLOW",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 0.64,
+          "end": 0.9,
+          "probability": 0.8642873764038086
+        },
+        {
+          "word": "IT",
+          "normalized": "IT",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.9,
+          "end": 1.06,
+          "probability": 0.9762416481971741
+        },
+        {
+          "word": "AT",
+          "normalized": "AT",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 1.06,
+          "end": 1.14,
+          "probability": 0.9411224126815796
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 1.14,
+          "end": 1.24,
+          "probability": 0.9909231066703796
+        },
+        {
+          "word": "TEAM",
+          "normalized": "TEAM",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.24,
+          "end": 1.42,
+          "probability": 0.9546661972999573
+        },
+        {
+          "word": "EXERCISE",
+          "normalized": "EXERCISE",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 1.42,
+          "end": 1.94,
+          "probability": 0.9593873620033264
+        },
+        {
+          "word": "SHOULD",
+          "normalized": "SHOULD",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 2.06,
+          "end": 2.28,
+          "probability": 0.9595605731010437
+        },
+        {
+          "word": "I",
+          "normalized": "I",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 2.28,
+          "end": 2.4,
+          "probability": 0.9963292479515076
+        },
+        {
+          "word": "KISS",
+          "normalized": "KISS",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.4,
+          "end": 2.6,
+          "probability": 0.9941270351409912
+        },
+        {
+          "word": "MY",
+          "normalized": "MY",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 2.6,
+          "end": 2.82,
+          "probability": 0.9957167506217957
+        },
+        {
+          "word": "CHANCES",
+          "normalized": "CHANCES",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 2.82,
+          "end": 3.18,
+          "probability": 0.9880931973457336
+        },
+        {
+          "word": "OF",
+          "normalized": "OF",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 3.18,
+          "end": 3.36,
+          "probability": 0.9893748760223389
+        },
+        {
+          "word": "CHEERING",
+          "normalized": "CHEERING",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 3.36,
+          "end": 3.6,
+          "probability": 0.8784299492835999
+        },
+        {
+          "word": "GO",
+          "normalized": "GO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 3.6,
+          "end": 3.92,
+          "probability": 0.3258466124534607
+        },
+        {
+          "word": "BLUE",
+          "normalized": "BLUE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 3.92,
+          "end": 4.2,
+          "probability": 0.8686974048614502
+        },
+        {
+          "word": "GOODBYE",
+          "normalized": "GOODBYE",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 4.48,
+          "end": 4.82,
+          "probability": 0.8116225004196167
+        },
+        {
+          "word": "ABSOLUTELY",
+          "normalized": "ABSOLUTELY",
+          "char_start": 1,
+          "char_end": 11,
+          "start": 5.3,
+          "end": 5.72,
+          "probability": 0.9141215085983276
+        },
+        {
+          "word": "NOT",
+          "normalized": "NOT",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 5.72,
+          "end": 6.18,
+          "probability": 0.9843783974647522
+        }
+      ],
+      "text": "If I blow it at the team exercise, should I kiss my chances of cheering go blue? Goodbye. Absolutely not!",
+      "language": "en",
+      "language_probability": 0.9945130348205566
+    },
+    {
+      "padding": 0.5,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 0.5399999999999998,
+              "end": 4.7,
+              "text": " If I blow it at the team exercise, should I kiss my chances of cheering go blue?",
+              "avg_logprob": -0.39193403720855713,
+              "no_speech_prob": 0.49875885248184204,
+              "compression_ratio": 1.09375,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " If",
+                  "start": 0.5399999999999998,
+                  "end": 1.04,
+                  "probability": 0.7155433893203735
+                },
+                {
+                  "word": " I",
+                  "start": 1.04,
+                  "end": 1.14,
+                  "probability": 0.9814054369926453
+                },
+                {
+                  "word": " blow",
+                  "start": 1.14,
+                  "end": 1.4,
+                  "probability": 0.8497800230979919
+                },
+                {
+                  "word": " it",
+                  "start": 1.4,
+                  "end": 1.56,
+                  "probability": 0.9768891930580139
+                },
+                {
+                  "word": " at",
+                  "start": 1.56,
+                  "end": 1.64,
+                  "probability": 0.9415357708930969
+                },
+                {
+                  "word": " the",
+                  "start": 1.64,
+                  "end": 1.74,
+                  "probability": 0.9876182079315186
+                },
+                {
+                  "word": " team",
+                  "start": 1.74,
+                  "end": 1.9,
+                  "probability": 0.9275982975959778
+                },
+                {
+                  "word": " exercise,",
+                  "start": 1.9,
+                  "end": 2.44,
+                  "probability": 0.9555141925811768
+                },
+                {
+                  "word": " should",
+                  "start": 2.68,
+                  "end": 2.78,
+                  "probability": 0.9513522982597351
+                },
+                {
+                  "word": " I",
+                  "start": 2.78,
+                  "end": 2.9,
+                  "probability": 0.995271623134613
+                },
+                {
+                  "word": " kiss",
+                  "start": 2.9,
+                  "end": 3.1,
+                  "probability": 0.9937272071838379
+                },
+                {
+                  "word": " my",
+                  "start": 3.1,
+                  "end": 3.32,
+                  "probability": 0.9941456317901611
+                },
+                {
+                  "word": " chances",
+                  "start": 3.32,
+                  "end": 3.68,
+                  "probability": 0.9849165081977844
+                },
+                {
+                  "word": " of",
+                  "start": 3.68,
+                  "end": 3.86,
+                  "probability": 0.9913128018379211
+                },
+                {
+                  "word": " cheering",
+                  "start": 3.86,
+                  "end": 4.1,
+                  "probability": 0.8885396718978882
+                },
+                {
+                  "word": " go",
+                  "start": 4.1,
+                  "end": 4.42,
+                  "probability": 0.3355473279953003
+                },
+                {
+                  "word": " blue?",
+                  "start": 4.42,
+                  "end": 4.7,
+                  "probability": 0.8800618648529053
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "start": 4.98,
+              "end": 6.68,
+              "text": " Goodbye! Absolutely not.",
+              "avg_logprob": -0.39193403720855713,
+              "no_speech_prob": 0.49875885248184204,
+              "compression_ratio": 1.09375,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Goodbye!",
+                  "start": 4.98,
+                  "end": 5.3,
+                  "probability": 0.8213508129119873
+                },
+                {
+                  "word": " Absolutely",
+                  "start": 5.8,
+                  "end": 6.24,
+                  "probability": 0.9325958490371704
+                },
+                {
+                  "word": " not.",
+                  "start": 6.24,
+                  "end": 6.68,
+                  "probability": 0.9860715270042419
+                }
+              ]
+            }
+          ],
+          "asr_text": "If I blow it at the team exercise, should I kiss my chances of cheering go blue? Goodbye! Absolutely not.",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 20,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.09375
+          },
+          "language": "en",
+          "language_probability": 0.9793022274971008,
+          "all_language_probs": {
+            "en": 0.9793022274971008,
+            "ja": 0.003596242517232895,
+            "ko": 0.0035041156224906445,
+            "zh": 0.001613710424862802,
+            "de": 0.0015675679314881563,
+            "pt": 0.0013839253224432468,
+            "ru": 0.0009394484222866595,
+            "es": 0.0007044240483082831,
+            "nn": 0.000697577721439302,
+            "fr": 0.0005911610787734389,
+            "cy": 0.0005127546610310674,
+            "th": 0.00048312562284991145,
+            "it": 0.0004779977898579091,
+            "pl": 0.00046199551434256136,
+            "tl": 0.0004571341851260513,
+            "ar": 0.00043715539504773915,
+            "haw": 0.00043165957322344184,
+            "la": 0.0004302683810237795,
+            "vi": 0.000360373203875497,
+            "nl": 0.00021767894213553518,
+            "tr": 0.0002148138446500525,
+            "hi": 0.00019022323249373585,
+            "ms": 0.0001713826641207561,
+            "id": 0.0001494838943472132,
+            "km": 0.0001243473670911044,
+            "mi": 9.760434477357194e-05,
+            "hu": 8.219972369261086e-05,
+            "el": 7.963704410940409e-05,
+            "fi": 6.865725299576297e-05,
+            "jw": 6.610358832404017e-05,
+            "sv": 5.639857045025565e-05,
+            "br": 4.292508674552664e-05,
+            "sn": 4.184093631920405e-05,
+            "ur": 4.140773307881318e-05,
+            "he": 3.7472542317118496e-05,
+            "ta": 3.2310839742422104e-05,
+            "cs": 3.1678395316703245e-05,
+            "no": 2.092718204949051e-05,
+            "ro": 1.9752009393414482e-05,
+            "te": 1.9400975361349992e-05,
+            "da": 1.6536507246200927e-05,
+            "ca": 1.6371150195482187e-05,
+            "yo": 1.5418952898471616e-05,
+            "sa": 1.3760973160970025e-05,
+            "si": 1.3551880329032429e-05,
+            "ml": 1.3396180293057114e-05,
+            "bn": 1.0244139048154466e-05,
+            "sl": 1.0113191819982603e-05,
+            "yi": 9.942510587279685e-06,
+            "hr": 8.858346518536564e-06,
+            "fa": 8.695497854205314e-06,
+            "my": 8.305773008032702e-06,
+            "eu": 8.302613423438743e-06,
+            "ht": 8.263283234555274e-06,
+            "uk": 8.088416507234797e-06,
+            "gl": 6.22389370619203e-06,
+            "sw": 6.114482857810799e-06,
+            "be": 5.711148332920857e-06,
+            "mn": 5.0482531150919385e-06,
+            "bo": 4.981518486601999e-06,
+            "sk": 4.3803343032777775e-06,
+            "bs": 3.610560042943689e-06,
+            "lv": 3.5295361158205196e-06,
+            "bg": 3.1595409382134676e-06,
+            "ne": 2.8653605568251805e-06,
+            "is": 2.819627297867555e-06,
+            "af": 2.7077821869170293e-06,
+            "hy": 2.3898849121906096e-06,
+            "lo": 1.9563610749173677e-06,
+            "oc": 1.9068785377385211e-06,
+            "lt": 1.8050864127872046e-06,
+            "fo": 1.465974946768256e-06,
+            "mt": 1.2880898339062696e-06,
+            "az": 1.130778741753602e-06,
+            "kk": 1.023886966322607e-06,
+            "sq": 8.225986221077619e-07,
+            "pa": 7.987023877831234e-07,
+            "mr": 7.723053272457037e-07,
+            "et": 7.522208420596144e-07,
+            "sr": 6.945583095330221e-07,
+            "ps": 6.138288313195517e-07,
+            "ka": 5.62618481581012e-07,
+            "sd": 4.49698774218632e-07,
+            "kn": 3.975396225541772e-07,
+            "mk": 2.704247776819102e-07,
+            "gu": 2.678777377695951e-07,
+            "am": 2.4613720484012447e-07,
+            "as": 1.191871774608444e-07,
+            "ln": 1.0840096820174949e-07,
+            "so": 7.737897078641254e-08,
+            "lb": 3.8287108594659e-08,
+            "tg": 2.3372498603180247e-08,
+            "tt": 1.6963864979402388e-08,
+            "su": 1.6628392884854293e-08,
+            "ha": 5.687788906527658e-09,
+            "uz": 2.8081938996393774e-09,
+            "ba": 2.2609061289813326e-09,
+            "tk": 1.5263692532130335e-09,
+            "mg": 1.4431899009181848e-09
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "IF",
+          "normalized": "IF",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.039999999999999813,
+          "end": 0.54,
+          "probability": 0.7155433893203735
+        },
+        {
+          "word": "I",
+          "normalized": "I",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 0.54,
+          "end": 0.6399999999999999,
+          "probability": 0.9814054369926453
+        },
+        {
+          "word": "BLOW",
+          "normalized": "BLOW",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 0.6399999999999999,
+          "end": 0.8999999999999999,
+          "probability": 0.8497800230979919
+        },
+        {
+          "word": "IT",
+          "normalized": "IT",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.8999999999999999,
+          "end": 1.06,
+          "probability": 0.9768891930580139
+        },
+        {
+          "word": "AT",
+          "normalized": "AT",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 1.06,
+          "end": 1.14,
+          "probability": 0.9415357708930969
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 1.14,
+          "end": 1.24,
+          "probability": 0.9876182079315186
+        },
+        {
+          "word": "TEAM",
+          "normalized": "TEAM",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.24,
+          "end": 1.4,
+          "probability": 0.9275982975959778
+        },
+        {
+          "word": "EXERCISE",
+          "normalized": "EXERCISE",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 1.4,
+          "end": 1.94,
+          "probability": 0.9555141925811768
+        },
+        {
+          "word": "SHOULD",
+          "normalized": "SHOULD",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 2.18,
+          "end": 2.28,
+          "probability": 0.9513522982597351
+        },
+        {
+          "word": "I",
+          "normalized": "I",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 2.28,
+          "end": 2.4,
+          "probability": 0.995271623134613
+        },
+        {
+          "word": "KISS",
+          "normalized": "KISS",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.4,
+          "end": 2.6,
+          "probability": 0.9937272071838379
+        },
+        {
+          "word": "MY",
+          "normalized": "MY",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 2.6,
+          "end": 2.82,
+          "probability": 0.9941456317901611
+        },
+        {
+          "word": "CHANCES",
+          "normalized": "CHANCES",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 2.82,
+          "end": 3.18,
+          "probability": 0.9849165081977844
+        },
+        {
+          "word": "OF",
+          "normalized": "OF",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 3.18,
+          "end": 3.36,
+          "probability": 0.9913128018379211
+        },
+        {
+          "word": "CHEERING",
+          "normalized": "CHEERING",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 3.36,
+          "end": 3.5999999999999996,
+          "probability": 0.8885396718978882
+        },
+        {
+          "word": "GO",
+          "normalized": "GO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 3.5999999999999996,
+          "end": 3.92,
+          "probability": 0.3355473279953003
+        },
+        {
+          "word": "BLUE",
+          "normalized": "BLUE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 3.92,
+          "end": 4.2,
+          "probability": 0.8800618648529053
+        },
+        {
+          "word": "GOODBYE",
+          "normalized": "GOODBYE",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 4.48,
+          "end": 4.8,
+          "probability": 0.8213508129119873
+        },
+        {
+          "word": "ABSOLUTELY",
+          "normalized": "ABSOLUTELY",
+          "char_start": 1,
+          "char_end": 11,
+          "start": 5.3,
+          "end": 5.74,
+          "probability": 0.9325958490371704
+        },
+        {
+          "word": "NOT",
+          "normalized": "NOT",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 5.74,
+          "end": 6.18,
+          "probability": 0.9860715270042419
+        }
+      ],
+      "text": "If I blow it at the team exercise, should I kiss my chances of cheering go blue? Goodbye! Absolutely not.",
+      "language": "en",
+      "language_probability": 0.9793022274971008
+    },
+    {
+      "padding": 1.0,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 1.0400000000000007,
+              "end": 5.2,
+              "text": " If I blow it at the team exercise, should I kiss my chances of cheering go blue?",
+              "avg_logprob": -0.36257611167046333,
+              "no_speech_prob": 0.5015121102333069,
+              "compression_ratio": 1.09375,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " If",
+                  "start": 1.0400000000000007,
+                  "end": 1.54,
+                  "probability": 0.7382654547691345
+                },
+                {
+                  "word": " I",
+                  "start": 1.54,
+                  "end": 1.64,
+                  "probability": 0.989810585975647
+                },
+                {
+                  "word": " blow",
+                  "start": 1.64,
+                  "end": 1.9,
+                  "probability": 0.879277765750885
+                },
+                {
+                  "word": " it",
+                  "start": 1.9,
+                  "end": 2.06,
+                  "probability": 0.9675886034965515
+                },
+                {
+                  "word": " at",
+                  "start": 2.06,
+                  "end": 2.14,
+                  "probability": 0.9455098509788513
+                },
+                {
+                  "word": " the",
+                  "start": 2.14,
+                  "end": 2.24,
+                  "probability": 0.9907248616218567
+                },
+                {
+                  "word": " team",
+                  "start": 2.24,
+                  "end": 2.42,
+                  "probability": 0.9324867725372314
+                },
+                {
+                  "word": " exercise,",
+                  "start": 2.42,
+                  "end": 2.94,
+                  "probability": 0.9571232199668884
+                },
+                {
+                  "word": " should",
+                  "start": 3.12,
+                  "end": 3.3,
+                  "probability": 0.95682293176651
+                },
+                {
+                  "word": " I",
+                  "start": 3.3,
+                  "end": 3.4,
+                  "probability": 0.997143566608429
+                },
+                {
+                  "word": " kiss",
+                  "start": 3.4,
+                  "end": 3.6,
+                  "probability": 0.9944770932197571
+                },
+                {
+                  "word": " my",
+                  "start": 3.6,
+                  "end": 3.82,
+                  "probability": 0.9948476552963257
+                },
+                {
+                  "word": " chances",
+                  "start": 3.82,
+                  "end": 4.18,
+                  "probability": 0.9875875115394592
+                },
+                {
+                  "word": " of",
+                  "start": 4.18,
+                  "end": 4.36,
+                  "probability": 0.9910175800323486
+                },
+                {
+                  "word": " cheering",
+                  "start": 4.36,
+                  "end": 4.6,
+                  "probability": 0.9004864692687988
+                },
+                {
+                  "word": " go",
+                  "start": 4.6,
+                  "end": 4.92,
+                  "probability": 0.36024001240730286
+                },
+                {
+                  "word": " blue?",
+                  "start": 4.92,
+                  "end": 5.2,
+                  "probability": 0.9024239182472229
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "start": 5.48,
+              "end": 5.82,
+              "text": " Goodbye.",
+              "avg_logprob": -0.36257611167046333,
+              "no_speech_prob": 0.5015121102333069,
+              "compression_ratio": 1.09375,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Goodbye.",
+                  "start": 5.48,
+                  "end": 5.82,
+                  "probability": 0.8006815314292908
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "start": 6.28,
+              "end": 7.18,
+              "text": " Absolutely not!",
+              "avg_logprob": -0.36257611167046333,
+              "no_speech_prob": 0.5015121102333069,
+              "compression_ratio": 1.09375,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Absolutely",
+                  "start": 6.28,
+                  "end": 6.72,
+                  "probability": 0.9463620185852051
+                },
+                {
+                  "word": " not!",
+                  "start": 6.72,
+                  "end": 7.18,
+                  "probability": 0.99037766456604
+                }
+              ]
+            }
+          ],
+          "asr_text": "If I blow it at the team exercise, should I kiss my chances of cheering go blue? Goodbye. Absolutely not!",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 20,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.09375
+          },
+          "language": "en",
+          "language_probability": 0.9839960932731628,
+          "all_language_probs": {
+            "en": 0.9839960932731628,
+            "ko": 0.0034350091591477394,
+            "ja": 0.0029994475189596415,
+            "zh": 0.001609373022802174,
+            "de": 0.000949317414779216,
+            "pt": 0.0007485950482077897,
+            "ru": 0.0005875022034160793,
+            "nn": 0.0004940447397530079,
+            "fr": 0.00046612939331680536,
+            "cy": 0.00040051600080914795,
+            "vi": 0.00038119731470942497,
+            "la": 0.00034353777300566435,
+            "es": 0.00033057338441722095,
+            "th": 0.0003296943614259362,
+            "ar": 0.0003065300697926432,
+            "it": 0.0002930992341134697,
+            "haw": 0.0002815067709889263,
+            "tl": 0.00028074561851099133,
+            "pl": 0.00026674370747059584,
+            "nl": 0.00019931326096411794,
+            "tr": 0.0001698706328170374,
+            "hi": 0.0001261867000721395,
+            "km": 0.00011031451867893338,
+            "ms": 0.00010047585237771273,
+            "mi": 9.510948439128697e-05,
+            "id": 9.484011388849467e-05,
+            "hu": 5.189915100345388e-05,
+            "jw": 5.1201306632719934e-05,
+            "el": 4.858036481891759e-05,
+            "fi": 4.126860585529357e-05,
+            "br": 3.2725864002713934e-05,
+            "sv": 3.2605737942503765e-05,
+            "sn": 3.0836214136797935e-05,
+            "ur": 2.9113369237165898e-05,
+            "he": 2.417005816823803e-05,
+            "ta": 2.412101093796082e-05,
+            "cs": 2.307944669155404e-05,
+            "te": 1.705384966044221e-05,
+            "ro": 1.595839421497658e-05,
+            "no": 1.5140721188799944e-05,
+            "ca": 1.2140285434725229e-05,
+            "ml": 1.1449740668467712e-05,
+            "da": 1.125719882111298e-05,
+            "si": 1.033085663948441e-05,
+            "yo": 1.032372620102251e-05,
+            "sa": 9.705988304631319e-06,
+            "fa": 7.804545930412132e-06,
+            "sl": 7.012522019067546e-06,
+            "bn": 6.7817672970704734e-06,
+            "my": 6.668321475444827e-06,
+            "yi": 6.382526862580562e-06,
+            "hr": 5.935324679740006e-06,
+            "uk": 5.2785590014536865e-06,
+            "ht": 4.717422598332632e-06,
+            "eu": 4.2673841562645976e-06,
+            "mn": 3.7286972656147555e-06,
+            "be": 3.7268378036969807e-06,
+            "bo": 3.5680122891790234e-06,
+            "gl": 3.1890015179669717e-06,
+            "sw": 2.992736654050532e-06,
+            "sk": 2.868107912945561e-06,
+            "bg": 2.722793169596116e-06,
+            "bs": 2.6072414129885146e-06,
+            "lv": 2.596234935481334e-06,
+            "ne": 1.9246826923335902e-06,
+            "hy": 1.753091964928899e-06,
+            "af": 1.715777329991397e-06,
+            "lo": 1.370096356367867e-06,
+            "is": 1.3606183983938536e-06,
+            "lt": 1.066181766873342e-06,
+            "fo": 1.0361291060689837e-06,
+            "oc": 9.916633416651166e-07,
+            "az": 8.639894986117724e-07,
+            "kk": 8.014079071472224e-07,
+            "mt": 7.65604056596203e-07,
+            "mr": 5.70363852148148e-07,
+            "pa": 5.638990501211083e-07,
+            "et": 5.563862828239508e-07,
+            "sq": 5.200983537179127e-07,
+            "sr": 4.924450536236691e-07,
+            "ps": 4.42704020997553e-07,
+            "ka": 3.5647693152895954e-07,
+            "sd": 3.008941860116465e-07,
+            "kn": 2.8170106247671356e-07,
+            "gu": 2.1902609148582997e-07,
+            "mk": 2.0324696947682241e-07,
+            "am": 1.3588463332325773e-07,
+            "as": 8.482222568773068e-08,
+            "ln": 6.962038412439142e-08,
+            "so": 3.821677196924611e-08,
+            "lb": 2.5366444944552313e-08,
+            "tg": 1.679308070379193e-08,
+            "tt": 1.1471801286688788e-08,
+            "su": 1.0845404574411077e-08,
+            "ha": 3.902279832601607e-09,
+            "uz": 1.7460698442661737e-09,
+            "ba": 1.4930967573434373e-09,
+            "tk": 1.011305483800129e-09,
+            "mg": 9.543706935843943e-10
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "IF",
+          "normalized": "IF",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.0400000000000007,
+          "end": 0.54,
+          "probability": 0.7382654547691345
+        },
+        {
+          "word": "I",
+          "normalized": "I",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 0.54,
+          "end": 0.6399999999999999,
+          "probability": 0.989810585975647
+        },
+        {
+          "word": "BLOW",
+          "normalized": "BLOW",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 0.6399999999999999,
+          "end": 0.8999999999999999,
+          "probability": 0.879277765750885
+        },
+        {
+          "word": "IT",
+          "normalized": "IT",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.8999999999999999,
+          "end": 1.06,
+          "probability": 0.9675886034965515
+        },
+        {
+          "word": "AT",
+          "normalized": "AT",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 1.06,
+          "end": 1.1400000000000001,
+          "probability": 0.9455098509788513
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 1.1400000000000001,
+          "end": 1.2400000000000002,
+          "probability": 0.9907248616218567
+        },
+        {
+          "word": "TEAM",
+          "normalized": "TEAM",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.2400000000000002,
+          "end": 1.42,
+          "probability": 0.9324867725372314
+        },
+        {
+          "word": "EXERCISE",
+          "normalized": "EXERCISE",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 1.42,
+          "end": 1.94,
+          "probability": 0.9571232199668884
+        },
+        {
+          "word": "SHOULD",
+          "normalized": "SHOULD",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 2.12,
+          "end": 2.3,
+          "probability": 0.95682293176651
+        },
+        {
+          "word": "I",
+          "normalized": "I",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 2.3,
+          "end": 2.4,
+          "probability": 0.997143566608429
+        },
+        {
+          "word": "KISS",
+          "normalized": "KISS",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.4,
+          "end": 2.6,
+          "probability": 0.9944770932197571
+        },
+        {
+          "word": "MY",
+          "normalized": "MY",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 2.6,
+          "end": 2.82,
+          "probability": 0.9948476552963257
+        },
+        {
+          "word": "CHANCES",
+          "normalized": "CHANCES",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 2.82,
+          "end": 3.1799999999999997,
+          "probability": 0.9875875115394592
+        },
+        {
+          "word": "OF",
+          "normalized": "OF",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 3.1799999999999997,
+          "end": 3.3600000000000003,
+          "probability": 0.9910175800323486
+        },
+        {
+          "word": "CHEERING",
+          "normalized": "CHEERING",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 3.3600000000000003,
+          "end": 3.5999999999999996,
+          "probability": 0.9004864692687988
+        },
+        {
+          "word": "GO",
+          "normalized": "GO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 3.5999999999999996,
+          "end": 3.92,
+          "probability": 0.36024001240730286
+        },
+        {
+          "word": "BLUE",
+          "normalized": "BLUE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 3.92,
+          "end": 4.2,
+          "probability": 0.9024239182472229
+        },
+        {
+          "word": "GOODBYE",
+          "normalized": "GOODBYE",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 4.48,
+          "end": 4.82,
+          "probability": 0.8006815314292908
+        },
+        {
+          "word": "ABSOLUTELY",
+          "normalized": "ABSOLUTELY",
+          "char_start": 1,
+          "char_end": 11,
+          "start": 5.28,
+          "end": 5.72,
+          "probability": 0.9463620185852051
+        },
+        {
+          "word": "NOT",
+          "normalized": "NOT",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 5.72,
+          "end": 6.18,
+          "probability": 0.99037766456604
+        }
+      ],
+      "text": "If I blow it at the team exercise, should I kiss my chances of cheering go blue? Goodbye. Absolutely not!",
+      "language": "en",
+      "language_probability": 0.9839960932731628
+    }
+  ],
+  "targets": {
+    "reg": {
+      "status": "phrase_verified",
+      "word_status": "consistent",
+      "audio_start": 2.06,
+      "audio_end": 2.82,
+      "frames": [
+        {
+          "position": "start",
+          "index": 62,
+          "pts": 2.066667,
+          "absolute_pts": 2.066667
+        },
+        {
+          "position": "mid",
+          "index": 73,
+          "pts": 2.433333,
+          "absolute_pts": 2.433333
+        },
+        {
+          "position": "end",
+          "index": 84,
+          "pts": 2.8,
+          "absolute_pts": 2.8
+        }
+      ],
+      "reasons": [],
+      "candidates": [
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            2.06,
+            2.82
+          ],
+          "interval": [
+            2.06,
+            2.82
+          ],
+          "words": [
+            {
+              "word": "SHOULD",
+              "normalized": "SHOULD",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 2.06,
+              "end": 2.28,
+              "probability": 0.9595605731010437,
+              "raw_start": 2.06,
+              "raw_end": 2.28
+            },
+            {
+              "word": "I",
+              "normalized": "I",
+              "char_start": 1,
+              "char_end": 2,
+              "start": 2.28,
+              "end": 2.4,
+              "probability": 0.9963292479515076,
+              "raw_start": 2.28,
+              "raw_end": 2.4
+            },
+            {
+              "word": "KISS",
+              "normalized": "KISS",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 2.4,
+              "end": 2.6,
+              "probability": 0.9941270351409912,
+              "raw_start": 2.4,
+              "raw_end": 2.6
+            },
+            {
+              "word": "MY",
+              "normalized": "MY",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 2.6,
+              "end": 2.82,
+              "probability": 0.9957167506217957,
+              "raw_start": 2.6,
+              "raw_end": 2.82
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            2.1825,
+            2.8025
+          ],
+          "ctc_mean_score": 0.9951510590811571,
+          "endpoint_delta": 0.12250000000000005,
+          "word_delta": 0.14250000000000007,
+          "word_boundaries_consistent": true
+        },
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            2.18,
+            2.82
+          ],
+          "interval": [
+            2.18,
+            2.82
+          ],
+          "words": [
+            {
+              "word": "SHOULD",
+              "normalized": "SHOULD",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 2.18,
+              "end": 2.28,
+              "probability": 0.9513522982597351,
+              "raw_start": 2.18,
+              "raw_end": 2.28
+            },
+            {
+              "word": "I",
+              "normalized": "I",
+              "char_start": 1,
+              "char_end": 2,
+              "start": 2.28,
+              "end": 2.4,
+              "probability": 0.995271623134613,
+              "raw_start": 2.28,
+              "raw_end": 2.4
+            },
+            {
+              "word": "KISS",
+              "normalized": "KISS",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 2.4,
+              "end": 2.6,
+              "probability": 0.9937272071838379,
+              "raw_start": 2.4,
+              "raw_end": 2.6
+            },
+            {
+              "word": "MY",
+              "normalized": "MY",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 2.6,
+              "end": 2.82,
+              "probability": 0.9941456317901611,
+              "raw_start": 2.6,
+              "raw_end": 2.82
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            2.1825,
+            2.8025
+          ],
+          "ctc_mean_score": 0.9951510590811571,
+          "endpoint_delta": 0.017499999999999627,
+          "word_delta": 0.14250000000000007,
+          "word_boundaries_consistent": true
+        },
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            2.12,
+            2.82
+          ],
+          "interval": [
+            2.12,
+            2.82
+          ],
+          "words": [
+            {
+              "word": "SHOULD",
+              "normalized": "SHOULD",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 2.12,
+              "end": 2.3,
+              "probability": 0.95682293176651,
+              "raw_start": 2.12,
+              "raw_end": 2.3
+            },
+            {
+              "word": "I",
+              "normalized": "I",
+              "char_start": 1,
+              "char_end": 2,
+              "start": 2.3,
+              "end": 2.4,
+              "probability": 0.997143566608429,
+              "raw_start": 2.3,
+              "raw_end": 2.4
+            },
+            {
+              "word": "KISS",
+              "normalized": "KISS",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 2.4,
+              "end": 2.6,
+              "probability": 0.9944770932197571,
+              "raw_start": 2.4,
+              "raw_end": 2.6
+            },
+            {
+              "word": "MY",
+              "normalized": "MY",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 2.6,
+              "end": 2.82,
+              "probability": 0.9948476552963257,
+              "raw_start": 2.6,
+              "raw_end": 2.82
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            2.1825,
+            2.8025
+          ],
+          "ctc_mean_score": 0.9951510590811571,
+          "endpoint_delta": 0.0625,
+          "word_delta": 0.14250000000000007,
+          "word_boundaries_consistent": true
+        }
+      ],
+      "feature_row_source_time_verified": false,
+      "stability_max_drift": 0.1200000000000001,
+      "key_text": ", should I kiss my",
+      "key_char_start": 33,
+      "key_char_end": 51,
+      "expanded_text": "should I kiss my",
+      "feature_positions": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    "cls": {
+      "status": "phrase_verified",
+      "word_status": "consistent",
+      "audio_start": 2.06,
+      "audio_end": 2.82,
+      "frames": [
+        {
+          "position": "start",
+          "index": 62,
+          "pts": 2.066667,
+          "absolute_pts": 2.066667
+        },
+        {
+          "position": "mid",
+          "index": 73,
+          "pts": 2.433333,
+          "absolute_pts": 2.433333
+        },
+        {
+          "position": "end",
+          "index": 84,
+          "pts": 2.8,
+          "absolute_pts": 2.8
+        }
+      ],
+      "reasons": [],
+      "candidates": [
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            2.06,
+            2.82
+          ],
+          "interval": [
+            2.06,
+            2.82
+          ],
+          "words": [
+            {
+              "word": "SHOULD",
+              "normalized": "SHOULD",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 2.06,
+              "end": 2.28,
+              "probability": 0.9595605731010437,
+              "raw_start": 2.06,
+              "raw_end": 2.28
+            },
+            {
+              "word": "I",
+              "normalized": "I",
+              "char_start": 1,
+              "char_end": 2,
+              "start": 2.28,
+              "end": 2.4,
+              "probability": 0.9963292479515076,
+              "raw_start": 2.28,
+              "raw_end": 2.4
+            },
+            {
+              "word": "KISS",
+              "normalized": "KISS",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 2.4,
+              "end": 2.6,
+              "probability": 0.9941270351409912,
+              "raw_start": 2.4,
+              "raw_end": 2.6
+            },
+            {
+              "word": "MY",
+              "normalized": "MY",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 2.6,
+              "end": 2.82,
+              "probability": 0.9957167506217957,
+              "raw_start": 2.6,
+              "raw_end": 2.82
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            2.1825,
+            2.8025
+          ],
+          "ctc_mean_score": 0.9951510590811571,
+          "endpoint_delta": 0.12250000000000005,
+          "word_delta": 0.14250000000000007,
+          "word_boundaries_consistent": true
+        },
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            2.18,
+            2.82
+          ],
+          "interval": [
+            2.18,
+            2.82
+          ],
+          "words": [
+            {
+              "word": "SHOULD",
+              "normalized": "SHOULD",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 2.18,
+              "end": 2.28,
+              "probability": 0.9513522982597351,
+              "raw_start": 2.18,
+              "raw_end": 2.28
+            },
+            {
+              "word": "I",
+              "normalized": "I",
+              "char_start": 1,
+              "char_end": 2,
+              "start": 2.28,
+              "end": 2.4,
+              "probability": 0.995271623134613,
+              "raw_start": 2.28,
+              "raw_end": 2.4
+            },
+            {
+              "word": "KISS",
+              "normalized": "KISS",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 2.4,
+              "end": 2.6,
+              "probability": 0.9937272071838379,
+              "raw_start": 2.4,
+              "raw_end": 2.6
+            },
+            {
+              "word": "MY",
+              "normalized": "MY",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 2.6,
+              "end": 2.82,
+              "probability": 0.9941456317901611,
+              "raw_start": 2.6,
+              "raw_end": 2.82
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            2.1825,
+            2.8025
+          ],
+          "ctc_mean_score": 0.9951510590811571,
+          "endpoint_delta": 0.017499999999999627,
+          "word_delta": 0.14250000000000007,
+          "word_boundaries_consistent": true
+        },
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            2.12,
+            2.82
+          ],
+          "interval": [
+            2.12,
+            2.82
+          ],
+          "words": [
+            {
+              "word": "SHOULD",
+              "normalized": "SHOULD",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 2.12,
+              "end": 2.3,
+              "probability": 0.95682293176651,
+              "raw_start": 2.12,
+              "raw_end": 2.3
+            },
+            {
+              "word": "I",
+              "normalized": "I",
+              "char_start": 1,
+              "char_end": 2,
+              "start": 2.3,
+              "end": 2.4,
+              "probability": 0.997143566608429,
+              "raw_start": 2.3,
+              "raw_end": 2.4
+            },
+            {
+              "word": "KISS",
+              "normalized": "KISS",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 2.4,
+              "end": 2.6,
+              "probability": 0.9944770932197571,
+              "raw_start": 2.4,
+              "raw_end": 2.6
+            },
+            {
+              "word": "MY",
+              "normalized": "MY",
+              "char_start": 1,
+              "char_end": 3,
+              "start": 2.6,
+              "end": 2.82,
+              "probability": 0.9948476552963257,
+              "raw_start": 2.6,
+              "raw_end": 2.82
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            2.1825,
+            2.8025
+          ],
+          "ctc_mean_score": 0.9951510590811571,
+          "endpoint_delta": 0.0625,
+          "word_delta": 0.14250000000000007,
+          "word_boundaries_consistent": true
+        }
+      ],
+      "feature_row_source_time_verified": false,
+      "stability_max_drift": 0.1200000000000001,
+      "key_text": ", should I kiss my",
+      "key_char_start": 33,
+      "key_char_end": 51,
+      "expanded_text": "should I kiss my",
+      "feature_positions": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    }
+  },
+  "token_verified": true,
+  "audio_rms": 0.07353124022483826,
+  "scope": "Automatically cross-checked semantic phrase, not original feature pooling time or human-verified accuracy",
+  "global_wer_diagnostic": 0.0
+}

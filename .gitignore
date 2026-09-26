@@ -1,4 +1,5 @@
 # 本机环境、缓存与私密配置
+.agents/
 .env
 .env.*
 !.env.example

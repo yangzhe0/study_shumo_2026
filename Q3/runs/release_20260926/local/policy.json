@@ -1,0 +1,33 @@
+{
+  "version": "q3-media-local-context-v1",
+  "context_seconds": [
+    0.5,
+    1.0
+  ],
+  "word_boundary_guard_seconds": 0.2,
+  "padding_seconds": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "base_policy": {
+    "version": "q3-media-local-v1",
+    "boundary_tolerance_sec": 0.2,
+    "min_ctc_mean_score": 0.5,
+    "max_interword_gap_sec": 1.0,
+    "audio_pts_tolerance_sec": 0.003,
+    "decoded_duration_tolerance_sec": 0.025,
+    "padding_checks_sec": [
+      0.5,
+      1.0
+    ],
+    "threshold_source": "Existing Q3 media .20/.50/1.0 criteria; word probability and VAD from Q1 pipeline.json",
+    "acceptance_scope": "Automatically cross-checked semantic phrase, not original feature pooling time or human-verified accuracy",
+    "global_wer_is_diagnostic_only": true,
+    "all_padding_runs_required": true,
+    "new_models": false
+  },
+  "all_contexts_and_padding_runs_required": true,
+  "whole_ctc_agreement_required": true,
+  "acceptance_scope": "Automatically cross-checked semantic phrase, not original feature pooling time or human-verified accuracy"
+}

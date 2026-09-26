@@ -97,7 +97,7 @@ Just choose `xelatex', no `pdflatex' or `latex' and so on.}
   xrightmargin=10pt,
   frame=tlbr,framesep=4pt,framerule=0.5pt, % sets the frame style
   %frame=shadowbox,rulesepcolor=\color{red!20!green!20!blue!20},
-  basicstyle=\small\fontspec{Courier New}\linespread{1.0}\selectfont,
+  basicstyle=\small\fontspec{Latin Modern Mono}\linespread{1.0}\selectfont,
   keywordstyle={\color{mKeyword}},     % sets color for keywords
   stringstyle={\color{mString}},       % sets color for strings
   commentstyle={\color{mComment}},     % sets color for comments
@@ -120,8 +120,8 @@ Just choose `xelatex', no `pdflatex' or `latex' and so on.}
   xrightmargin=10pt,
   frame=single,framesep=4pt,framerule=0.5pt, % sets the frame style
   %frame=shadowbox,rulesepcolor=\color{red!20!green!20!blue!20},
-  basicstyle=\small\fontspec{Consolas}\linespread{1.0}\selectfont,          % sets font style for the code
-  %basicstyle=\footnotesize\fontspec{Consolas},
+  basicstyle=\small\fontspec{Latin Modern Mono}\linespread{1.0}\selectfont,          % sets font style for the code
+  %basicstyle=\footnotesize\fontspec{Latin Modern Mono},
   keywordstyle=\color{pKeyword},       % sets color for keywords
   stringstyle=\color{pString},         % sets color for strings
   commentstyle=\color{pComment},       % sets color for comments
@@ -290,8 +290,8 @@ Just choose `xelatex', no `pdflatex' or `latex' and so on.}
     \ifmcm@fandol
       % \setCJKfamilyfont{zhli}{LiSu} % 需要隶书字体 最好更换其他相似字体
       % \newcommand*\lishu{\CJKfamily{zhli}}
-      \providecommand{\lishu}{\kaishu}
-      \PackageWarning{heavenlyclouds}{用楷书代替隶书}
+      \setCJKfamilyfont{zhli}{LiSu}
+      \providecommand{\lishu}{\CJKfamily{zhli}}
     \fi
   \fi
 \fi
@@ -348,16 +348,19 @@ Just choose `xelatex', no `pdflatex' or `latex' and so on.}
 % 图表标题
 \DeclareCaptionFont{song}{\songti}
 \DeclareCaptionFont{minusfour}{\zihao{-4}}
+\DeclareCaptionFont{fivehei}{\heiti\zihao{5}}
 \captionsetup[figure]{%
 	format=hang,   % 标题从第二行开始都有缩进, 应该和 justification=raggedright 的效果一样.
 	labelsep=quad, % 分隔符是一个空格
-	font={song,minusfour}, % 图的字体, 宋体小四
+	font=fivehei, % 图注比正文小一号，五号黑体
+	skip=6pt,
 	position=bottom % position=bottom, 不代表标题放在下面, 标题仍放在你放\caption的位置.
 }
 \captionsetup[table]{%
 	format=hang,   % 标题从第二行开始都有缩进, 应该和 justification=raggedright 的效果一样.
 	labelsep=quad, % 分隔符是一个空格
-	font={song,minusfour}, % 表的字体, 宋体小四
+	font=fivehei, % 表注与图注一致，五号黑体
+	skip=6pt,
 	position=top % position=bottom, 不代表标题放在下面, 标题仍放在你放\caption的位置.
 }
 % 列表环境设置
@@ -432,7 +435,7 @@ Just choose `xelatex', no `pdflatex' or `latex' and so on.}
   %\def\thepage{0}
 
  \begin{center}
- {\includegraphics{logo}}
+ {\includegraphics{figures/template/logo2026.pdf}}
 
   \vskip1.5cm
  {\zihao{2} \gmcm@ges@string@contents \par}
@@ -443,18 +446,20 @@ Just choose `xelatex', no `pdflatex' or `latex' and so on.}
  % \thispagestyle{gmcmheadings}
  \renewcommand\arraystretch{1.5}
  %\noindent 
- \begin{tabularx}{\textwidth-40pt}{lX}
+ \begin{center}
+ \begin{tabularx}{\textwidth-40pt}{l>{\centering\arraybackslash}X}
   \zihao{-2}\bfseries 学\qquad 校&\zihao{-2}\bfseries\gmcm@tokens@schoolname\\
   \Xhline{1.2pt}\\
   \zihao{-2}\bfseries 参赛队号&\zihao{-2}\bfseries\gmcm@tokens@baominghao\\
   \Xhline{1.2pt}\\[-15pt]
-   \multirow{3}{*}{\zihao{-2}\bfseries 队员姓名}&\zihao{-2}\bfseries   1. \gmcm@tokens@membera\hfill\null\\
+   \multirow{3}{*}{\zihao{-2}\bfseries 队员姓名}&\zihao{-2}\bfseries\makebox[\linewidth][l]{\makebox[0pt][l]{1.}\hfill\gmcm@tokens@membera\hfill}\\
    \cline{2-2}\\[-15pt]
-                               &\zihao{-2}\bfseries 2. \gmcm@tokens@memberb\hfill\null\\
+                               &\zihao{-2}\bfseries\makebox[\linewidth][l]{\makebox[0pt][l]{2.}\hfill\gmcm@tokens@memberb\hfill}\\
    \cline{2-2}\\[-15pt]
-                        &\zihao{-2}\bfseries 3.  \gmcm@tokens@memberc\hfill\null\\
+                        &\zihao{-2}\bfseries\makebox[\linewidth][l]{\makebox[0pt][l]{3.}\hfill\gmcm@tokens@memberc\hfill}\\
    \Xhline{1.2pt}
   \end{tabularx}
+ \end{center}
 
 	\makenametitle
 	}
@@ -492,17 +497,17 @@ Just choose `xelatex', no `pdflatex' or `latex' and so on.}
 \renewcommand\thesubsection{\arabic{section}\thinskip.\thinskip\arabic{subsection}}
 \renewcommand\thesubsubsection{\thesubsection\thinskip.\thinskip\arabic{subsubsection}}
 \renewcommand\section{\@startsection{section}{1}{\z@}%
- 	{2.5ex \@plus -1ex \@minus -.2ex}%
-	{2.3ex \@plus.2ex}%
+	{22pt \@plus 3pt \@minus 2pt}%
+	{11pt \@plus 2pt}%
 	{\bfseries\centering\zihao{4}\heiti}}
 \renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
-	{1.25ex\@plus -1ex \@minus -.2ex}%
-	{1.25ex \@plus .2ex}%
-	{\normalfont\normalsize\bfseries}}
-\renewcommand\subsubsection{\@startsection{subsubsection}{3}{\z@}%
-	{1.25ex\@plus -1ex \@minus -.2ex}%
-	{1.2ex \@plus .2ex}%
-	{\normalfont\normalsize\bfseries}}
+	{16pt \@plus 2pt \@minus 1pt}%
+	{6pt \@plus 1pt}%
+	{\normalfont\heiti\bfseries\zihao{-4}}}
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{1.5em}%
+	{11pt \@plus 2pt \@minus 1pt}%
+	{4pt \@plus 1pt}%
+	{\normalfont\songti\bfseries\zihao{-4}}}
 \renewcommand\paragraph{\@startsection{paragraph}{4}{\z@}%
 	{3.25ex \@plus1ex \@minus.2ex}%
 	{-1em}%
@@ -539,7 +544,7 @@ Just choose `xelatex', no `pdflatex' or `latex' and so on.}
 	\renewcommand{\gmcm@tokens@keywords}{#1}
 	\par
 	\vskip1ex
-	{\noindent\zihao{-3}\lishu\gmcm@cap@keywordsname：}~{\gmcm@tokens@keywords}
+	{\noindent\zihao{-2}\lishu\gmcm@cap@keywordsname：}~{\gmcm@tokens@keywords}
 	}
 
 
@@ -579,7 +584,7 @@ Just choose `xelatex', no `pdflatex' or `latex' and so on.}
 % 常量
 
 %\newcommand\gmcm@ges@string@contents{“华为杯”第十五届全国研究生\par 数学建模竞赛}
-\newcommand\gmcm@ges@string@contents{\includegraphics{title}}
+\newcommand\gmcm@ges@string@contents{\includegraphics{figures/template/title2026.pdf}}
 
 \renewcommand{\thetable}{\arabic{section}.\arabic{table}}
 \renewcommand{\theequation}{\arabic{section}.\arabic{equation}}

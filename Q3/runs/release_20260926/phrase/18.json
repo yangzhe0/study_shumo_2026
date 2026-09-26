@@ -1,0 +1,3932 @@
+{
+  "id": "18",
+  "ctc_runs": [
+    {
+      "padding": 0.0,
+      "words": [
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 0.5625,
+          "end": 0.6425,
+          "score": 0.9226947625478109
+        },
+        {
+          "word": "IN",
+          "normalized": "IN",
+          "char_start": 5,
+          "char_end": 7,
+          "start": 0.7225,
+          "end": 0.7625,
+          "score": 0.9958423972129822
+        },
+        {
+          "word": "DENMARK",
+          "normalized": "DENMARK",
+          "char_start": 8,
+          "char_end": 15,
+          "start": 0.8225,
+          "end": 1.2025,
+          "score": 0.8458190815789359
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 18,
+          "char_end": 21,
+          "start": 1.5825,
+          "end": 1.6625,
+          "score": 0.9603157838185629
+        },
+        {
+          "word": "FIRST",
+          "normalized": "FIRST",
+          "char_start": 22,
+          "char_end": 27,
+          "start": 1.7225,
+          "end": 1.9425,
+          "score": 0.9998584389686584
+        },
+        {
+          "word": "BALTIC",
+          "normalized": "BALTIC",
+          "char_start": 28,
+          "char_end": 34,
+          "start": 2.0025,
+          "end": 2.3625,
+          "score": 0.8684542079766592
+        },
+        {
+          "word": "COD",
+          "normalized": "COD",
+          "char_start": 35,
+          "char_end": 38,
+          "start": 2.4625,
+          "end": 2.7225,
+          "score": 0.9543730616569519
+        },
+        {
+          "word": "FISHERY",
+          "normalized": "FISHERY",
+          "char_start": 39,
+          "char_end": 46,
+          "start": 2.8225,
+          "end": 3.2425,
+          "score": 0.9565167937959943
+        },
+        {
+          "word": "HAS",
+          "normalized": "HAS",
+          "char_start": 47,
+          "char_end": 50,
+          "start": 3.6625,
+          "end": 3.7625,
+          "score": 0.9921098351478577
+        },
+        {
+          "word": "BEEN",
+          "normalized": "BEEN",
+          "char_start": 51,
+          "char_end": 55,
+          "start": 3.8225,
+          "end": 3.9625,
+          "score": 0.9954268634319305
+        },
+        {
+          "word": "MSC",
+          "normalized": "MSC",
+          "char_start": 56,
+          "char_end": 59,
+          "start": 4.1025,
+          "end": 4.3225,
+          "score": 0.5706548066809773
+        },
+        {
+          "word": "CERTIFIED",
+          "normalized": "CERTIFIED",
+          "char_start": 62,
+          "char_end": 71,
+          "start": 4.5225,
+          "end": 5.0825,
+          "score": 0.7518196602662405
+        },
+        {
+          "word": "MEANWHILE",
+          "normalized": "MEANWHILE",
+          "char_start": 73,
+          "char_end": 82,
+          "start": 6.3425,
+          "end": 6.8225,
+          "score": 0.9908577534887526
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 84,
+          "char_end": 87,
+          "start": 7.1425,
+          "end": 7.2425,
+          "score": 0.9965693950653076
+        },
+        {
+          "word": "FAEROESE",
+          "normalized": "FAEROESE",
+          "char_start": 88,
+          "char_end": 96,
+          "start": 7.3025,
+          "end": 7.7425,
+          "score": 0.43582824540999354
+        },
+        {
+          "word": "MACKEREL",
+          "normalized": "MACKEREL",
+          "char_start": 97,
+          "char_end": 105,
+          "start": 7.8225,
+          "end": 8.1625,
+          "score": 0.6796199139207602
+        },
+        {
+          "word": "FISHERY",
+          "normalized": "FISHERY",
+          "char_start": 106,
+          "char_end": 113,
+          "start": 8.2425,
+          "end": 8.5825,
+          "score": 0.8572629940296922
+        },
+        {
+          "word": "HAS",
+          "normalized": "HAS",
+          "char_start": 114,
+          "char_end": 117,
+          "start": 8.6825,
+          "end": 8.7625,
+          "score": 0.9836469888687134
+        },
+        {
+          "word": "BEEN",
+          "normalized": "BEEN",
+          "char_start": 118,
+          "char_end": 122,
+          "start": 8.8425,
+          "end": 8.9825,
+          "score": 0.9971075803041458
+        },
+        {
+          "word": "DENIED",
+          "normalized": "DENIED",
+          "char_start": 123,
+          "char_end": 129,
+          "start": 9.0225,
+          "end": 9.4225,
+          "score": 0.9728738069534302
+        },
+        {
+          "word": "MSC",
+          "normalized": "MSC",
+          "char_start": 130,
+          "char_end": 133,
+          "start": 9.5225,
+          "end": 9.7625,
+          "score": 0.21285715947548547
+        },
+        {
+          "word": "CERTIFICATION",
+          "normalized": "CERTIFICATION",
+          "char_start": 134,
+          "char_end": 147,
+          "start": 9.9425,
+          "end": 10.6425,
+          "score": 0.6938222201827627
+        },
+        {
+          "word": "BASED",
+          "normalized": "BASED",
+          "char_start": 148,
+          "char_end": 153,
+          "start": 11.1225,
+          "end": 11.3825,
+          "score": 0.9966488718986511
+        },
+        {
+          "word": "ON",
+          "normalized": "ON",
+          "char_start": 154,
+          "char_end": 156,
+          "start": 11.4625,
+          "end": 11.5025,
+          "score": 0.9997924268245697
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 157,
+          "char_end": 160,
+          "start": 11.5625,
+          "end": 11.6225,
+          "score": 0.9986329277356466
+        },
+        {
+          "word": "FACT",
+          "normalized": "FACT",
+          "char_start": 161,
+          "char_end": 165,
+          "start": 11.6625,
+          "end": 11.8825,
+          "score": 0.9819371998310089
+        },
+        {
+          "word": "THAT",
+          "normalized": "THAT",
+          "char_start": 166,
+          "char_end": 170,
+          "start": 11.9225,
+          "end": 12.0425,
+          "score": 0.9852108359336853
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 171,
+          "char_end": 174,
+          "start": 12.0625,
+          "end": 12.1225,
+          "score": 0.9904565016428629
+        },
+        {
+          "word": "FISHERY",
+          "normalized": "FISHERY",
+          "char_start": 175,
+          "char_end": 182,
+          "start": 12.1825,
+          "end": 12.5425,
+          "score": 0.9397556185722351
+        },
+        {
+          "word": "HAS",
+          "normalized": "HAS",
+          "char_start": 183,
+          "char_end": 186,
+          "start": 12.5825,
+          "end": 12.6825,
+          "score": 0.48686957856019336
+        },
+        {
+          "word": "FAILED",
+          "normalized": "FAILED",
+          "char_start": 187,
+          "char_end": 193,
+          "start": 12.7825,
+          "end": 13.0825,
+          "score": 0.9722101191679636
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 194,
+          "char_end": 196,
+          "start": 13.1225,
+          "end": 13.1825,
+          "score": 0.970169872045517
+        },
+        {
+          "word": "REACH",
+          "normalized": "REACH",
+          "char_start": 197,
+          "char_end": 202,
+          "start": 13.2625,
+          "end": 13.4625,
+          "score": 0.9833226442337036
+        },
+        {
+          "word": "AN",
+          "normalized": "AN",
+          "char_start": 203,
+          "char_end": 205,
+          "start": 13.5225,
+          "end": 13.5625,
+          "score": 0.9886192679405212
+        },
+        {
+          "word": "AGREEMENT",
+          "normalized": "AGREEMENT",
+          "char_start": 206,
+          "char_end": 215,
+          "start": 13.6225,
+          "end": 14.0425,
+          "score": 0.9685942927996317
+        },
+        {
+          "word": "ON",
+          "normalized": "ON",
+          "char_start": 216,
+          "char_end": 218,
+          "start": 14.6825,
+          "end": 14.7225,
+          "score": 0.9987308979034424
+        },
+        {
+          "word": "MACKEREL",
+          "normalized": "MACKEREL",
+          "char_start": 219,
+          "char_end": 227,
+          "start": 14.8025,
+          "end": 15.2025,
+          "score": 0.691891010850668
+        },
+        {
+          "word": "QUOTAS",
+          "normalized": "QUOTAS",
+          "char_start": 228,
+          "char_end": 234,
+          "start": 15.3025,
+          "end": 15.7225,
+          "score": 0.683206190665563
+        },
+        {
+          "word": "WITH",
+          "normalized": "WITH",
+          "char_start": 235,
+          "char_end": 239,
+          "start": 15.9625,
+          "end": 16.1025,
+          "score": 0.9235744774341583
+        },
+        {
+          "word": "NORWAY",
+          "normalized": "NORWAY",
+          "char_start": 240,
+          "char_end": 246,
+          "start": 16.5825,
+          "end": 16.9825,
+          "score": 0.9422850410143534
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 247,
+          "char_end": 250,
+          "start": 17.1025,
+          "end": 17.1825,
+          "score": 0.9300276637077332
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 251,
+          "char_end": 254,
+          "start": 17.2025,
+          "end": 17.2625,
+          "score": 0.9240240852038065
+        },
+        {
+          "word": "EUROPEAN",
+          "normalized": "EUROPEAN",
+          "char_start": 255,
+          "char_end": 263,
+          "start": 17.3425,
+          "end": 17.7225,
+          "score": 0.9436532333493233
+        },
+        {
+          "word": "UNION",
+          "normalized": "UNION",
+          "char_start": 264,
+          "char_end": 269,
+          "start": 17.8425,
+          "end": 18.0625,
+          "score": 0.9969418287277222
+        }
+      ],
+      "greedy": "AND IN DENMARK THE FIRST BAULTIC COD FISHERY HAS BEEN EMA C CERIFIED MEANWHILE THE PHARAOH'S MACKRIL FISHRY HAS BEEN DENIED ON THE SEA CERFICATION BASED ON THE FACT THAT THE FISHERY IS FAILED TO REACH AN AGREEMENT ON MACREL CROTAS WITH NORWAY AND THE EUROPEAN UNION"
+    },
+    {
+      "padding": 0.5,
+      "words": [
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 0.5625,
+          "end": 0.6425000000000001,
+          "score": 0.9850110610326132
+        },
+        {
+          "word": "IN",
+          "normalized": "IN",
+          "char_start": 5,
+          "char_end": 7,
+          "start": 0.7224999999999999,
+          "end": 0.7625,
+          "score": 0.9964798390865326
+        },
+        {
+          "word": "DENMARK",
+          "normalized": "DENMARK",
+          "char_start": 8,
+          "char_end": 15,
+          "start": 0.8225,
+          "end": 1.2025,
+          "score": 0.8663384403501239
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 18,
+          "char_end": 21,
+          "start": 1.5825,
+          "end": 1.6625,
+          "score": 0.9285327394803365
+        },
+        {
+          "word": "FIRST",
+          "normalized": "FIRST",
+          "char_start": 22,
+          "char_end": 27,
+          "start": 1.7225000000000001,
+          "end": 1.9425,
+          "score": 0.9543098211288452
+        },
+        {
+          "word": "BALTIC",
+          "normalized": "BALTIC",
+          "char_start": 28,
+          "char_end": 34,
+          "start": 2.0025,
+          "end": 2.3625,
+          "score": 0.8727395236492157
+        },
+        {
+          "word": "COD",
+          "normalized": "COD",
+          "char_start": 35,
+          "char_end": 38,
+          "start": 2.4625,
+          "end": 2.7225,
+          "score": 0.9516663948694865
+        },
+        {
+          "word": "FISHERY",
+          "normalized": "FISHERY",
+          "char_start": 39,
+          "char_end": 46,
+          "start": 2.8225,
+          "end": 3.2425,
+          "score": 0.973050696509225
+        },
+        {
+          "word": "HAS",
+          "normalized": "HAS",
+          "char_start": 47,
+          "char_end": 50,
+          "start": 3.6624999999999996,
+          "end": 3.7625,
+          "score": 0.9915534257888794
+        },
+        {
+          "word": "BEEN",
+          "normalized": "BEEN",
+          "char_start": 51,
+          "char_end": 55,
+          "start": 3.8225,
+          "end": 3.9625000000000004,
+          "score": 0.9941615164279938
+        },
+        {
+          "word": "MSC",
+          "normalized": "MSC",
+          "char_start": 56,
+          "char_end": 59,
+          "start": 4.1025,
+          "end": 4.3225,
+          "score": 0.5384777326447269
+        },
+        {
+          "word": "CERTIFIED",
+          "normalized": "CERTIFIED",
+          "char_start": 62,
+          "char_end": 71,
+          "start": 4.5225,
+          "end": 5.0825,
+          "score": 0.7356934315628476
+        },
+        {
+          "word": "MEANWHILE",
+          "normalized": "MEANWHILE",
+          "char_start": 73,
+          "char_end": 82,
+          "start": 6.3425,
+          "end": 6.8225,
+          "score": 0.994018574555715
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 84,
+          "char_end": 87,
+          "start": 7.1425,
+          "end": 7.2425,
+          "score": 0.9965709646542867
+        },
+        {
+          "word": "FAEROESE",
+          "normalized": "FAEROESE",
+          "char_start": 88,
+          "char_end": 96,
+          "start": 7.3025,
+          "end": 7.7425,
+          "score": 0.42786652585982665
+        },
+        {
+          "word": "MACKEREL",
+          "normalized": "MACKEREL",
+          "char_start": 97,
+          "char_end": 105,
+          "start": 7.8225,
+          "end": 8.1625,
+          "score": 0.7098720353096724
+        },
+        {
+          "word": "FISHERY",
+          "normalized": "FISHERY",
+          "char_start": 106,
+          "char_end": 113,
+          "start": 8.2425,
+          "end": 8.5825,
+          "score": 0.860610157251358
+        },
+        {
+          "word": "HAS",
+          "normalized": "HAS",
+          "char_start": 114,
+          "char_end": 117,
+          "start": 8.6825,
+          "end": 8.7625,
+          "score": 0.9817993640899658
+        },
+        {
+          "word": "BEEN",
+          "normalized": "BEEN",
+          "char_start": 118,
+          "char_end": 122,
+          "start": 8.8425,
+          "end": 8.9825,
+          "score": 0.9969361573457718
+        },
+        {
+          "word": "DENIED",
+          "normalized": "DENIED",
+          "char_start": 123,
+          "char_end": 129,
+          "start": 9.0225,
+          "end": 9.4225,
+          "score": 0.9681476751963297
+        },
+        {
+          "word": "MSC",
+          "normalized": "MSC",
+          "char_start": 130,
+          "char_end": 133,
+          "start": 9.5225,
+          "end": 9.7625,
+          "score": 0.19770351548989615
+        },
+        {
+          "word": "CERTIFICATION",
+          "normalized": "CERTIFICATION",
+          "char_start": 134,
+          "char_end": 147,
+          "start": 9.9425,
+          "end": 10.6425,
+          "score": 0.6901767197279975
+        },
+        {
+          "word": "BASED",
+          "normalized": "BASED",
+          "char_start": 148,
+          "char_end": 153,
+          "start": 11.1225,
+          "end": 11.3825,
+          "score": 0.9923279643058777
+        },
+        {
+          "word": "ON",
+          "normalized": "ON",
+          "char_start": 154,
+          "char_end": 156,
+          "start": 11.4625,
+          "end": 11.5025,
+          "score": 0.9997990429401398
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 157,
+          "char_end": 160,
+          "start": 11.5625,
+          "end": 11.6225,
+          "score": 0.9984363714853922
+        },
+        {
+          "word": "FACT",
+          "normalized": "FACT",
+          "char_start": 161,
+          "char_end": 165,
+          "start": 11.6625,
+          "end": 11.8825,
+          "score": 0.9658174514770508
+        },
+        {
+          "word": "THAT",
+          "normalized": "THAT",
+          "char_start": 166,
+          "char_end": 170,
+          "start": 11.9225,
+          "end": 12.0425,
+          "score": 0.9821624904870987
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 171,
+          "char_end": 174,
+          "start": 12.0625,
+          "end": 12.1225,
+          "score": 0.9906480312347412
+        },
+        {
+          "word": "FISHERY",
+          "normalized": "FISHERY",
+          "char_start": 175,
+          "char_end": 182,
+          "start": 12.1825,
+          "end": 12.5425,
+          "score": 0.9293841208730426
+        },
+        {
+          "word": "HAS",
+          "normalized": "HAS",
+          "char_start": 183,
+          "char_end": 186,
+          "start": 12.5825,
+          "end": 12.6825,
+          "score": 0.4660618056853612
+        },
+        {
+          "word": "FAILED",
+          "normalized": "FAILED",
+          "char_start": 187,
+          "char_end": 193,
+          "start": 12.7825,
+          "end": 13.0825,
+          "score": 0.9770106573899587
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 194,
+          "char_end": 196,
+          "start": 13.1225,
+          "end": 13.1825,
+          "score": 0.9838818311691284
+        },
+        {
+          "word": "REACH",
+          "normalized": "REACH",
+          "char_start": 197,
+          "char_end": 202,
+          "start": 13.2625,
+          "end": 13.4625,
+          "score": 0.9833771824836731
+        },
+        {
+          "word": "AN",
+          "normalized": "AN",
+          "char_start": 203,
+          "char_end": 205,
+          "start": 13.5225,
+          "end": 13.5625,
+          "score": 0.9897598624229431
+        },
+        {
+          "word": "AGREEMENT",
+          "normalized": "AGREEMENT",
+          "char_start": 206,
+          "char_end": 215,
+          "start": 13.6225,
+          "end": 14.0425,
+          "score": 0.9805154734187655
+        },
+        {
+          "word": "ON",
+          "normalized": "ON",
+          "char_start": 216,
+          "char_end": 218,
+          "start": 14.6825,
+          "end": 14.7225,
+          "score": 0.9988111257553101
+        },
+        {
+          "word": "MACKEREL",
+          "normalized": "MACKEREL",
+          "char_start": 219,
+          "char_end": 227,
+          "start": 14.8025,
+          "end": 15.2025,
+          "score": 0.6943602003157139
+        },
+        {
+          "word": "QUOTAS",
+          "normalized": "QUOTAS",
+          "char_start": 228,
+          "char_end": 234,
+          "start": 15.3025,
+          "end": 15.7225,
+          "score": 0.6748451342185339
+        },
+        {
+          "word": "WITH",
+          "normalized": "WITH",
+          "char_start": 235,
+          "char_end": 239,
+          "start": 15.962499999999999,
+          "end": 16.1025,
+          "score": 0.9344395697116852
+        },
+        {
+          "word": "NORWAY",
+          "normalized": "NORWAY",
+          "char_start": 240,
+          "char_end": 246,
+          "start": 16.5825,
+          "end": 16.9825,
+          "score": 0.9461617966492971
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 247,
+          "char_end": 250,
+          "start": 17.1025,
+          "end": 17.1825,
+          "score": 0.9360809127489725
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 251,
+          "char_end": 254,
+          "start": 17.2025,
+          "end": 17.2625,
+          "score": 0.9182483553886414
+        },
+        {
+          "word": "EUROPEAN",
+          "normalized": "EUROPEAN",
+          "char_start": 255,
+          "char_end": 263,
+          "start": 17.3425,
+          "end": 17.7225,
+          "score": 0.9730225428938866
+        },
+        {
+          "word": "UNION",
+          "normalized": "UNION",
+          "char_start": 264,
+          "char_end": 269,
+          "start": 17.8425,
+          "end": 18.0625,
+          "score": 0.9888880372047424
+        }
+      ],
+      "greedy": "AND IN DENMARK THE FIRST BAULTIC COD FISHERY HAS BEEN EMMA C CERIFIED MEANWHILE THE PHARAOH'S MACKREL FISHRY HAS BEEN DENIED ON THE SEA CERFICATION BASED ON THE FACT THAT THE FISHERY IS FAILED TO REACH AN AGREEMENT ON MAKREL KROTAS WITH NORWAY AND THE EUROPEAN UNION"
+    },
+    {
+      "padding": 1.0,
+      "words": [
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 0.5625,
+          "end": 0.6425000000000001,
+          "score": 0.9965713818868002
+        },
+        {
+          "word": "IN",
+          "normalized": "IN",
+          "char_start": 5,
+          "char_end": 7,
+          "start": 0.7224999999999999,
+          "end": 0.7625,
+          "score": 0.996795654296875
+        },
+        {
+          "word": "DENMARK",
+          "normalized": "DENMARK",
+          "char_start": 8,
+          "char_end": 15,
+          "start": 0.8225,
+          "end": 1.2025000000000001,
+          "score": 0.9206645318440029
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 18,
+          "char_end": 21,
+          "start": 1.5825,
+          "end": 1.6625,
+          "score": 0.9121839006741842
+        },
+        {
+          "word": "FIRST",
+          "normalized": "FIRST",
+          "char_start": 22,
+          "char_end": 27,
+          "start": 1.7225000000000001,
+          "end": 1.9425,
+          "score": 0.9606554508209229
+        },
+        {
+          "word": "BALTIC",
+          "normalized": "BALTIC",
+          "char_start": 28,
+          "char_end": 34,
+          "start": 2.0025,
+          "end": 2.3625,
+          "score": 0.8941490749518076
+        },
+        {
+          "word": "COD",
+          "normalized": "COD",
+          "char_start": 35,
+          "char_end": 38,
+          "start": 2.4625,
+          "end": 2.7225,
+          "score": 0.956508219242096
+        },
+        {
+          "word": "FISHERY",
+          "normalized": "FISHERY",
+          "char_start": 39,
+          "char_end": 46,
+          "start": 2.8225,
+          "end": 3.2424999999999997,
+          "score": 0.9729397126606533
+        },
+        {
+          "word": "HAS",
+          "normalized": "HAS",
+          "char_start": 47,
+          "char_end": 50,
+          "start": 3.6624999999999996,
+          "end": 3.7625,
+          "score": 0.9907247424125671
+        },
+        {
+          "word": "BEEN",
+          "normalized": "BEEN",
+          "char_start": 51,
+          "char_end": 55,
+          "start": 3.8225,
+          "end": 3.9625000000000004,
+          "score": 0.9891878068447113
+        },
+        {
+          "word": "MSC",
+          "normalized": "MSC",
+          "char_start": 56,
+          "char_end": 59,
+          "start": 4.1025,
+          "end": 4.3225,
+          "score": 0.5406277702422813
+        },
+        {
+          "word": "CERTIFIED",
+          "normalized": "CERTIFIED",
+          "char_start": 62,
+          "char_end": 71,
+          "start": 4.5225,
+          "end": 5.0825,
+          "score": 0.7215259547034899
+        },
+        {
+          "word": "MEANWHILE",
+          "normalized": "MEANWHILE",
+          "char_start": 73,
+          "char_end": 82,
+          "start": 6.3425,
+          "end": 6.8225,
+          "score": 0.9903498490651449
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 84,
+          "char_end": 87,
+          "start": 7.1425,
+          "end": 7.2425,
+          "score": 0.9959287246068319
+        },
+        {
+          "word": "FAEROESE",
+          "normalized": "FAEROESE",
+          "char_start": 88,
+          "char_end": 96,
+          "start": 7.3025,
+          "end": 7.7425,
+          "score": 0.4749778772020363
+        },
+        {
+          "word": "MACKEREL",
+          "normalized": "MACKEREL",
+          "char_start": 97,
+          "char_end": 105,
+          "start": 7.8225,
+          "end": 8.1625,
+          "score": 0.73595817014575
+        },
+        {
+          "word": "FISHERY",
+          "normalized": "FISHERY",
+          "char_start": 106,
+          "char_end": 113,
+          "start": 8.2425,
+          "end": 8.5825,
+          "score": 0.8294061539428574
+        },
+        {
+          "word": "HAS",
+          "normalized": "HAS",
+          "char_start": 114,
+          "char_end": 117,
+          "start": 8.6825,
+          "end": 8.7625,
+          "score": 0.98236612478892
+        },
+        {
+          "word": "BEEN",
+          "normalized": "BEEN",
+          "char_start": 118,
+          "char_end": 122,
+          "start": 8.8425,
+          "end": 8.9825,
+          "score": 0.9957144409418106
+        },
+        {
+          "word": "DENIED",
+          "normalized": "DENIED",
+          "char_start": 123,
+          "char_end": 129,
+          "start": 9.0225,
+          "end": 9.4225,
+          "score": 0.9752894838651022
+        },
+        {
+          "word": "MSC",
+          "normalized": "MSC",
+          "char_start": 130,
+          "char_end": 133,
+          "start": 9.5225,
+          "end": 9.7625,
+          "score": 0.21005894988775253
+        },
+        {
+          "word": "CERTIFICATION",
+          "normalized": "CERTIFICATION",
+          "char_start": 134,
+          "char_end": 147,
+          "start": 9.9425,
+          "end": 10.6425,
+          "score": 0.689231291699868
+        },
+        {
+          "word": "BASED",
+          "normalized": "BASED",
+          "char_start": 148,
+          "char_end": 153,
+          "start": 11.1225,
+          "end": 11.3825,
+          "score": 0.9935310244560241
+        },
+        {
+          "word": "ON",
+          "normalized": "ON",
+          "char_start": 154,
+          "char_end": 156,
+          "start": 11.4625,
+          "end": 11.5025,
+          "score": 0.9997976720333099
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 157,
+          "char_end": 160,
+          "start": 11.5625,
+          "end": 11.6225,
+          "score": 0.9985907077789307
+        },
+        {
+          "word": "FACT",
+          "normalized": "FACT",
+          "char_start": 161,
+          "char_end": 165,
+          "start": 11.6625,
+          "end": 11.8825,
+          "score": 0.9908301830291748
+        },
+        {
+          "word": "THAT",
+          "normalized": "THAT",
+          "char_start": 166,
+          "char_end": 170,
+          "start": 11.9225,
+          "end": 12.0425,
+          "score": 0.9794023931026459
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 171,
+          "char_end": 174,
+          "start": 12.0625,
+          "end": 12.1225,
+          "score": 0.9900798598925272
+        },
+        {
+          "word": "FISHERY",
+          "normalized": "FISHERY",
+          "char_start": 175,
+          "char_end": 182,
+          "start": 12.1825,
+          "end": 12.5425,
+          "score": 0.9545759218079704
+        },
+        {
+          "word": "HAS",
+          "normalized": "HAS",
+          "char_start": 183,
+          "char_end": 186,
+          "start": 12.5825,
+          "end": 12.6825,
+          "score": 0.4783635238806407
+        },
+        {
+          "word": "FAILED",
+          "normalized": "FAILED",
+          "char_start": 187,
+          "char_end": 193,
+          "start": 12.7825,
+          "end": 13.0825,
+          "score": 0.9677516520023346
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 194,
+          "char_end": 196,
+          "start": 13.1225,
+          "end": 13.1825,
+          "score": 0.9872693121433258
+        },
+        {
+          "word": "REACH",
+          "normalized": "REACH",
+          "char_start": 197,
+          "char_end": 202,
+          "start": 13.2625,
+          "end": 13.4625,
+          "score": 0.9901472330093384
+        },
+        {
+          "word": "AN",
+          "normalized": "AN",
+          "char_start": 203,
+          "char_end": 205,
+          "start": 13.5225,
+          "end": 13.5625,
+          "score": 0.9888895452022552
+        },
+        {
+          "word": "AGREEMENT",
+          "normalized": "AGREEMENT",
+          "char_start": 206,
+          "char_end": 215,
+          "start": 13.6225,
+          "end": 14.0425,
+          "score": 0.9784901274575127
+        },
+        {
+          "word": "ON",
+          "normalized": "ON",
+          "char_start": 216,
+          "char_end": 218,
+          "start": 14.6825,
+          "end": 14.7225,
+          "score": 0.9989190399646759
+        },
+        {
+          "word": "MACKEREL",
+          "normalized": "MACKEREL",
+          "char_start": 219,
+          "char_end": 227,
+          "start": 14.8025,
+          "end": 15.2025,
+          "score": 0.7004811391234398
+        },
+        {
+          "word": "QUOTAS",
+          "normalized": "QUOTAS",
+          "char_start": 228,
+          "char_end": 234,
+          "start": 15.302499999999998,
+          "end": 15.7225,
+          "score": 0.6559287905693054
+        },
+        {
+          "word": "WITH",
+          "normalized": "WITH",
+          "char_start": 235,
+          "char_end": 239,
+          "start": 15.962499999999999,
+          "end": 16.1025,
+          "score": 0.9672076851129532
+        },
+        {
+          "word": "NORWAY",
+          "normalized": "NORWAY",
+          "char_start": 240,
+          "char_end": 246,
+          "start": 16.5825,
+          "end": 16.9825,
+          "score": 0.9962255458037058
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 247,
+          "char_end": 250,
+          "start": 17.1025,
+          "end": 17.1825,
+          "score": 0.9458088477452596
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 251,
+          "char_end": 254,
+          "start": 17.2025,
+          "end": 17.2625,
+          "score": 0.92220139503479
+        },
+        {
+          "word": "EUROPEAN",
+          "normalized": "EUROPEAN",
+          "char_start": 255,
+          "char_end": 263,
+          "start": 17.3425,
+          "end": 17.7225,
+          "score": 0.986049197614193
+        },
+        {
+          "word": "UNION",
+          "normalized": "UNION",
+          "char_start": 264,
+          "char_end": 269,
+          "start": 17.8425,
+          "end": 18.0625,
+          "score": 0.9660595536231995
+        }
+      ],
+      "greedy": "AND IN DENMARK THE FIRST BAULTIC COD FISHERY HAS BEEN EMMA C CERIFIED MEANWHILE THE PHARAOH'S MACKREL FISHRY HAS BEEN DENIED ON THE SEA CERFICATION BASED ON THE FACT THAT THE FISHERY IS FAILED TO REACH AN AGREEMENT ON MAKREL KROTAS WITH NORWAY AND THE EUROPEAN UNION"
+    }
+  ],
+  "alternatives": {
+    "reg": {
+      "whole_phrase": {
+        "status": "unresolved",
+        "word_status": "not_verified",
+        "audio_start": null,
+        "audio_end": null,
+        "frames": [],
+        "reasons": [
+          "run_0:phrase_boundary_agreement",
+          "run_1:phrase_boundary_agreement",
+          "run_2:phrase_boundary_agreement",
+          "run_3:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_4:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_5:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_6:phrase_boundary_agreement",
+          "run_7:phrase_boundary_agreement",
+          "run_8:phrase_boundary_agreement"
+        ],
+        "candidates": [
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement"
+            ],
+            "raw_interval": [
+              10.56,
+              12.02
+            ],
+            "interval": [
+              10.56,
+              12.02
+            ],
+            "words": [
+              {
+                "word": "BASED",
+                "normalized": "BASED",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 10.56,
+                "end": 11.28,
+                "probability": 0.9248026013374329,
+                "raw_start": 10.56,
+                "raw_end": 11.28
+              },
+              {
+                "word": "ON",
+                "normalized": "ON",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 11.28,
+                "end": 11.5,
+                "probability": 0.9985271692276001,
+                "raw_start": 11.28,
+                "raw_end": 11.5
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 11.5,
+                "end": 11.6,
+                "probability": 0.9941133856773376,
+                "raw_start": 11.5,
+                "raw_end": 11.6
+              },
+              {
+                "word": "FACT",
+                "normalized": "FACT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.6,
+                "end": 11.82,
+                "probability": 0.9993268251419067,
+                "raw_start": 11.6,
+                "raw_end": 11.82
+              },
+              {
+                "word": "THAT",
+                "normalized": "THAT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.82,
+                "end": 12.02,
+                "probability": 0.9824858903884888,
+                "raw_start": 11.82,
+                "raw_end": 12.02
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              11.1225,
+              12.0425
+            ],
+            "ctc_mean_score": 0.9924444524447124,
+            "endpoint_delta": 0.5625,
+            "word_delta": 0.5625,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9798511743545533
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement"
+            ],
+            "raw_interval": [
+              10.56,
+              12.02
+            ],
+            "interval": [
+              10.56,
+              12.02
+            ],
+            "words": [
+              {
+                "word": "BASED",
+                "normalized": "BASED",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 10.56,
+                "end": 11.28,
+                "probability": 0.9248026013374329,
+                "raw_start": 10.56,
+                "raw_end": 11.28
+              },
+              {
+                "word": "ON",
+                "normalized": "ON",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 11.28,
+                "end": 11.5,
+                "probability": 0.9985271692276001,
+                "raw_start": 11.28,
+                "raw_end": 11.5
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 11.5,
+                "end": 11.6,
+                "probability": 0.9941133856773376,
+                "raw_start": 11.5,
+                "raw_end": 11.6
+              },
+              {
+                "word": "FACT",
+                "normalized": "FACT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.6,
+                "end": 11.82,
+                "probability": 0.9993268251419067,
+                "raw_start": 11.6,
+                "raw_end": 11.82
+              },
+              {
+                "word": "THAT",
+                "normalized": "THAT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.82,
+                "end": 12.02,
+                "probability": 0.9824858903884888,
+                "raw_start": 11.82,
+                "raw_end": 12.02
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              11.1225,
+              12.0425
+            ],
+            "ctc_mean_score": 0.9877086641391118,
+            "endpoint_delta": 0.5625,
+            "word_delta": 0.5625,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9798511743545533
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement"
+            ],
+            "raw_interval": [
+              10.56,
+              12.02
+            ],
+            "interval": [
+              10.56,
+              12.02
+            ],
+            "words": [
+              {
+                "word": "BASED",
+                "normalized": "BASED",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 10.56,
+                "end": 11.28,
+                "probability": 0.9248026013374329,
+                "raw_start": 10.56,
+                "raw_end": 11.28
+              },
+              {
+                "word": "ON",
+                "normalized": "ON",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 11.28,
+                "end": 11.5,
+                "probability": 0.9985271692276001,
+                "raw_start": 11.28,
+                "raw_end": 11.5
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 11.5,
+                "end": 11.6,
+                "probability": 0.9941133856773376,
+                "raw_start": 11.5,
+                "raw_end": 11.6
+              },
+              {
+                "word": "FACT",
+                "normalized": "FACT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.6,
+                "end": 11.82,
+                "probability": 0.9993268251419067,
+                "raw_start": 11.6,
+                "raw_end": 11.82
+              },
+              {
+                "word": "THAT",
+                "normalized": "THAT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.82,
+                "end": 12.02,
+                "probability": 0.9824858903884888,
+                "raw_start": 11.82,
+                "raw_end": 12.02
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              11.1225,
+              12.0425
+            ],
+            "ctc_mean_score": 0.992430396080017,
+            "endpoint_delta": 0.5625,
+            "word_delta": 0.5625,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9798511743545533
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement"
+            ],
+            "raw_interval": [
+              10.58,
+              12.02
+            ],
+            "interval": [
+              10.58,
+              12.02
+            ],
+            "words": [
+              {
+                "word": "BASED",
+                "normalized": "BASED",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 10.58,
+                "end": 11.26,
+                "probability": 0.9407488703727722,
+                "raw_start": 10.58,
+                "raw_end": 11.26
+              },
+              {
+                "word": "ON",
+                "normalized": "ON",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 11.26,
+                "end": 11.5,
+                "probability": 0.9989727735519409,
+                "raw_start": 11.26,
+                "raw_end": 11.5
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 11.5,
+                "end": 11.6,
+                "probability": 0.9973788261413574,
+                "raw_start": 11.5,
+                "raw_end": 11.6
+              },
+              {
+                "word": "FACT",
+                "normalized": "FACT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.6,
+                "end": 11.82,
+                "probability": 0.9994906187057495,
+                "raw_start": 11.6,
+                "raw_end": 11.82
+              },
+              {
+                "word": "THAT",
+                "normalized": "THAT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.82,
+                "end": 12.02,
+                "probability": 0.985138475894928,
+                "raw_start": 11.82,
+                "raw_end": 12.02
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              11.1225,
+              12.0425
+            ],
+            "ctc_mean_score": 0.9924444524447124,
+            "endpoint_delta": 0.5425000000000004,
+            "word_delta": 0.5425000000000004,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9843459129333496
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement"
+            ],
+            "raw_interval": [
+              10.58,
+              12.02
+            ],
+            "interval": [
+              10.58,
+              12.02
+            ],
+            "words": [
+              {
+                "word": "BASED",
+                "normalized": "BASED",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 10.58,
+                "end": 11.26,
+                "probability": 0.9407488703727722,
+                "raw_start": 10.58,
+                "raw_end": 11.26
+              },
+              {
+                "word": "ON",
+                "normalized": "ON",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 11.26,
+                "end": 11.5,
+                "probability": 0.9989727735519409,
+                "raw_start": 11.26,
+                "raw_end": 11.5
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 11.5,
+                "end": 11.6,
+                "probability": 0.9973788261413574,
+                "raw_start": 11.5,
+                "raw_end": 11.6
+              },
+              {
+                "word": "FACT",
+                "normalized": "FACT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.6,
+                "end": 11.82,
+                "probability": 0.9994906187057495,
+                "raw_start": 11.6,
+                "raw_end": 11.82
+              },
+              {
+                "word": "THAT",
+                "normalized": "THAT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.82,
+                "end": 12.02,
+                "probability": 0.985138475894928,
+                "raw_start": 11.82,
+                "raw_end": 12.02
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              11.1225,
+              12.0425
+            ],
+            "ctc_mean_score": 0.9877086641391118,
+            "endpoint_delta": 0.5425000000000004,
+            "word_delta": 0.5425000000000004,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9843459129333496
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement"
+            ],
+            "raw_interval": [
+              10.58,
+              12.02
+            ],
+            "interval": [
+              10.58,
+              12.02
+            ],
+            "words": [
+              {
+                "word": "BASED",
+                "normalized": "BASED",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 10.58,
+                "end": 11.26,
+                "probability": 0.9407488703727722,
+                "raw_start": 10.58,
+                "raw_end": 11.26
+              },
+              {
+                "word": "ON",
+                "normalized": "ON",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 11.26,
+                "end": 11.5,
+                "probability": 0.9989727735519409,
+                "raw_start": 11.26,
+                "raw_end": 11.5
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 11.5,
+                "end": 11.6,
+                "probability": 0.9973788261413574,
+                "raw_start": 11.5,
+                "raw_end": 11.6
+              },
+              {
+                "word": "FACT",
+                "normalized": "FACT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.6,
+                "end": 11.82,
+                "probability": 0.9994906187057495,
+                "raw_start": 11.6,
+                "raw_end": 11.82
+              },
+              {
+                "word": "THAT",
+                "normalized": "THAT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.82,
+                "end": 12.02,
+                "probability": 0.985138475894928,
+                "raw_start": 11.82,
+                "raw_end": 12.02
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              11.1225,
+              12.0425
+            ],
+            "ctc_mean_score": 0.992430396080017,
+            "endpoint_delta": 0.5425000000000004,
+            "word_delta": 0.5425000000000004,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9843459129333496
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "route": "whole_phrase",
+        "granularity": "phrase"
+      },
+      "local_phrase": {
+        "status": "unresolved",
+        "word_status": "not_verified",
+        "audio_start": null,
+        "audio_end": null,
+        "frames": [],
+        "reasons": [
+          "run_0:phrase_boundary_agreement",
+          "run_0:all_full_acoustic_runs_agree",
+          "run_1:phrase_boundary_agreement",
+          "run_1:all_full_acoustic_runs_agree",
+          "run_2:phrase_boundary_agreement",
+          "run_2:all_full_acoustic_runs_agree",
+          "run_4:phrase_boundary_agreement",
+          "run_4:all_full_acoustic_runs_agree"
+        ],
+        "candidates": [
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement",
+              "all_full_acoustic_runs_agree"
+            ],
+            "raw_interval": [
+              10.5825,
+              12.0425
+            ],
+            "interval": [
+              10.5825,
+              12.0425
+            ],
+            "words": [
+              {
+                "word": "BASED",
+                "normalized": "BASED",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 10.5825,
+                "end": 11.3025,
+                "probability": 0.8349883556365967,
+                "raw_start": 10.5825,
+                "raw_end": 11.3025
+              },
+              {
+                "word": "ON",
+                "normalized": "ON",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 11.3025,
+                "end": 11.5025,
+                "probability": 0.9976444840431213,
+                "raw_start": 11.3025,
+                "raw_end": 11.5025
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 11.5025,
+                "end": 11.6025,
+                "probability": 0.9918674826622009,
+                "raw_start": 11.5025,
+                "raw_end": 11.6025
+              },
+              {
+                "word": "FACT",
+                "normalized": "FACT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.6025,
+                "end": 11.8225,
+                "probability": 0.9988368153572083,
+                "raw_start": 11.6025,
+                "raw_end": 11.8225
+              },
+              {
+                "word": "THAT",
+                "normalized": "THAT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.8225,
+                "end": 12.0425,
+                "probability": 0.9858933687210083,
+                "raw_start": 11.8225,
+                "raw_end": 12.0425
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true,
+              "all_full_acoustic_runs_agree": false
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              11.145,
+              12.045
+            ],
+            "ctc_mean_score": 0.960734924475352,
+            "endpoint_delta": 0.5625,
+            "word_delta": 0.5625,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9618461012840271
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement",
+              "all_full_acoustic_runs_agree"
+            ],
+            "raw_interval": [
+              10.5625,
+              12.022499999999999
+            ],
+            "interval": [
+              10.5625,
+              12.022499999999999
+            ],
+            "words": [
+              {
+                "word": "BASED",
+                "normalized": "BASED",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 10.5625,
+                "end": 11.282499999999999,
+                "probability": 0.5687943696975708,
+                "raw_start": 10.5625,
+                "raw_end": 11.282499999999999
+              },
+              {
+                "word": "ON",
+                "normalized": "ON",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 11.282499999999999,
+                "end": 11.5025,
+                "probability": 0.9986715316772461,
+                "raw_start": 11.282499999999999,
+                "raw_end": 11.5025
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 11.5025,
+                "end": 11.622499999999999,
+                "probability": 0.9948137998580933,
+                "raw_start": 11.5025,
+                "raw_end": 11.622499999999999
+              },
+              {
+                "word": "FACT",
+                "normalized": "FACT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.622499999999999,
+                "end": 11.8225,
+                "probability": 0.9992350339889526,
+                "raw_start": 11.622499999999999,
+                "raw_end": 11.8225
+              },
+              {
+                "word": "THAT",
+                "normalized": "THAT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.8225,
+                "end": 12.022499999999999,
+                "probability": 0.9857182502746582,
+                "raw_start": 11.8225,
+                "raw_end": 12.022499999999999
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true,
+              "all_full_acoustic_runs_agree": false
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              11.145,
+              12.045
+            ],
+            "ctc_mean_score": 0.960734924475352,
+            "endpoint_delta": 0.5824999999999996,
+            "word_delta": 0.5824999999999996,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9094465970993042
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement",
+              "all_full_acoustic_runs_agree"
+            ],
+            "raw_interval": [
+              10.5625,
+              12.0425
+            ],
+            "interval": [
+              10.5625,
+              12.0425
+            ],
+            "words": [
+              {
+                "word": "BASED",
+                "normalized": "BASED",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 10.5625,
+                "end": 11.282499999999999,
+                "probability": 0.6444221138954163,
+                "raw_start": 10.5625,
+                "raw_end": 11.282499999999999
+              },
+              {
+                "word": "ON",
+                "normalized": "ON",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 11.282499999999999,
+                "end": 11.5025,
+                "probability": 0.9970284104347229,
+                "raw_start": 11.282499999999999,
+                "raw_end": 11.5025
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 11.5025,
+                "end": 11.6025,
+                "probability": 0.987579882144928,
+                "raw_start": 11.5025,
+                "raw_end": 11.6025
+              },
+              {
+                "word": "FACT",
+                "normalized": "FACT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.6025,
+                "end": 11.8225,
+                "probability": 0.9992740750312805,
+                "raw_start": 11.6025,
+                "raw_end": 11.8225
+              },
+              {
+                "word": "THAT",
+                "normalized": "THAT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.8225,
+                "end": 12.0425,
+                "probability": 0.9807923436164856,
+                "raw_start": 11.8225,
+                "raw_end": 12.0425
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true,
+              "all_full_acoustic_runs_agree": false
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              11.145,
+              12.045
+            ],
+            "ctc_mean_score": 0.960734924475352,
+            "endpoint_delta": 0.5824999999999996,
+            "word_delta": 0.5824999999999996,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9218193650245666
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              11.022499999999999,
+              12.0425
+            ],
+            "interval": [
+              11.022499999999999,
+              12.0425
+            ],
+            "words": [
+              {
+                "word": "BASED",
+                "normalized": "BASED",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 11.022499999999999,
+                "end": 11.3225,
+                "probability": 0.9847196340560913,
+                "raw_start": 11.022499999999999,
+                "raw_end": 11.3225
+              },
+              {
+                "word": "ON",
+                "normalized": "ON",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 11.3225,
+                "end": 11.5025,
+                "probability": 0.9952718615531921,
+                "raw_start": 11.3225,
+                "raw_end": 11.5025
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 11.5025,
+                "end": 11.622499999999999,
+                "probability": 0.9898430705070496,
+                "raw_start": 11.5025,
+                "raw_end": 11.622499999999999
+              },
+              {
+                "word": "FACT",
+                "normalized": "FACT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.622499999999999,
+                "end": 11.8225,
+                "probability": 0.9988903403282166,
+                "raw_start": 11.622499999999999,
+                "raw_end": 11.8225
+              },
+              {
+                "word": "THAT",
+                "normalized": "THAT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.8225,
+                "end": 12.0425,
+                "probability": 0.9762622714042664,
+                "raw_start": 11.8225,
+                "raw_end": 12.0425
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true,
+              "all_full_acoustic_runs_agree": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              11.125,
+              12.045
+            ],
+            "ctc_mean_score": 0.9744212873776753,
+            "endpoint_delta": 0.10250000000000092,
+            "word_delta": 0.14250000000000007,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9889974355697632
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement",
+              "all_full_acoustic_runs_agree"
+            ],
+            "raw_interval": [
+              10.5625,
+              12.022499999999999
+            ],
+            "interval": [
+              10.5625,
+              12.022499999999999
+            ],
+            "words": [
+              {
+                "word": "BASED",
+                "normalized": "BASED",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 10.5625,
+                "end": 11.282499999999999,
+                "probability": 0.6533766984939575,
+                "raw_start": 10.5625,
+                "raw_end": 11.282499999999999
+              },
+              {
+                "word": "ON",
+                "normalized": "ON",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 11.282499999999999,
+                "end": 11.5025,
+                "probability": 0.998711109161377,
+                "raw_start": 11.282499999999999,
+                "raw_end": 11.5025
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 11.5025,
+                "end": 11.622499999999999,
+                "probability": 0.9933077096939087,
+                "raw_start": 11.5025,
+                "raw_end": 11.622499999999999
+              },
+              {
+                "word": "FACT",
+                "normalized": "FACT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.622499999999999,
+                "end": 11.8225,
+                "probability": 0.9992734789848328,
+                "raw_start": 11.622499999999999,
+                "raw_end": 11.8225
+              },
+              {
+                "word": "THAT",
+                "normalized": "THAT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.8225,
+                "end": 12.022499999999999,
+                "probability": 0.981295645236969,
+                "raw_start": 11.8225,
+                "raw_end": 12.022499999999999
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true,
+              "all_full_acoustic_runs_agree": false
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              11.125,
+              12.045
+            ],
+            "ctc_mean_score": 0.9744212873776753,
+            "endpoint_delta": 0.5625,
+            "word_delta": 0.5625,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.925192928314209
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              11.022499999999999,
+              12.0425
+            ],
+            "interval": [
+              11.022499999999999,
+              12.0425
+            ],
+            "words": [
+              {
+                "word": "BASED",
+                "normalized": "BASED",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 11.022499999999999,
+                "end": 11.3025,
+                "probability": 0.9890196919441223,
+                "raw_start": 11.022499999999999,
+                "raw_end": 11.3025
+              },
+              {
+                "word": "ON",
+                "normalized": "ON",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 11.3025,
+                "end": 11.5025,
+                "probability": 0.9967845678329468,
+                "raw_start": 11.3025,
+                "raw_end": 11.5025
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 11.5025,
+                "end": 11.6025,
+                "probability": 0.9918660521507263,
+                "raw_start": 11.5025,
+                "raw_end": 11.6025
+              },
+              {
+                "word": "FACT",
+                "normalized": "FACT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.6025,
+                "end": 11.8225,
+                "probability": 0.9993657469749451,
+                "raw_start": 11.6025,
+                "raw_end": 11.8225
+              },
+              {
+                "word": "THAT",
+                "normalized": "THAT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.8225,
+                "end": 12.0425,
+                "probability": 0.9855297207832336,
+                "raw_start": 11.8225,
+                "raw_end": 12.0425
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true,
+              "all_full_acoustic_runs_agree": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              11.125,
+              12.045
+            ],
+            "ctc_mean_score": 0.9744212873776753,
+            "endpoint_delta": 0.10250000000000092,
+            "word_delta": 0.16249999999999964,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9925131559371948
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "route": "local_phrase",
+        "granularity": "phrase",
+        "distinct_crop_samples": [
+          [
+            155880,
+            203880
+          ],
+          [
+            155880,
+            212520
+          ]
+        ]
+      },
+      "bounded_context": {
+        "status": "unresolved",
+        "word_status": "not_verified",
+        "audio_start": null,
+        "audio_end": null,
+        "frames": [],
+        "reasons": [
+          "run_0:content_boundary_agreement",
+          "run_1:content_boundary_agreement",
+          "run_2:content_boundary_agreement",
+          "run_3:context_text_missing_or_ambiguous",
+          "run_4:context_text_missing_or_ambiguous",
+          "run_5:context_text_missing_or_ambiguous",
+          "run_6:content_boundary_agreement",
+          "run_7:content_boundary_agreement",
+          "run_8:content_boundary_agreement"
+        ],
+        "candidates": [
+          {
+            "passed": false,
+            "reasons": [
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": true,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              9.86,
+              12.12
+            ],
+            "ctc_interval": [
+              9.9425,
+              12.1225
+            ],
+            "words": [
+              {
+                "word": "CERTIFICATION",
+                "normalized": "CERTIFICATION",
+                "char_start": 1,
+                "char_end": 14,
+                "start": 9.86,
+                "end": 10.56,
+                "probability": 0.9929453730583191
+              },
+              {
+                "word": "BASED",
+                "normalized": "BASED",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 10.56,
+                "end": 11.28,
+                "probability": 0.9248026013374329
+              },
+              {
+                "word": "ON",
+                "normalized": "ON",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 11.28,
+                "end": 11.5,
+                "probability": 0.9985271692276001
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 11.5,
+                "end": 11.6,
+                "probability": 0.9941133856773376
+              },
+              {
+                "word": "FACT",
+                "normalized": "FACT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.6,
+                "end": 11.82,
+                "probability": 0.9993268251419067
+              },
+              {
+                "word": "THAT",
+                "normalized": "THAT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.82,
+                "end": 12.02,
+                "probability": 0.9824858903884888
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 12.02,
+                "end": 12.12,
+                "probability": 0.9221585392951965
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "BASED",
+              "FACT",
+              "THAT"
+            ],
+            "external_anchors": [
+              "CERTIFICATION",
+              "THE"
+            ],
+            "endpoint_delta": 0.08250000000000135,
+            "anchor_delta": 0.08250000000000135,
+            "core_delta": 0.5625,
+            "target_candidate_interval": [
+              10.56,
+              12.02
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": true,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              9.86,
+              12.12
+            ],
+            "ctc_interval": [
+              9.9425,
+              12.1225
+            ],
+            "words": [
+              {
+                "word": "CERTIFICATION",
+                "normalized": "CERTIFICATION",
+                "char_start": 1,
+                "char_end": 14,
+                "start": 9.86,
+                "end": 10.56,
+                "probability": 0.9929453730583191
+              },
+              {
+                "word": "BASED",
+                "normalized": "BASED",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 10.56,
+                "end": 11.28,
+                "probability": 0.9248026013374329
+              },
+              {
+                "word": "ON",
+                "normalized": "ON",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 11.28,
+                "end": 11.5,
+                "probability": 0.9985271692276001
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 11.5,
+                "end": 11.6,
+                "probability": 0.9941133856773376
+              },
+              {
+                "word": "FACT",
+                "normalized": "FACT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.6,
+                "end": 11.82,
+                "probability": 0.9993268251419067
+              },
+              {
+                "word": "THAT",
+                "normalized": "THAT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.82,
+                "end": 12.02,
+                "probability": 0.9824858903884888
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 12.02,
+                "end": 12.12,
+                "probability": 0.9221585392951965
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "BASED",
+              "FACT",
+              "THAT"
+            ],
+            "external_anchors": [
+              "CERTIFICATION",
+              "THE"
+            ],
+            "endpoint_delta": 0.08250000000000135,
+            "anchor_delta": 0.08250000000000135,
+            "core_delta": 0.5625,
+            "target_candidate_interval": [
+              10.56,
+              12.02
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": true,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              9.86,
+              12.12
+            ],
+            "ctc_interval": [
+              9.9425,
+              12.1225
+            ],
+            "words": [
+              {
+                "word": "CERTIFICATION",
+                "normalized": "CERTIFICATION",
+                "char_start": 1,
+                "char_end": 14,
+                "start": 9.86,
+                "end": 10.56,
+                "probability": 0.9929453730583191
+              },
+              {
+                "word": "BASED",
+                "normalized": "BASED",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 10.56,
+                "end": 11.28,
+                "probability": 0.9248026013374329
+              },
+              {
+                "word": "ON",
+                "normalized": "ON",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 11.28,
+                "end": 11.5,
+                "probability": 0.9985271692276001
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 11.5,
+                "end": 11.6,
+                "probability": 0.9941133856773376
+              },
+              {
+                "word": "FACT",
+                "normalized": "FACT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.6,
+                "end": 11.82,
+                "probability": 0.9993268251419067
+              },
+              {
+                "word": "THAT",
+                "normalized": "THAT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.82,
+                "end": 12.02,
+                "probability": 0.9824858903884888
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 12.02,
+                "end": 12.12,
+                "probability": 0.9221585392951965
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "BASED",
+              "FACT",
+              "THAT"
+            ],
+            "external_anchors": [
+              "CERTIFICATION",
+              "THE"
+            ],
+            "endpoint_delta": 0.08250000000000135,
+            "anchor_delta": 0.08250000000000135,
+            "core_delta": 0.5625,
+            "target_candidate_interval": [
+              10.56,
+              12.02
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": true,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              9.86,
+              12.14
+            ],
+            "ctc_interval": [
+              9.9425,
+              12.1225
+            ],
+            "words": [
+              {
+                "word": "CERTIFICATION",
+                "normalized": "CERTIFICATION",
+                "char_start": 1,
+                "char_end": 14,
+                "start": 9.86,
+                "end": 10.58,
+                "probability": 0.9918913841247559
+              },
+              {
+                "word": "BASED",
+                "normalized": "BASED",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 10.58,
+                "end": 11.26,
+                "probability": 0.9407488703727722
+              },
+              {
+                "word": "ON",
+                "normalized": "ON",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 11.26,
+                "end": 11.5,
+                "probability": 0.9989727735519409
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 11.5,
+                "end": 11.6,
+                "probability": 0.9973788261413574
+              },
+              {
+                "word": "FACT",
+                "normalized": "FACT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.6,
+                "end": 11.82,
+                "probability": 0.9994906187057495
+              },
+              {
+                "word": "THAT",
+                "normalized": "THAT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.82,
+                "end": 12.02,
+                "probability": 0.985138475894928
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 12.02,
+                "end": 12.14,
+                "probability": 0.8809360861778259
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "BASED",
+              "FACT",
+              "THAT"
+            ],
+            "external_anchors": [
+              "CERTIFICATION",
+              "THE"
+            ],
+            "endpoint_delta": 0.08250000000000135,
+            "anchor_delta": 0.08250000000000135,
+            "core_delta": 0.5425000000000004,
+            "target_candidate_interval": [
+              10.58,
+              12.02
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": true,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              9.86,
+              12.14
+            ],
+            "ctc_interval": [
+              9.9425,
+              12.1225
+            ],
+            "words": [
+              {
+                "word": "CERTIFICATION",
+                "normalized": "CERTIFICATION",
+                "char_start": 1,
+                "char_end": 14,
+                "start": 9.86,
+                "end": 10.58,
+                "probability": 0.9918913841247559
+              },
+              {
+                "word": "BASED",
+                "normalized": "BASED",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 10.58,
+                "end": 11.26,
+                "probability": 0.9407488703727722
+              },
+              {
+                "word": "ON",
+                "normalized": "ON",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 11.26,
+                "end": 11.5,
+                "probability": 0.9989727735519409
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 11.5,
+                "end": 11.6,
+                "probability": 0.9973788261413574
+              },
+              {
+                "word": "FACT",
+                "normalized": "FACT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.6,
+                "end": 11.82,
+                "probability": 0.9994906187057495
+              },
+              {
+                "word": "THAT",
+                "normalized": "THAT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.82,
+                "end": 12.02,
+                "probability": 0.985138475894928
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 12.02,
+                "end": 12.14,
+                "probability": 0.8809360861778259
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "BASED",
+              "FACT",
+              "THAT"
+            ],
+            "external_anchors": [
+              "CERTIFICATION",
+              "THE"
+            ],
+            "endpoint_delta": 0.08250000000000135,
+            "anchor_delta": 0.08250000000000135,
+            "core_delta": 0.5425000000000004,
+            "target_candidate_interval": [
+              10.58,
+              12.02
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": true,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              9.86,
+              12.14
+            ],
+            "ctc_interval": [
+              9.9425,
+              12.1225
+            ],
+            "words": [
+              {
+                "word": "CERTIFICATION",
+                "normalized": "CERTIFICATION",
+                "char_start": 1,
+                "char_end": 14,
+                "start": 9.86,
+                "end": 10.58,
+                "probability": 0.9918913841247559
+              },
+              {
+                "word": "BASED",
+                "normalized": "BASED",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 10.58,
+                "end": 11.26,
+                "probability": 0.9407488703727722
+              },
+              {
+                "word": "ON",
+                "normalized": "ON",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 11.26,
+                "end": 11.5,
+                "probability": 0.9989727735519409
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 11.5,
+                "end": 11.6,
+                "probability": 0.9973788261413574
+              },
+              {
+                "word": "FACT",
+                "normalized": "FACT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.6,
+                "end": 11.82,
+                "probability": 0.9994906187057495
+              },
+              {
+                "word": "THAT",
+                "normalized": "THAT",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 11.82,
+                "end": 12.02,
+                "probability": 0.985138475894928
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 12.02,
+                "end": 12.14,
+                "probability": 0.8809360861778259
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "BASED",
+              "FACT",
+              "THAT"
+            ],
+            "external_anchors": [
+              "CERTIFICATION",
+              "THE"
+            ],
+            "endpoint_delta": 0.08250000000000135,
+            "anchor_delta": 0.08250000000000135,
+            "core_delta": 0.5425000000000004,
+            "target_candidate_interval": [
+              10.58,
+              12.02
+            ],
+            "original_target_precision_claimed": false
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "route": "bounded_context",
+        "granularity": "context"
+      }
+    },
+    "cls": {
+      "whole_phrase": {
+        "status": "phrase_verified",
+        "word_status": "consistent",
+        "audio_start": 0.64,
+        "audio_end": 1.92,
+        "frames": [
+          {
+            "position": "start",
+            "index": 20,
+            "pts": 0.666667,
+            "absolute_pts": 0.666667
+          },
+          {
+            "position": "mid",
+            "index": 38,
+            "pts": 1.266667,
+            "absolute_pts": 1.266667
+          },
+          {
+            "position": "end",
+            "index": 57,
+            "pts": 1.9,
+            "absolute_pts": 1.9
+          }
+        ],
+        "reasons": [],
+        "candidates": [
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              0.64,
+              1.92
+            ],
+            "interval": [
+              0.64,
+              1.92
+            ],
+            "words": [
+              {
+                "word": "IN",
+                "normalized": "IN",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 0.64,
+                "end": 0.8,
+                "probability": 0.8951565027236938,
+                "raw_start": 0.64,
+                "raw_end": 0.8
+              },
+              {
+                "word": "DENMARK",
+                "normalized": "DENMARK",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 0.8,
+                "end": 1.06,
+                "probability": 0.9983552098274231,
+                "raw_start": 0.8,
+                "raw_end": 1.06
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 1.46,
+                "end": 1.66,
+                "probability": 0.9973493814468384,
+                "raw_start": 1.46,
+                "raw_end": 1.66
+              },
+              {
+                "word": "FIRST",
+                "normalized": "FIRST",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 1.66,
+                "end": 1.92,
+                "probability": 0.9890254139900208,
+                "raw_start": 1.66,
+                "raw_end": 1.92
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              0.7225,
+              1.9425
+            ],
+            "ctc_mean_score": 0.9504589253947848,
+            "endpoint_delta": 0.08250000000000002,
+            "word_delta": 0.14249999999999985,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.969971626996994
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              0.64,
+              1.92
+            ],
+            "interval": [
+              0.64,
+              1.92
+            ],
+            "words": [
+              {
+                "word": "IN",
+                "normalized": "IN",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 0.64,
+                "end": 0.8,
+                "probability": 0.8951565027236938,
+                "raw_start": 0.64,
+                "raw_end": 0.8
+              },
+              {
+                "word": "DENMARK",
+                "normalized": "DENMARK",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 0.8,
+                "end": 1.06,
+                "probability": 0.9983552098274231,
+                "raw_start": 0.8,
+                "raw_end": 1.06
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 1.46,
+                "end": 1.66,
+                "probability": 0.9973493814468384,
+                "raw_start": 1.46,
+                "raw_end": 1.66
+              },
+              {
+                "word": "FIRST",
+                "normalized": "FIRST",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 1.66,
+                "end": 1.92,
+                "probability": 0.9890254139900208,
+                "raw_start": 1.66,
+                "raw_end": 1.92
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              0.7224999999999999,
+              1.9425
+            ],
+            "ctc_mean_score": 0.9364152100114596,
+            "endpoint_delta": 0.0824999999999999,
+            "word_delta": 0.14249999999999985,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.969971626996994
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              0.64,
+              1.92
+            ],
+            "interval": [
+              0.64,
+              1.92
+            ],
+            "words": [
+              {
+                "word": "IN",
+                "normalized": "IN",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 0.64,
+                "end": 0.8,
+                "probability": 0.8951565027236938,
+                "raw_start": 0.64,
+                "raw_end": 0.8
+              },
+              {
+                "word": "DENMARK",
+                "normalized": "DENMARK",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 0.8,
+                "end": 1.06,
+                "probability": 0.9983552098274231,
+                "raw_start": 0.8,
+                "raw_end": 1.06
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 1.46,
+                "end": 1.66,
+                "probability": 0.9973493814468384,
+                "raw_start": 1.46,
+                "raw_end": 1.66
+              },
+              {
+                "word": "FIRST",
+                "normalized": "FIRST",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 1.66,
+                "end": 1.92,
+                "probability": 0.9890254139900208,
+                "raw_start": 1.66,
+                "raw_end": 1.92
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              0.7224999999999999,
+              1.9425
+            ],
+            "ctc_mean_score": 0.9475748844089963,
+            "endpoint_delta": 0.0824999999999999,
+            "word_delta": 0.14250000000000007,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.969971626996994
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              0.6399999999999999,
+              1.92
+            ],
+            "interval": [
+              0.6399999999999999,
+              1.92
+            ],
+            "words": [
+              {
+                "word": "IN",
+                "normalized": "IN",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 0.6399999999999999,
+                "end": 0.8,
+                "probability": 0.939941942691803,
+                "raw_start": 0.6399999999999999,
+                "raw_end": 0.8
+              },
+              {
+                "word": "DENMARK",
+                "normalized": "DENMARK",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 0.8,
+                "end": 1.04,
+                "probability": 0.9975568056106567,
+                "raw_start": 0.8,
+                "raw_end": 1.04
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 1.5,
+                "end": 1.6600000000000001,
+                "probability": 0.9969035983085632,
+                "raw_start": 1.5,
+                "raw_end": 1.6600000000000001
+              },
+              {
+                "word": "FIRST",
+                "normalized": "FIRST",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 1.6600000000000001,
+                "end": 1.92,
+                "probability": 0.9888659119606018,
+                "raw_start": 1.6600000000000001,
+                "raw_end": 1.92
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              0.7225,
+              1.9425
+            ],
+            "ctc_mean_score": 0.9504589253947848,
+            "endpoint_delta": 0.08250000000000013,
+            "word_delta": 0.16249999999999987,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9808170646429062
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              0.6399999999999999,
+              1.92
+            ],
+            "interval": [
+              0.6399999999999999,
+              1.92
+            ],
+            "words": [
+              {
+                "word": "IN",
+                "normalized": "IN",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 0.6399999999999999,
+                "end": 0.8,
+                "probability": 0.939941942691803,
+                "raw_start": 0.6399999999999999,
+                "raw_end": 0.8
+              },
+              {
+                "word": "DENMARK",
+                "normalized": "DENMARK",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 0.8,
+                "end": 1.04,
+                "probability": 0.9975568056106567,
+                "raw_start": 0.8,
+                "raw_end": 1.04
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 1.5,
+                "end": 1.6600000000000001,
+                "probability": 0.9969035983085632,
+                "raw_start": 1.5,
+                "raw_end": 1.6600000000000001
+              },
+              {
+                "word": "FIRST",
+                "normalized": "FIRST",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 1.6600000000000001,
+                "end": 1.92,
+                "probability": 0.9888659119606018,
+                "raw_start": 1.6600000000000001,
+                "raw_end": 1.92
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              0.7224999999999999,
+              1.9425
+            ],
+            "ctc_mean_score": 0.9364152100114596,
+            "endpoint_delta": 0.08250000000000002,
+            "word_delta": 0.16249999999999987,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9808170646429062
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              0.6399999999999999,
+              1.92
+            ],
+            "interval": [
+              0.6399999999999999,
+              1.92
+            ],
+            "words": [
+              {
+                "word": "IN",
+                "normalized": "IN",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 0.6399999999999999,
+                "end": 0.8,
+                "probability": 0.939941942691803,
+                "raw_start": 0.6399999999999999,
+                "raw_end": 0.8
+              },
+              {
+                "word": "DENMARK",
+                "normalized": "DENMARK",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 0.8,
+                "end": 1.04,
+                "probability": 0.9975568056106567,
+                "raw_start": 0.8,
+                "raw_end": 1.04
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 1.5,
+                "end": 1.6600000000000001,
+                "probability": 0.9969035983085632,
+                "raw_start": 1.5,
+                "raw_end": 1.6600000000000001
+              },
+              {
+                "word": "FIRST",
+                "normalized": "FIRST",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 1.6600000000000001,
+                "end": 1.92,
+                "probability": 0.9888659119606018,
+                "raw_start": 1.6600000000000001,
+                "raw_end": 1.92
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              0.7224999999999999,
+              1.9425
+            ],
+            "ctc_mean_score": 0.9475748844089963,
+            "endpoint_delta": 0.08250000000000002,
+            "word_delta": 0.1625000000000001,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9808170646429062
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              0.6399999999999999,
+              1.92
+            ],
+            "interval": [
+              0.6399999999999999,
+              1.92
+            ],
+            "words": [
+              {
+                "word": "IN",
+                "normalized": "IN",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 0.6399999999999999,
+                "end": 0.8,
+                "probability": 0.9494437575340271,
+                "raw_start": 0.6399999999999999,
+                "raw_end": 0.8
+              },
+              {
+                "word": "DENMARK",
+                "normalized": "DENMARK",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 0.8,
+                "end": 1.06,
+                "probability": 0.998354971408844,
+                "raw_start": 0.8,
+                "raw_end": 1.06
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 1.46,
+                "end": 1.6600000000000001,
+                "probability": 0.9960945248603821,
+                "raw_start": 1.46,
+                "raw_end": 1.6600000000000001
+              },
+              {
+                "word": "FIRST",
+                "normalized": "FIRST",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 1.6600000000000001,
+                "end": 1.92,
+                "probability": 0.9891089200973511,
+                "raw_start": 1.6600000000000001,
+                "raw_end": 1.92
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              0.7225,
+              1.9425
+            ],
+            "ctc_mean_score": 0.9504589253947848,
+            "endpoint_delta": 0.08250000000000013,
+            "word_delta": 0.14249999999999985,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9832505434751511
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              0.6399999999999999,
+              1.92
+            ],
+            "interval": [
+              0.6399999999999999,
+              1.92
+            ],
+            "words": [
+              {
+                "word": "IN",
+                "normalized": "IN",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 0.6399999999999999,
+                "end": 0.8,
+                "probability": 0.9494437575340271,
+                "raw_start": 0.6399999999999999,
+                "raw_end": 0.8
+              },
+              {
+                "word": "DENMARK",
+                "normalized": "DENMARK",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 0.8,
+                "end": 1.06,
+                "probability": 0.998354971408844,
+                "raw_start": 0.8,
+                "raw_end": 1.06
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 1.46,
+                "end": 1.6600000000000001,
+                "probability": 0.9960945248603821,
+                "raw_start": 1.46,
+                "raw_end": 1.6600000000000001
+              },
+              {
+                "word": "FIRST",
+                "normalized": "FIRST",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 1.6600000000000001,
+                "end": 1.92,
+                "probability": 0.9891089200973511,
+                "raw_start": 1.6600000000000001,
+                "raw_end": 1.92
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              0.7224999999999999,
+              1.9425
+            ],
+            "ctc_mean_score": 0.9364152100114596,
+            "endpoint_delta": 0.08250000000000002,
+            "word_delta": 0.14249999999999985,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9832505434751511
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              0.6399999999999999,
+              1.92
+            ],
+            "interval": [
+              0.6399999999999999,
+              1.92
+            ],
+            "words": [
+              {
+                "word": "IN",
+                "normalized": "IN",
+                "char_start": 1,
+                "char_end": 3,
+                "start": 0.6399999999999999,
+                "end": 0.8,
+                "probability": 0.9494437575340271,
+                "raw_start": 0.6399999999999999,
+                "raw_end": 0.8
+              },
+              {
+                "word": "DENMARK",
+                "normalized": "DENMARK",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 0.8,
+                "end": 1.06,
+                "probability": 0.998354971408844,
+                "raw_start": 0.8,
+                "raw_end": 1.06
+              },
+              {
+                "word": "THE",
+                "normalized": "THE",
+                "char_start": 1,
+                "char_end": 4,
+                "start": 1.46,
+                "end": 1.6600000000000001,
+                "probability": 0.9960945248603821,
+                "raw_start": 1.46,
+                "raw_end": 1.6600000000000001
+              },
+              {
+                "word": "FIRST",
+                "normalized": "FIRST",
+                "char_start": 1,
+                "char_end": 6,
+                "start": 1.6600000000000001,
+                "end": 1.92,
+                "probability": 0.9891089200973511,
+                "raw_start": 1.6600000000000001,
+                "raw_end": 1.92
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              0.7224999999999999,
+              1.9425
+            ],
+            "ctc_mean_score": 0.9475748844089963,
+            "endpoint_delta": 0.08250000000000002,
+            "word_delta": 0.14250000000000007,
+            "word_boundaries_consistent": true,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9832505434751511
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "stability_max_drift": 1.1102230246251565e-16,
+        "route": "whole_phrase",
+        "granularity": "phrase"
+      }
+    }
+  }
+}

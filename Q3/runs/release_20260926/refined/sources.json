@@ -1,0 +1,126 @@
+{
+  "Q3/q1_reuse/src/asr_audit.py": {
+    "sha256": "5b8b20fce38c68fd3874abda63dbefa78ce5bcd0a9c451dcd897df03cc88e8f7",
+    "bytes": 21448
+  },
+  "Q3/q1_reuse/src/build_features.py": {
+    "sha256": "e357f6e06683dcd949e4286fdd38bf3004fae4347481cb4aafbd17af9064dfd4",
+    "bytes": 30762
+  },
+  "Q3/q1_reuse/src/platform_tools.py": {
+    "sha256": "7ed47995ef1adbf5a6893732b4847071c3525ff3f5d6b978bf514c0010cbac2e",
+    "bytes": 1124
+  },
+  "Q3/q1_reuse/src/ctc_transcript.py": {
+    "sha256": "d0084174c4e4b970647ab3b42ba37a380dabaef78aa41f2984b6a4a6a6a32e62",
+    "bytes": 1821
+  },
+  "Q3/q1_reuse/config/asr.json": {
+    "sha256": "a36796a0488d0b8ca7678c62e0fc119e43ddec501f8889e99b1c7fd6fc892707",
+    "bytes": 1908
+  },
+  "Q3/q1_reuse/config/pipeline.json": {
+    "sha256": "18749eca447bdc30f6f4926bfa949cc3a2f657f05cf357c93c445ad8c84ce5c3",
+    "bytes": 1229
+  },
+  "Q3/runtime/media_map.py": {
+    "sha256": "21f2fb06d4d2479d8203529250e781f349363a9bfbaf2fe1c0e288960bc25eeb",
+    "bytes": 24415
+  },
+  "Q3/run.py": {
+    "sha256": "df30e16014df37645d99fff5ec5c7ecfc18450bae2e1b217989089b3096ac5b8",
+    "bytes": 14205
+  },
+  "Q3/config/media_reference.csv": {
+    "sha256": "3d901f28415122d8e6feaad5ce41209985e1a31ae4884632b2340414e94ae1af",
+    "bytes": 4385
+  },
+  "weights/asr/vocabulary.txt": {
+    "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+    "bytes": 459861
+  },
+  "weights/asr/README.md": {
+    "sha256": "b922acef3616e27b1d416260b63ba7114c732f0315012006781af2da69cd1ebf",
+    "bytes": 1991
+  },
+  "weights/asr/config.json": {
+    "sha256": "56a6d8110d311f19c8f0471e562832c7527f146b567275bfca59fcf7c184da9a",
+    "bytes": 2309
+  },
+  "weights/asr/tokenizer.json": {
+    "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+    "bytes": 2203239
+  },
+  "weights/asr/model.bin": {
+    "sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+    "bytes": 145217532
+  },
+  "weights/asr/provenance.json": {
+    "sha256": "4cd0c1b62660ddba2073aa9e6816b0090ba274f58922532865366584593b0c7b",
+    "bytes": 901
+  },
+  "weights/wav2vec2/config.json": {
+    "sha256": "d3ec255c063d9f95057b553b19c20135b259875834a4fe9deb218a6be25b4cf3",
+    "bytes": 1596
+  },
+  "weights/wav2vec2/tokenizer_config.json": {
+    "sha256": "dc790594f5bc351a4311c6624f40acd95850d4aaf2a5cb3c656c9b610720b608",
+    "bytes": 163
+  },
+  "weights/wav2vec2/provenance.json": {
+    "sha256": "5d97bde4e2c1b393615276ea0e5f7fee1d69dfde17cb2bbfbaa62a6430c55257",
+    "bytes": 721
+  },
+  "weights/wav2vec2/special_tokens_map.json": {
+    "sha256": "bb7068de1150661a10b55f9e4b12a0e77af8bf91f5e45e1b58afaf1d0e17f675",
+    "bytes": 85
+  },
+  "weights/wav2vec2/vocab.json": {
+    "sha256": "19727f8944fe6459fc3f240ae2c198395b740f6a029bd23e06656266b83bcf64",
+    "bytes": 291
+  },
+  "weights/wav2vec2/model.safetensors": {
+    "sha256": "8aa76ab2243c81747a1f832954586bc566090c83a0ac167df6f31f0fa917d74a",
+    "bytes": 377607901
+  },
+  "weights/wav2vec2/preprocessor_config.json": {
+    "sha256": "b225d617c025463b9e157e06afea8b90dc7078fc70b013c533328423e0486b4a",
+    "bytes": 159
+  },
+  "Q3/local_recheck.py": {
+    "sha256": "c0b64b74975995125e2ac1abb0cfb76c15c1a4e9aefd9e22272d0af6e770ab40",
+    "bytes": 14659
+  },
+  "Q3/runs/release_20260926/whole/media_mapping.json": {
+    "sha256": "467fbe3cd8ec6ffeffc772d8e4ecab36f9144043b16362bf7cd52366ca23f999",
+    "bytes": 1810702
+  },
+  "Q3/runs/release_20260926/whole/execution.json": {
+    "sha256": "e8e9accce79739296b111aaba6e4d5d88d97e46ee98a4c7ac2e6ef98d3506f9e",
+    "bytes": 581
+  },
+  "Q3/runs/release_20260926/whole/sources.json": {
+    "sha256": "e8b91faab96484b9e25fa4405f79a92e963f186dfcb5f36d696c27104b7aa1aa",
+    "bytes": 3131
+  },
+  "Q3/phrase_recheck.py": {
+    "sha256": "d6dfab8e78107595e0b2253fcd88e1b30d10842cd63676c3c3f0026476352ffc",
+    "bytes": 21635
+  },
+  "Q3/runs/release_20260926/local/media_mapping.json": {
+    "sha256": "036dd8069c5d3109052beff9c94eba0b1bdbf3a4d4b9d024c301dd74d59001ea",
+    "bytes": 1959469
+  },
+  "Q3/refine_anchors.py": {
+    "sha256": "429bc914dab5719b064fbeadaa9344e01725beb5ff0915e0d65fe1d166cb0496",
+    "bytes": 10605
+  },
+  "Q3/acoustic_probe.py": {
+    "sha256": "adeba495eb76afd402d3dd59b07d452138ad9d78e89a571782cef8a21c958e57",
+    "bytes": 2502
+  },
+  "Q3/runs/release_20260926/phrase/media_mapping.json": {
+    "sha256": "fe9507d4b3b171277a027ed8b0512e23a5095872e5227c27aec0684a53c20969",
+    "bytes": 2374111
+  }
+}

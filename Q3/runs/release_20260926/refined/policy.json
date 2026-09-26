@@ -1,0 +1,19 @@
+{
+  "version": "q3-blind-local-anchors-v1",
+  "padding": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "min_score": 0.5,
+  "boundary_seconds": 0.2,
+  "requires_verified_enclosing_context": true,
+  "all_distinct_crops_required": true,
+  "independent_models": [
+    "Q1 Whisper",
+    "Q1 wav2vec2"
+  ],
+  "ctc_forced_and_greedy_independent": false,
+  "final_playback_rule": "observed envelope of local target endpoints; not a confidence interval",
+  "official_transcript_never_overwritten": true
+}

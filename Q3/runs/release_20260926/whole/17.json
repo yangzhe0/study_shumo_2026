@@ -1,0 +1,2507 @@
+{
+  "id": "17",
+  "video_name": "17.mp4",
+  "video_sha256": "8a2f9bad44684ae0ba22f4ad39e848020dbac6acf7e5fe9d974f2448e6902462",
+  "feature_sha256": "7b841ea3fdea42ef7d0ba607d90ea61a86a44066eb4ee3d1a70e8180a7b47796",
+  "timeline": {
+    "origin": 0.0,
+    "audio_offset": 0.0,
+    "decoded_duration": 9.563,
+    "audio_pts_max_gap": 9.546485268650817e-07,
+    "decoded_duration_error": 6.532879819332038e-06,
+    "video_pts_monotonic": true,
+    "video_frames": 289,
+    "frame_rate_used": false,
+    "passed": true
+  },
+  "vad": [
+    [
+      0.546,
+      5.31
+    ],
+    [
+      5.538,
+      9.182
+    ]
+  ],
+  "ctc_words": [
+    {
+      "word": "APPLYING",
+      "normalized": "APPLYING",
+      "char_start": 0,
+      "char_end": 8,
+      "start": 0.6225,
+      "end": 1.0025,
+      "score": 0.6348878829739988
+    },
+    {
+      "word": "THESE",
+      "normalized": "THESE",
+      "char_start": 9,
+      "char_end": 14,
+      "start": 1.0825,
+      "end": 1.3025,
+      "score": 0.9985072374343872
+    },
+    {
+      "word": "FOUR",
+      "normalized": "FOUR",
+      "char_start": 15,
+      "char_end": 19,
+      "start": 1.4425,
+      "end": 1.6825,
+      "score": 0.9823268502950668
+    },
+    {
+      "word": "DESIGN",
+      "normalized": "DESIGN",
+      "char_start": 20,
+      "char_end": 26,
+      "start": 1.7625,
+      "end": 2.1225,
+      "score": 0.9915275971094767
+    },
+    {
+      "word": "CONCEPTS",
+      "normalized": "CONCEPTS",
+      "char_start": 27,
+      "char_end": 35,
+      "start": 2.2225,
+      "end": 2.7425,
+      "score": 0.9837558642029762
+    },
+    {
+      "word": "TO",
+      "normalized": "TO",
+      "char_start": 36,
+      "char_end": 38,
+      "start": 2.8225,
+      "end": 2.9025,
+      "score": 0.9998739957809448
+    },
+    {
+      "word": "YOUR",
+      "normalized": "YOUR",
+      "char_start": 39,
+      "char_end": 43,
+      "start": 2.9625,
+      "end": 3.0825,
+      "score": 0.9943836033344269
+    },
+    {
+      "word": "PRESENTATIONS",
+      "normalized": "PRESENTATIONS",
+      "char_start": 44,
+      "char_end": 57,
+      "start": 3.1225,
+      "end": 3.8225,
+      "score": 0.9919286737075219
+    },
+    {
+      "word": "IS",
+      "normalized": "IS",
+      "char_start": 58,
+      "char_end": 60,
+      "start": 4.3625,
+      "end": 4.4425,
+      "score": 0.9141154885292053
+    },
+    {
+      "word": "SIMPLE",
+      "normalized": "SIMPLE",
+      "char_start": 61,
+      "char_end": 67,
+      "start": 4.8025,
+      "end": 5.1025,
+      "score": 0.9928809106349945
+    },
+    {
+      "word": "EASY",
+      "normalized": "EASY",
+      "char_start": 69,
+      "char_end": 73,
+      "start": 5.6425,
+      "end": 5.8625,
+      "score": 0.9520914107561111
+    },
+    {
+      "word": "AND",
+      "normalized": "AND",
+      "char_start": 74,
+      "char_end": 77,
+      "start": 6.4225,
+      "end": 6.5425,
+      "score": 0.9994312326113383
+    },
+    {
+      "word": "WILL",
+      "normalized": "WILL",
+      "char_start": 78,
+      "char_end": 82,
+      "start": 6.8025,
+      "end": 6.9425,
+      "score": 0.9990046918392181
+    },
+    {
+      "word": "MAKE",
+      "normalized": "MAKE",
+      "char_start": 83,
+      "char_end": 87,
+      "start": 6.9825,
+      "end": 7.1025,
+      "score": 0.9999427199363708
+    },
+    {
+      "word": "PEOPLE",
+      "normalized": "PEOPLE",
+      "char_start": 88,
+      "char_end": 94,
+      "start": 7.1425,
+      "end": 7.3625,
+      "score": 0.9983943303426107
+    },
+    {
+      "word": "THINK",
+      "normalized": "THINK",
+      "char_start": 95,
+      "char_end": 100,
+      "start": 7.4425,
+      "end": 7.6025,
+      "score": 0.9998807787895203
+    },
+    {
+      "word": "YOU",
+      "normalized": "YOU",
+      "char_start": 101,
+      "char_end": 104,
+      "start": 7.7025,
+      "end": 7.7825,
+      "score": 0.9950694441795349
+    },
+    {
+      "word": "TURNED",
+      "normalized": "TURNED",
+      "char_start": 105,
+      "char_end": 111,
+      "start": 7.8425,
+      "end": 8.0425,
+      "score": 0.9369579454263052
+    },
+    {
+      "word": "INTO",
+      "normalized": "INTO",
+      "char_start": 112,
+      "char_end": 116,
+      "start": 8.0825,
+      "end": 8.2025,
+      "score": 0.9852919280529022
+    },
+    {
+      "word": "A",
+      "normalized": "A",
+      "char_start": 117,
+      "char_end": 118,
+      "start": 8.2425,
+      "end": 8.2625,
+      "score": 0.9938892126083374
+    },
+    {
+      "word": "DESIGN",
+      "normalized": "DESIGN",
+      "char_start": 119,
+      "char_end": 125,
+      "start": 8.3025,
+      "end": 8.6425,
+      "score": 0.9577823976675669
+    },
+    {
+      "word": "GURU",
+      "normalized": "GURU",
+      "char_start": 126,
+      "char_end": 130,
+      "start": 8.7425,
+      "end": 9.0225,
+      "score": 0.5577235026285052
+    }
+  ],
+  "ctc_transcript": "TY APPLY THESE FOUR DESIGN CONCEPTS TO YOUR PRESENTATIONS IS SIMPLE EASY AND WILL MAKE PEOPLE THINK YOU TURNED INTO A DESIGN GOROEW",
+  "asr_runs": [
+    {
+      "padding": 0.0,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 0.0,
+              "end": 9.0,
+              "text": " Apply these four design concepts to your presentations is simple, easy and will make people think you turned into a design guru.",
+              "avg_logprob": -0.2755384577645196,
+              "no_speech_prob": 0.16708408296108246,
+              "compression_ratio": 1.2427184466019416,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Apply",
+                  "start": 0.0,
+                  "end": 0.84,
+                  "probability": 0.7111630439758301
+                },
+                {
+                  "word": " these",
+                  "start": 0.84,
+                  "end": 1.24,
+                  "probability": 0.9478082060813904
+                },
+                {
+                  "word": " four",
+                  "start": 1.24,
+                  "end": 1.62,
+                  "probability": 0.4377198815345764
+                },
+                {
+                  "word": " design",
+                  "start": 1.62,
+                  "end": 2.0,
+                  "probability": 0.966684103012085
+                },
+                {
+                  "word": " concepts",
+                  "start": 2.0,
+                  "end": 2.6,
+                  "probability": 0.9577004909515381
+                },
+                {
+                  "word": " to",
+                  "start": 2.6,
+                  "end": 2.92,
+                  "probability": 0.9956070780754089
+                },
+                {
+                  "word": " your",
+                  "start": 2.92,
+                  "end": 3.04,
+                  "probability": 0.9913632869720459
+                },
+                {
+                  "word": " presentations",
+                  "start": 3.04,
+                  "end": 3.68,
+                  "probability": 0.9696782231330872
+                },
+                {
+                  "word": " is",
+                  "start": 3.68,
+                  "end": 4.34,
+                  "probability": 0.43610432744026184
+                },
+                {
+                  "word": " simple,",
+                  "start": 4.34,
+                  "end": 5.06,
+                  "probability": 0.9578094482421875
+                },
+                {
+                  "word": " easy",
+                  "start": 5.42,
+                  "end": 5.8,
+                  "probability": 0.9932357668876648
+                },
+                {
+                  "word": " and",
+                  "start": 5.8,
+                  "end": 6.5,
+                  "probability": 0.5421470403671265
+                },
+                {
+                  "word": " will",
+                  "start": 6.5,
+                  "end": 6.88,
+                  "probability": 0.758128821849823
+                },
+                {
+                  "word": " make",
+                  "start": 6.88,
+                  "end": 7.06,
+                  "probability": 0.9951966404914856
+                },
+                {
+                  "word": " people",
+                  "start": 7.06,
+                  "end": 7.32,
+                  "probability": 0.993362307548523
+                },
+                {
+                  "word": " think",
+                  "start": 7.32,
+                  "end": 7.58,
+                  "probability": 0.9990160465240479
+                },
+                {
+                  "word": " you",
+                  "start": 7.58,
+                  "end": 7.78,
+                  "probability": 0.9808076024055481
+                },
+                {
+                  "word": " turned",
+                  "start": 7.78,
+                  "end": 7.96,
+                  "probability": 0.8611944913864136
+                },
+                {
+                  "word": " into",
+                  "start": 7.96,
+                  "end": 8.2,
+                  "probability": 0.9911359548568726
+                },
+                {
+                  "word": " a",
+                  "start": 8.2,
+                  "end": 8.28,
+                  "probability": 0.981672465801239
+                },
+                {
+                  "word": " design",
+                  "start": 8.28,
+                  "end": 8.6,
+                  "probability": 0.9697866439819336
+                },
+                {
+                  "word": " guru.",
+                  "start": 8.6,
+                  "end": 9.0,
+                  "probability": 0.9810390472412109
+                }
+              ]
+            }
+          ],
+          "asr_text": "Apply these four design concepts to your presentations is simple, easy and will make people think you turned into a design guru.",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 22,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.2427184466019416
+          },
+          "language": "en",
+          "language_probability": 0.9972389936447144,
+          "all_language_probs": {
+            "en": 0.9972389936447144,
+            "ja": 0.0005846996209584177,
+            "la": 0.0002102553116856143,
+            "cy": 0.00018766956054605544,
+            "pt": 0.00012224579404573888,
+            "nn": 0.00011656857532216236,
+            "fr": 9.840165148489177e-05,
+            "fi": 9.834113734541461e-05,
+            "ko": 9.780810796655715e-05,
+            "de": 9.284877887694165e-05,
+            "it": 8.870074816513807e-05,
+            "tr": 8.587058982811868e-05,
+            "hi": 7.833556446712464e-05,
+            "es": 7.442828791681677e-05,
+            "ru": 6.774510984541848e-05,
+            "id": 6.079748345655389e-05,
+            "km": 6.001443762215786e-05,
+            "nl": 5.762506407336332e-05,
+            "ar": 5.029259045841172e-05,
+            "zh": 4.680329584516585e-05,
+            "th": 4.6543838834622875e-05,
+            "haw": 4.114222610951401e-05,
+            "sv": 3.643345189630054e-05,
+            "pl": 3.503904372337274e-05,
+            "el": 2.5961095161619596e-05,
+            "cs": 2.200985727540683e-05,
+            "ms": 2.042564119619783e-05,
+            "mi": 1.856339986261446e-05,
+            "ml": 1.71655228768941e-05,
+            "jw": 1.7004282199195586e-05,
+            "bn": 1.653117396926973e-05,
+            "si": 1.5917095879558474e-05,
+            "hu": 1.585737118148245e-05,
+            "tl": 1.476290162827354e-05,
+            "vi": 1.319552211498376e-05,
+            "da": 1.1758679647755343e-05,
+            "ur": 1.1142527910124045e-05,
+            "sa": 9.371404303237796e-06,
+            "te": 8.334360245498829e-06,
+            "lv": 7.52940241000033e-06,
+            "ta": 6.877903615531977e-06,
+            "no": 6.031557859387249e-06,
+            "uk": 5.9679146033886354e-06,
+            "sw": 4.6432755880232435e-06,
+            "ro": 3.843611466436414e-06,
+            "sl": 3.8403613871196285e-06,
+            "yo": 3.458704213699093e-06,
+            "bo": 3.3175419957842678e-06,
+            "he": 3.169958972648601e-06,
+            "fa": 3.0754226827411912e-06,
+            "sn": 2.829912091328879e-06,
+            "sk": 2.6501561478653457e-06,
+            "ne": 2.025755520662642e-06,
+            "ca": 1.9501223960105563e-06,
+            "br": 1.8291841570317047e-06,
+            "my": 1.784159962880949e-06,
+            "hr": 1.7792664266380598e-06,
+            "af": 1.6242297533608507e-06,
+            "ht": 1.4744293821422616e-06,
+            "eu": 1.3300290220286115e-06,
+            "bg": 1.285393523176026e-06,
+            "pa": 1.1378858744137688e-06,
+            "az": 1.1252427611907478e-06,
+            "lt": 9.54438405642577e-07,
+            "bs": 9.387007935401925e-07,
+            "is": 9.160092417914711e-07,
+            "yi": 7.879522740950051e-07,
+            "mr": 7.609265253449848e-07,
+            "kn": 5.634399258269696e-07,
+            "mt": 4.844956151828228e-07,
+            "be": 4.5684228666686977e-07,
+            "gl": 4.175629726432817e-07,
+            "hy": 3.8835608506815333e-07,
+            "et": 3.83545483373382e-07,
+            "sq": 3.3776248642425344e-07,
+            "sr": 3.2833270324772457e-07,
+            "mn": 3.1334295158558234e-07,
+            "lo": 2.79190970786658e-07,
+            "oc": 2.6133761821256485e-07,
+            "ps": 2.49495712978387e-07,
+            "mk": 1.689360971113274e-07,
+            "kk": 1.6499247124102112e-07,
+            "ka": 1.6261461155409052e-07,
+            "fo": 1.3612977056709497e-07,
+            "sd": 1.3266371468034777e-07,
+            "gu": 1.1153647960782109e-07,
+            "as": 1.108269245264637e-07,
+            "am": 6.711845657036974e-08,
+            "so": 2.8636033988505005e-08,
+            "ln": 1.7457942647070013e-08,
+            "lb": 1.1997146387443536e-08,
+            "tg": 9.709546056058116e-09,
+            "su": 8.262433404127023e-09,
+            "tt": 7.97393084894793e-09,
+            "ha": 2.182780844961485e-09,
+            "uz": 1.5011234477668722e-09,
+            "ba": 8.692792041742337e-10,
+            "tk": 6.021309562065369e-10,
+            "mg": 4.0095576858689697e-10
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "APPLY",
+          "normalized": "APPLY",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 0.0,
+          "end": 0.84,
+          "probability": 0.7111630439758301
+        },
+        {
+          "word": "THESE",
+          "normalized": "THESE",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 0.84,
+          "end": 1.24,
+          "probability": 0.9478082060813904
+        },
+        {
+          "word": "FOUR",
+          "normalized": "FOUR",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.24,
+          "end": 1.62,
+          "probability": 0.4377198815345764
+        },
+        {
+          "word": "DESIGN",
+          "normalized": "DESIGN",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 1.62,
+          "end": 2.0,
+          "probability": 0.966684103012085
+        },
+        {
+          "word": "CONCEPTS",
+          "normalized": "CONCEPTS",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 2.0,
+          "end": 2.6,
+          "probability": 0.9577004909515381
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 2.6,
+          "end": 2.92,
+          "probability": 0.9956070780754089
+        },
+        {
+          "word": "YOUR",
+          "normalized": "YOUR",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.92,
+          "end": 3.04,
+          "probability": 0.9913632869720459
+        },
+        {
+          "word": "PRESENTATIONS",
+          "normalized": "PRESENTATIONS",
+          "char_start": 1,
+          "char_end": 14,
+          "start": 3.04,
+          "end": 3.68,
+          "probability": 0.9696782231330872
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 3.68,
+          "end": 4.34,
+          "probability": 0.43610432744026184
+        },
+        {
+          "word": "SIMPLE",
+          "normalized": "SIMPLE",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 4.34,
+          "end": 5.06,
+          "probability": 0.9578094482421875
+        },
+        {
+          "word": "EASY",
+          "normalized": "EASY",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 5.42,
+          "end": 5.8,
+          "probability": 0.9932357668876648
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 5.8,
+          "end": 6.5,
+          "probability": 0.5421470403671265
+        },
+        {
+          "word": "WILL",
+          "normalized": "WILL",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 6.5,
+          "end": 6.88,
+          "probability": 0.758128821849823
+        },
+        {
+          "word": "MAKE",
+          "normalized": "MAKE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 6.88,
+          "end": 7.06,
+          "probability": 0.9951966404914856
+        },
+        {
+          "word": "PEOPLE",
+          "normalized": "PEOPLE",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 7.06,
+          "end": 7.32,
+          "probability": 0.993362307548523
+        },
+        {
+          "word": "THINK",
+          "normalized": "THINK",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 7.32,
+          "end": 7.58,
+          "probability": 0.9990160465240479
+        },
+        {
+          "word": "YOU",
+          "normalized": "YOU",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 7.58,
+          "end": 7.78,
+          "probability": 0.9808076024055481
+        },
+        {
+          "word": "TURNED",
+          "normalized": "TURNED",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 7.78,
+          "end": 7.96,
+          "probability": 0.8611944913864136
+        },
+        {
+          "word": "INTO",
+          "normalized": "INTO",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 7.96,
+          "end": 8.2,
+          "probability": 0.9911359548568726
+        },
+        {
+          "word": "A",
+          "normalized": "A",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 8.2,
+          "end": 8.28,
+          "probability": 0.981672465801239
+        },
+        {
+          "word": "DESIGN",
+          "normalized": "DESIGN",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 8.28,
+          "end": 8.6,
+          "probability": 0.9697866439819336
+        },
+        {
+          "word": "GURU",
+          "normalized": "GURU",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 8.6,
+          "end": 9.0,
+          "probability": 0.9810390472412109
+        }
+      ],
+      "text": "Apply these four design concepts to your presentations is simple, easy and will make people think you turned into a design guru.",
+      "language": "en",
+      "language_probability": 0.9972389936447144
+    },
+    {
+      "padding": 0.5,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 0.0,
+              "end": 9.52,
+              "text": " Apply these four design concepts to your presentations is simple, easy and we'll make people think you turned into a design guru.",
+              "avg_logprob": -0.29247351203645977,
+              "no_speech_prob": 0.12214044481515884,
+              "compression_ratio": 1.2285714285714286,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Apply",
+                  "start": 0.0,
+                  "end": 1.34,
+                  "probability": 0.6823743581771851
+                },
+                {
+                  "word": " these",
+                  "start": 1.34,
+                  "end": 1.72,
+                  "probability": 0.9604011178016663
+                },
+                {
+                  "word": " four",
+                  "start": 1.72,
+                  "end": 2.14,
+                  "probability": 0.6802820563316345
+                },
+                {
+                  "word": " design",
+                  "start": 2.14,
+                  "end": 2.5,
+                  "probability": 0.9743329286575317
+                },
+                {
+                  "word": " concepts",
+                  "start": 2.5,
+                  "end": 3.08,
+                  "probability": 0.9643335938453674
+                },
+                {
+                  "word": " to",
+                  "start": 3.08,
+                  "end": 3.42,
+                  "probability": 0.9969097971916199
+                },
+                {
+                  "word": " your",
+                  "start": 3.42,
+                  "end": 3.54,
+                  "probability": 0.9948037266731262
+                },
+                {
+                  "word": " presentations",
+                  "start": 3.54,
+                  "end": 4.14,
+                  "probability": 0.9757459759712219
+                },
+                {
+                  "word": " is",
+                  "start": 4.14,
+                  "end": 4.86,
+                  "probability": 0.49681878089904785
+                },
+                {
+                  "word": " simple,",
+                  "start": 4.86,
+                  "end": 5.56,
+                  "probability": 0.9713774919509888
+                },
+                {
+                  "word": " easy",
+                  "start": 5.92,
+                  "end": 6.3,
+                  "probability": 0.9955704808235168
+                },
+                {
+                  "word": " and",
+                  "start": 6.3,
+                  "end": 6.98,
+                  "probability": 0.37544843554496765
+                },
+                {
+                  "word": " we'll",
+                  "start": 6.98,
+                  "end": 7.42,
+                  "probability": 0.6042215377092361
+                },
+                {
+                  "word": " make",
+                  "start": 7.42,
+                  "end": 7.56,
+                  "probability": 0.9977795481681824
+                },
+                {
+                  "word": " people",
+                  "start": 7.56,
+                  "end": 7.82,
+                  "probability": 0.9960487484931946
+                },
+                {
+                  "word": " think",
+                  "start": 7.82,
+                  "end": 8.08,
+                  "probability": 0.9984416365623474
+                },
+                {
+                  "word": " you",
+                  "start": 8.08,
+                  "end": 8.28,
+                  "probability": 0.9862142205238342
+                },
+                {
+                  "word": " turned",
+                  "start": 8.28,
+                  "end": 8.46,
+                  "probability": 0.8907089829444885
+                },
+                {
+                  "word": " into",
+                  "start": 8.46,
+                  "end": 8.72,
+                  "probability": 0.9941993951797485
+                },
+                {
+                  "word": " a",
+                  "start": 8.72,
+                  "end": 8.78,
+                  "probability": 0.9875023365020752
+                },
+                {
+                  "word": " design",
+                  "start": 8.78,
+                  "end": 9.1,
+                  "probability": 0.9787513017654419
+                },
+                {
+                  "word": " guru.",
+                  "start": 9.1,
+                  "end": 9.52,
+                  "probability": 0.9862145781517029
+                }
+              ]
+            }
+          ],
+          "asr_text": "Apply these four design concepts to your presentations is simple, easy and we'll make people think you turned into a design guru.",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 22,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.2285714285714286
+          },
+          "language": "en",
+          "language_probability": 0.9955654740333557,
+          "all_language_probs": {
+            "en": 0.9955654740333557,
+            "ja": 0.001584471552632749,
+            "la": 0.0003311785403639078,
+            "cy": 0.00022447353694587946,
+            "nn": 0.00014489963359665126,
+            "fi": 0.00013253565703053027,
+            "km": 0.00012969558883924037,
+            "pt": 0.00012640396016649902,
+            "fr": 0.00010929173731710762,
+            "tr": 0.0001046505494741723,
+            "ru": 0.0001018714829115197,
+            "ko": 0.00010043606744147837,
+            "ar": 9.874514216789976e-05,
+            "zh": 9.610869165044278e-05,
+            "de": 9.215969475917518e-05,
+            "it": 7.717272092122585e-05,
+            "id": 7.643936260137707e-05,
+            "es": 7.249858026625589e-05,
+            "haw": 7.217131496872753e-05,
+            "th": 6.848948396509513e-05,
+            "hi": 5.466840957524255e-05,
+            "pl": 5.401445378083736e-05,
+            "sv": 4.668809560826048e-05,
+            "nl": 4.6269440645119175e-05,
+            "si": 4.079857899341732e-05,
+            "el": 3.838341581285931e-05,
+            "jw": 3.263456892454997e-05,
+            "bn": 2.716628478083294e-05,
+            "mi": 2.4673503503436223e-05,
+            "ms": 2.4195536752813496e-05,
+            "hu": 2.3899470761534758e-05,
+            "tl": 2.169471736124251e-05,
+            "vi": 1.8347895093029365e-05,
+            "sa": 1.8102291505783796e-05,
+            "cs": 1.79736871359637e-05,
+            "ml": 1.631750819797162e-05,
+            "da": 1.6180028978851624e-05,
+            "sw": 1.3019344805798028e-05,
+            "te": 1.1516342055983841e-05,
+            "uk": 1.070474445441505e-05,
+            "ur": 1.0691990610212088e-05,
+            "lv": 1.0621945875755046e-05,
+            "yo": 1.000312840915285e-05,
+            "sn": 9.338437848782632e-06,
+            "fa": 8.190604603441898e-06,
+            "sl": 7.462496796506457e-06,
+            "br": 6.336522801575484e-06,
+            "ro": 5.906829755986109e-06,
+            "no": 5.834968305862276e-06,
+            "ta": 5.136613708600635e-06,
+            "bo": 4.300454293115763e-06,
+            "he": 4.045200057589682e-06,
+            "sk": 4.038666702399496e-06,
+            "my": 3.581955752451904e-06,
+            "bg": 3.3451847230026033e-06,
+            "hr": 3.2702687349228654e-06,
+            "ht": 3.0580936254409607e-06,
+            "ne": 2.5001670564961387e-06,
+            "af": 2.30080945584632e-06,
+            "eu": 2.0656761989812367e-06,
+            "ca": 1.7798346334529924e-06,
+            "yi": 1.7425206806365168e-06,
+            "is": 1.6783342289272696e-06,
+            "az": 1.5709008494013688e-06,
+            "lt": 1.4310963933894527e-06,
+            "pa": 1.4274667137215147e-06,
+            "bs": 1.2712215493593249e-06,
+            "mt": 9.292849085795751e-07,
+            "mr": 8.62931130996003e-07,
+            "hy": 7.803504900039115e-07,
+            "kn": 7.648121140846342e-07,
+            "lo": 6.930719678166497e-07,
+            "et": 6.431807832996128e-07,
+            "gl": 6.386827067217382e-07,
+            "sq": 6.083569132897537e-07,
+            "oc": 5.866669425813598e-07,
+            "sr": 5.781203640253807e-07,
+            "mn": 5.603826593869599e-07,
+            "be": 4.968428584106732e-07,
+            "ps": 4.751041444706061e-07,
+            "mk": 3.4637258750080946e-07,
+            "kk": 3.1748609785609005e-07,
+            "ka": 2.6594130986268283e-07,
+            "sd": 2.6504906713853416e-07,
+            "fo": 2.18964416376366e-07,
+            "as": 1.5705765576967678e-07,
+            "am": 1.52563529809413e-07,
+            "gu": 1.3043876379015273e-07,
+            "so": 6.333706892291957e-08,
+            "ln": 4.0372526655119145e-08,
+            "tg": 2.2512953279374415e-08,
+            "lb": 2.2410944211515016e-08,
+            "tt": 1.6417821768754948e-08,
+            "su": 1.4199310172102741e-08,
+            "ha": 4.322952662505486e-09,
+            "uz": 2.7693662918437667e-09,
+            "ba": 1.3415811794814658e-09,
+            "tk": 9.56404955232415e-10,
+            "mg": 6.630878623958836e-10
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "APPLY",
+          "normalized": "APPLY",
+          "char_start": 1,
+          "char_end": 6,
+          "start": -0.5,
+          "end": 0.8400000000000001,
+          "probability": 0.6823743581771851
+        },
+        {
+          "word": "THESE",
+          "normalized": "THESE",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 0.8400000000000001,
+          "end": 1.22,
+          "probability": 0.9604011178016663
+        },
+        {
+          "word": "FOUR",
+          "normalized": "FOUR",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.22,
+          "end": 1.6400000000000001,
+          "probability": 0.6802820563316345
+        },
+        {
+          "word": "DESIGN",
+          "normalized": "DESIGN",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 1.6400000000000001,
+          "end": 2.0,
+          "probability": 0.9743329286575317
+        },
+        {
+          "word": "CONCEPTS",
+          "normalized": "CONCEPTS",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 2.0,
+          "end": 2.58,
+          "probability": 0.9643335938453674
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 2.58,
+          "end": 2.92,
+          "probability": 0.9969097971916199
+        },
+        {
+          "word": "YOUR",
+          "normalized": "YOUR",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.92,
+          "end": 3.04,
+          "probability": 0.9948037266731262
+        },
+        {
+          "word": "PRESENTATIONS",
+          "normalized": "PRESENTATIONS",
+          "char_start": 1,
+          "char_end": 14,
+          "start": 3.04,
+          "end": 3.6399999999999997,
+          "probability": 0.9757459759712219
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 3.6399999999999997,
+          "end": 4.36,
+          "probability": 0.49681878089904785
+        },
+        {
+          "word": "SIMPLE",
+          "normalized": "SIMPLE",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 4.36,
+          "end": 5.06,
+          "probability": 0.9713774919509888
+        },
+        {
+          "word": "EASY",
+          "normalized": "EASY",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 5.42,
+          "end": 5.8,
+          "probability": 0.9955704808235168
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 5.8,
+          "end": 6.48,
+          "probability": 0.37544843554496765
+        },
+        {
+          "word": "WE'LL",
+          "normalized": "WELL",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 6.48,
+          "end": 6.92,
+          "probability": 0.6042215377092361
+        },
+        {
+          "word": "MAKE",
+          "normalized": "MAKE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 6.92,
+          "end": 7.06,
+          "probability": 0.9977795481681824
+        },
+        {
+          "word": "PEOPLE",
+          "normalized": "PEOPLE",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 7.06,
+          "end": 7.32,
+          "probability": 0.9960487484931946
+        },
+        {
+          "word": "THINK",
+          "normalized": "THINK",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 7.32,
+          "end": 7.58,
+          "probability": 0.9984416365623474
+        },
+        {
+          "word": "YOU",
+          "normalized": "YOU",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 7.58,
+          "end": 7.779999999999999,
+          "probability": 0.9862142205238342
+        },
+        {
+          "word": "TURNED",
+          "normalized": "TURNED",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 7.779999999999999,
+          "end": 7.960000000000001,
+          "probability": 0.8907089829444885
+        },
+        {
+          "word": "INTO",
+          "normalized": "INTO",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 7.960000000000001,
+          "end": 8.22,
+          "probability": 0.9941993951797485
+        },
+        {
+          "word": "A",
+          "normalized": "A",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 8.22,
+          "end": 8.28,
+          "probability": 0.9875023365020752
+        },
+        {
+          "word": "DESIGN",
+          "normalized": "DESIGN",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 8.28,
+          "end": 8.6,
+          "probability": 0.9787513017654419
+        },
+        {
+          "word": "GURU",
+          "normalized": "GURU",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 8.6,
+          "end": 9.02,
+          "probability": 0.9862145781517029
+        }
+      ],
+      "text": "Apply these four design concepts to your presentations is simple, easy and we'll make people think you turned into a design guru.",
+      "language": "en",
+      "language_probability": 0.9955654740333557
+    },
+    {
+      "padding": 1.0,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 1.0800000000000003,
+              "end": 7.88,
+              "text": " Apply these four design concepts to your presentations is simple, easy and will",
+              "avg_logprob": -0.34081024959169587,
+              "no_speech_prob": 0.2006268948316574,
+              "compression_ratio": 1.2621359223300972,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Apply",
+                  "start": 1.0800000000000003,
+                  "end": 1.84,
+                  "probability": 0.6176077127456665
+                },
+                {
+                  "word": " these",
+                  "start": 1.84,
+                  "end": 2.22,
+                  "probability": 0.9595409035682678
+                },
+                {
+                  "word": " four",
+                  "start": 2.22,
+                  "end": 2.62,
+                  "probability": 0.6333624124526978
+                },
+                {
+                  "word": " design",
+                  "start": 2.62,
+                  "end": 3.0,
+                  "probability": 0.9724241495132446
+                },
+                {
+                  "word": " concepts",
+                  "start": 3.0,
+                  "end": 3.6,
+                  "probability": 0.9593486785888672
+                },
+                {
+                  "word": " to",
+                  "start": 3.6,
+                  "end": 3.92,
+                  "probability": 0.9957279562950134
+                },
+                {
+                  "word": " your",
+                  "start": 3.92,
+                  "end": 4.04,
+                  "probability": 0.9935316443443298
+                },
+                {
+                  "word": " presentations",
+                  "start": 4.04,
+                  "end": 4.64,
+                  "probability": 0.978476345539093
+                },
+                {
+                  "word": " is",
+                  "start": 4.64,
+                  "end": 5.34,
+                  "probability": 0.42987653613090515
+                },
+                {
+                  "word": " simple,",
+                  "start": 5.34,
+                  "end": 6.06,
+                  "probability": 0.9729968905448914
+                },
+                {
+                  "word": " easy",
+                  "start": 6.42,
+                  "end": 6.8,
+                  "probability": 0.9953847527503967
+                },
+                {
+                  "word": " and",
+                  "start": 6.8,
+                  "end": 7.48,
+                  "probability": 0.43897175788879395
+                },
+                {
+                  "word": " will",
+                  "start": 7.48,
+                  "end": 7.88,
+                  "probability": 0.7298645973205566
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "start": 7.88,
+              "end": 10.54,
+              "text": " make people think you turned into a design guru or",
+              "avg_logprob": -0.34081024959169587,
+              "no_speech_prob": 0.2006268948316574,
+              "compression_ratio": 1.2621359223300972,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " make",
+                  "start": 7.88,
+                  "end": 8.06,
+                  "probability": 0.997104823589325
+                },
+                {
+                  "word": " people",
+                  "start": 8.06,
+                  "end": 8.32,
+                  "probability": 0.9959930181503296
+                },
+                {
+                  "word": " think",
+                  "start": 8.32,
+                  "end": 8.58,
+                  "probability": 0.99906986951828
+                },
+                {
+                  "word": " you",
+                  "start": 8.58,
+                  "end": 8.78,
+                  "probability": 0.989081621170044
+                },
+                {
+                  "word": " turned",
+                  "start": 8.78,
+                  "end": 8.96,
+                  "probability": 0.8346928358078003
+                },
+                {
+                  "word": " into",
+                  "start": 8.96,
+                  "end": 9.22,
+                  "probability": 0.9912729859352112
+                },
+                {
+                  "word": " a",
+                  "start": 9.22,
+                  "end": 9.28,
+                  "probability": 0.9729708433151245
+                },
+                {
+                  "word": " design",
+                  "start": 9.28,
+                  "end": 9.58,
+                  "probability": 0.9786943197250366
+                },
+                {
+                  "word": " guru",
+                  "start": 9.58,
+                  "end": 10.0,
+                  "probability": 0.9864533543586731
+                },
+                {
+                  "word": " or",
+                  "start": 10.0,
+                  "end": 10.54,
+                  "probability": 0.5123647451400757
+                }
+              ]
+            }
+          ],
+          "asr_text": "Apply these four design concepts to your presentations is simple, easy and will make people think you turned into a design guru or",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 23,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.2621359223300972
+          },
+          "language": "en",
+          "language_probability": 0.9953357577323914,
+          "all_language_probs": {
+            "en": 0.9953357577323914,
+            "ja": 0.0013557602651417255,
+            "la": 0.00039280785131268203,
+            "cy": 0.00027312347083352506,
+            "nn": 0.00017937805387191474,
+            "pt": 0.00017517815285827965,
+            "fi": 0.00014856064808554947,
+            "km": 0.00014443910913541913,
+            "zh": 0.00013892693095840514,
+            "ko": 0.00013162811228539795,
+            "ru": 0.00012133831478422508,
+            "de": 0.00011517226812429726,
+            "it": 0.00010834787099156529,
+            "fr": 0.00010799640585901216,
+            "th": 0.00010414616554044187,
+            "es": 9.355022484669462e-05,
+            "id": 9.275663614971563e-05,
+            "pl": 9.020873403642327e-05,
+            "haw": 7.819239544915035e-05,
+            "ar": 6.876804400235415e-05,
+            "tr": 6.558182940352708e-05,
+            "hi": 6.025609764037654e-05,
+            "nl": 5.6258348195115104e-05,
+            "sv": 5.480005711433478e-05,
+            "jw": 3.6365683627082035e-05,
+            "si": 3.561401172191836e-05,
+            "el": 3.4173215681221336e-05,
+            "vi": 3.355609078425914e-05,
+            "mi": 3.1931715056998655e-05,
+            "ms": 3.077706423937343e-05,
+            "tl": 2.656222386576701e-05,
+            "bn": 2.444008714519441e-05,
+            "hu": 1.9714028894668445e-05,
+            "cs": 1.9031618649023585e-05,
+            "sa": 1.6933658116613515e-05,
+            "da": 1.678437547525391e-05,
+            "ml": 1.4423475477087777e-05,
+            "te": 1.1087649909313768e-05,
+            "ur": 1.0913243386312388e-05,
+            "uk": 1.067431458068313e-05,
+            "lv": 1.0439601282996591e-05,
+            "yo": 9.65764957072679e-06,
+            "sw": 9.431609214516357e-06,
+            "sn": 9.364595825900324e-06,
+            "sl": 8.432384674961213e-06,
+            "fa": 7.67180881666718e-06,
+            "br": 7.2763555181154516e-06,
+            "ro": 6.465334081440233e-06,
+            "ta": 5.927126949245576e-06,
+            "no": 5.794945991510758e-06,
+            "sk": 4.4418638935894705e-06,
+            "bo": 4.2849878809647635e-06,
+            "he": 4.152958354097791e-06,
+            "my": 3.952386578021105e-06,
+            "hr": 2.989173481182661e-06,
+            "ht": 2.749879513430642e-06,
+            "bg": 2.7140479232912185e-06,
+            "ne": 2.598465925984783e-06,
+            "ca": 2.3078639515006216e-06,
+            "af": 2.2116269065008964e-06,
+            "eu": 2.156109303541598e-06,
+            "yi": 1.7710334532239358e-06,
+            "is": 1.552846583763312e-06,
+            "lt": 1.4196169786373503e-06,
+            "az": 1.3419454489849159e-06,
+            "pa": 1.286449219151109e-06,
+            "bs": 1.1318541055516107e-06,
+            "hy": 9.8815883120551e-07,
+            "mr": 8.751438258514099e-07,
+            "gl": 8.286896218123729e-07,
+            "mt": 7.954115517350147e-07,
+            "lo": 7.791005600665812e-07,
+            "et": 7.134913744266669e-07,
+            "mn": 6.514584924843803e-07,
+            "be": 6.421584544114012e-07,
+            "oc": 6.186677410369157e-07,
+            "sq": 5.424665232567349e-07,
+            "kn": 4.954583801008994e-07,
+            "ps": 4.6836640876790625e-07,
+            "sr": 4.465860286018142e-07,
+            "kk": 2.83633539766015e-07,
+            "ka": 2.830126391017984e-07,
+            "fo": 2.762421331681253e-07,
+            "mk": 2.7177168249181705e-07,
+            "sd": 2.62157584529632e-07,
+            "am": 1.4854441587885958e-07,
+            "as": 1.450423781079735e-07,
+            "gu": 1.304420038650278e-07,
+            "so": 5.2727866517443545e-08,
+            "ln": 4.306339818072047e-08,
+            "tg": 2.023274170426248e-08,
+            "lb": 2.0054622851262138e-08,
+            "su": 1.5084415494470704e-08,
+            "tt": 1.3578232760380615e-08,
+            "ha": 4.170360057287326e-09,
+            "uz": 2.400039944561172e-09,
+            "ba": 1.2969092466619259e-09,
+            "tk": 9.002347756137397e-10,
+            "mg": 6.989684941949292e-10
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "APPLY",
+          "normalized": "APPLY",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 0.0800000000000003,
+          "end": 0.8400000000000001,
+          "probability": 0.6176077127456665
+        },
+        {
+          "word": "THESE",
+          "normalized": "THESE",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 0.8400000000000001,
+          "end": 1.2200000000000002,
+          "probability": 0.9595409035682678
+        },
+        {
+          "word": "FOUR",
+          "normalized": "FOUR",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.2200000000000002,
+          "end": 1.62,
+          "probability": 0.6333624124526978
+        },
+        {
+          "word": "DESIGN",
+          "normalized": "DESIGN",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 1.62,
+          "end": 2.0,
+          "probability": 0.9724241495132446
+        },
+        {
+          "word": "CONCEPTS",
+          "normalized": "CONCEPTS",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 2.0,
+          "end": 2.6,
+          "probability": 0.9593486785888672
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 2.6,
+          "end": 2.92,
+          "probability": 0.9957279562950134
+        },
+        {
+          "word": "YOUR",
+          "normalized": "YOUR",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.92,
+          "end": 3.04,
+          "probability": 0.9935316443443298
+        },
+        {
+          "word": "PRESENTATIONS",
+          "normalized": "PRESENTATIONS",
+          "char_start": 1,
+          "char_end": 14,
+          "start": 3.04,
+          "end": 3.6399999999999997,
+          "probability": 0.978476345539093
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 3.6399999999999997,
+          "end": 4.34,
+          "probability": 0.42987653613090515
+        },
+        {
+          "word": "SIMPLE",
+          "normalized": "SIMPLE",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 4.34,
+          "end": 5.06,
+          "probability": 0.9729968905448914
+        },
+        {
+          "word": "EASY",
+          "normalized": "EASY",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 5.42,
+          "end": 5.8,
+          "probability": 0.9953847527503967
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 5.8,
+          "end": 6.48,
+          "probability": 0.43897175788879395
+        },
+        {
+          "word": "WILL",
+          "normalized": "WILL",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 6.48,
+          "end": 6.88,
+          "probability": 0.7298645973205566
+        },
+        {
+          "word": "MAKE",
+          "normalized": "MAKE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 6.88,
+          "end": 7.0600000000000005,
+          "probability": 0.997104823589325
+        },
+        {
+          "word": "PEOPLE",
+          "normalized": "PEOPLE",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 7.0600000000000005,
+          "end": 7.32,
+          "probability": 0.9959930181503296
+        },
+        {
+          "word": "THINK",
+          "normalized": "THINK",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 7.32,
+          "end": 7.58,
+          "probability": 0.99906986951828
+        },
+        {
+          "word": "YOU",
+          "normalized": "YOU",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 7.58,
+          "end": 7.779999999999999,
+          "probability": 0.989081621170044
+        },
+        {
+          "word": "TURNED",
+          "normalized": "TURNED",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 7.779999999999999,
+          "end": 7.960000000000001,
+          "probability": 0.8346928358078003
+        },
+        {
+          "word": "INTO",
+          "normalized": "INTO",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 7.960000000000001,
+          "end": 8.22,
+          "probability": 0.9912729859352112
+        },
+        {
+          "word": "A",
+          "normalized": "A",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 8.22,
+          "end": 8.28,
+          "probability": 0.9729708433151245
+        },
+        {
+          "word": "DESIGN",
+          "normalized": "DESIGN",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 8.28,
+          "end": 8.58,
+          "probability": 0.9786943197250366
+        },
+        {
+          "word": "GURU",
+          "normalized": "GURU",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 8.58,
+          "end": 9.0,
+          "probability": 0.9864533543586731
+        },
+        {
+          "word": "OR",
+          "normalized": "OR",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 9.0,
+          "end": 9.54,
+          "probability": 0.5123647451400757
+        }
+      ],
+      "text": "Apply these four design concepts to your presentations is simple, easy and will make people think you turned into a design guru or",
+      "language": "en",
+      "language_probability": 0.9953357577323914
+    }
+  ],
+  "targets": {
+    "reg": {
+      "status": "unresolved",
+      "word_status": "not_verified",
+      "audio_start": null,
+      "audio_end": null,
+      "frames": [],
+      "reasons": [
+        "run_1:target_text_missing_ambiguous_or_not_in_global_order",
+        "run_2:word_probability"
+      ],
+      "candidates": [
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            5.42,
+            7.06
+          ],
+          "interval": [
+            5.538,
+            7.06
+          ],
+          "words": [
+            {
+              "word": "EASY",
+              "normalized": "EASY",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 5.538,
+              "end": 5.8,
+              "probability": 0.9932357668876648,
+              "raw_start": 5.42,
+              "raw_end": 5.8
+            },
+            {
+              "word": "AND",
+              "normalized": "AND",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 5.8,
+              "end": 6.5,
+              "probability": 0.5421470403671265,
+              "raw_start": 5.8,
+              "raw_end": 6.5
+            },
+            {
+              "word": "WILL",
+              "normalized": "WILL",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 6.5,
+              "end": 6.88,
+              "probability": 0.758128821849823,
+              "raw_start": 6.5,
+              "raw_end": 6.88
+            },
+            {
+              "word": "MAKE",
+              "normalized": "MAKE",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 6.88,
+              "end": 7.06,
+              "probability": 0.9951966404914856,
+              "raw_start": 6.88,
+              "raw_end": 7.06
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            5.6425,
+            7.1025
+          ],
+          "ctc_mean_score": 0.9876175137857596,
+          "endpoint_delta": 0.10449999999999982,
+          "word_delta": 0.6225000000000005,
+          "word_boundaries_consistent": false
+        },
+        {
+          "passed": false,
+          "reasons": [
+            "target_text_missing_ambiguous_or_not_in_global_order"
+          ],
+          "raw_interval": null,
+          "interval": null,
+          "words": [],
+          "checks": {},
+          "phrase_occurrences": 0
+        },
+        {
+          "passed": false,
+          "reasons": [
+            "word_probability"
+          ],
+          "raw_interval": [
+            5.42,
+            7.0600000000000005
+          ],
+          "interval": [
+            5.538,
+            7.0600000000000005
+          ],
+          "words": [
+            {
+              "word": "EASY",
+              "normalized": "EASY",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 5.538,
+              "end": 5.8,
+              "probability": 0.9953847527503967,
+              "raw_start": 5.42,
+              "raw_end": 5.8
+            },
+            {
+              "word": "AND",
+              "normalized": "AND",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 5.8,
+              "end": 6.48,
+              "probability": 0.43897175788879395,
+              "raw_start": 5.8,
+              "raw_end": 6.48
+            },
+            {
+              "word": "WILL",
+              "normalized": "WILL",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 6.48,
+              "end": 6.88,
+              "probability": 0.7298645973205566,
+              "raw_start": 6.48,
+              "raw_end": 6.88
+            },
+            {
+              "word": "MAKE",
+              "normalized": "MAKE",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 6.88,
+              "end": 7.0600000000000005,
+              "probability": 0.997104823589325,
+              "raw_start": 6.88,
+              "raw_end": 7.0600000000000005
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": false,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            5.6425,
+            7.1025
+          ],
+          "ctc_mean_score": 0.9876175137857596,
+          "endpoint_delta": 0.10449999999999982,
+          "word_delta": 0.6225000000000005,
+          "word_boundaries_consistent": false
+        }
+      ],
+      "feature_row_source_time_verified": false,
+      "key_text": ", easy and will make",
+      "key_char_start": 67,
+      "key_char_end": 87,
+      "expanded_text": "easy and will make",
+      "feature_positions": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "cls": {
+      "status": "unresolved",
+      "word_status": "not_verified",
+      "audio_start": null,
+      "audio_end": null,
+      "frames": [],
+      "reasons": [
+        "run_1:target_text_missing_ambiguous_or_not_in_global_order",
+        "run_2:word_probability"
+      ],
+      "candidates": [
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            5.42,
+            7.06
+          ],
+          "interval": [
+            5.538,
+            7.06
+          ],
+          "words": [
+            {
+              "word": "EASY",
+              "normalized": "EASY",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 5.538,
+              "end": 5.8,
+              "probability": 0.9932357668876648,
+              "raw_start": 5.42,
+              "raw_end": 5.8
+            },
+            {
+              "word": "AND",
+              "normalized": "AND",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 5.8,
+              "end": 6.5,
+              "probability": 0.5421470403671265,
+              "raw_start": 5.8,
+              "raw_end": 6.5
+            },
+            {
+              "word": "WILL",
+              "normalized": "WILL",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 6.5,
+              "end": 6.88,
+              "probability": 0.758128821849823,
+              "raw_start": 6.5,
+              "raw_end": 6.88
+            },
+            {
+              "word": "MAKE",
+              "normalized": "MAKE",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 6.88,
+              "end": 7.06,
+              "probability": 0.9951966404914856,
+              "raw_start": 6.88,
+              "raw_end": 7.06
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            5.6425,
+            7.1025
+          ],
+          "ctc_mean_score": 0.9876175137857596,
+          "endpoint_delta": 0.10449999999999982,
+          "word_delta": 0.6225000000000005,
+          "word_boundaries_consistent": false
+        },
+        {
+          "passed": false,
+          "reasons": [
+            "target_text_missing_ambiguous_or_not_in_global_order"
+          ],
+          "raw_interval": null,
+          "interval": null,
+          "words": [],
+          "checks": {},
+          "phrase_occurrences": 0
+        },
+        {
+          "passed": false,
+          "reasons": [
+            "word_probability"
+          ],
+          "raw_interval": [
+            5.42,
+            7.0600000000000005
+          ],
+          "interval": [
+            5.538,
+            7.0600000000000005
+          ],
+          "words": [
+            {
+              "word": "EASY",
+              "normalized": "EASY",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 5.538,
+              "end": 5.8,
+              "probability": 0.9953847527503967,
+              "raw_start": 5.42,
+              "raw_end": 5.8
+            },
+            {
+              "word": "AND",
+              "normalized": "AND",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 5.8,
+              "end": 6.48,
+              "probability": 0.43897175788879395,
+              "raw_start": 5.8,
+              "raw_end": 6.48
+            },
+            {
+              "word": "WILL",
+              "normalized": "WILL",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 6.48,
+              "end": 6.88,
+              "probability": 0.7298645973205566,
+              "raw_start": 6.48,
+              "raw_end": 6.88
+            },
+            {
+              "word": "MAKE",
+              "normalized": "MAKE",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 6.88,
+              "end": 7.0600000000000005,
+              "probability": 0.997104823589325,
+              "raw_start": 6.88,
+              "raw_end": 7.0600000000000005
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": false,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            5.6425,
+            7.1025
+          ],
+          "ctc_mean_score": 0.9876175137857596,
+          "endpoint_delta": 0.10449999999999982,
+          "word_delta": 0.6225000000000005,
+          "word_boundaries_consistent": false
+        }
+      ],
+      "feature_row_source_time_verified": false,
+      "key_text": ", easy and will make",
+      "key_char_start": 67,
+      "key_char_end": 87,
+      "expanded_text": "easy and will make",
+      "feature_positions": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  },
+  "token_verified": true,
+  "audio_rms": 0.09601660072803497,
+  "scope": "Automatically cross-checked semantic phrase, not original feature pooling time or human-verified accuracy",
+  "global_wer_diagnostic": 0.045454545454545456
+}

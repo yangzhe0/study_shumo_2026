@@ -1,0 +1,1252 @@
+{
+  "id": "15",
+  "ctc_runs": [
+    {
+      "padding": 0.0,
+      "words": [
+        {
+          "word": "HOWEVER",
+          "normalized": "HOWEVER",
+          "char_start": 0,
+          "char_end": 7,
+          "start": 0.0825,
+          "end": 0.5825,
+          "score": 0.3823602362743778
+        },
+        {
+          "word": "DESPITE",
+          "normalized": "DESPITE",
+          "char_start": 9,
+          "char_end": 16,
+          "start": 0.7825,
+          "end": 1.2025,
+          "score": 0.5343299761766465
+        },
+        {
+          "word": "THEIR",
+          "normalized": "THEIR",
+          "char_start": 17,
+          "char_end": 22,
+          "start": 1.3425,
+          "end": 1.5825,
+          "score": 0.19999251160339887
+        },
+        {
+          "word": "POVERTY",
+          "normalized": "POVERTY",
+          "char_start": 23,
+          "char_end": 30,
+          "start": 1.6225,
+          "end": 1.7625,
+          "score": 0.14284982323562564
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 32,
+          "char_end": 35,
+          "start": 1.7825,
+          "end": 1.8625,
+          "score": 0.611175832123422
+        },
+        {
+          "word": "FAMILY",
+          "normalized": "FAMILY",
+          "char_start": 36,
+          "char_end": 42,
+          "start": 2.0625,
+          "end": 2.3625,
+          "score": 0.4697848313251812
+        },
+        {
+          "word": "PRIORITIZE",
+          "normalized": "PRIORITIZE",
+          "char_start": 43,
+          "char_end": 53,
+          "start": 2.5025,
+          "end": 2.9425,
+          "score": 0.00342412096671591
+        },
+        {
+          "word": "EDUCATION",
+          "normalized": "EDUCATION",
+          "char_start": 54,
+          "char_end": 63,
+          "start": 3.0025,
+          "end": 3.5425,
+          "score": 0.3338738217967507
+        },
+        {
+          "word": "BECAUSE",
+          "normalized": "BECAUSE",
+          "char_start": 64,
+          "char_end": 71,
+          "start": 3.6225,
+          "end": 4.0025,
+          "score": 0.19061239868423754
+        },
+        {
+          "word": "THEY",
+          "normalized": "THEY",
+          "char_start": 72,
+          "char_end": 76,
+          "start": 4.2425,
+          "end": 4.5225,
+          "score": 0.23940597518594586
+        },
+        {
+          "word": "BELIEVED",
+          "normalized": "BELIEVED",
+          "char_start": 77,
+          "char_end": 85,
+          "start": 4.5625,
+          "end": 4.8625,
+          "score": 0.12499808598982795
+        },
+        {
+          "word": "IN",
+          "normalized": "IN",
+          "char_start": 86,
+          "char_end": 88,
+          "start": 4.9425,
+          "end": 5.0425,
+          "score": 0.4999635033746017
+        },
+        {
+          "word": "ITS",
+          "normalized": "ITS",
+          "char_start": 89,
+          "char_end": 92,
+          "start": 5.3225,
+          "end": 5.4425,
+          "score": 0.6666153095216458
+        },
+        {
+          "word": "POWER",
+          "normalized": "POWER",
+          "char_start": 93,
+          "char_end": 98,
+          "start": 6.0225,
+          "end": 6.3425,
+          "score": 0.7865057180762449
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 99,
+          "char_end": 101,
+          "start": 6.4225,
+          "end": 6.5025,
+          "score": 4.486262866976176e-06
+        },
+        {
+          "word": "TRANSFORM",
+          "normalized": "TRANSFORM",
+          "char_start": 102,
+          "char_end": 111,
+          "start": 6.7425,
+          "end": 6.9825,
+          "score": 0.21222921439477618
+        },
+        {
+          "word": "LIVES",
+          "normalized": "LIVES",
+          "char_start": 112,
+          "char_end": 117,
+          "start": 7.0225,
+          "end": 7.2825,
+          "score": 0.387282093744065
+        }
+      ],
+      "greedy": "HER FATHER THE BREAD WINTER DIED WHEN SHE WAS BARELY A YEAR OLD PUTTING THE FAMILY IN A DIRE FINANCIAL POSITION HOWEVER DESPITE THEIR POVER"
+    },
+    {
+      "padding": 0.5,
+      "words": [
+        {
+          "word": "HOWEVER",
+          "normalized": "HOWEVER",
+          "char_start": 0,
+          "char_end": 7,
+          "start": 0.08250000000000002,
+          "end": 0.5825,
+          "score": 0.4268021306127707
+        },
+        {
+          "word": "DESPITE",
+          "normalized": "DESPITE",
+          "char_start": 9,
+          "char_end": 16,
+          "start": 0.7825,
+          "end": 1.2025,
+          "score": 0.5666636579195823
+        },
+        {
+          "word": "THEIR",
+          "normalized": "THEIR",
+          "char_start": 17,
+          "char_end": 22,
+          "start": 1.3425,
+          "end": 1.5825,
+          "score": 0.1999925533374814
+        },
+        {
+          "word": "POVERTY",
+          "normalized": "POVERTY",
+          "char_start": 23,
+          "char_end": 30,
+          "start": 1.6225,
+          "end": 1.8224999999999998,
+          "score": 0.14285107375527378
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 32,
+          "char_end": 35,
+          "start": 1.9024999999999999,
+          "end": 2.0025,
+          "score": 6.31215445838033e-08
+        },
+        {
+          "word": "FAMILY",
+          "normalized": "FAMILY",
+          "char_start": 36,
+          "char_end": 42,
+          "start": 2.0625,
+          "end": 2.3625,
+          "score": 0.48993269917937116
+        },
+        {
+          "word": "PRIORITIZE",
+          "normalized": "PRIORITIZE",
+          "char_start": 43,
+          "char_end": 53,
+          "start": 2.5025,
+          "end": 2.9425,
+          "score": 0.0073314087550086894
+        },
+        {
+          "word": "EDUCATION",
+          "normalized": "EDUCATION",
+          "char_start": 54,
+          "char_end": 63,
+          "start": 3.0025,
+          "end": 3.5425000000000004,
+          "score": 0.34425496288920265
+        },
+        {
+          "word": "BECAUSE",
+          "normalized": "BECAUSE",
+          "char_start": 64,
+          "char_end": 71,
+          "start": 3.6224999999999996,
+          "end": 4.0025,
+          "score": 0.19069832626771768
+        },
+        {
+          "word": "THEY",
+          "normalized": "THEY",
+          "char_start": 72,
+          "char_end": 76,
+          "start": 4.2425,
+          "end": 4.5225,
+          "score": 0.1963512719685241
+        },
+        {
+          "word": "BELIEVED",
+          "normalized": "BELIEVED",
+          "char_start": 77,
+          "char_end": 85,
+          "start": 4.5625,
+          "end": 5.0425,
+          "score": 0.12499902475061186
+        },
+        {
+          "word": "IN",
+          "normalized": "IN",
+          "char_start": 86,
+          "char_end": 88,
+          "start": 5.1225,
+          "end": 5.2025,
+          "score": 2.78569003597795e-06
+        },
+        {
+          "word": "ITS",
+          "normalized": "ITS",
+          "char_start": 89,
+          "char_end": 92,
+          "start": 5.3225,
+          "end": 5.4425,
+          "score": 0.6665982951679155
+        },
+        {
+          "word": "POWER",
+          "normalized": "POWER",
+          "char_start": 93,
+          "char_end": 98,
+          "start": 6.0025,
+          "end": 6.3425,
+          "score": 0.7829905848615851
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 99,
+          "char_end": 101,
+          "start": 6.4225,
+          "end": 6.5025,
+          "score": 1.2995029010198778e-05
+        },
+        {
+          "word": "TRANSFORM",
+          "normalized": "TRANSFORM",
+          "char_start": 102,
+          "char_end": 111,
+          "start": 6.7425,
+          "end": 6.9825,
+          "score": 0.1401622452078873
+        },
+        {
+          "word": "LIVES",
+          "normalized": "LIVES",
+          "char_start": 112,
+          "char_end": 117,
+          "start": 7.0225,
+          "end": 7.3425,
+          "score": 0.36195820043677857
+        }
+      ],
+      "greedy": "HER FATHER THE BREAD WINTER DIED WHEN SHE WAS BARELY A YEAR OLD PUTTING THE FAMILY IN A DIRE FINANCIAL POSITION HOWEVER DESPITE THEIR POVERTY"
+    },
+    {
+      "padding": 1.0,
+      "words": [
+        {
+          "word": "HOWEVER",
+          "normalized": "HOWEVER",
+          "char_start": 0,
+          "char_end": 7,
+          "start": 0.08250000000000002,
+          "end": 0.5825,
+          "score": 0.42792357755291327
+        },
+        {
+          "word": "DESPITE",
+          "normalized": "DESPITE",
+          "char_start": 9,
+          "char_end": 16,
+          "start": 0.7825,
+          "end": 1.2025000000000001,
+          "score": 0.5669900990069772
+        },
+        {
+          "word": "THEIR",
+          "normalized": "THEIR",
+          "char_start": 17,
+          "char_end": 22,
+          "start": 1.3424999999999998,
+          "end": 1.5825,
+          "score": 0.19999379142626453
+        },
+        {
+          "word": "POVERTY",
+          "normalized": "POVERTY",
+          "char_start": 23,
+          "char_end": 30,
+          "start": 1.6225,
+          "end": 1.8224999999999998,
+          "score": 0.14285241854301436
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 32,
+          "char_end": 35,
+          "start": 1.9024999999999999,
+          "end": 2.0025,
+          "score": 5.0825697576565666e-08
+        },
+        {
+          "word": "FAMILY",
+          "normalized": "FAMILY",
+          "char_start": 36,
+          "char_end": 42,
+          "start": 2.0625,
+          "end": 2.3625,
+          "score": 0.4929858922854405
+        },
+        {
+          "word": "PRIORITIZE",
+          "normalized": "PRIORITIZE",
+          "char_start": 43,
+          "char_end": 53,
+          "start": 2.5025,
+          "end": 2.9425,
+          "score": 0.005877124217537047
+        },
+        {
+          "word": "EDUCATION",
+          "normalized": "EDUCATION",
+          "char_start": 54,
+          "char_end": 63,
+          "start": 3.0025000000000004,
+          "end": 3.5425000000000004,
+          "score": 0.3719258013911298
+        },
+        {
+          "word": "BECAUSE",
+          "normalized": "BECAUSE",
+          "char_start": 64,
+          "char_end": 71,
+          "start": 3.6224999999999996,
+          "end": 4.0025,
+          "score": 0.1910080207235492
+        },
+        {
+          "word": "THEY",
+          "normalized": "THEY",
+          "char_start": 72,
+          "char_end": 76,
+          "start": 4.2425,
+          "end": 4.5225,
+          "score": 0.2494557444642851
+        },
+        {
+          "word": "BELIEVED",
+          "normalized": "BELIEVED",
+          "char_start": 77,
+          "char_end": 85,
+          "start": 4.5625,
+          "end": 5.0425,
+          "score": 0.12499916712116255
+        },
+        {
+          "word": "IN",
+          "normalized": "IN",
+          "char_start": 86,
+          "char_end": 88,
+          "start": 5.1225,
+          "end": 5.2025,
+          "score": 2.349632755027642e-06
+        },
+        {
+          "word": "ITS",
+          "normalized": "ITS",
+          "char_start": 89,
+          "char_end": 92,
+          "start": 5.3225,
+          "end": 5.5025,
+          "score": 0.6666109226612663
+        },
+        {
+          "word": "POWER",
+          "normalized": "POWER",
+          "char_start": 93,
+          "char_end": 98,
+          "start": 6.0025,
+          "end": 6.3425,
+          "score": 0.7775024556015069
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 99,
+          "char_end": 101,
+          "start": 6.4225,
+          "end": 6.5025,
+          "score": 1.492838634931104e-05
+        },
+        {
+          "word": "TRANSFORM",
+          "normalized": "TRANSFORM",
+          "char_start": 102,
+          "char_end": 111,
+          "start": 6.7625,
+          "end": 6.9825,
+          "score": 0.13429809117015484
+        },
+        {
+          "word": "LIVES",
+          "normalized": "LIVES",
+          "char_start": 112,
+          "char_end": 117,
+          "start": 7.022500000000001,
+          "end": 7.342499999999999,
+          "score": 0.36777210502337565
+        }
+      ],
+      "greedy": "HER FATHER THE BREAD WINTER DIED WHEN SHE WAS BARELY A YEAR OLD PUTTING THE FAMILY IN A DIRE FINANCIAL POSITION HOWEVER DESPITE THEIR POVERTY"
+    }
+  ],
+  "alternatives": {
+    "reg": {
+      "whole_phrase": {
+        "status": "unresolved",
+        "word_status": "not_verified",
+        "audio_start": null,
+        "audio_end": null,
+        "frames": [],
+        "reasons": [
+          "run_0:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_1:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_2:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_3:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_4:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_5:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_6:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_7:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_8:target_text_missing_ambiguous_or_not_in_global_order"
+        ],
+        "candidates": [
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "route": "whole_phrase",
+        "granularity": "phrase"
+      },
+      "local_phrase": {
+        "status": "unresolved",
+        "word_status": "not_verified",
+        "audio_start": null,
+        "audio_end": null,
+        "frames": [],
+        "reasons": [
+          "run_0:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_1:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_2:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_3:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_4:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_5:target_text_missing_ambiguous_or_not_in_global_order"
+        ],
+        "candidates": [
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "route": "local_phrase",
+        "granularity": "phrase",
+        "distinct_crop_samples": [
+          [
+            64680,
+            116768
+          ],
+          [
+            54760,
+            116768
+          ]
+        ]
+      },
+      "bounded_context": {
+        "status": "unresolved",
+        "word_status": "not_verified",
+        "audio_start": null,
+        "audio_end": null,
+        "frames": [],
+        "reasons": [
+          "run_0:context_text_missing_or_ambiguous",
+          "run_1:context_text_missing_or_ambiguous",
+          "run_2:context_text_missing_or_ambiguous",
+          "run_3:context_text_missing_or_ambiguous",
+          "run_4:context_text_missing_or_ambiguous",
+          "run_5:context_text_missing_or_ambiguous",
+          "run_6:context_text_missing_or_ambiguous",
+          "run_7:context_text_missing_or_ambiguous",
+          "run_8:context_text_missing_or_ambiguous"
+        ],
+        "candidates": [
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "route": "bounded_context",
+        "granularity": "context"
+      }
+    },
+    "cls": {
+      "whole_phrase": {
+        "status": "unresolved",
+        "word_status": "not_verified",
+        "audio_start": null,
+        "audio_end": null,
+        "frames": [],
+        "reasons": [
+          "run_0:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_1:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_2:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_3:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_4:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_5:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_6:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_7:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_8:target_text_missing_ambiguous_or_not_in_global_order"
+        ],
+        "candidates": [
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "route": "whole_phrase",
+        "granularity": "phrase"
+      },
+      "local_phrase": {
+        "status": "unresolved",
+        "word_status": "not_verified",
+        "audio_start": null,
+        "audio_end": null,
+        "frames": [],
+        "reasons": [
+          "run_0:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_1:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_2:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_3:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_4:target_text_missing_ambiguous_or_not_in_global_order",
+          "run_5:target_text_missing_ambiguous_or_not_in_global_order"
+        ],
+        "candidates": [
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "target_text_missing_ambiguous_or_not_in_global_order"
+            ],
+            "raw_interval": null,
+            "interval": null,
+            "words": [],
+            "checks": {},
+            "phrase_occurrences": 0,
+            "word_confidence_passed": false
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "route": "local_phrase",
+        "granularity": "phrase",
+        "distinct_crop_samples": [
+          [
+            64680,
+            116768
+          ],
+          [
+            54760,
+            116768
+          ]
+        ]
+      },
+      "bounded_context": {
+        "status": "unresolved",
+        "word_status": "not_verified",
+        "audio_start": null,
+        "audio_end": null,
+        "frames": [],
+        "reasons": [
+          "run_0:context_text_missing_or_ambiguous",
+          "run_1:context_text_missing_or_ambiguous",
+          "run_2:context_text_missing_or_ambiguous",
+          "run_3:context_text_missing_or_ambiguous",
+          "run_4:context_text_missing_or_ambiguous",
+          "run_5:context_text_missing_or_ambiguous",
+          "run_6:context_text_missing_or_ambiguous",
+          "run_7:context_text_missing_or_ambiguous",
+          "run_8:context_text_missing_or_ambiguous"
+        ],
+        "candidates": [
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "context_text_missing_or_ambiguous"
+            ],
+            "checks": {},
+            "interval": null,
+            "ctc_interval": null,
+            "words": [],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 0
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "route": "bounded_context",
+        "granularity": "context"
+      }
+    }
+  }
+}

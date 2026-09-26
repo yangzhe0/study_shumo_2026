@@ -1,0 +1,2930 @@
+{
+  "id": "10",
+  "video_name": "10.mp4",
+  "video_sha256": "21047991667edfdde0cb848dfd80aa41ccb871bc02742bd24f28d512a70f53db",
+  "feature_sha256": "693326817b8253fc907a3c1df1b05dd1f10c7bc756a86ce125bb903b01eaf571",
+  "timeline": {
+    "origin": 0.0,
+    "audio_offset": 0.0,
+    "decoded_duration": 9.775,
+    "audio_pts_max_gap": 2.3045351474713233e-05,
+    "decoded_duration_error": 1.0938775510282994e-05,
+    "video_pts_monotonic": true,
+    "video_frames": 295,
+    "frame_rate_used": false,
+    "passed": true
+  },
+  "vad": [
+    [
+      0.226,
+      0.798
+    ],
+    [
+      1.186,
+      7.934
+    ],
+    [
+      8.386,
+      9.775
+    ]
+  ],
+  "ctc_words": [
+    {
+      "word": "UMM",
+      "normalized": "UMM",
+      "char_start": 1,
+      "char_end": 4,
+      "start": 0.4025,
+      "end": 0.5425,
+      "score": 0.030756142921745777
+    },
+    {
+      "word": "AND",
+      "normalized": "AND",
+      "char_start": 6,
+      "char_end": 9,
+      "start": 1.2225,
+      "end": 1.3025,
+      "score": 0.8257247010866801
+    },
+    {
+      "word": "YOU",
+      "normalized": "YOU",
+      "char_start": 10,
+      "char_end": 13,
+      "start": 1.3425,
+      "end": 1.4225,
+      "score": 0.9135554830233256
+    },
+    {
+      "word": "KNOW",
+      "normalized": "KNOW",
+      "char_start": 14,
+      "char_end": 18,
+      "start": 1.4625,
+      "end": 1.5825,
+      "score": 0.9900915771722794
+    },
+    {
+      "word": "I",
+      "normalized": "I",
+      "char_start": 19,
+      "char_end": 20,
+      "start": 1.9225,
+      "end": 1.9425,
+      "score": 0.9995676875114441
+    },
+    {
+      "word": "REALLY",
+      "normalized": "REALLY",
+      "char_start": 21,
+      "char_end": 27,
+      "start": 2.0425,
+      "end": 2.2825,
+      "score": 0.9742346405982971
+    },
+    {
+      "word": "DO",
+      "normalized": "DO",
+      "char_start": 28,
+      "char_end": 30,
+      "start": 2.3425,
+      "end": 2.4225,
+      "score": 0.9989067614078522
+    },
+    {
+      "word": "LIKE",
+      "normalized": "LIKE",
+      "char_start": 31,
+      "char_end": 35,
+      "start": 2.5225,
+      "end": 2.6825,
+      "score": 0.9716247022151947
+    },
+    {
+      "word": "TO",
+      "normalized": "TO",
+      "char_start": 36,
+      "char_end": 38,
+      "start": 2.7425,
+      "end": 2.8025,
+      "score": 0.9990755021572113
+    },
+    {
+      "word": "SEE",
+      "normalized": "SEE",
+      "char_start": 39,
+      "char_end": 42,
+      "start": 2.8825,
+      "end": 3.0225,
+      "score": 0.938147246837616
+    },
+    {
+      "word": "FLUFFY",
+      "normalized": "FLUFFY",
+      "char_start": 43,
+      "char_end": 49,
+      "start": 3.2025,
+      "end": 3.5225,
+      "score": 0.8076608118911585
+    },
+    {
+      "word": "CHICK",
+      "normalized": "CHICK",
+      "char_start": 50,
+      "char_end": 55,
+      "start": 3.6425,
+      "end": 3.8425,
+      "score": 0.9794424533843994
+    },
+    {
+      "word": "FLICKS",
+      "normalized": "FLICKS",
+      "char_start": 56,
+      "char_end": 62,
+      "start": 3.9025,
+      "end": 4.1825,
+      "score": 0.7030827701091766
+    },
+    {
+      "word": "SOMETIMES",
+      "normalized": "SOMETIMES",
+      "char_start": 63,
+      "char_end": 72,
+      "start": 4.2625,
+      "end": 4.9625,
+      "score": 0.9912460578812493
+    },
+    {
+      "word": "SO",
+      "normalized": "SO",
+      "char_start": 73,
+      "char_end": 75,
+      "start": 5.0425,
+      "end": 5.1225,
+      "score": 0.49081883765757084
+    },
+    {
+      "word": "I'M",
+      "normalized": "IM",
+      "char_start": 76,
+      "char_end": 79,
+      "start": 5.2025,
+      "end": 5.2625,
+      "score": 0.08228764745096366
+    },
+    {
+      "word": "NOT",
+      "normalized": "NOT",
+      "char_start": 80,
+      "char_end": 83,
+      "start": 5.3425,
+      "end": 5.4825,
+      "score": 0.9787878592809042
+    },
+    {
+      "word": "AGAINST",
+      "normalized": "AGAINST",
+      "char_start": 84,
+      "char_end": 91,
+      "start": 5.8025,
+      "end": 6.1825,
+      "score": 0.962360680103302
+    },
+    {
+      "word": "THAT",
+      "normalized": "THAT",
+      "char_start": 92,
+      "char_end": 96,
+      "start": 6.3425,
+      "end": 6.6025,
+      "score": 0.9940304756164551
+    },
+    {
+      "word": "BUT",
+      "normalized": "BUT",
+      "char_start": 97,
+      "char_end": 100,
+      "start": 6.7425,
+      "end": 6.8625,
+      "score": 0.9987662633260092
+    },
+    {
+      "word": "THIS",
+      "normalized": "THIS",
+      "char_start": 101,
+      "char_end": 105,
+      "start": 6.9425,
+      "end": 7.1025,
+      "score": 0.9978531897068024
+    },
+    {
+      "word": "ONE",
+      "normalized": "ONE",
+      "char_start": 106,
+      "char_end": 109,
+      "start": 7.3025,
+      "end": 7.4225,
+      "score": 0.9299109776814779
+    },
+    {
+      "word": "WAS",
+      "normalized": "WAS",
+      "char_start": 110,
+      "char_end": 113,
+      "start": 7.5025,
+      "end": 7.6625,
+      "score": 0.9969691038131714
+    },
+    {
+      "word": "PRETTY",
+      "normalized": "PRETTY",
+      "char_start": 114,
+      "char_end": 120,
+      "start": 8.3825,
+      "end": 8.6025,
+      "score": 0.999291350444158
+    },
+    {
+      "word": "TERRIBLE",
+      "normalized": "TERRIBLE",
+      "char_start": 121,
+      "char_end": 129,
+      "start": 8.6825,
+      "end": 9.2025,
+      "score": 0.8618942983448505
+    }
+  ],
+  "ctc_transcript": "OH AND YOU KNOW I REALLY DO LIKE TO SEE BLUFFY CHICKFLICKS SOMETIMES THOU NOT AGAINST THAT BUT THIS ONE WAS PRETTY TERRIBLE AND I",
+  "asr_runs": [
+    {
+      "padding": 0.0,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 0.0,
+              "end": 7.64,
+              "text": " Um, and you know I really do like to see fluffy chick flicks sometimes so I'm not against that but this one was",
+              "avg_logprob": -0.4347295355465677,
+              "no_speech_prob": 0.06177832558751106,
+              "compression_ratio": 1.1858407079646018,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Um,",
+                  "start": 0.0,
+                  "end": 0.42,
+                  "probability": 0.11683354526758194
+                },
+                {
+                  "word": " and",
+                  "start": 0.82,
+                  "end": 1.32,
+                  "probability": 0.8927522301673889
+                },
+                {
+                  "word": " you",
+                  "start": 1.32,
+                  "end": 1.42,
+                  "probability": 0.7905863523483276
+                },
+                {
+                  "word": " know",
+                  "start": 1.42,
+                  "end": 1.56,
+                  "probability": 0.9993125200271606
+                },
+                {
+                  "word": " I",
+                  "start": 1.56,
+                  "end": 1.96,
+                  "probability": 0.5092529654502869
+                },
+                {
+                  "word": " really",
+                  "start": 1.96,
+                  "end": 2.22,
+                  "probability": 0.9979971051216125
+                },
+                {
+                  "word": " do",
+                  "start": 2.22,
+                  "end": 2.42,
+                  "probability": 0.9767638444900513
+                },
+                {
+                  "word": " like",
+                  "start": 2.42,
+                  "end": 2.64,
+                  "probability": 0.9982157945632935
+                },
+                {
+                  "word": " to",
+                  "start": 2.64,
+                  "end": 2.82,
+                  "probability": 0.9585084319114685
+                },
+                {
+                  "word": " see",
+                  "start": 2.82,
+                  "end": 3.0,
+                  "probability": 0.9856247901916504
+                },
+                {
+                  "word": " fluffy",
+                  "start": 3.0,
+                  "end": 3.46,
+                  "probability": 0.39771768450737
+                },
+                {
+                  "word": " chick",
+                  "start": 3.46,
+                  "end": 3.8,
+                  "probability": 0.7767906188964844
+                },
+                {
+                  "word": " flicks",
+                  "start": 3.8,
+                  "end": 4.16,
+                  "probability": 0.7749269902706146
+                },
+                {
+                  "word": " sometimes",
+                  "start": 4.16,
+                  "end": 4.74,
+                  "probability": 0.8729366660118103
+                },
+                {
+                  "word": " so",
+                  "start": 4.74,
+                  "end": 5.16,
+                  "probability": 0.34333422780036926
+                },
+                {
+                  "word": " I'm",
+                  "start": 5.16,
+                  "end": 5.28,
+                  "probability": 0.9485137462615967
+                },
+                {
+                  "word": " not",
+                  "start": 5.28,
+                  "end": 5.44,
+                  "probability": 0.9976298809051514
+                },
+                {
+                  "word": " against",
+                  "start": 5.44,
+                  "end": 6.1,
+                  "probability": 0.9891616106033325
+                },
+                {
+                  "word": " that",
+                  "start": 6.1,
+                  "end": 6.52,
+                  "probability": 0.9935685396194458
+                },
+                {
+                  "word": " but",
+                  "start": 6.52,
+                  "end": 6.82,
+                  "probability": 0.35607069730758667
+                },
+                {
+                  "word": " this",
+                  "start": 6.82,
+                  "end": 7.14,
+                  "probability": 0.9913249015808105
+                },
+                {
+                  "word": " one",
+                  "start": 7.14,
+                  "end": 7.36,
+                  "probability": 0.9956585168838501
+                },
+                {
+                  "word": " was",
+                  "start": 7.36,
+                  "end": 7.64,
+                  "probability": 0.997877836227417
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "start": 7.64,
+              "end": 9.54,
+              "text": " Pretty terrible. And I",
+              "avg_logprob": -0.4347295355465677,
+              "no_speech_prob": 0.06177832558751106,
+              "compression_ratio": 1.1858407079646018,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Pretty",
+                  "start": 7.64,
+                  "end": 8.56,
+                  "probability": 0.13565663993358612
+                },
+                {
+                  "word": " terrible.",
+                  "start": 8.56,
+                  "end": 9.0,
+                  "probability": 0.9872640371322632
+                },
+                {
+                  "word": " And",
+                  "start": 9.0,
+                  "end": 9.4,
+                  "probability": 0.8986052870750427
+                },
+                {
+                  "word": " I",
+                  "start": 9.4,
+                  "end": 9.54,
+                  "probability": 0.9889246821403503
+                }
+              ]
+            }
+          ],
+          "asr_text": "Um, and you know I really do like to see fluffy chick flicks sometimes so I'm not against that but this one was Pretty terrible. And I",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 27,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.1858407079646018
+          },
+          "language": "en",
+          "language_probability": 0.9980499744415283,
+          "all_language_probs": {
+            "en": 0.9980499744415283,
+            "nn": 0.00042526054312475026,
+            "ja": 0.0003610061830841005,
+            "cy": 0.00024642160860821605,
+            "ko": 0.00017384714738000184,
+            "la": 0.00012020263238810003,
+            "haw": 6.825445598224178e-05,
+            "pt": 6.53606402920559e-05,
+            "fr": 5.004386912332848e-05,
+            "ru": 4.697197800851427e-05,
+            "km": 4.5021253754384816e-05,
+            "zh": 4.459886986296624e-05,
+            "it": 3.7635360058629885e-05,
+            "es": 3.611037755035795e-05,
+            "de": 3.260618177591823e-05,
+            "pl": 2.6442006856086664e-05,
+            "jw": 2.5392702809767798e-05,
+            "tr": 1.654737934586592e-05,
+            "tl": 1.4915589417796582e-05,
+            "mi": 1.17003819468664e-05,
+            "vi": 1.0616907275107224e-05,
+            "sv": 9.244586181011982e-06,
+            "th": 7.753633326501586e-06,
+            "ms": 7.346350230363896e-06,
+            "br": 7.215039659058675e-06,
+            "fi": 6.700458470731974e-06,
+            "ar": 5.721103207179112e-06,
+            "sn": 4.992095909983618e-06,
+            "id": 4.047467427881202e-06,
+            "nl": 3.1082977329788264e-06,
+            "el": 3.0560893264919287e-06,
+            "hi": 2.7287076136417454e-06,
+            "si": 2.1776741050416604e-06,
+            "hu": 1.7448927565055783e-06,
+            "ml": 1.7419515643268824e-06,
+            "ht": 1.7208971030413522e-06,
+            "sa": 1.5251335980792646e-06,
+            "no": 1.4174598845784203e-06,
+            "ta": 1.3594086567536579e-06,
+            "bn": 1.1572060429898556e-06,
+            "da": 1.1498179901536787e-06,
+            "te": 1.148244336945936e-06,
+            "bo": 1.0125165772478795e-06,
+            "yo": 9.90318767435383e-07,
+            "yi": 8.444045533906319e-07,
+            "fa": 8.361251957467175e-07,
+            "ro": 7.995477062650025e-07,
+            "hr": 7.246329118970607e-07,
+            "ur": 7.240933541652339e-07,
+            "bs": 6.131730856395734e-07,
+            "he": 6.10113659149647e-07,
+            "uk": 5.724708103116427e-07,
+            "sl": 5.42378302270663e-07,
+            "sw": 5.09159747252852e-07,
+            "cs": 4.789042122865794e-07,
+            "gl": 4.689284480718925e-07,
+            "mn": 4.654305314488738e-07,
+            "fo": 4.362590004802769e-07,
+            "my": 4.2008346667898877e-07,
+            "ca": 3.644753405751544e-07,
+            "bg": 3.5407785503593914e-07,
+            "be": 2.610597391594638e-07,
+            "is": 2.413767674624978e-07,
+            "sk": 2.30979708248924e-07,
+            "eu": 1.709951789052866e-07,
+            "af": 1.6559991422582243e-07,
+            "lo": 1.424072735289883e-07,
+            "lv": 1.4056426778097375e-07,
+            "mt": 1.2809304905658792e-07,
+            "az": 1.0772000536007909e-07,
+            "ne": 8.700767040181745e-08,
+            "pa": 8.118983174654204e-08,
+            "mr": 7.929787670946098e-08,
+            "oc": 7.75629516169829e-08,
+            "kn": 6.951982811642665e-08,
+            "lt": 5.5898475181948015e-08,
+            "sr": 5.5361795148201054e-08,
+            "sd": 5.2329887978430634e-08,
+            "hy": 3.8597416818220154e-08,
+            "ka": 3.652434443779384e-08,
+            "ps": 3.3494000462042095e-08,
+            "am": 2.5127173230998778e-08,
+            "sq": 2.5011553717035895e-08,
+            "kk": 2.0474939077530507e-08,
+            "gu": 1.841684316161718e-08,
+            "et": 1.2774360236278426e-08,
+            "as": 6.672072672131435e-09,
+            "ln": 6.665814566986228e-09,
+            "mk": 6.035630217837706e-09,
+            "lb": 4.850940538148052e-09,
+            "so": 4.802790609659269e-09,
+            "su": 4.423103661110872e-09,
+            "tg": 2.892162509482432e-09,
+            "tt": 1.2139628191576435e-09,
+            "ha": 7.061816131859189e-10,
+            "uz": 3.9598316292632774e-10,
+            "ba": 2.411251476264198e-10,
+            "tk": 1.555384571139129e-10,
+            "mg": 1.5159266897324386e-10
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "UM",
+          "normalized": "UM",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 0.0,
+          "end": 0.42,
+          "probability": 0.11683354526758194
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 0.82,
+          "end": 1.32,
+          "probability": 0.8927522301673889
+        },
+        {
+          "word": "YOU",
+          "normalized": "YOU",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 1.32,
+          "end": 1.42,
+          "probability": 0.7905863523483276
+        },
+        {
+          "word": "KNOW",
+          "normalized": "KNOW",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.42,
+          "end": 1.56,
+          "probability": 0.9993125200271606
+        },
+        {
+          "word": "I",
+          "normalized": "I",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 1.56,
+          "end": 1.96,
+          "probability": 0.5092529654502869
+        },
+        {
+          "word": "REALLY",
+          "normalized": "REALLY",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 1.96,
+          "end": 2.22,
+          "probability": 0.9979971051216125
+        },
+        {
+          "word": "DO",
+          "normalized": "DO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 2.22,
+          "end": 2.42,
+          "probability": 0.9767638444900513
+        },
+        {
+          "word": "LIKE",
+          "normalized": "LIKE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.42,
+          "end": 2.64,
+          "probability": 0.9982157945632935
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 2.64,
+          "end": 2.82,
+          "probability": 0.9585084319114685
+        },
+        {
+          "word": "SEE",
+          "normalized": "SEE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 2.82,
+          "end": 3.0,
+          "probability": 0.9856247901916504
+        },
+        {
+          "word": "FLUFFY",
+          "normalized": "FLUFFY",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 3.0,
+          "end": 3.46,
+          "probability": 0.39771768450737
+        },
+        {
+          "word": "CHICK",
+          "normalized": "CHICK",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 3.46,
+          "end": 3.8,
+          "probability": 0.7767906188964844
+        },
+        {
+          "word": "FLICKS",
+          "normalized": "FLICKS",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 3.8,
+          "end": 4.16,
+          "probability": 0.7749269902706146
+        },
+        {
+          "word": "SOMETIMES",
+          "normalized": "SOMETIMES",
+          "char_start": 1,
+          "char_end": 10,
+          "start": 4.16,
+          "end": 4.74,
+          "probability": 0.8729366660118103
+        },
+        {
+          "word": "SO",
+          "normalized": "SO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 4.74,
+          "end": 5.16,
+          "probability": 0.34333422780036926
+        },
+        {
+          "word": "I'M",
+          "normalized": "IM",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 5.16,
+          "end": 5.28,
+          "probability": 0.9485137462615967
+        },
+        {
+          "word": "NOT",
+          "normalized": "NOT",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 5.28,
+          "end": 5.44,
+          "probability": 0.9976298809051514
+        },
+        {
+          "word": "AGAINST",
+          "normalized": "AGAINST",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 5.44,
+          "end": 6.1,
+          "probability": 0.9891616106033325
+        },
+        {
+          "word": "THAT",
+          "normalized": "THAT",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 6.1,
+          "end": 6.52,
+          "probability": 0.9935685396194458
+        },
+        {
+          "word": "BUT",
+          "normalized": "BUT",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 6.52,
+          "end": 6.82,
+          "probability": 0.35607069730758667
+        },
+        {
+          "word": "THIS",
+          "normalized": "THIS",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 6.82,
+          "end": 7.14,
+          "probability": 0.9913249015808105
+        },
+        {
+          "word": "ONE",
+          "normalized": "ONE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 7.14,
+          "end": 7.36,
+          "probability": 0.9956585168838501
+        },
+        {
+          "word": "WAS",
+          "normalized": "WAS",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 7.36,
+          "end": 7.64,
+          "probability": 0.997877836227417
+        },
+        {
+          "word": "PRETTY",
+          "normalized": "PRETTY",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 7.64,
+          "end": 8.56,
+          "probability": 0.13565663993358612
+        },
+        {
+          "word": "TERRIBLE",
+          "normalized": "TERRIBLE",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 8.56,
+          "end": 9.0,
+          "probability": 0.9872640371322632
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 9.0,
+          "end": 9.4,
+          "probability": 0.8986052870750427
+        },
+        {
+          "word": "I",
+          "normalized": "I",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 9.4,
+          "end": 9.54,
+          "probability": 0.9889246821403503
+        }
+      ],
+      "text": "Um, and you know I really do like to see fluffy chick flicks sometimes so I'm not against that but this one was Pretty terrible. And I",
+      "language": "en",
+      "language_probability": 0.9980499744415283
+    },
+    {
+      "padding": 0.5,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 0.0,
+              "end": 8.12,
+              "text": " Um, and you know I really do like to see fluffy chick flicks sometimes so I'm not against that but this one was",
+              "avg_logprob": -0.37692521129335677,
+              "no_speech_prob": 0.08475464582443237,
+              "compression_ratio": 1.2314814814814814,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Um,",
+                  "start": 0.0,
+                  "end": 0.94,
+                  "probability": 0.19383688271045685
+                },
+                {
+                  "word": " and",
+                  "start": 1.32,
+                  "end": 1.82,
+                  "probability": 0.9682713150978088
+                },
+                {
+                  "word": " you",
+                  "start": 1.82,
+                  "end": 1.92,
+                  "probability": 0.8867250680923462
+                },
+                {
+                  "word": " know",
+                  "start": 1.92,
+                  "end": 2.06,
+                  "probability": 0.9997221827507019
+                },
+                {
+                  "word": " I",
+                  "start": 2.06,
+                  "end": 2.46,
+                  "probability": 0.21692581474781036
+                },
+                {
+                  "word": " really",
+                  "start": 2.46,
+                  "end": 2.72,
+                  "probability": 0.9986879229545593
+                },
+                {
+                  "word": " do",
+                  "start": 2.72,
+                  "end": 2.92,
+                  "probability": 0.9878317713737488
+                },
+                {
+                  "word": " like",
+                  "start": 2.92,
+                  "end": 3.14,
+                  "probability": 0.9975810050964355
+                },
+                {
+                  "word": " to",
+                  "start": 3.14,
+                  "end": 3.32,
+                  "probability": 0.9347476959228516
+                },
+                {
+                  "word": " see",
+                  "start": 3.32,
+                  "end": 3.5,
+                  "probability": 0.9799374938011169
+                },
+                {
+                  "word": " fluffy",
+                  "start": 3.5,
+                  "end": 3.96,
+                  "probability": 0.3664780855178833
+                },
+                {
+                  "word": " chick",
+                  "start": 3.96,
+                  "end": 4.3,
+                  "probability": 0.8233551979064941
+                },
+                {
+                  "word": " flicks",
+                  "start": 4.3,
+                  "end": 4.66,
+                  "probability": 0.7099563330411911
+                },
+                {
+                  "word": " sometimes",
+                  "start": 4.66,
+                  "end": 5.22,
+                  "probability": 0.7709194421768188
+                },
+                {
+                  "word": " so",
+                  "start": 5.22,
+                  "end": 5.66,
+                  "probability": 0.41047772765159607
+                },
+                {
+                  "word": " I'm",
+                  "start": 5.66,
+                  "end": 5.78,
+                  "probability": 0.9720295965671539
+                },
+                {
+                  "word": " not",
+                  "start": 5.78,
+                  "end": 5.94,
+                  "probability": 0.9975035786628723
+                },
+                {
+                  "word": " against",
+                  "start": 5.94,
+                  "end": 6.6,
+                  "probability": 0.9838077425956726
+                },
+                {
+                  "word": " that",
+                  "start": 6.6,
+                  "end": 7.0,
+                  "probability": 0.9930893778800964
+                },
+                {
+                  "word": " but",
+                  "start": 7.0,
+                  "end": 7.32,
+                  "probability": 0.5753293037414551
+                },
+                {
+                  "word": " this",
+                  "start": 7.32,
+                  "end": 7.62,
+                  "probability": 0.9934002161026001
+                },
+                {
+                  "word": " one",
+                  "start": 7.62,
+                  "end": 7.84,
+                  "probability": 0.995394229888916
+                },
+                {
+                  "word": " was",
+                  "start": 7.84,
+                  "end": 8.12,
+                  "probability": 0.9983254075050354
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "start": 8.12,
+              "end": 10.04,
+              "text": " pretty terrible and I",
+              "avg_logprob": -0.37692521129335677,
+              "no_speech_prob": 0.08475464582443237,
+              "compression_ratio": 1.2314814814814814,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " pretty",
+                  "start": 8.12,
+                  "end": 9.06,
+                  "probability": 0.7976450324058533
+                },
+                {
+                  "word": " terrible",
+                  "start": 9.06,
+                  "end": 9.52,
+                  "probability": 0.9950700998306274
+                },
+                {
+                  "word": " and",
+                  "start": 9.52,
+                  "end": 9.9,
+                  "probability": 0.7635629773139954
+                },
+                {
+                  "word": " I",
+                  "start": 9.9,
+                  "end": 10.04,
+                  "probability": 0.9855660796165466
+                }
+              ]
+            }
+          ],
+          "asr_text": "Um, and you know I really do like to see fluffy chick flicks sometimes so I'm not against that but this one was pretty terrible and I",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 27,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.2314814814814814
+          },
+          "language": "en",
+          "language_probability": 0.9965779185295105,
+          "all_language_probs": {
+            "en": 0.9965779185295105,
+            "nn": 0.0010870975675061345,
+            "ja": 0.0005174826947040856,
+            "cy": 0.0003573888971004635,
+            "ko": 0.0002714107104111463,
+            "la": 0.00023717177100479603,
+            "km": 0.00012550856627058238,
+            "haw": 9.671283623902127e-05,
+            "ru": 7.996570639079437e-05,
+            "pt": 7.280606223503128e-05,
+            "fr": 6.955960270715877e-05,
+            "zh": 5.759664054494351e-05,
+            "pl": 5.094187872600742e-05,
+            "it": 4.8881633119890466e-05,
+            "es": 4.632846685126424e-05,
+            "jw": 4.6105047658784315e-05,
+            "de": 3.734890196938068e-05,
+            "tr": 2.564219175837934e-05,
+            "tl": 1.7949018001672812e-05,
+            "vi": 1.7784319425118156e-05,
+            "br": 1.7133674191427417e-05,
+            "mi": 1.4413669305213261e-05,
+            "sv": 1.3630861758429091e-05,
+            "sn": 9.065445738087874e-06,
+            "th": 8.967386747826822e-06,
+            "ar": 8.615088518126868e-06,
+            "fi": 7.077899681462441e-06,
+            "ms": 7.062041277094977e-06,
+            "el": 6.929816208867123e-06,
+            "nl": 5.397218956204597e-06,
+            "ml": 4.49939034297131e-06,
+            "hi": 3.98643624066608e-06,
+            "id": 3.6009882933285553e-06,
+            "hu": 3.4541476452432107e-06,
+            "te": 3.3141827771032695e-06,
+            "sa": 3.3123026241810294e-06,
+            "si": 2.9181194349803263e-06,
+            "ht": 2.7271394174022134e-06,
+            "ta": 2.52800759881211e-06,
+            "bn": 1.951848389580846e-06,
+            "yo": 1.8809448647516547e-06,
+            "ro": 1.7659549484960735e-06,
+            "bo": 1.7506102949482738e-06,
+            "da": 1.7442494026909117e-06,
+            "fa": 1.67921291449602e-06,
+            "hr": 1.417544126525172e-06,
+            "no": 1.3978902870803722e-06,
+            "yi": 1.370672180200927e-06,
+            "he": 1.1941677939830697e-06,
+            "mn": 9.616688885216718e-07,
+            "bs": 9.574666819389677e-07,
+            "sl": 9.275581192014215e-07,
+            "uk": 9.269895713259757e-07,
+            "gl": 9.032337402459234e-07,
+            "ur": 8.602112870903511e-07,
+            "bg": 7.983128398336703e-07,
+            "fo": 7.50152935324877e-07,
+            "sw": 6.972310870878573e-07,
+            "cs": 6.564444561263372e-07,
+            "my": 5.137491712048359e-07,
+            "sk": 4.742534827073541e-07,
+            "ca": 4.740038832551363e-07,
+            "be": 4.559651074487192e-07,
+            "is": 3.490571884867677e-07,
+            "eu": 2.773557810087368e-07,
+            "af": 2.6883500936492055e-07,
+            "lo": 2.5996615704571013e-07,
+            "lv": 2.2546221600805438e-07,
+            "mt": 1.9457682753909467e-07,
+            "oc": 1.6746128039812902e-07,
+            "mr": 1.6103670930078806e-07,
+            "az": 1.6065598629211308e-07,
+            "ne": 1.5074583359364624e-07,
+            "pa": 1.3851472147052846e-07,
+            "kn": 1.2846987829107093e-07,
+            "lt": 1.0404701100696911e-07,
+            "sd": 9.716318771779697e-08,
+            "hy": 9.651873966731728e-08,
+            "sr": 8.15930150110944e-08,
+            "ka": 6.403344343652861e-08,
+            "am": 6.14144965993546e-08,
+            "ps": 5.269055947110246e-08,
+            "sq": 4.406678044688306e-08,
+            "kk": 3.687061678192549e-08,
+            "gu": 3.3429103041271446e-08,
+            "et": 2.4756547034598952e-08,
+            "mk": 1.1365568042265295e-08,
+            "ln": 1.0709779729722868e-08,
+            "as": 9.002745215980212e-09,
+            "so": 8.45952285999374e-09,
+            "lb": 8.439941190374611e-09,
+            "su": 7.960593961797713e-09,
+            "tg": 5.9099356519709545e-09,
+            "tt": 2.7130522273211e-09,
+            "ha": 1.3294811918029836e-09,
+            "uz": 8.647915161752451e-10,
+            "ba": 4.4476272664795147e-10,
+            "mg": 2.971768664483676e-10,
+            "tk": 2.8708921351316974e-10
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "UM",
+          "normalized": "UM",
+          "char_start": 1,
+          "char_end": 3,
+          "start": -0.5,
+          "end": 0.43999999999999995,
+          "probability": 0.19383688271045685
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 0.8200000000000001,
+          "end": 1.32,
+          "probability": 0.9682713150978088
+        },
+        {
+          "word": "YOU",
+          "normalized": "YOU",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 1.32,
+          "end": 1.42,
+          "probability": 0.8867250680923462
+        },
+        {
+          "word": "KNOW",
+          "normalized": "KNOW",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.42,
+          "end": 1.56,
+          "probability": 0.9997221827507019
+        },
+        {
+          "word": "I",
+          "normalized": "I",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 1.56,
+          "end": 1.96,
+          "probability": 0.21692581474781036
+        },
+        {
+          "word": "REALLY",
+          "normalized": "REALLY",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 1.96,
+          "end": 2.22,
+          "probability": 0.9986879229545593
+        },
+        {
+          "word": "DO",
+          "normalized": "DO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 2.22,
+          "end": 2.42,
+          "probability": 0.9878317713737488
+        },
+        {
+          "word": "LIKE",
+          "normalized": "LIKE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.42,
+          "end": 2.64,
+          "probability": 0.9975810050964355
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 2.64,
+          "end": 2.82,
+          "probability": 0.9347476959228516
+        },
+        {
+          "word": "SEE",
+          "normalized": "SEE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 2.82,
+          "end": 3.0,
+          "probability": 0.9799374938011169
+        },
+        {
+          "word": "FLUFFY",
+          "normalized": "FLUFFY",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 3.0,
+          "end": 3.46,
+          "probability": 0.3664780855178833
+        },
+        {
+          "word": "CHICK",
+          "normalized": "CHICK",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 3.46,
+          "end": 3.8,
+          "probability": 0.8233551979064941
+        },
+        {
+          "word": "FLICKS",
+          "normalized": "FLICKS",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 3.8,
+          "end": 4.16,
+          "probability": 0.7099563330411911
+        },
+        {
+          "word": "SOMETIMES",
+          "normalized": "SOMETIMES",
+          "char_start": 1,
+          "char_end": 10,
+          "start": 4.16,
+          "end": 4.72,
+          "probability": 0.7709194421768188
+        },
+        {
+          "word": "SO",
+          "normalized": "SO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 4.72,
+          "end": 5.16,
+          "probability": 0.41047772765159607
+        },
+        {
+          "word": "I'M",
+          "normalized": "IM",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 5.16,
+          "end": 5.28,
+          "probability": 0.9720295965671539
+        },
+        {
+          "word": "NOT",
+          "normalized": "NOT",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 5.28,
+          "end": 5.44,
+          "probability": 0.9975035786628723
+        },
+        {
+          "word": "AGAINST",
+          "normalized": "AGAINST",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 5.44,
+          "end": 6.1,
+          "probability": 0.9838077425956726
+        },
+        {
+          "word": "THAT",
+          "normalized": "THAT",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 6.1,
+          "end": 6.5,
+          "probability": 0.9930893778800964
+        },
+        {
+          "word": "BUT",
+          "normalized": "BUT",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 6.5,
+          "end": 6.82,
+          "probability": 0.5753293037414551
+        },
+        {
+          "word": "THIS",
+          "normalized": "THIS",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 6.82,
+          "end": 7.12,
+          "probability": 0.9934002161026001
+        },
+        {
+          "word": "ONE",
+          "normalized": "ONE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 7.12,
+          "end": 7.34,
+          "probability": 0.995394229888916
+        },
+        {
+          "word": "WAS",
+          "normalized": "WAS",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 7.34,
+          "end": 7.619999999999999,
+          "probability": 0.9983254075050354
+        },
+        {
+          "word": "PRETTY",
+          "normalized": "PRETTY",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 7.619999999999999,
+          "end": 8.56,
+          "probability": 0.7976450324058533
+        },
+        {
+          "word": "TERRIBLE",
+          "normalized": "TERRIBLE",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 8.56,
+          "end": 9.02,
+          "probability": 0.9950700998306274
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 9.02,
+          "end": 9.4,
+          "probability": 0.7635629773139954
+        },
+        {
+          "word": "I",
+          "normalized": "I",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 9.4,
+          "end": 9.54,
+          "probability": 0.9855660796165466
+        }
+      ],
+      "text": "Um, and you know I really do like to see fluffy chick flicks sometimes so I'm not against that but this one was pretty terrible and I",
+      "language": "en",
+      "language_probability": 0.9965779185295105
+    },
+    {
+      "padding": 1.0,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 0.7999999999999994,
+              "end": 10.02,
+              "text": " Um, and you know I really do like to see fluffy chick flicks sometimes so i'm not against that but this one was pretty terrible.",
+              "avg_logprob": -0.39113538432866335,
+              "no_speech_prob": 0.10404089838266373,
+              "compression_ratio": 1.2075471698113207,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Um,",
+                  "start": 0.7999999999999994,
+                  "end": 1.44,
+                  "probability": 0.19589151442050934
+                },
+                {
+                  "word": " and",
+                  "start": 1.78,
+                  "end": 2.32,
+                  "probability": 0.9409786462783813
+                },
+                {
+                  "word": " you",
+                  "start": 2.32,
+                  "end": 2.42,
+                  "probability": 0.8877809047698975
+                },
+                {
+                  "word": " know",
+                  "start": 2.42,
+                  "end": 2.54,
+                  "probability": 0.9993595480918884
+                },
+                {
+                  "word": " I",
+                  "start": 2.54,
+                  "end": 2.96,
+                  "probability": 0.4146246016025543
+                },
+                {
+                  "word": " really",
+                  "start": 2.96,
+                  "end": 3.22,
+                  "probability": 0.9982543587684631
+                },
+                {
+                  "word": " do",
+                  "start": 3.22,
+                  "end": 3.42,
+                  "probability": 0.9852862358093262
+                },
+                {
+                  "word": " like",
+                  "start": 3.42,
+                  "end": 3.64,
+                  "probability": 0.9984038472175598
+                },
+                {
+                  "word": " to",
+                  "start": 3.64,
+                  "end": 3.82,
+                  "probability": 0.9630877375602722
+                },
+                {
+                  "word": " see",
+                  "start": 3.82,
+                  "end": 4.0,
+                  "probability": 0.985933244228363
+                },
+                {
+                  "word": " fluffy",
+                  "start": 4.0,
+                  "end": 4.46,
+                  "probability": 0.4232743978500366
+                },
+                {
+                  "word": " chick",
+                  "start": 4.46,
+                  "end": 4.8,
+                  "probability": 0.7302237749099731
+                },
+                {
+                  "word": " flicks",
+                  "start": 4.8,
+                  "end": 5.16,
+                  "probability": 0.7390318214893341
+                },
+                {
+                  "word": " sometimes",
+                  "start": 5.16,
+                  "end": 5.72,
+                  "probability": 0.7832247614860535
+                },
+                {
+                  "word": " so",
+                  "start": 5.72,
+                  "end": 6.16,
+                  "probability": 0.4814591407775879
+                },
+                {
+                  "word": " i'm",
+                  "start": 6.16,
+                  "end": 6.28,
+                  "probability": 0.5013341754674911
+                },
+                {
+                  "word": " not",
+                  "start": 6.28,
+                  "end": 6.44,
+                  "probability": 0.9976696372032166
+                },
+                {
+                  "word": " against",
+                  "start": 6.44,
+                  "end": 7.1,
+                  "probability": 0.9938201308250427
+                },
+                {
+                  "word": " that",
+                  "start": 7.1,
+                  "end": 7.52,
+                  "probability": 0.9919829964637756
+                },
+                {
+                  "word": " but",
+                  "start": 7.52,
+                  "end": 7.82,
+                  "probability": 0.48438000679016113
+                },
+                {
+                  "word": " this",
+                  "start": 7.82,
+                  "end": 8.12,
+                  "probability": 0.9919503927230835
+                },
+                {
+                  "word": " one",
+                  "start": 8.12,
+                  "end": 8.36,
+                  "probability": 0.9942275285720825
+                },
+                {
+                  "word": " was",
+                  "start": 8.36,
+                  "end": 8.62,
+                  "probability": 0.997350811958313
+                },
+                {
+                  "word": " pretty",
+                  "start": 8.62,
+                  "end": 9.56,
+                  "probability": 0.883947491645813
+                },
+                {
+                  "word": " terrible.",
+                  "start": 9.56,
+                  "end": 10.02,
+                  "probability": 0.9939637780189514
+                }
+              ]
+            }
+          ],
+          "asr_text": "Um, and you know I really do like to see fluffy chick flicks sometimes so i'm not against that but this one was pretty terrible.",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 25,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.2075471698113207
+          },
+          "language": "en",
+          "language_probability": 0.996791422367096,
+          "all_language_probs": {
+            "en": 0.996791422367096,
+            "nn": 0.0009300979436375201,
+            "ja": 0.00043232538155280054,
+            "cy": 0.00036805440322495997,
+            "ko": 0.0002357642661081627,
+            "la": 0.00022855545103084296,
+            "haw": 0.00010095226753037423,
+            "km": 0.00010073068551719189,
+            "ru": 9.586486703483388e-05,
+            "pt": 8.338651969097555e-05,
+            "zh": 7.950144936330616e-05,
+            "es": 5.869078449904919e-05,
+            "de": 5.6840755860321224e-05,
+            "fr": 5.5013249948387966e-05,
+            "pl": 5.326958853402175e-05,
+            "jw": 4.815642023459077e-05,
+            "it": 3.8191148632904515e-05,
+            "tr": 2.712924833758734e-05,
+            "vi": 2.2271007765084505e-05,
+            "mi": 1.8787579392665066e-05,
+            "tl": 1.7070318790501915e-05,
+            "sv": 1.579604941071011e-05,
+            "th": 1.3824717825627886e-05,
+            "br": 1.3771988960797898e-05,
+            "ar": 1.101234920497518e-05,
+            "fi": 9.099890121433418e-06,
+            "sn": 8.699613317730837e-06,
+            "nl": 7.1834160735306796e-06,
+            "ms": 6.7361706896917894e-06,
+            "id": 5.673479790857527e-06,
+            "hi": 5.266758307698183e-06,
+            "el": 5.089570549898781e-06,
+            "ml": 4.490099399845349e-06,
+            "sa": 3.541181740729371e-06,
+            "te": 3.420627535888343e-06,
+            "hu": 3.401859657969908e-06,
+            "si": 2.809259058267344e-06,
+            "ht": 2.3882607820269186e-06,
+            "ta": 2.2196084046299802e-06,
+            "bo": 2.10825601243414e-06,
+            "no": 2.041457491941401e-06,
+            "da": 2.028692961175693e-06,
+            "yo": 1.9054606354984571e-06,
+            "fa": 1.8239693417854141e-06,
+            "ro": 1.8226512565888697e-06,
+            "bn": 1.7502925402368419e-06,
+            "yi": 1.721374587759783e-06,
+            "he": 1.5842190350667806e-06,
+            "uk": 1.283063284063246e-06,
+            "hr": 1.23679865282611e-06,
+            "ur": 1.2294475482121925e-06,
+            "fo": 1.2049413271597587e-06,
+            "mn": 1.1289857866358943e-06,
+            "gl": 9.24049118111725e-07,
+            "bs": 8.473900834360393e-07,
+            "bg": 8.250106589002826e-07,
+            "cs": 7.828382422303548e-07,
+            "sl": 7.392886800516862e-07,
+            "be": 6.93122501616017e-07,
+            "sw": 6.69087626192777e-07,
+            "my": 6.468805509030062e-07,
+            "ca": 6.171565019030822e-07,
+            "sk": 4.2360474594715924e-07,
+            "is": 3.3315961900370894e-07,
+            "lo": 3.215403694412089e-07,
+            "eu": 3.146504354845092e-07,
+            "af": 2.7569402050175995e-07,
+            "lv": 2.682985780211311e-07,
+            "az": 2.0058142524703726e-07,
+            "mt": 1.785369789786273e-07,
+            "pa": 1.5015449150723725e-07,
+            "lt": 1.46780848808703e-07,
+            "oc": 1.444893626967314e-07,
+            "ne": 1.312172344114515e-07,
+            "mr": 1.2793518067155674e-07,
+            "sd": 1.088444463448468e-07,
+            "kn": 1.0689731055890661e-07,
+            "sr": 9.158666358644041e-08,
+            "hy": 8.945977469920763e-08,
+            "ka": 7.080725339392302e-08,
+            "ps": 5.804173497381271e-08,
+            "am": 5.220461574140245e-08,
+            "sq": 4.234784967138694e-08,
+            "kk": 4.23165182894536e-08,
+            "gu": 3.0098561865088413e-08,
+            "et": 2.0392139532532383e-08,
+            "ln": 1.1507644614994206e-08,
+            "mk": 1.126313353694286e-08,
+            "as": 1.0888987489465762e-08,
+            "lb": 9.752618268521474e-09,
+            "su": 8.899715631116578e-09,
+            "so": 8.883519697633346e-09,
+            "tg": 6.239080363457106e-09,
+            "tt": 2.7818243264476905e-09,
+            "ha": 1.5454092450184476e-09,
+            "uz": 8.650031801948899e-10,
+            "ba": 4.756018356921743e-10,
+            "tk": 3.239780110853019e-10,
+            "mg": 3.2362165724997283e-10
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "UM",
+          "normalized": "UM",
+          "char_start": 1,
+          "char_end": 3,
+          "start": -0.20000000000000062,
+          "end": 0.43999999999999995,
+          "probability": 0.19589151442050934
+        },
+        {
+          "word": "AND",
+          "normalized": "AND",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 0.78,
+          "end": 1.3199999999999998,
+          "probability": 0.9409786462783813
+        },
+        {
+          "word": "YOU",
+          "normalized": "YOU",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 1.3199999999999998,
+          "end": 1.42,
+          "probability": 0.8877809047698975
+        },
+        {
+          "word": "KNOW",
+          "normalized": "KNOW",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.42,
+          "end": 1.54,
+          "probability": 0.9993595480918884
+        },
+        {
+          "word": "I",
+          "normalized": "I",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 1.54,
+          "end": 1.96,
+          "probability": 0.4146246016025543
+        },
+        {
+          "word": "REALLY",
+          "normalized": "REALLY",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 1.96,
+          "end": 2.22,
+          "probability": 0.9982543587684631
+        },
+        {
+          "word": "DO",
+          "normalized": "DO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 2.22,
+          "end": 2.42,
+          "probability": 0.9852862358093262
+        },
+        {
+          "word": "LIKE",
+          "normalized": "LIKE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.42,
+          "end": 2.64,
+          "probability": 0.9984038472175598
+        },
+        {
+          "word": "TO",
+          "normalized": "TO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 2.64,
+          "end": 2.82,
+          "probability": 0.9630877375602722
+        },
+        {
+          "word": "SEE",
+          "normalized": "SEE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 2.82,
+          "end": 3.0,
+          "probability": 0.985933244228363
+        },
+        {
+          "word": "FLUFFY",
+          "normalized": "FLUFFY",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 3.0,
+          "end": 3.46,
+          "probability": 0.4232743978500366
+        },
+        {
+          "word": "CHICK",
+          "normalized": "CHICK",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 3.46,
+          "end": 3.8,
+          "probability": 0.7302237749099731
+        },
+        {
+          "word": "FLICKS",
+          "normalized": "FLICKS",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 3.8,
+          "end": 4.16,
+          "probability": 0.7390318214893341
+        },
+        {
+          "word": "SOMETIMES",
+          "normalized": "SOMETIMES",
+          "char_start": 1,
+          "char_end": 10,
+          "start": 4.16,
+          "end": 4.72,
+          "probability": 0.7832247614860535
+        },
+        {
+          "word": "SO",
+          "normalized": "SO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 4.72,
+          "end": 5.16,
+          "probability": 0.4814591407775879
+        },
+        {
+          "word": "I'M",
+          "normalized": "IM",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 5.16,
+          "end": 5.28,
+          "probability": 0.5013341754674911
+        },
+        {
+          "word": "NOT",
+          "normalized": "NOT",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 5.28,
+          "end": 5.44,
+          "probability": 0.9976696372032166
+        },
+        {
+          "word": "AGAINST",
+          "normalized": "AGAINST",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 5.44,
+          "end": 6.1,
+          "probability": 0.9938201308250427
+        },
+        {
+          "word": "THAT",
+          "normalized": "THAT",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 6.1,
+          "end": 6.52,
+          "probability": 0.9919829964637756
+        },
+        {
+          "word": "BUT",
+          "normalized": "BUT",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 6.52,
+          "end": 6.82,
+          "probability": 0.48438000679016113
+        },
+        {
+          "word": "THIS",
+          "normalized": "THIS",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 6.82,
+          "end": 7.119999999999999,
+          "probability": 0.9919503927230835
+        },
+        {
+          "word": "ONE",
+          "normalized": "ONE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 7.119999999999999,
+          "end": 7.359999999999999,
+          "probability": 0.9942275285720825
+        },
+        {
+          "word": "WAS",
+          "normalized": "WAS",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 7.359999999999999,
+          "end": 7.619999999999999,
+          "probability": 0.997350811958313
+        },
+        {
+          "word": "PRETTY",
+          "normalized": "PRETTY",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 7.619999999999999,
+          "end": 8.56,
+          "probability": 0.883947491645813
+        },
+        {
+          "word": "TERRIBLE",
+          "normalized": "TERRIBLE",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 8.56,
+          "end": 9.02,
+          "probability": 0.9939637780189514
+        }
+      ],
+      "text": "Um, and you know I really do like to see fluffy chick flicks sometimes so i'm not against that but this one was pretty terrible.",
+      "language": "en",
+      "language_probability": 0.996791422367096
+    }
+  ],
+  "targets": {
+    "reg": {
+      "status": "unresolved",
+      "word_status": "not_verified",
+      "audio_start": null,
+      "audio_end": null,
+      "frames": [],
+      "reasons": [
+        "run_0:word_probability",
+        "run_0:phrase_boundary_agreement"
+      ],
+      "candidates": [
+        {
+          "passed": false,
+          "reasons": [
+            "word_probability",
+            "phrase_boundary_agreement"
+          ],
+          "raw_interval": [
+            6.82,
+            9.0
+          ],
+          "interval": [
+            6.82,
+            9.0
+          ],
+          "words": [
+            {
+              "word": "THIS",
+              "normalized": "THIS",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 6.82,
+              "end": 7.14,
+              "probability": 0.9913249015808105,
+              "raw_start": 6.82,
+              "raw_end": 7.14
+            },
+            {
+              "word": "ONE",
+              "normalized": "ONE",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 7.14,
+              "end": 7.36,
+              "probability": 0.9956585168838501,
+              "raw_start": 7.14,
+              "raw_end": 7.36
+            },
+            {
+              "word": "WAS",
+              "normalized": "WAS",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 7.36,
+              "end": 7.64,
+              "probability": 0.997877836227417,
+              "raw_start": 7.36,
+              "raw_end": 7.64
+            },
+            {
+              "word": "PRETTY",
+              "normalized": "PRETTY",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 7.64,
+              "end": 8.56,
+              "probability": 0.13565663993358612,
+              "raw_start": 7.64,
+              "raw_end": 8.56
+            },
+            {
+              "word": "TERRIBLE",
+              "normalized": "TERRIBLE",
+              "char_start": 1,
+              "char_end": 9,
+              "start": 8.56,
+              "end": 9.0,
+              "probability": 0.9872640371322632,
+              "raw_start": 8.56,
+              "raw_end": 9.0
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": false,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": false
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            6.9425,
+            9.2025
+          ],
+          "ctc_mean_score": 0.9571837839980921,
+          "endpoint_delta": 0.20250000000000057,
+          "word_delta": 0.7425000000000006,
+          "word_boundaries_consistent": false
+        },
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            6.82,
+            9.02
+          ],
+          "interval": [
+            6.82,
+            9.02
+          ],
+          "words": [
+            {
+              "word": "THIS",
+              "normalized": "THIS",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 6.82,
+              "end": 7.12,
+              "probability": 0.9934002161026001,
+              "raw_start": 6.82,
+              "raw_end": 7.12
+            },
+            {
+              "word": "ONE",
+              "normalized": "ONE",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 7.12,
+              "end": 7.34,
+              "probability": 0.995394229888916,
+              "raw_start": 7.12,
+              "raw_end": 7.34
+            },
+            {
+              "word": "WAS",
+              "normalized": "WAS",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 7.34,
+              "end": 7.619999999999999,
+              "probability": 0.9983254075050354,
+              "raw_start": 7.34,
+              "raw_end": 7.619999999999999
+            },
+            {
+              "word": "PRETTY",
+              "normalized": "PRETTY",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 7.619999999999999,
+              "end": 8.56,
+              "probability": 0.7976450324058533,
+              "raw_start": 7.619999999999999,
+              "raw_end": 8.56
+            },
+            {
+              "word": "TERRIBLE",
+              "normalized": "TERRIBLE",
+              "char_start": 1,
+              "char_end": 9,
+              "start": 8.56,
+              "end": 9.02,
+              "probability": 0.9950700998306274,
+              "raw_start": 8.56,
+              "raw_end": 9.02
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            6.9425,
+            9.2025
+          ],
+          "ctc_mean_score": 0.9571837839980921,
+          "endpoint_delta": 0.182500000000001,
+          "word_delta": 0.7625000000000011,
+          "word_boundaries_consistent": false
+        },
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            6.82,
+            9.02
+          ],
+          "interval": [
+            6.82,
+            9.02
+          ],
+          "words": [
+            {
+              "word": "THIS",
+              "normalized": "THIS",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 6.82,
+              "end": 7.119999999999999,
+              "probability": 0.9919503927230835,
+              "raw_start": 6.82,
+              "raw_end": 7.119999999999999
+            },
+            {
+              "word": "ONE",
+              "normalized": "ONE",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 7.119999999999999,
+              "end": 7.359999999999999,
+              "probability": 0.9942275285720825,
+              "raw_start": 7.119999999999999,
+              "raw_end": 7.359999999999999
+            },
+            {
+              "word": "WAS",
+              "normalized": "WAS",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 7.359999999999999,
+              "end": 7.619999999999999,
+              "probability": 0.997350811958313,
+              "raw_start": 7.359999999999999,
+              "raw_end": 7.619999999999999
+            },
+            {
+              "word": "PRETTY",
+              "normalized": "PRETTY",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 7.619999999999999,
+              "end": 8.56,
+              "probability": 0.883947491645813,
+              "raw_start": 7.619999999999999,
+              "raw_end": 8.56
+            },
+            {
+              "word": "TERRIBLE",
+              "normalized": "TERRIBLE",
+              "char_start": 1,
+              "char_end": 9,
+              "start": 8.56,
+              "end": 9.02,
+              "probability": 0.9939637780189514,
+              "raw_start": 8.56,
+              "raw_end": 9.02
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            6.9425,
+            9.2025
+          ],
+          "ctc_mean_score": 0.9571837839980921,
+          "endpoint_delta": 0.182500000000001,
+          "word_delta": 0.7625000000000011,
+          "word_boundaries_consistent": false
+        }
+      ],
+      "feature_row_source_time_verified": false,
+      "key_text": "this one was pretty terrible",
+      "key_char_start": 101,
+      "key_char_end": 129,
+      "expanded_text": "this one was pretty terrible",
+      "feature_positions": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    "cls": {
+      "status": "unresolved",
+      "word_status": "not_verified",
+      "audio_start": null,
+      "audio_end": null,
+      "frames": [],
+      "reasons": [
+        "run_0:word_probability",
+        "run_0:phrase_boundary_agreement"
+      ],
+      "candidates": [
+        {
+          "passed": false,
+          "reasons": [
+            "word_probability",
+            "phrase_boundary_agreement"
+          ],
+          "raw_interval": [
+            6.82,
+            9.0
+          ],
+          "interval": [
+            6.82,
+            9.0
+          ],
+          "words": [
+            {
+              "word": "THIS",
+              "normalized": "THIS",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 6.82,
+              "end": 7.14,
+              "probability": 0.9913249015808105,
+              "raw_start": 6.82,
+              "raw_end": 7.14
+            },
+            {
+              "word": "ONE",
+              "normalized": "ONE",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 7.14,
+              "end": 7.36,
+              "probability": 0.9956585168838501,
+              "raw_start": 7.14,
+              "raw_end": 7.36
+            },
+            {
+              "word": "WAS",
+              "normalized": "WAS",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 7.36,
+              "end": 7.64,
+              "probability": 0.997877836227417,
+              "raw_start": 7.36,
+              "raw_end": 7.64
+            },
+            {
+              "word": "PRETTY",
+              "normalized": "PRETTY",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 7.64,
+              "end": 8.56,
+              "probability": 0.13565663993358612,
+              "raw_start": 7.64,
+              "raw_end": 8.56
+            },
+            {
+              "word": "TERRIBLE",
+              "normalized": "TERRIBLE",
+              "char_start": 1,
+              "char_end": 9,
+              "start": 8.56,
+              "end": 9.0,
+              "probability": 0.9872640371322632,
+              "raw_start": 8.56,
+              "raw_end": 9.0
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": false,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": false
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            6.9425,
+            9.2025
+          ],
+          "ctc_mean_score": 0.9571837839980921,
+          "endpoint_delta": 0.20250000000000057,
+          "word_delta": 0.7425000000000006,
+          "word_boundaries_consistent": false
+        },
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            6.82,
+            9.02
+          ],
+          "interval": [
+            6.82,
+            9.02
+          ],
+          "words": [
+            {
+              "word": "THIS",
+              "normalized": "THIS",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 6.82,
+              "end": 7.12,
+              "probability": 0.9934002161026001,
+              "raw_start": 6.82,
+              "raw_end": 7.12
+            },
+            {
+              "word": "ONE",
+              "normalized": "ONE",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 7.12,
+              "end": 7.34,
+              "probability": 0.995394229888916,
+              "raw_start": 7.12,
+              "raw_end": 7.34
+            },
+            {
+              "word": "WAS",
+              "normalized": "WAS",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 7.34,
+              "end": 7.619999999999999,
+              "probability": 0.9983254075050354,
+              "raw_start": 7.34,
+              "raw_end": 7.619999999999999
+            },
+            {
+              "word": "PRETTY",
+              "normalized": "PRETTY",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 7.619999999999999,
+              "end": 8.56,
+              "probability": 0.7976450324058533,
+              "raw_start": 7.619999999999999,
+              "raw_end": 8.56
+            },
+            {
+              "word": "TERRIBLE",
+              "normalized": "TERRIBLE",
+              "char_start": 1,
+              "char_end": 9,
+              "start": 8.56,
+              "end": 9.02,
+              "probability": 0.9950700998306274,
+              "raw_start": 8.56,
+              "raw_end": 9.02
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            6.9425,
+            9.2025
+          ],
+          "ctc_mean_score": 0.9571837839980921,
+          "endpoint_delta": 0.182500000000001,
+          "word_delta": 0.7625000000000011,
+          "word_boundaries_consistent": false
+        },
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            6.82,
+            9.02
+          ],
+          "interval": [
+            6.82,
+            9.02
+          ],
+          "words": [
+            {
+              "word": "THIS",
+              "normalized": "THIS",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 6.82,
+              "end": 7.119999999999999,
+              "probability": 0.9919503927230835,
+              "raw_start": 6.82,
+              "raw_end": 7.119999999999999
+            },
+            {
+              "word": "ONE",
+              "normalized": "ONE",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 7.119999999999999,
+              "end": 7.359999999999999,
+              "probability": 0.9942275285720825,
+              "raw_start": 7.119999999999999,
+              "raw_end": 7.359999999999999
+            },
+            {
+              "word": "WAS",
+              "normalized": "WAS",
+              "char_start": 1,
+              "char_end": 4,
+              "start": 7.359999999999999,
+              "end": 7.619999999999999,
+              "probability": 0.997350811958313,
+              "raw_start": 7.359999999999999,
+              "raw_end": 7.619999999999999
+            },
+            {
+              "word": "PRETTY",
+              "normalized": "PRETTY",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 7.619999999999999,
+              "end": 8.56,
+              "probability": 0.883947491645813,
+              "raw_start": 7.619999999999999,
+              "raw_end": 8.56
+            },
+            {
+              "word": "TERRIBLE",
+              "normalized": "TERRIBLE",
+              "char_start": 1,
+              "char_end": 9,
+              "start": 8.56,
+              "end": 9.02,
+              "probability": 0.9939637780189514,
+              "raw_start": 8.56,
+              "raw_end": 9.02
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            6.9425,
+            9.2025
+          ],
+          "ctc_mean_score": 0.9571837839980921,
+          "endpoint_delta": 0.182500000000001,
+          "word_delta": 0.7625000000000011,
+          "word_boundaries_consistent": false
+        }
+      ],
+      "feature_row_source_time_verified": false,
+      "key_text": "this one was pretty terrible",
+      "key_char_start": 101,
+      "key_char_end": 129,
+      "expanded_text": "this one was pretty terrible",
+      "feature_positions": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    }
+  },
+  "token_verified": true,
+  "audio_rms": 0.07246867567300797,
+  "scope": "Automatically cross-checked semantic phrase, not original feature pooling time or human-verified accuracy",
+  "global_wer_diagnostic": 0.12
+}

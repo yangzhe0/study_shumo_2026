@@ -1,0 +1,3765 @@
+{
+  "id": "03",
+  "ctc_runs": [
+    {
+      "padding": 0.0,
+      "words": [
+        {
+          "word": "THERE'S",
+          "normalized": "THERES",
+          "char_start": 0,
+          "char_end": 7,
+          "start": 0.5025,
+          "end": 0.7225,
+          "score": 0.9462063653128487
+        },
+        {
+          "word": "ONE",
+          "normalized": "ONE",
+          "char_start": 8,
+          "char_end": 11,
+          "start": 0.8825,
+          "end": 0.9825,
+          "score": 0.947003960609436
+        },
+        {
+          "word": "LENDER",
+          "normalized": "LENDER",
+          "char_start": 12,
+          "char_end": 18,
+          "start": 1.0425,
+          "end": 1.4025,
+          "score": 0.8508018801609675
+        },
+        {
+          "word": "AT",
+          "normalized": "AT",
+          "char_start": 19,
+          "char_end": 21,
+          "start": 1.5625,
+          "end": 1.6025,
+          "score": 0.9960536062717438
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 22,
+          "char_end": 25,
+          "start": 1.6425,
+          "end": 1.7225,
+          "score": 0.9695114294687907
+        },
+        {
+          "word": "MOMENT",
+          "normalized": "MOMENT",
+          "char_start": 26,
+          "char_end": 32,
+          "start": 1.7825,
+          "end": 2.0825,
+          "score": 0.9613261818885803
+        },
+        {
+          "word": "WHICH",
+          "normalized": "WHICH",
+          "char_start": 33,
+          "char_end": 38,
+          "start": 2.1625,
+          "end": 2.2825,
+          "score": 0.9999181866645813
+        },
+        {
+          "word": "I",
+          "normalized": "I",
+          "char_start": 39,
+          "char_end": 40,
+          "start": 2.3425,
+          "end": 2.3625,
+          "score": 0.9987842440605164
+        },
+        {
+          "word": "THINK",
+          "normalized": "THINK",
+          "char_start": 41,
+          "char_end": 46,
+          "start": 2.4025,
+          "end": 2.5425,
+          "score": 0.9674846291542053
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 47,
+          "char_end": 49,
+          "start": 2.6025,
+          "end": 2.7025,
+          "score": 0.7134290039539337
+        },
+        {
+          "word": "JUST",
+          "normalized": "JUST",
+          "char_start": 50,
+          "char_end": 54,
+          "start": 2.7225,
+          "end": 2.8825,
+          "score": 0.9586935490369797
+        },
+        {
+          "word": "BANKWEST",
+          "normalized": "BANKWEST",
+          "char_start": 55,
+          "char_end": 63,
+          "start": 3.0025,
+          "end": 3.6825,
+          "score": 0.9942744374275208
+        },
+        {
+          "word": "WHO",
+          "normalized": "WHO",
+          "char_start": 64,
+          "char_end": 67,
+          "start": 4.1025,
+          "end": 4.2425,
+          "score": 0.9961700836817423
+        },
+        {
+          "word": "DON'T",
+          "normalized": "DONT",
+          "char_start": 68,
+          "char_end": 73,
+          "start": 4.5225,
+          "end": 4.7425,
+          "score": 0.9858561396598816
+        },
+        {
+          "word": "TAKE",
+          "normalized": "TAKE",
+          "char_start": 74,
+          "char_end": 78,
+          "start": 4.8025,
+          "end": 4.9825,
+          "score": 0.9972071349620819
+        },
+        {
+          "word": "RENTAL",
+          "normalized": "RENTAL",
+          "char_start": 79,
+          "char_end": 85,
+          "start": 5.1425,
+          "end": 5.3825,
+          "score": 0.8308734130114317
+        },
+        {
+          "word": "INCOME",
+          "normalized": "INCOME",
+          "char_start": 86,
+          "char_end": 92,
+          "start": 5.4825,
+          "end": 5.7825,
+          "score": 0.9571965436140696
+        },
+        {
+          "word": "INTO",
+          "normalized": "INTO",
+          "char_start": 93,
+          "char_end": 97,
+          "start": 5.9025,
+          "end": 6.1225,
+          "score": 0.9817065000534058
+        },
+        {
+          "word": "ACCOUNT",
+          "normalized": "ACCOUNT",
+          "char_start": 98,
+          "char_end": 105,
+          "start": 6.2225,
+          "end": 6.5225,
+          "score": 0.9567737919943673
+        },
+        {
+          "word": "THEY",
+          "normalized": "THEY",
+          "char_start": 107,
+          "char_end": 111,
+          "start": 6.8225,
+          "end": 6.9625,
+          "score": 0.942681759595871
+        },
+        {
+          "word": "TAKE",
+          "normalized": "TAKE",
+          "char_start": 112,
+          "char_end": 116,
+          "start": 7.0425,
+          "end": 7.2225,
+          "score": 0.9486441016197205
+        },
+        {
+          "word": "RENTAL",
+          "normalized": "RENTAL",
+          "char_start": 117,
+          "char_end": 123,
+          "start": 7.5025,
+          "end": 7.8025,
+          "score": 0.8195366474489371
+        },
+        {
+          "word": "YIELD",
+          "normalized": "YIELD",
+          "char_start": 124,
+          "char_end": 129,
+          "start": 7.9825,
+          "end": 8.3425,
+          "score": 0.9543442368507385
+        },
+        {
+          "word": "INTO",
+          "normalized": "INTO",
+          "char_start": 130,
+          "char_end": 134,
+          "start": 8.4625,
+          "end": 8.6225,
+          "score": 0.9991894960403442
+        },
+        {
+          "word": "ACCOUNT",
+          "normalized": "ACCOUNT",
+          "char_start": 135,
+          "char_end": 142,
+          "start": 8.7025,
+          "end": 9.0025,
+          "score": 0.9669826541628156
+        }
+      ],
+      "greedy": "OUNT THERE'S ONE LENDAR AT THE MOMENT WHICH I THINK ITS JUST BANK WEST WHO DON'T TAKE RENTEL INCOME INTO ACCOUNT THEY TAKE RENTEL YIELD INTO ACCOUNT SO THAT"
+    },
+    {
+      "padding": 0.5,
+      "words": [
+        {
+          "word": "THERE'S",
+          "normalized": "THERES",
+          "char_start": 0,
+          "char_end": 7,
+          "start": 0.5025,
+          "end": 0.7224999999999999,
+          "score": 0.9746523329189846
+        },
+        {
+          "word": "ONE",
+          "normalized": "ONE",
+          "char_start": 8,
+          "char_end": 11,
+          "start": 0.8825000000000001,
+          "end": 0.9824999999999999,
+          "score": 0.8441478808720907
+        },
+        {
+          "word": "LENDER",
+          "normalized": "LENDER",
+          "char_start": 12,
+          "char_end": 18,
+          "start": 1.0425,
+          "end": 1.4025,
+          "score": 0.8918177882830302
+        },
+        {
+          "word": "AT",
+          "normalized": "AT",
+          "char_start": 19,
+          "char_end": 21,
+          "start": 1.5625,
+          "end": 1.6025,
+          "score": 0.9955109059810638
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 22,
+          "char_end": 25,
+          "start": 1.6425,
+          "end": 1.7225000000000001,
+          "score": 0.9640935659408569
+        },
+        {
+          "word": "MOMENT",
+          "normalized": "MOMENT",
+          "char_start": 26,
+          "char_end": 32,
+          "start": 1.7825000000000002,
+          "end": 2.0825,
+          "score": 0.9596460858980814
+        },
+        {
+          "word": "WHICH",
+          "normalized": "WHICH",
+          "char_start": 33,
+          "char_end": 38,
+          "start": 2.1625,
+          "end": 2.2825,
+          "score": 0.9999073386192322
+        },
+        {
+          "word": "I",
+          "normalized": "I",
+          "char_start": 39,
+          "char_end": 40,
+          "start": 2.3425,
+          "end": 2.3625,
+          "score": 0.9985572695732117
+        },
+        {
+          "word": "THINK",
+          "normalized": "THINK",
+          "char_start": 41,
+          "char_end": 46,
+          "start": 2.4025,
+          "end": 2.5425,
+          "score": 0.9151068925857544
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 47,
+          "char_end": 49,
+          "start": 2.6025,
+          "end": 2.7025,
+          "score": 0.7611389756202698
+        },
+        {
+          "word": "JUST",
+          "normalized": "JUST",
+          "char_start": 50,
+          "char_end": 54,
+          "start": 2.7225,
+          "end": 2.8825,
+          "score": 0.960888683795929
+        },
+        {
+          "word": "BANKWEST",
+          "normalized": "BANKWEST",
+          "char_start": 55,
+          "char_end": 63,
+          "start": 3.0025,
+          "end": 3.6825,
+          "score": 0.9878396987915039
+        },
+        {
+          "word": "WHO",
+          "normalized": "WHO",
+          "char_start": 64,
+          "char_end": 67,
+          "start": 4.1025,
+          "end": 4.2425,
+          "score": 0.9979831178983053
+        },
+        {
+          "word": "DON'T",
+          "normalized": "DONT",
+          "char_start": 68,
+          "char_end": 73,
+          "start": 4.5225,
+          "end": 4.7425,
+          "score": 0.9644316554069519
+        },
+        {
+          "word": "TAKE",
+          "normalized": "TAKE",
+          "char_start": 74,
+          "char_end": 78,
+          "start": 4.8025,
+          "end": 5.0025,
+          "score": 0.9493756294250488
+        },
+        {
+          "word": "RENTAL",
+          "normalized": "RENTAL",
+          "char_start": 79,
+          "char_end": 85,
+          "start": 5.1425,
+          "end": 5.4025,
+          "score": 0.7860291320830584
+        },
+        {
+          "word": "INCOME",
+          "normalized": "INCOME",
+          "char_start": 86,
+          "char_end": 92,
+          "start": 5.4825,
+          "end": 5.7825,
+          "score": 0.9845049480597178
+        },
+        {
+          "word": "INTO",
+          "normalized": "INTO",
+          "char_start": 93,
+          "char_end": 97,
+          "start": 5.9025,
+          "end": 6.1225,
+          "score": 0.9717538207769394
+        },
+        {
+          "word": "ACCOUNT",
+          "normalized": "ACCOUNT",
+          "char_start": 98,
+          "char_end": 105,
+          "start": 6.2225,
+          "end": 6.5225,
+          "score": 0.9616194197109768
+        },
+        {
+          "word": "THEY",
+          "normalized": "THEY",
+          "char_start": 107,
+          "char_end": 111,
+          "start": 6.8225,
+          "end": 6.9625,
+          "score": 0.9656921923160553
+        },
+        {
+          "word": "TAKE",
+          "normalized": "TAKE",
+          "char_start": 112,
+          "char_end": 116,
+          "start": 7.0425,
+          "end": 7.2225,
+          "score": 0.9364216327667236
+        },
+        {
+          "word": "RENTAL",
+          "normalized": "RENTAL",
+          "char_start": 117,
+          "char_end": 123,
+          "start": 7.5024999999999995,
+          "end": 7.8025,
+          "score": 0.8072205518061916
+        },
+        {
+          "word": "YIELD",
+          "normalized": "YIELD",
+          "char_start": 124,
+          "char_end": 129,
+          "start": 7.9825,
+          "end": 8.3425,
+          "score": 0.9668423295021057
+        },
+        {
+          "word": "INTO",
+          "normalized": "INTO",
+          "char_start": 130,
+          "char_end": 134,
+          "start": 8.4625,
+          "end": 8.6225,
+          "score": 0.9987074583768845
+        },
+        {
+          "word": "ACCOUNT",
+          "normalized": "ACCOUNT",
+          "char_start": 135,
+          "char_end": 142,
+          "start": 8.7025,
+          "end": 9.0025,
+          "score": 0.9831456797463554
+        }
+      ],
+      "greedy": "COUNT THERE'S ONE LENDER AT THE MOMENT WHICH I THINK ITS JUST BANK WEST WHO DON'T TAKE RENTEL IN COME INTO ACCOUNT THEY TAKE RENTEL YIELD INTO ACCOUNT SO THAT"
+    },
+    {
+      "padding": 1.0,
+      "words": [
+        {
+          "word": "THERE'S",
+          "normalized": "THERES",
+          "char_start": 0,
+          "char_end": 7,
+          "start": 0.5025,
+          "end": 0.7224999999999999,
+          "score": 0.9766743949481419
+        },
+        {
+          "word": "ONE",
+          "normalized": "ONE",
+          "char_start": 8,
+          "char_end": 11,
+          "start": 0.8825000000000001,
+          "end": 0.9824999999999999,
+          "score": 0.9309187332789103
+        },
+        {
+          "word": "LENDER",
+          "normalized": "LENDER",
+          "char_start": 12,
+          "char_end": 18,
+          "start": 1.0425,
+          "end": 1.4024999999999999,
+          "score": 0.892115592956543
+        },
+        {
+          "word": "AT",
+          "normalized": "AT",
+          "char_start": 19,
+          "char_end": 21,
+          "start": 1.5625,
+          "end": 1.6025,
+          "score": 0.9958091378211975
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 22,
+          "char_end": 25,
+          "start": 1.6425,
+          "end": 1.7225000000000001,
+          "score": 0.9633374810218811
+        },
+        {
+          "word": "MOMENT",
+          "normalized": "MOMENT",
+          "char_start": 26,
+          "char_end": 32,
+          "start": 1.7825000000000002,
+          "end": 2.0825,
+          "score": 0.9996009866396586
+        },
+        {
+          "word": "WHICH",
+          "normalized": "WHICH",
+          "char_start": 33,
+          "char_end": 38,
+          "start": 2.1625,
+          "end": 2.2825,
+          "score": 0.9999111533164978
+        },
+        {
+          "word": "I",
+          "normalized": "I",
+          "char_start": 39,
+          "char_end": 40,
+          "start": 2.3425,
+          "end": 2.3625,
+          "score": 0.9987987279891968
+        },
+        {
+          "word": "THINK",
+          "normalized": "THINK",
+          "char_start": 41,
+          "char_end": 46,
+          "start": 2.4025,
+          "end": 2.5425,
+          "score": 0.9125788927078247
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 47,
+          "char_end": 49,
+          "start": 2.6025,
+          "end": 2.7025,
+          "score": 0.7675560712814331
+        },
+        {
+          "word": "JUST",
+          "normalized": "JUST",
+          "char_start": 50,
+          "char_end": 54,
+          "start": 2.7225,
+          "end": 2.8825,
+          "score": 0.9627038240432739
+        },
+        {
+          "word": "BANKWEST",
+          "normalized": "BANKWEST",
+          "char_start": 55,
+          "char_end": 63,
+          "start": 3.0025000000000004,
+          "end": 3.6825,
+          "score": 0.9893243908882141
+        },
+        {
+          "word": "WHO",
+          "normalized": "WHO",
+          "char_start": 64,
+          "char_end": 67,
+          "start": 4.1025,
+          "end": 4.2425,
+          "score": 0.9978862206141154
+        },
+        {
+          "word": "DON'T",
+          "normalized": "DONT",
+          "char_start": 68,
+          "char_end": 73,
+          "start": 4.5025,
+          "end": 4.7425,
+          "score": 0.9473041415214538
+        },
+        {
+          "word": "TAKE",
+          "normalized": "TAKE",
+          "char_start": 74,
+          "char_end": 78,
+          "start": 4.8025,
+          "end": 5.0025,
+          "score": 0.9625988602638245
+        },
+        {
+          "word": "RENTAL",
+          "normalized": "RENTAL",
+          "char_start": 79,
+          "char_end": 85,
+          "start": 5.1425,
+          "end": 5.4025,
+          "score": 0.7850687994311253
+        },
+        {
+          "word": "INCOME",
+          "normalized": "INCOME",
+          "char_start": 86,
+          "char_end": 92,
+          "start": 5.4825,
+          "end": 5.7825,
+          "score": 0.9858319560686747
+        },
+        {
+          "word": "INTO",
+          "normalized": "INTO",
+          "char_start": 93,
+          "char_end": 97,
+          "start": 5.9025,
+          "end": 6.1225,
+          "score": 0.9593837261199951
+        },
+        {
+          "word": "ACCOUNT",
+          "normalized": "ACCOUNT",
+          "char_start": 98,
+          "char_end": 105,
+          "start": 6.2225,
+          "end": 6.5225,
+          "score": 0.9631329434258598
+        },
+        {
+          "word": "THEY",
+          "normalized": "THEY",
+          "char_start": 107,
+          "char_end": 111,
+          "start": 6.8225,
+          "end": 6.9625,
+          "score": 0.9623376131057739
+        },
+        {
+          "word": "TAKE",
+          "normalized": "TAKE",
+          "char_start": 112,
+          "char_end": 116,
+          "start": 7.0425,
+          "end": 7.2225,
+          "score": 0.9981935024261475
+        },
+        {
+          "word": "RENTAL",
+          "normalized": "RENTAL",
+          "char_start": 117,
+          "char_end": 123,
+          "start": 7.5024999999999995,
+          "end": 7.8025,
+          "score": 0.8086118640688559
+        },
+        {
+          "word": "YIELD",
+          "normalized": "YIELD",
+          "char_start": 124,
+          "char_end": 129,
+          "start": 7.9825,
+          "end": 8.3425,
+          "score": 0.9636421084403992
+        },
+        {
+          "word": "INTO",
+          "normalized": "INTO",
+          "char_start": 130,
+          "char_end": 134,
+          "start": 8.4625,
+          "end": 8.6225,
+          "score": 0.9987333714962006
+        },
+        {
+          "word": "ACCOUNT",
+          "normalized": "ACCOUNT",
+          "char_start": 135,
+          "char_end": 142,
+          "start": 8.7025,
+          "end": 9.0025,
+          "score": 0.9797115496226719
+        }
+      ],
+      "greedy": "COUNT THERE'S ONE LENDER AT THE MOMENT WHICH I THINK ITS JUST BANK WEST WHO DON'T TAKE RENTEL IN COME INTO ACCOUNT THEY TAKE RENTEL YIELD INTO ACCOUNT SO THAT"
+    }
+  ],
+  "alternatives": {
+    "reg": {
+      "whole_phrase": {
+        "status": "unresolved",
+        "word_status": "not_verified",
+        "audio_start": null,
+        "audio_end": null,
+        "frames": [],
+        "reasons": [
+          "run_0:phrase_boundary_agreement",
+          "run_1:phrase_boundary_agreement",
+          "run_2:phrase_boundary_agreement",
+          "run_3:phrase_boundary_agreement",
+          "run_4:phrase_boundary_agreement",
+          "run_5:phrase_boundary_agreement",
+          "run_6:phrase_boundary_agreement",
+          "run_7:phrase_boundary_agreement",
+          "run_8:phrase_boundary_agreement"
+        ],
+        "candidates": [
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement"
+            ],
+            "raw_interval": [
+              5.64,
+              7.24
+            ],
+            "interval": [
+              5.64,
+              7.24
+            ],
+            "words": [
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.64,
+                "end": 6.08,
+                "probability": 0.9848800897598267,
+                "raw_start": 5.64,
+                "raw_end": 6.08
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.44,
+                "probability": 0.9867337942123413,
+                "raw_start": 6.08,
+                "raw_end": 6.44
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.44,
+                "end": 6.92,
+                "probability": 0.057643599808216095,
+                "raw_start": 6.44,
+                "raw_end": 6.92
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.92,
+                "end": 7.24,
+                "probability": 0.9948004484176636,
+                "raw_start": 6.92,
+                "raw_end": 7.24
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.9025,
+              7.2225
+            ],
+            "ctc_mean_score": 0.9574515383158411,
+            "endpoint_delta": 0.2625000000000002,
+            "word_delta": 0.3824999999999994,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.7560144830495119
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement"
+            ],
+            "raw_interval": [
+              5.64,
+              7.24
+            ],
+            "interval": [
+              5.64,
+              7.24
+            ],
+            "words": [
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.64,
+                "end": 6.08,
+                "probability": 0.9848800897598267,
+                "raw_start": 5.64,
+                "raw_end": 6.08
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.44,
+                "probability": 0.9867337942123413,
+                "raw_start": 6.08,
+                "raw_end": 6.44
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.44,
+                "end": 6.92,
+                "probability": 0.057643599808216095,
+                "raw_start": 6.44,
+                "raw_end": 6.92
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.92,
+                "end": 7.24,
+                "probability": 0.9948004484176636,
+                "raw_start": 6.92,
+                "raw_end": 7.24
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.9025,
+              7.2225
+            ],
+            "ctc_mean_score": 0.9588717663926738,
+            "endpoint_delta": 0.2625000000000002,
+            "word_delta": 0.3824999999999994,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.7560144830495119
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement"
+            ],
+            "raw_interval": [
+              5.64,
+              7.24
+            ],
+            "interval": [
+              5.64,
+              7.24
+            ],
+            "words": [
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.64,
+                "end": 6.08,
+                "probability": 0.9848800897598267,
+                "raw_start": 5.64,
+                "raw_end": 6.08
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.44,
+                "probability": 0.9867337942123413,
+                "raw_start": 6.08,
+                "raw_end": 6.44
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.44,
+                "end": 6.92,
+                "probability": 0.057643599808216095,
+                "raw_start": 6.44,
+                "raw_end": 6.92
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.92,
+                "end": 7.24,
+                "probability": 0.9948004484176636,
+                "raw_start": 6.92,
+                "raw_end": 7.24
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.9025,
+              7.2225
+            ],
+            "ctc_mean_score": 0.9707619462694441,
+            "endpoint_delta": 0.2625000000000002,
+            "word_delta": 0.3824999999999994,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.7560144830495119
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement"
+            ],
+            "raw_interval": [
+              5.64,
+              7.24
+            ],
+            "interval": [
+              5.64,
+              7.24
+            ],
+            "words": [
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.64,
+                "end": 6.08,
+                "probability": 0.9908936023712158,
+                "raw_start": 5.64,
+                "raw_end": 6.08
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.46,
+                "probability": 0.9893900752067566,
+                "raw_start": 6.08,
+                "raw_end": 6.46
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.46,
+                "end": 6.92,
+                "probability": 0.1145569384098053,
+                "raw_start": 6.46,
+                "raw_end": 6.92
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.92,
+                "end": 7.24,
+                "probability": 0.9970142841339111,
+                "raw_start": 6.92,
+                "raw_end": 7.24
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.9025,
+              7.2225
+            ],
+            "ctc_mean_score": 0.9574515383158411,
+            "endpoint_delta": 0.2625000000000002,
+            "word_delta": 0.3624999999999998,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.7729637250304222
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement"
+            ],
+            "raw_interval": [
+              5.64,
+              7.24
+            ],
+            "interval": [
+              5.64,
+              7.24
+            ],
+            "words": [
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.64,
+                "end": 6.08,
+                "probability": 0.9908936023712158,
+                "raw_start": 5.64,
+                "raw_end": 6.08
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.46,
+                "probability": 0.9893900752067566,
+                "raw_start": 6.08,
+                "raw_end": 6.46
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.46,
+                "end": 6.92,
+                "probability": 0.1145569384098053,
+                "raw_start": 6.46,
+                "raw_end": 6.92
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.92,
+                "end": 7.24,
+                "probability": 0.9970142841339111,
+                "raw_start": 6.92,
+                "raw_end": 7.24
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.9025,
+              7.2225
+            ],
+            "ctc_mean_score": 0.9588717663926738,
+            "endpoint_delta": 0.2625000000000002,
+            "word_delta": 0.3624999999999998,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.7729637250304222
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement"
+            ],
+            "raw_interval": [
+              5.64,
+              7.24
+            ],
+            "interval": [
+              5.64,
+              7.24
+            ],
+            "words": [
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.64,
+                "end": 6.08,
+                "probability": 0.9908936023712158,
+                "raw_start": 5.64,
+                "raw_end": 6.08
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.46,
+                "probability": 0.9893900752067566,
+                "raw_start": 6.08,
+                "raw_end": 6.46
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.46,
+                "end": 6.92,
+                "probability": 0.1145569384098053,
+                "raw_start": 6.46,
+                "raw_end": 6.92
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.92,
+                "end": 7.24,
+                "probability": 0.9970142841339111,
+                "raw_start": 6.92,
+                "raw_end": 7.24
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.9025,
+              7.2225
+            ],
+            "ctc_mean_score": 0.9707619462694441,
+            "endpoint_delta": 0.2625000000000002,
+            "word_delta": 0.3624999999999998,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.7729637250304222
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement"
+            ],
+            "raw_interval": [
+              5.62,
+              7.26
+            ],
+            "interval": [
+              5.62,
+              7.26
+            ],
+            "words": [
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.62,
+                "end": 6.08,
+                "probability": 0.9820656180381775,
+                "raw_start": 5.62,
+                "raw_end": 6.08
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.46,
+                "probability": 0.991513192653656,
+                "raw_start": 6.08,
+                "raw_end": 6.46
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.84,
+                "end": 6.92,
+                "probability": 0.9776329398155212,
+                "raw_start": 6.84,
+                "raw_end": 6.92
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.92,
+                "end": 7.26,
+                "probability": 0.9961389899253845,
+                "raw_start": 6.92,
+                "raw_end": 7.26
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.9025,
+              7.2225
+            ],
+            "ctc_mean_score": 0.9574515383158411,
+            "endpoint_delta": 0.28249999999999975,
+            "word_delta": 0.28249999999999975,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9868376851081848
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement"
+            ],
+            "raw_interval": [
+              5.62,
+              7.26
+            ],
+            "interval": [
+              5.62,
+              7.26
+            ],
+            "words": [
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.62,
+                "end": 6.08,
+                "probability": 0.9820656180381775,
+                "raw_start": 5.62,
+                "raw_end": 6.08
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.46,
+                "probability": 0.991513192653656,
+                "raw_start": 6.08,
+                "raw_end": 6.46
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.84,
+                "end": 6.92,
+                "probability": 0.9776329398155212,
+                "raw_start": 6.84,
+                "raw_end": 6.92
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.92,
+                "end": 7.26,
+                "probability": 0.9961389899253845,
+                "raw_start": 6.92,
+                "raw_end": 7.26
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.9025,
+              7.2225
+            ],
+            "ctc_mean_score": 0.9588717663926738,
+            "endpoint_delta": 0.28249999999999975,
+            "word_delta": 0.28249999999999975,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9868376851081848
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement"
+            ],
+            "raw_interval": [
+              5.62,
+              7.26
+            ],
+            "interval": [
+              5.62,
+              7.26
+            ],
+            "words": [
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.62,
+                "end": 6.08,
+                "probability": 0.9820656180381775,
+                "raw_start": 5.62,
+                "raw_end": 6.08
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.46,
+                "probability": 0.991513192653656,
+                "raw_start": 6.08,
+                "raw_end": 6.46
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.84,
+                "end": 6.92,
+                "probability": 0.9776329398155212,
+                "raw_start": 6.84,
+                "raw_end": 6.92
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.92,
+                "end": 7.26,
+                "probability": 0.9961389899253845,
+                "raw_start": 6.92,
+                "raw_end": 7.26
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.9025,
+              7.2225
+            ],
+            "ctc_mean_score": 0.9707619462694441,
+            "endpoint_delta": 0.28249999999999975,
+            "word_delta": 0.28249999999999975,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9868376851081848
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "route": "whole_phrase",
+        "granularity": "phrase"
+      },
+      "local_phrase": {
+        "status": "unresolved",
+        "word_status": "not_verified",
+        "audio_start": null,
+        "audio_end": null,
+        "frames": [],
+        "reasons": [
+          "run_0:phrase_boundary_agreement",
+          "run_0:all_full_acoustic_runs_agree",
+          "run_1:phrase_boundary_agreement",
+          "run_1:all_full_acoustic_runs_agree",
+          "run_2:phrase_boundary_agreement",
+          "run_2:all_full_acoustic_runs_agree",
+          "run_3:phrase_boundary_agreement",
+          "run_3:all_full_acoustic_runs_agree",
+          "run_4:phrase_boundary_agreement",
+          "run_4:all_full_acoustic_runs_agree",
+          "run_5:phrase_boundary_agreement",
+          "run_5:all_full_acoustic_runs_agree"
+        ],
+        "candidates": [
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement",
+              "all_full_acoustic_runs_agree"
+            ],
+            "raw_interval": [
+              5.6825,
+              7.2825
+            ],
+            "interval": [
+              5.6825,
+              7.2825
+            ],
+            "words": [
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.6825,
+                "end": 6.1025,
+                "probability": 0.983339786529541,
+                "raw_start": 5.6825,
+                "raw_end": 6.1025
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.1025,
+                "end": 6.4624999999999995,
+                "probability": 0.9836485385894775,
+                "raw_start": 6.1025,
+                "raw_end": 6.4624999999999995
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.842499999999999,
+                "end": 6.9425,
+                "probability": 0.9230638742446899,
+                "raw_start": 6.842499999999999,
+                "raw_end": 6.9425
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.9425,
+                "end": 7.2825,
+                "probability": 0.9934836030006409,
+                "raw_start": 6.9425,
+                "raw_end": 7.2825
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true,
+              "all_full_acoustic_runs_agree": false
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.904999999999999,
+              7.225
+            ],
+            "ctc_mean_score": 0.9709575905331543,
+            "endpoint_delta": 0.22249999999999925,
+            "word_delta": 0.22249999999999925,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9708839505910873
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement",
+              "all_full_acoustic_runs_agree"
+            ],
+            "raw_interval": [
+              5.7025,
+              7.262499999999999
+            ],
+            "interval": [
+              5.7025,
+              7.262499999999999
+            ],
+            "words": [
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.7025,
+                "end": 6.0825,
+                "probability": 0.9583061933517456,
+                "raw_start": 5.7025,
+                "raw_end": 6.0825
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.0825,
+                "end": 6.4425,
+                "probability": 0.9681323170661926,
+                "raw_start": 6.0825,
+                "raw_end": 6.4425
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.842499999999999,
+                "end": 6.9425,
+                "probability": 0.9600303769111633,
+                "raw_start": 6.842499999999999,
+                "raw_end": 6.9425
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.9425,
+                "end": 7.262499999999999,
+                "probability": 0.987014651298523,
+                "raw_start": 6.9425,
+                "raw_end": 7.262499999999999
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true,
+              "all_full_acoustic_runs_agree": false
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.904999999999999,
+              7.225
+            ],
+            "ctc_mean_score": 0.9709575905331543,
+            "endpoint_delta": 0.20249999999999968,
+            "word_delta": 0.20249999999999968,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9683708846569061
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement",
+              "all_full_acoustic_runs_agree"
+            ],
+            "raw_interval": [
+              5.7025,
+              7.262499999999999
+            ],
+            "interval": [
+              5.7025,
+              7.262499999999999
+            ],
+            "words": [
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.7025,
+                "end": 6.1025,
+                "probability": 0.9511784315109253,
+                "raw_start": 5.7025,
+                "raw_end": 6.1025
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.1025,
+                "end": 6.4625,
+                "probability": 0.9623708128929138,
+                "raw_start": 6.1025,
+                "raw_end": 6.4625
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.4625,
+                "end": 6.922499999999999,
+                "probability": 0.3861963450908661,
+                "raw_start": 6.4625,
+                "raw_end": 6.922499999999999
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.922499999999999,
+                "end": 7.262499999999999,
+                "probability": 0.9933344125747681,
+                "raw_start": 6.922499999999999,
+                "raw_end": 7.262499999999999
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true,
+              "all_full_acoustic_runs_agree": false
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.904999999999999,
+              7.225
+            ],
+            "ctc_mean_score": 0.9709575905331543,
+            "endpoint_delta": 0.20249999999999968,
+            "word_delta": 0.36249999999999893,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "mean_word_probability": 0.8232700005173683
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement",
+              "all_full_acoustic_runs_agree"
+            ],
+            "raw_interval": [
+              5.6425,
+              7.2425
+            ],
+            "interval": [
+              5.6425,
+              7.2425
+            ],
+            "words": [
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.6425,
+                "end": 6.0825,
+                "probability": 0.9847685098648071,
+                "raw_start": 5.6425,
+                "raw_end": 6.0825
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.0825,
+                "end": 6.4625,
+                "probability": 0.9972177743911743,
+                "raw_start": 6.0825,
+                "raw_end": 6.4625
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.8025,
+                "end": 6.922499999999999,
+                "probability": 0.9893125891685486,
+                "raw_start": 6.8025,
+                "raw_end": 6.922499999999999
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.922499999999999,
+                "end": 7.2425,
+                "probability": 0.9971267580986023,
+                "raw_start": 6.922499999999999,
+                "raw_end": 7.2425
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true,
+              "all_full_acoustic_runs_agree": false
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.905,
+              7.225
+            ],
+            "ctc_mean_score": 0.8776300260797143,
+            "endpoint_delta": 0.2625000000000002,
+            "word_delta": 0.2625000000000002,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9921064078807831
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement",
+              "all_full_acoustic_runs_agree"
+            ],
+            "raw_interval": [
+              5.6225000000000005,
+              7.2625
+            ],
+            "interval": [
+              5.6225000000000005,
+              7.2625
+            ],
+            "words": [
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.6225000000000005,
+                "end": 6.0825,
+                "probability": 0.9901187419891357,
+                "raw_start": 5.6225000000000005,
+                "raw_end": 6.0825
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.0825,
+                "end": 6.4625,
+                "probability": 0.9987462759017944,
+                "raw_start": 6.0825,
+                "raw_end": 6.4625
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.8625,
+                "end": 6.9425,
+                "probability": 0.989565372467041,
+                "raw_start": 6.8625,
+                "raw_end": 6.9425
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.9425,
+                "end": 7.2625,
+                "probability": 0.9959561228752136,
+                "raw_start": 6.9425,
+                "raw_end": 7.2625
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true,
+              "all_full_acoustic_runs_agree": false
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.905,
+              7.225
+            ],
+            "ctc_mean_score": 0.8776300260797143,
+            "endpoint_delta": 0.28249999999999975,
+            "word_delta": 0.28249999999999975,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9935966283082962
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "phrase_boundary_agreement",
+              "all_full_acoustic_runs_agree"
+            ],
+            "raw_interval": [
+              5.6425,
+              7.2625
+            ],
+            "interval": [
+              5.6425,
+              7.2625
+            ],
+            "words": [
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.6425,
+                "end": 6.1025,
+                "probability": 0.9851127862930298,
+                "raw_start": 5.6425,
+                "raw_end": 6.1025
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.1025,
+                "end": 6.4625,
+                "probability": 0.9988195300102234,
+                "raw_start": 6.1025,
+                "raw_end": 6.4625
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.8025,
+                "end": 6.9425,
+                "probability": 0.9913426637649536,
+                "raw_start": 6.8025,
+                "raw_end": 6.9425
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.9425,
+                "end": 7.2625,
+                "probability": 0.995109498500824,
+                "raw_start": 6.9425,
+                "raw_end": 7.2625
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": false,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true,
+              "all_full_acoustic_runs_agree": false
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.905,
+              7.225
+            ],
+            "ctc_mean_score": 0.8776300260797143,
+            "endpoint_delta": 0.2625000000000002,
+            "word_delta": 0.2625000000000002,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9925961196422577
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "route": "local_phrase",
+        "granularity": "phrase",
+        "distinct_crop_samples": [
+          [
+            84520,
+            128040
+          ],
+          [
+            73640,
+            136680
+          ]
+        ]
+      },
+      "bounded_context": {
+        "status": "unresolved",
+        "word_status": "not_verified",
+        "audio_start": null,
+        "audio_end": null,
+        "frames": [],
+        "reasons": [
+          "run_0:anchor_asr_support",
+          "run_0:external_boundary_agreement",
+          "run_0:content_boundary_agreement",
+          "run_1:anchor_asr_support",
+          "run_1:external_boundary_agreement",
+          "run_1:content_boundary_agreement",
+          "run_2:anchor_asr_support",
+          "run_2:external_boundary_agreement",
+          "run_2:content_boundary_agreement",
+          "run_3:anchor_asr_support",
+          "run_3:external_boundary_agreement",
+          "run_3:content_boundary_agreement",
+          "run_4:anchor_asr_support",
+          "run_4:external_boundary_agreement",
+          "run_4:content_boundary_agreement",
+          "run_5:anchor_asr_support",
+          "run_5:external_boundary_agreement",
+          "run_5:content_boundary_agreement",
+          "run_6:external_boundary_agreement",
+          "run_6:content_boundary_agreement",
+          "run_7:external_boundary_agreement",
+          "run_7:content_boundary_agreement",
+          "run_8:external_boundary_agreement",
+          "run_8:content_boundary_agreement"
+        ],
+        "candidates": [
+          {
+            "passed": false,
+            "reasons": [
+              "anchor_asr_support",
+              "external_boundary_agreement",
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": false,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": false,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              5.34,
+              7.74
+            ],
+            "ctc_interval": [
+              5.4825,
+              7.8025
+            ],
+            "words": [
+              {
+                "word": "INCOME",
+                "normalized": "INCOME",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 5.34,
+                "end": 5.64,
+                "probability": 0.9914207458496094
+              },
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.64,
+                "end": 6.08,
+                "probability": 0.9848800897598267
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.44,
+                "probability": 0.9867337942123413
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.44,
+                "end": 6.92,
+                "probability": 0.057643599808216095
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.92,
+                "end": 7.24,
+                "probability": 0.9948004484176636
+              },
+              {
+                "word": "RENTAL",
+                "normalized": "RENTAL",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 7.24,
+                "end": 7.74,
+                "probability": 0.986868679523468
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "INTO",
+              "ACCOUNT",
+              "THEY",
+              "TAKE"
+            ],
+            "external_anchors": [
+              "INCOME",
+              "RENTAL"
+            ],
+            "endpoint_delta": 0.14250000000000007,
+            "anchor_delta": 0.2625000000000002,
+            "core_delta": 0.3824999999999994,
+            "target_candidate_interval": [
+              5.64,
+              7.24
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "anchor_asr_support",
+              "external_boundary_agreement",
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": false,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": false,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              5.34,
+              7.74
+            ],
+            "ctc_interval": [
+              5.4825,
+              7.8025
+            ],
+            "words": [
+              {
+                "word": "INCOME",
+                "normalized": "INCOME",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 5.34,
+                "end": 5.64,
+                "probability": 0.9914207458496094
+              },
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.64,
+                "end": 6.08,
+                "probability": 0.9848800897598267
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.44,
+                "probability": 0.9867337942123413
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.44,
+                "end": 6.92,
+                "probability": 0.057643599808216095
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.92,
+                "end": 7.24,
+                "probability": 0.9948004484176636
+              },
+              {
+                "word": "RENTAL",
+                "normalized": "RENTAL",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 7.24,
+                "end": 7.74,
+                "probability": 0.986868679523468
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "INTO",
+              "ACCOUNT",
+              "THEY",
+              "TAKE"
+            ],
+            "external_anchors": [
+              "INCOME",
+              "RENTAL"
+            ],
+            "endpoint_delta": 0.14250000000000007,
+            "anchor_delta": 0.2624999999999993,
+            "core_delta": 0.3824999999999994,
+            "target_candidate_interval": [
+              5.64,
+              7.24
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "anchor_asr_support",
+              "external_boundary_agreement",
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": false,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": false,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              5.34,
+              7.74
+            ],
+            "ctc_interval": [
+              5.4825,
+              7.8025
+            ],
+            "words": [
+              {
+                "word": "INCOME",
+                "normalized": "INCOME",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 5.34,
+                "end": 5.64,
+                "probability": 0.9914207458496094
+              },
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.64,
+                "end": 6.08,
+                "probability": 0.9848800897598267
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.44,
+                "probability": 0.9867337942123413
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.44,
+                "end": 6.92,
+                "probability": 0.057643599808216095
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.92,
+                "end": 7.24,
+                "probability": 0.9948004484176636
+              },
+              {
+                "word": "RENTAL",
+                "normalized": "RENTAL",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 7.24,
+                "end": 7.74,
+                "probability": 0.986868679523468
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "INTO",
+              "ACCOUNT",
+              "THEY",
+              "TAKE"
+            ],
+            "external_anchors": [
+              "INCOME",
+              "RENTAL"
+            ],
+            "endpoint_delta": 0.14250000000000007,
+            "anchor_delta": 0.2624999999999993,
+            "core_delta": 0.3824999999999994,
+            "target_candidate_interval": [
+              5.64,
+              7.24
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "anchor_asr_support",
+              "external_boundary_agreement",
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": false,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": false,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              5.34,
+              7.74
+            ],
+            "ctc_interval": [
+              5.4825,
+              7.8025
+            ],
+            "words": [
+              {
+                "word": "INCOME",
+                "normalized": "INCOME",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 5.34,
+                "end": 5.64,
+                "probability": 0.994967520236969
+              },
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.64,
+                "end": 6.08,
+                "probability": 0.9908936023712158
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.46,
+                "probability": 0.9893900752067566
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.46,
+                "end": 6.92,
+                "probability": 0.1145569384098053
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.92,
+                "end": 7.24,
+                "probability": 0.9970142841339111
+              },
+              {
+                "word": "RENTAL",
+                "normalized": "RENTAL",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 7.24,
+                "end": 7.74,
+                "probability": 0.9876319766044617
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "INTO",
+              "ACCOUNT",
+              "THEY",
+              "TAKE"
+            ],
+            "external_anchors": [
+              "INCOME",
+              "RENTAL"
+            ],
+            "endpoint_delta": 0.14250000000000007,
+            "anchor_delta": 0.2625000000000002,
+            "core_delta": 0.3624999999999998,
+            "target_candidate_interval": [
+              5.64,
+              7.24
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "anchor_asr_support",
+              "external_boundary_agreement",
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": false,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": false,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              5.34,
+              7.74
+            ],
+            "ctc_interval": [
+              5.4825,
+              7.8025
+            ],
+            "words": [
+              {
+                "word": "INCOME",
+                "normalized": "INCOME",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 5.34,
+                "end": 5.64,
+                "probability": 0.994967520236969
+              },
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.64,
+                "end": 6.08,
+                "probability": 0.9908936023712158
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.46,
+                "probability": 0.9893900752067566
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.46,
+                "end": 6.92,
+                "probability": 0.1145569384098053
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.92,
+                "end": 7.24,
+                "probability": 0.9970142841339111
+              },
+              {
+                "word": "RENTAL",
+                "normalized": "RENTAL",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 7.24,
+                "end": 7.74,
+                "probability": 0.9876319766044617
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "INTO",
+              "ACCOUNT",
+              "THEY",
+              "TAKE"
+            ],
+            "external_anchors": [
+              "INCOME",
+              "RENTAL"
+            ],
+            "endpoint_delta": 0.14250000000000007,
+            "anchor_delta": 0.2624999999999993,
+            "core_delta": 0.3624999999999998,
+            "target_candidate_interval": [
+              5.64,
+              7.24
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "anchor_asr_support",
+              "external_boundary_agreement",
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": false,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": false,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              5.34,
+              7.74
+            ],
+            "ctc_interval": [
+              5.4825,
+              7.8025
+            ],
+            "words": [
+              {
+                "word": "INCOME",
+                "normalized": "INCOME",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 5.34,
+                "end": 5.64,
+                "probability": 0.994967520236969
+              },
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.64,
+                "end": 6.08,
+                "probability": 0.9908936023712158
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.46,
+                "probability": 0.9893900752067566
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.46,
+                "end": 6.92,
+                "probability": 0.1145569384098053
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.92,
+                "end": 7.24,
+                "probability": 0.9970142841339111
+              },
+              {
+                "word": "RENTAL",
+                "normalized": "RENTAL",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 7.24,
+                "end": 7.74,
+                "probability": 0.9876319766044617
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "INTO",
+              "ACCOUNT",
+              "THEY",
+              "TAKE"
+            ],
+            "external_anchors": [
+              "INCOME",
+              "RENTAL"
+            ],
+            "endpoint_delta": 0.14250000000000007,
+            "anchor_delta": 0.2624999999999993,
+            "core_delta": 0.3624999999999998,
+            "target_candidate_interval": [
+              5.64,
+              7.24
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "external_boundary_agreement",
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": false,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              5.34,
+              7.74
+            ],
+            "ctc_interval": [
+              5.4825,
+              7.8025
+            ],
+            "words": [
+              {
+                "word": "INCOME",
+                "normalized": "INCOME",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 5.34,
+                "end": 5.62,
+                "probability": 0.9856852293014526
+              },
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.62,
+                "end": 6.08,
+                "probability": 0.9820656180381775
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.46,
+                "probability": 0.991513192653656
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.84,
+                "end": 6.92,
+                "probability": 0.9776329398155212
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.92,
+                "end": 7.26,
+                "probability": 0.9961389899253845
+              },
+              {
+                "word": "RENTAL",
+                "normalized": "RENTAL",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 7.26,
+                "end": 7.74,
+                "probability": 0.9848297238349915
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "INTO",
+              "ACCOUNT",
+              "THEY",
+              "TAKE"
+            ],
+            "external_anchors": [
+              "INCOME",
+              "RENTAL"
+            ],
+            "endpoint_delta": 0.14250000000000007,
+            "anchor_delta": 0.2425000000000006,
+            "core_delta": 0.28249999999999975,
+            "target_candidate_interval": [
+              5.62,
+              7.26
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "external_boundary_agreement",
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": false,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              5.34,
+              7.74
+            ],
+            "ctc_interval": [
+              5.4825,
+              7.8025
+            ],
+            "words": [
+              {
+                "word": "INCOME",
+                "normalized": "INCOME",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 5.34,
+                "end": 5.62,
+                "probability": 0.9856852293014526
+              },
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.62,
+                "end": 6.08,
+                "probability": 0.9820656180381775
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.46,
+                "probability": 0.991513192653656
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.84,
+                "end": 6.92,
+                "probability": 0.9776329398155212
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.92,
+                "end": 7.26,
+                "probability": 0.9961389899253845
+              },
+              {
+                "word": "RENTAL",
+                "normalized": "RENTAL",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 7.26,
+                "end": 7.74,
+                "probability": 0.9848297238349915
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "INTO",
+              "ACCOUNT",
+              "THEY",
+              "TAKE"
+            ],
+            "external_anchors": [
+              "INCOME",
+              "RENTAL"
+            ],
+            "endpoint_delta": 0.14250000000000007,
+            "anchor_delta": 0.24249999999999972,
+            "core_delta": 0.28249999999999975,
+            "target_candidate_interval": [
+              5.62,
+              7.26
+            ],
+            "original_target_precision_claimed": false
+          },
+          {
+            "passed": false,
+            "reasons": [
+              "external_boundary_agreement",
+              "content_boundary_agreement"
+            ],
+            "checks": {
+              "english": true,
+              "anchor_asr_support": true,
+              "external_anchor_ctc_support": true,
+              "content_ctc_support": true,
+              "external_boundary_agreement": false,
+              "content_boundary_agreement": false,
+              "timestamps": true,
+              "order": true,
+              "inside_bracket": true,
+              "ctc_inside_bracket": true,
+              "vad_support": true,
+              "interword_gap": true
+            },
+            "interval": [
+              5.34,
+              7.74
+            ],
+            "ctc_interval": [
+              5.4825,
+              7.8025
+            ],
+            "words": [
+              {
+                "word": "INCOME",
+                "normalized": "INCOME",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 5.34,
+                "end": 5.62,
+                "probability": 0.9856852293014526
+              },
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.62,
+                "end": 6.08,
+                "probability": 0.9820656180381775
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.46,
+                "probability": 0.991513192653656
+              },
+              {
+                "word": "THEY",
+                "normalized": "THEY",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.84,
+                "end": 6.92,
+                "probability": 0.9776329398155212
+              },
+              {
+                "word": "TAKE",
+                "normalized": "TAKE",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 6.92,
+                "end": 7.26,
+                "probability": 0.9961389899253845
+              },
+              {
+                "word": "RENTAL",
+                "normalized": "RENTAL",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 7.26,
+                "end": 7.74,
+                "probability": 0.9848297238349915
+              }
+            ],
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": false,
+            "recognition_variants": [],
+            "context_occurrences": 1,
+            "content_anchors": [
+              "INTO",
+              "ACCOUNT",
+              "THEY",
+              "TAKE"
+            ],
+            "external_anchors": [
+              "INCOME",
+              "RENTAL"
+            ],
+            "endpoint_delta": 0.14250000000000007,
+            "anchor_delta": 0.24249999999999972,
+            "core_delta": 0.28249999999999975,
+            "target_candidate_interval": [
+              5.62,
+              7.26
+            ],
+            "original_target_precision_claimed": false
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "route": "bounded_context",
+        "granularity": "context"
+      }
+    },
+    "cls": {
+      "whole_phrase": {
+        "status": "phrase_verified",
+        "word_status": "uncertain",
+        "audio_start": 4.98,
+        "audio_end": 6.44,
+        "frames": [
+          {
+            "position": "start",
+            "index": 150,
+            "pts": 5.0,
+            "absolute_pts": 5.0
+          },
+          {
+            "position": "mid",
+            "index": 171,
+            "pts": 5.7,
+            "absolute_pts": 5.7
+          },
+          {
+            "position": "end",
+            "index": 193,
+            "pts": 6.433333,
+            "absolute_pts": 6.433333
+          }
+        ],
+        "reasons": [],
+        "candidates": [
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              4.98,
+              6.44
+            ],
+            "interval": [
+              4.98,
+              6.44
+            ],
+            "words": [
+              {
+                "word": "RENTAL",
+                "normalized": "RENTAL",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 4.98,
+                "end": 5.34,
+                "probability": 0.9797731637954712,
+                "raw_start": 4.98,
+                "raw_end": 5.34
+              },
+              {
+                "word": "INCOME",
+                "normalized": "INCOME",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 5.34,
+                "end": 5.64,
+                "probability": 0.9914207458496094,
+                "raw_start": 5.34,
+                "raw_end": 5.64
+              },
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.64,
+                "end": 6.08,
+                "probability": 0.9848800897598267,
+                "raw_start": 5.64,
+                "raw_end": 6.08
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.44,
+                "probability": 0.9867337942123413,
+                "raw_start": 6.08,
+                "raw_end": 6.44
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.1425,
+              6.5225
+            ],
+            "ctc_mean_score": 0.9316375621683186,
+            "endpoint_delta": 0.16249999999999964,
+            "word_delta": 0.2625000000000002,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9857019484043121
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              4.98,
+              6.44
+            ],
+            "interval": [
+              4.98,
+              6.44
+            ],
+            "words": [
+              {
+                "word": "RENTAL",
+                "normalized": "RENTAL",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 4.98,
+                "end": 5.34,
+                "probability": 0.9797731637954712,
+                "raw_start": 4.98,
+                "raw_end": 5.34
+              },
+              {
+                "word": "INCOME",
+                "normalized": "INCOME",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 5.34,
+                "end": 5.64,
+                "probability": 0.9914207458496094,
+                "raw_start": 5.34,
+                "raw_end": 5.64
+              },
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.64,
+                "end": 6.08,
+                "probability": 0.9848800897598267,
+                "raw_start": 5.64,
+                "raw_end": 6.08
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.44,
+                "probability": 0.9867337942123413,
+                "raw_start": 6.08,
+                "raw_end": 6.44
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.1425,
+              6.5225
+            ],
+            "ctc_mean_score": 0.9259768301576731,
+            "endpoint_delta": 0.16249999999999964,
+            "word_delta": 0.2625000000000002,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9857019484043121
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              4.98,
+              6.44
+            ],
+            "interval": [
+              4.98,
+              6.44
+            ],
+            "words": [
+              {
+                "word": "RENTAL",
+                "normalized": "RENTAL",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 4.98,
+                "end": 5.34,
+                "probability": 0.9797731637954712,
+                "raw_start": 4.98,
+                "raw_end": 5.34
+              },
+              {
+                "word": "INCOME",
+                "normalized": "INCOME",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 5.34,
+                "end": 5.64,
+                "probability": 0.9914207458496094,
+                "raw_start": 5.34,
+                "raw_end": 5.64
+              },
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.64,
+                "end": 6.08,
+                "probability": 0.9848800897598267,
+                "raw_start": 5.64,
+                "raw_end": 6.08
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.44,
+                "probability": 0.9867337942123413,
+                "raw_start": 6.08,
+                "raw_end": 6.44
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.1425,
+              6.5225
+            ],
+            "ctc_mean_score": 0.9233543562614137,
+            "endpoint_delta": 0.16249999999999964,
+            "word_delta": 0.2625000000000002,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9857019484043121
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              4.98,
+              6.46
+            ],
+            "interval": [
+              4.98,
+              6.46
+            ],
+            "words": [
+              {
+                "word": "RENTAL",
+                "normalized": "RENTAL",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 4.98,
+                "end": 5.34,
+                "probability": 0.98051917552948,
+                "raw_start": 4.98,
+                "raw_end": 5.34
+              },
+              {
+                "word": "INCOME",
+                "normalized": "INCOME",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 5.34,
+                "end": 5.64,
+                "probability": 0.994967520236969,
+                "raw_start": 5.34,
+                "raw_end": 5.64
+              },
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.64,
+                "end": 6.08,
+                "probability": 0.9908936023712158,
+                "raw_start": 5.64,
+                "raw_end": 6.08
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.46,
+                "probability": 0.9893900752067566,
+                "raw_start": 6.08,
+                "raw_end": 6.46
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.1425,
+              6.5225
+            ],
+            "ctc_mean_score": 0.9316375621683186,
+            "endpoint_delta": 0.16249999999999964,
+            "word_delta": 0.2625000000000002,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9889425933361053
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              4.98,
+              6.46
+            ],
+            "interval": [
+              4.98,
+              6.46
+            ],
+            "words": [
+              {
+                "word": "RENTAL",
+                "normalized": "RENTAL",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 4.98,
+                "end": 5.34,
+                "probability": 0.98051917552948,
+                "raw_start": 4.98,
+                "raw_end": 5.34
+              },
+              {
+                "word": "INCOME",
+                "normalized": "INCOME",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 5.34,
+                "end": 5.64,
+                "probability": 0.994967520236969,
+                "raw_start": 5.34,
+                "raw_end": 5.64
+              },
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.64,
+                "end": 6.08,
+                "probability": 0.9908936023712158,
+                "raw_start": 5.64,
+                "raw_end": 6.08
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.46,
+                "probability": 0.9893900752067566,
+                "raw_start": 6.08,
+                "raw_end": 6.46
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.1425,
+              6.5225
+            ],
+            "ctc_mean_score": 0.9259768301576731,
+            "endpoint_delta": 0.16249999999999964,
+            "word_delta": 0.2625000000000002,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9889425933361053
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              4.98,
+              6.46
+            ],
+            "interval": [
+              4.98,
+              6.46
+            ],
+            "words": [
+              {
+                "word": "RENTAL",
+                "normalized": "RENTAL",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 4.98,
+                "end": 5.34,
+                "probability": 0.98051917552948,
+                "raw_start": 4.98,
+                "raw_end": 5.34
+              },
+              {
+                "word": "INCOME",
+                "normalized": "INCOME",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 5.34,
+                "end": 5.64,
+                "probability": 0.994967520236969,
+                "raw_start": 5.34,
+                "raw_end": 5.64
+              },
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.64,
+                "end": 6.08,
+                "probability": 0.9908936023712158,
+                "raw_start": 5.64,
+                "raw_end": 6.08
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.46,
+                "probability": 0.9893900752067566,
+                "raw_start": 6.08,
+                "raw_end": 6.46
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.1425,
+              6.5225
+            ],
+            "ctc_mean_score": 0.9233543562614137,
+            "endpoint_delta": 0.16249999999999964,
+            "word_delta": 0.2625000000000002,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9889425933361053
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              5.0,
+              6.46
+            ],
+            "interval": [
+              5.0,
+              6.46
+            ],
+            "words": [
+              {
+                "word": "RENTAL",
+                "normalized": "RENTAL",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 5.0,
+                "end": 5.34,
+                "probability": 0.9780989289283752,
+                "raw_start": 5.0,
+                "raw_end": 5.34
+              },
+              {
+                "word": "INCOME",
+                "normalized": "INCOME",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 5.34,
+                "end": 5.62,
+                "probability": 0.9856852293014526,
+                "raw_start": 5.34,
+                "raw_end": 5.62
+              },
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.62,
+                "end": 6.08,
+                "probability": 0.9820656180381775,
+                "raw_start": 5.62,
+                "raw_end": 6.08
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.46,
+                "probability": 0.991513192653656,
+                "raw_start": 6.08,
+                "raw_end": 6.46
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.1425,
+              6.5225
+            ],
+            "ctc_mean_score": 0.9316375621683186,
+            "endpoint_delta": 0.14250000000000007,
+            "word_delta": 0.28249999999999975,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9843407422304153
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              5.0,
+              6.46
+            ],
+            "interval": [
+              5.0,
+              6.46
+            ],
+            "words": [
+              {
+                "word": "RENTAL",
+                "normalized": "RENTAL",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 5.0,
+                "end": 5.34,
+                "probability": 0.9780989289283752,
+                "raw_start": 5.0,
+                "raw_end": 5.34
+              },
+              {
+                "word": "INCOME",
+                "normalized": "INCOME",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 5.34,
+                "end": 5.62,
+                "probability": 0.9856852293014526,
+                "raw_start": 5.34,
+                "raw_end": 5.62
+              },
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.62,
+                "end": 6.08,
+                "probability": 0.9820656180381775,
+                "raw_start": 5.62,
+                "raw_end": 6.08
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.46,
+                "probability": 0.991513192653656,
+                "raw_start": 6.08,
+                "raw_end": 6.46
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.1425,
+              6.5225
+            ],
+            "ctc_mean_score": 0.9259768301576731,
+            "endpoint_delta": 0.14250000000000007,
+            "word_delta": 0.28249999999999975,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9843407422304153
+          },
+          {
+            "passed": true,
+            "reasons": [],
+            "raw_interval": [
+              5.0,
+              6.46
+            ],
+            "interval": [
+              5.0,
+              6.46
+            ],
+            "words": [
+              {
+                "word": "RENTAL",
+                "normalized": "RENTAL",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 5.0,
+                "end": 5.34,
+                "probability": 0.9780989289283752,
+                "raw_start": 5.0,
+                "raw_end": 5.34
+              },
+              {
+                "word": "INCOME",
+                "normalized": "INCOME",
+                "char_start": 1,
+                "char_end": 7,
+                "start": 5.34,
+                "end": 5.62,
+                "probability": 0.9856852293014526,
+                "raw_start": 5.34,
+                "raw_end": 5.62
+              },
+              {
+                "word": "INTO",
+                "normalized": "INTO",
+                "char_start": 1,
+                "char_end": 5,
+                "start": 5.62,
+                "end": 6.08,
+                "probability": 0.9820656180381775,
+                "raw_start": 5.62,
+                "raw_end": 6.08
+              },
+              {
+                "word": "ACCOUNT",
+                "normalized": "ACCOUNT",
+                "char_start": 1,
+                "char_end": 8,
+                "start": 6.08,
+                "end": 6.46,
+                "probability": 0.991513192653656,
+                "raw_start": 6.08,
+                "raw_end": 6.46
+              }
+            ],
+            "checks": {
+              "english": true,
+              "vad_overlap": true,
+              "timestamps": true,
+              "order": true,
+              "interword_gap": true,
+              "ctc_mean_score": true,
+              "phrase_boundary_agreement": true,
+              "phrase_mean_probability": true,
+              "ctc_endpoint_support": true
+            },
+            "phrase_occurrences": 1,
+            "ctc_interval": [
+              5.1425,
+              6.5225
+            ],
+            "ctc_mean_score": 0.9233543562614137,
+            "endpoint_delta": 0.14250000000000007,
+            "word_delta": 0.28249999999999975,
+            "word_boundaries_consistent": false,
+            "word_confidence_passed": true,
+            "mean_word_probability": 0.9843407422304153
+          }
+        ],
+        "feature_row_source_time_verified": false,
+        "stability_max_drift": 0.019999999999999574,
+        "route": "whole_phrase",
+        "granularity": "phrase"
+      }
+    }
+  }
+}

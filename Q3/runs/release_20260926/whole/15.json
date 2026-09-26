@@ -1,0 +1,2183 @@
+{
+  "id": "15",
+  "video_name": "15.mp4",
+  "video_sha256": "bdd4ea47f2dac729a445cdf34009b9dff6d66bdc8ca997b82814bd55dc7fc675",
+  "feature_sha256": "1fd8521f61b769038a991088f11a9693e0ad9f05ad92f9924d502cc147a7cd1f",
+  "timeline": {
+    "origin": 0.0,
+    "audio_offset": 0.0,
+    "decoded_duration": 7.298,
+    "audio_pts_max_gap": 9.546485264209925e-07,
+    "decoded_duration_error": 4.775510204169109e-06,
+    "video_pts_monotonic": true,
+    "video_frames": 220,
+    "frame_rate_used": false,
+    "passed": true
+  },
+  "vad": [
+    [
+      0.098,
+      7.298
+    ]
+  ],
+  "ctc_words": [
+    {
+      "word": "HOWEVER",
+      "normalized": "HOWEVER",
+      "char_start": 0,
+      "char_end": 7,
+      "start": 0.0825,
+      "end": 0.5825,
+      "score": 0.3823602362743778
+    },
+    {
+      "word": "DESPITE",
+      "normalized": "DESPITE",
+      "char_start": 9,
+      "char_end": 16,
+      "start": 0.7825,
+      "end": 1.2025,
+      "score": 0.5343299761766465
+    },
+    {
+      "word": "THEIR",
+      "normalized": "THEIR",
+      "char_start": 17,
+      "char_end": 22,
+      "start": 1.3425,
+      "end": 1.5825,
+      "score": 0.19999251160339887
+    },
+    {
+      "word": "POVERTY",
+      "normalized": "POVERTY",
+      "char_start": 23,
+      "char_end": 30,
+      "start": 1.6225,
+      "end": 1.7625,
+      "score": 0.14284982323562564
+    },
+    {
+      "word": "THE",
+      "normalized": "THE",
+      "char_start": 32,
+      "char_end": 35,
+      "start": 1.7825,
+      "end": 1.8625,
+      "score": 0.611175832123422
+    },
+    {
+      "word": "FAMILY",
+      "normalized": "FAMILY",
+      "char_start": 36,
+      "char_end": 42,
+      "start": 2.0625,
+      "end": 2.3625,
+      "score": 0.4697848313251812
+    },
+    {
+      "word": "PRIORITIZE",
+      "normalized": "PRIORITIZE",
+      "char_start": 43,
+      "char_end": 53,
+      "start": 2.5025,
+      "end": 2.9425,
+      "score": 0.00342412096671591
+    },
+    {
+      "word": "EDUCATION",
+      "normalized": "EDUCATION",
+      "char_start": 54,
+      "char_end": 63,
+      "start": 3.0025,
+      "end": 3.5425,
+      "score": 0.3338738217967507
+    },
+    {
+      "word": "BECAUSE",
+      "normalized": "BECAUSE",
+      "char_start": 64,
+      "char_end": 71,
+      "start": 3.6225,
+      "end": 4.0025,
+      "score": 0.19061239868423754
+    },
+    {
+      "word": "THEY",
+      "normalized": "THEY",
+      "char_start": 72,
+      "char_end": 76,
+      "start": 4.2425,
+      "end": 4.5225,
+      "score": 0.23940597518594586
+    },
+    {
+      "word": "BELIEVED",
+      "normalized": "BELIEVED",
+      "char_start": 77,
+      "char_end": 85,
+      "start": 4.5625,
+      "end": 4.8625,
+      "score": 0.12499808598982795
+    },
+    {
+      "word": "IN",
+      "normalized": "IN",
+      "char_start": 86,
+      "char_end": 88,
+      "start": 4.9425,
+      "end": 5.0425,
+      "score": 0.4999635033746017
+    },
+    {
+      "word": "ITS",
+      "normalized": "ITS",
+      "char_start": 89,
+      "char_end": 92,
+      "start": 5.3225,
+      "end": 5.4425,
+      "score": 0.6666153095216458
+    },
+    {
+      "word": "POWER",
+      "normalized": "POWER",
+      "char_start": 93,
+      "char_end": 98,
+      "start": 6.0225,
+      "end": 6.3425,
+      "score": 0.7865057180762449
+    },
+    {
+      "word": "TO",
+      "normalized": "TO",
+      "char_start": 99,
+      "char_end": 101,
+      "start": 6.4225,
+      "end": 6.5025,
+      "score": 4.486262866976176e-06
+    },
+    {
+      "word": "TRANSFORM",
+      "normalized": "TRANSFORM",
+      "char_start": 102,
+      "char_end": 111,
+      "start": 6.7425,
+      "end": 6.9825,
+      "score": 0.21222921439477618
+    },
+    {
+      "word": "LIVES",
+      "normalized": "LIVES",
+      "char_start": 112,
+      "char_end": 117,
+      "start": 7.0225,
+      "end": 7.2825,
+      "score": 0.387282093744065
+    }
+  ],
+  "ctc_transcript": "HER FATHER THE BREAD WINTER DIED WHEN SHE WAS BARELY A YEAR OLD PUTTING THE FAMILY IN A DIRE FINANCIAL POSITION HOWEVER DESPITE THEIR POVER",
+  "asr_runs": [
+    {
+      "padding": 0.0,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 0.0,
+              "end": 3.96,
+              "text": " Her father, the breadwinner, died when she was barely a year old, putting the family",
+              "avg_logprob": -0.29196282515400335,
+              "no_speech_prob": 0.012270708568394184,
+              "compression_ratio": 1.2894736842105263,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Her",
+                  "start": 0.0,
+                  "end": 0.16,
+                  "probability": 0.7012292146682739
+                },
+                {
+                  "word": " father,",
+                  "start": 0.16,
+                  "end": 0.52,
+                  "probability": 0.988281786441803
+                },
+                {
+                  "word": " the",
+                  "start": 0.62,
+                  "end": 0.72,
+                  "probability": 0.9849995970726013
+                },
+                {
+                  "word": " breadwinner,",
+                  "start": 0.72,
+                  "end": 1.22,
+                  "probability": 0.981351633866628
+                },
+                {
+                  "word": " died",
+                  "start": 1.36,
+                  "end": 1.48,
+                  "probability": 0.9954126477241516
+                },
+                {
+                  "word": " when",
+                  "start": 1.48,
+                  "end": 1.7,
+                  "probability": 0.9958745837211609
+                },
+                {
+                  "word": " she",
+                  "start": 1.7,
+                  "end": 1.84,
+                  "probability": 0.9903225302696228
+                },
+                {
+                  "word": " was",
+                  "start": 1.84,
+                  "end": 2.0,
+                  "probability": 0.9982348680496216
+                },
+                {
+                  "word": " barely",
+                  "start": 2.0,
+                  "end": 2.28,
+                  "probability": 0.9993313550949097
+                },
+                {
+                  "word": " a",
+                  "start": 2.28,
+                  "end": 2.46,
+                  "probability": 0.9853630065917969
+                },
+                {
+                  "word": " year",
+                  "start": 2.46,
+                  "end": 2.64,
+                  "probability": 0.9885163307189941
+                },
+                {
+                  "word": " old,",
+                  "start": 2.64,
+                  "end": 2.96,
+                  "probability": 0.9902240633964539
+                },
+                {
+                  "word": " putting",
+                  "start": 3.32,
+                  "end": 3.48,
+                  "probability": 0.971911609172821
+                },
+                {
+                  "word": " the",
+                  "start": 3.48,
+                  "end": 3.64,
+                  "probability": 0.9833465814590454
+                },
+                {
+                  "word": " family",
+                  "start": 3.64,
+                  "end": 3.96,
+                  "probability": 0.9975494742393494
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "start": 3.96,
+              "end": 5.5,
+              "text": " in a dire financial position.",
+              "avg_logprob": -0.29196282515400335,
+              "no_speech_prob": 0.012270708568394184,
+              "compression_ratio": 1.2894736842105263,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " in",
+                  "start": 3.96,
+                  "end": 4.1,
+                  "probability": 0.9885813593864441
+                },
+                {
+                  "word": " a",
+                  "start": 4.1,
+                  "end": 4.18,
+                  "probability": 0.9832987189292908
+                },
+                {
+                  "word": " dire",
+                  "start": 4.18,
+                  "end": 4.44,
+                  "probability": 0.994746744632721
+                },
+                {
+                  "word": " financial",
+                  "start": 4.44,
+                  "end": 4.92,
+                  "probability": 0.9088026285171509
+                },
+                {
+                  "word": " position.",
+                  "start": 4.92,
+                  "end": 5.5,
+                  "probability": 0.9985182881355286
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "start": 5.88,
+              "end": 7.26,
+              "text": " However despite their poverty...",
+              "avg_logprob": -0.29196282515400335,
+              "no_speech_prob": 0.012270708568394184,
+              "compression_ratio": 1.2894736842105263,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " However",
+                  "start": 5.88,
+                  "end": 6.2,
+                  "probability": 0.9862006306648254
+                },
+                {
+                  "word": " despite",
+                  "start": 6.2,
+                  "end": 6.68,
+                  "probability": 0.1937161087989807
+                },
+                {
+                  "word": " their",
+                  "start": 6.68,
+                  "end": 6.94,
+                  "probability": 0.9826623201370239
+                },
+                {
+                  "word": " poverty...",
+                  "start": 6.94,
+                  "end": 7.26,
+                  "probability": 0.47806238383054733
+                }
+              ]
+            }
+          ],
+          "asr_text": "Her father, the breadwinner, died when she was barely a year old, putting the family in a dire financial position. However despite their poverty...",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 24,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.2894736842105263
+          },
+          "language": "en",
+          "language_probability": 0.9984567165374756,
+          "all_language_probs": {
+            "en": 0.9984567165374756,
+            "zh": 0.00016926108219195157,
+            "ko": 0.00015117436123546213,
+            "pt": 0.00015040214930195361,
+            "la": 0.00011341543722664937,
+            "nn": 0.00010800245217978954,
+            "ja": 8.864067785907537e-05,
+            "tl": 8.089511538855731e-05,
+            "cy": 7.477245526388288e-05,
+            "ar": 6.802768621128052e-05,
+            "el": 6.77075659041293e-05,
+            "es": 6.689634756185114e-05,
+            "it": 4.582039036904462e-05,
+            "fr": 4.4948676077183336e-05,
+            "tr": 4.1490726289339364e-05,
+            "haw": 3.058292713831179e-05,
+            "pl": 2.2310896383714862e-05,
+            "ru": 1.989767224586103e-05,
+            "de": 1.401195640937658e-05,
+            "nl": 1.2914489161630627e-05,
+            "sv": 1.1688584891089704e-05,
+            "mi": 1.106380750570679e-05,
+            "ms": 1.0631205441313796e-05,
+            "br": 9.702706847747322e-06,
+            "vi": 8.116453500406351e-06,
+            "sw": 7.563390227005584e-06,
+            "bo": 6.4081827986228745e-06,
+            "sn": 6.128648692538263e-06,
+            "jw": 5.6481239880668e-06,
+            "ur": 5.407363460108172e-06,
+            "bn": 5.374116881284863e-06,
+            "he": 4.984085990145104e-06,
+            "hi": 4.672133400163148e-06,
+            "km": 4.545516731013777e-06,
+            "yi": 4.505753622652264e-06,
+            "fa": 4.357906618679408e-06,
+            "ro": 4.069840542797465e-06,
+            "yo": 3.946909146179678e-06,
+            "sl": 3.444900130489259e-06,
+            "fi": 3.4140225579903927e-06,
+            "bs": 3.26535655403859e-06,
+            "af": 3.2630280202283757e-06,
+            "da": 3.2218831620411947e-06,
+            "hu": 2.9748171073151752e-06,
+            "si": 2.8204945010656957e-06,
+            "id": 2.6842344595934264e-06,
+            "no": 2.6069044452015078e-06,
+            "ht": 2.2524116047861753e-06,
+            "th": 2.1437413124658633e-06,
+            "sa": 2.1332036794774467e-06,
+            "mn": 1.6194220506804413e-06,
+            "ta": 1.2936053508383338e-06,
+            "ml": 1.279006482945988e-06,
+            "my": 1.1848283065774012e-06,
+            "ca": 1.1659353731374722e-06,
+            "uk": 1.1340515584379318e-06,
+            "gl": 1.1055426512029953e-06,
+            "hr": 9.682051995696384e-07,
+            "te": 9.051092320078169e-07,
+            "pa": 8.19764807147294e-07,
+            "sq": 7.950958433866617e-07,
+            "bg": 7.808126269992499e-07,
+            "sr": 6.605433213735523e-07,
+            "mt": 6.358510518111871e-07,
+            "cs": 6.30566603376792e-07,
+            "sk": 5.968274194856349e-07,
+            "az": 4.001403226538969e-07,
+            "is": 3.964985637594509e-07,
+            "be": 2.909897602876299e-07,
+            "lt": 2.85268697552965e-07,
+            "ne": 2.696412479963328e-07,
+            "fo": 2.519488191410346e-07,
+            "lv": 2.068085507289652e-07,
+            "oc": 2.0588267091170565e-07,
+            "ka": 1.7984433497986174e-07,
+            "sd": 1.708224459662233e-07,
+            "ps": 1.2091715007045423e-07,
+            "eu": 1.0613770484724228e-07,
+            "hy": 9.642112530627855e-08,
+            "lo": 9.431516190261391e-08,
+            "mk": 8.420207819881398e-08,
+            "gu": 8.05302917683548e-08,
+            "kn": 7.816467473276134e-08,
+            "kk": 6.378459005418335e-08,
+            "mr": 5.124971735881445e-08,
+            "am": 4.5207535492863826e-08,
+            "et": 4.15939425124634e-08,
+            "ln": 3.224864997264376e-08,
+            "so": 2.6713252054832992e-08,
+            "tg": 1.9633539238839148e-08,
+            "as": 9.388149813105429e-09,
+            "lb": 6.894295356829616e-09,
+            "tt": 5.840475214569096e-09,
+            "su": 2.631720175116925e-09,
+            "ha": 1.4982454166201364e-09,
+            "uz": 1.1923224629839524e-09,
+            "ba": 7.013969405278431e-10,
+            "tk": 4.0530764855439827e-10,
+            "mg": 3.988968599877296e-10
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "HER",
+          "normalized": "HER",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.7012292146682739
+        },
+        {
+          "word": "FATHER",
+          "normalized": "FATHER",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 0.16,
+          "end": 0.52,
+          "probability": 0.988281786441803
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 0.62,
+          "end": 0.72,
+          "probability": 0.9849995970726013
+        },
+        {
+          "word": "BREADWINNER",
+          "normalized": "BREADWINNER",
+          "char_start": 1,
+          "char_end": 12,
+          "start": 0.72,
+          "end": 1.22,
+          "probability": 0.981351633866628
+        },
+        {
+          "word": "DIED",
+          "normalized": "DIED",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.36,
+          "end": 1.48,
+          "probability": 0.9954126477241516
+        },
+        {
+          "word": "WHEN",
+          "normalized": "WHEN",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.48,
+          "end": 1.7,
+          "probability": 0.9958745837211609
+        },
+        {
+          "word": "SHE",
+          "normalized": "SHE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 1.7,
+          "end": 1.84,
+          "probability": 0.9903225302696228
+        },
+        {
+          "word": "WAS",
+          "normalized": "WAS",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 1.84,
+          "end": 2.0,
+          "probability": 0.9982348680496216
+        },
+        {
+          "word": "BARELY",
+          "normalized": "BARELY",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 2.0,
+          "end": 2.28,
+          "probability": 0.9993313550949097
+        },
+        {
+          "word": "A",
+          "normalized": "A",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 2.28,
+          "end": 2.46,
+          "probability": 0.9853630065917969
+        },
+        {
+          "word": "YEAR",
+          "normalized": "YEAR",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.46,
+          "end": 2.64,
+          "probability": 0.9885163307189941
+        },
+        {
+          "word": "OLD",
+          "normalized": "OLD",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 2.64,
+          "end": 2.96,
+          "probability": 0.9902240633964539
+        },
+        {
+          "word": "PUTTING",
+          "normalized": "PUTTING",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 3.32,
+          "end": 3.48,
+          "probability": 0.971911609172821
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 3.48,
+          "end": 3.64,
+          "probability": 0.9833465814590454
+        },
+        {
+          "word": "FAMILY",
+          "normalized": "FAMILY",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 3.64,
+          "end": 3.96,
+          "probability": 0.9975494742393494
+        },
+        {
+          "word": "IN",
+          "normalized": "IN",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 3.96,
+          "end": 4.1,
+          "probability": 0.9885813593864441
+        },
+        {
+          "word": "A",
+          "normalized": "A",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 4.1,
+          "end": 4.18,
+          "probability": 0.9832987189292908
+        },
+        {
+          "word": "DIRE",
+          "normalized": "DIRE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 4.18,
+          "end": 4.44,
+          "probability": 0.994746744632721
+        },
+        {
+          "word": "FINANCIAL",
+          "normalized": "FINANCIAL",
+          "char_start": 1,
+          "char_end": 10,
+          "start": 4.44,
+          "end": 4.92,
+          "probability": 0.9088026285171509
+        },
+        {
+          "word": "POSITION",
+          "normalized": "POSITION",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 4.92,
+          "end": 5.5,
+          "probability": 0.9985182881355286
+        },
+        {
+          "word": "HOWEVER",
+          "normalized": "HOWEVER",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 5.88,
+          "end": 6.2,
+          "probability": 0.9862006306648254
+        },
+        {
+          "word": "DESPITE",
+          "normalized": "DESPITE",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 6.2,
+          "end": 6.68,
+          "probability": 0.1937161087989807
+        },
+        {
+          "word": "THEIR",
+          "normalized": "THEIR",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 6.68,
+          "end": 6.94,
+          "probability": 0.9826623201370239
+        },
+        {
+          "word": "POVERTY",
+          "normalized": "POVERTY",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 6.94,
+          "end": 7.26,
+          "probability": 0.47806238383054733
+        }
+      ],
+      "text": "Her father, the breadwinner, died when she was barely a year old, putting the family in a dire financial position. However despite their poverty...",
+      "language": "en",
+      "language_probability": 0.9984567165374756
+    },
+    {
+      "padding": 0.5,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 0.0,
+              "end": 4.6,
+              "text": " Her father, the breadwinner, died when she was barely a year old, putting the family in",
+              "avg_logprob": -0.2922439479058789,
+              "no_speech_prob": 0.07807505130767822,
+              "compression_ratio": 1.2,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Her",
+                  "start": 0.0,
+                  "end": 0.66,
+                  "probability": 0.6908487677574158
+                },
+                {
+                  "word": " father,",
+                  "start": 0.66,
+                  "end": 1.02,
+                  "probability": 0.9930962920188904
+                },
+                {
+                  "word": " the",
+                  "start": 1.14,
+                  "end": 1.22,
+                  "probability": 0.9815903306007385
+                },
+                {
+                  "word": " breadwinner,",
+                  "start": 1.22,
+                  "end": 1.72,
+                  "probability": 0.9778483311335245
+                },
+                {
+                  "word": " died",
+                  "start": 1.86,
+                  "end": 2.0,
+                  "probability": 0.9960236549377441
+                },
+                {
+                  "word": " when",
+                  "start": 2.0,
+                  "end": 2.2,
+                  "probability": 0.9966832995414734
+                },
+                {
+                  "word": " she",
+                  "start": 2.2,
+                  "end": 2.34,
+                  "probability": 0.9931421279907227
+                },
+                {
+                  "word": " was",
+                  "start": 2.34,
+                  "end": 2.5,
+                  "probability": 0.9982190728187561
+                },
+                {
+                  "word": " barely",
+                  "start": 2.5,
+                  "end": 2.78,
+                  "probability": 0.9993482232093811
+                },
+                {
+                  "word": " a",
+                  "start": 2.78,
+                  "end": 2.96,
+                  "probability": 0.9893211126327515
+                },
+                {
+                  "word": " year",
+                  "start": 2.96,
+                  "end": 3.14,
+                  "probability": 0.9916307330131531
+                },
+                {
+                  "word": " old,",
+                  "start": 3.14,
+                  "end": 3.48,
+                  "probability": 0.9891431927680969
+                },
+                {
+                  "word": " putting",
+                  "start": 3.82,
+                  "end": 3.98,
+                  "probability": 0.9765768051147461
+                },
+                {
+                  "word": " the",
+                  "start": 3.98,
+                  "end": 4.14,
+                  "probability": 0.9851610660552979
+                },
+                {
+                  "word": " family",
+                  "start": 4.14,
+                  "end": 4.46,
+                  "probability": 0.9981503486633301
+                },
+                {
+                  "word": " in",
+                  "start": 4.46,
+                  "end": 4.6,
+                  "probability": 0.981429398059845
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "start": 4.6,
+              "end": 6.0,
+              "text": " a dire financial position.",
+              "avg_logprob": -0.2922439479058789,
+              "no_speech_prob": 0.07807505130767822,
+              "compression_ratio": 1.2,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " a",
+                  "start": 4.6,
+                  "end": 4.68,
+                  "probability": 0.9890688061714172
+                },
+                {
+                  "word": " dire",
+                  "start": 4.68,
+                  "end": 4.94,
+                  "probability": 0.991477906703949
+                },
+                {
+                  "word": " financial",
+                  "start": 4.94,
+                  "end": 5.42,
+                  "probability": 0.9452917575836182
+                },
+                {
+                  "word": " position.",
+                  "start": 5.42,
+                  "end": 6.0,
+                  "probability": 0.9992496371269226
+                }
+              ]
+            }
+          ],
+          "asr_text": "Her father, the breadwinner, died when she was barely a year old, putting the family in a dire financial position.",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 20,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.2
+          },
+          "language": "en",
+          "language_probability": 0.9949653744697571,
+          "all_language_probs": {
+            "en": 0.9949653744697571,
+            "zh": 0.0010770679218694568,
+            "cy": 0.00047243002336472273,
+            "pt": 0.0003539343015290797,
+            "es": 0.00032039187499321997,
+            "ko": 0.00031033786945044994,
+            "la": 0.0002533875231165439,
+            "nn": 0.0002334880700800568,
+            "ar": 0.00018892523075919598,
+            "tl": 0.00018866616301238537,
+            "ja": 0.00018130596436094493,
+            "el": 0.00017291544645559043,
+            "fr": 0.0001562056568218395,
+            "it": 0.00012250740837771446,
+            "tr": 9.297430369770154e-05,
+            "ru": 9.068458894034848e-05,
+            "haw": 8.4681436419487e-05,
+            "de": 5.598943243967369e-05,
+            "nl": 4.8136596888070926e-05,
+            "vi": 4.779567098012194e-05,
+            "br": 4.637359597836621e-05,
+            "mi": 4.566487405099906e-05,
+            "pl": 3.6746896512340754e-05,
+            "ms": 3.140776607324369e-05,
+            "sn": 2.6113324565812945e-05,
+            "jw": 2.368179411860183e-05,
+            "fa": 1.9847657313221134e-05,
+            "ro": 1.8835000446415506e-05,
+            "hi": 1.8065689801005647e-05,
+            "sl": 1.745966073940508e-05,
+            "yo": 1.7385540559189394e-05,
+            "hu": 1.7214613762916997e-05,
+            "km": 1.602066186023876e-05,
+            "sv": 1.5960335076670162e-05,
+            "he": 1.5254081517923623e-05,
+            "bo": 1.3533068340620957e-05,
+            "sw": 1.3295980352268089e-05,
+            "ur": 1.262759087694576e-05,
+            "af": 1.0858695532078855e-05,
+            "bs": 1.011976655718172e-05,
+            "bn": 1.0058533916890156e-05,
+            "yi": 9.923360266839154e-06,
+            "sa": 9.041080375027377e-06,
+            "si": 8.33310969028389e-06,
+            "bg": 8.184332727978472e-06,
+            "te": 8.089137736533303e-06,
+            "th": 7.662432835786603e-06,
+            "id": 7.656582056370098e-06,
+            "ml": 7.26068810763536e-06,
+            "gl": 6.968160050746519e-06,
+            "da": 6.518607733596582e-06,
+            "ta": 6.481277978309663e-06,
+            "fi": 6.075251349102473e-06,
+            "sq": 4.951590199198108e-06,
+            "my": 4.909202289127279e-06,
+            "ca": 4.4962803258385975e-06,
+            "hr": 3.7252336824167287e-06,
+            "ht": 3.5141915759595577e-06,
+            "mn": 3.3514745609863894e-06,
+            "no": 3.0396120109799085e-06,
+            "uk": 2.8175722945888992e-06,
+            "sr": 2.757799620667356e-06,
+            "pa": 1.8717526018008357e-06,
+            "is": 1.7785854424801073e-06,
+            "cs": 1.7270597254537279e-06,
+            "az": 1.4831528005743166e-06,
+            "sk": 1.343445774182328e-06,
+            "mt": 1.25238329928834e-06,
+            "oc": 1.038787104334915e-06,
+            "lv": 9.986431450670352e-07,
+            "be": 9.91993942989211e-07,
+            "lt": 8.745487320993561e-07,
+            "fo": 8.464695611110074e-07,
+            "ne": 8.07726166840439e-07,
+            "ka": 6.887619292683667e-07,
+            "eu": 6.37664300029428e-07,
+            "hy": 5.558350153478386e-07,
+            "mk": 5.304021897245548e-07,
+            "ps": 4.949430376655073e-07,
+            "kn": 4.132533604206401e-07,
+            "sd": 2.868247293008608e-07,
+            "lo": 2.8131003659837006e-07,
+            "kk": 2.733916346642218e-07,
+            "mr": 2.2848477954084956e-07,
+            "gu": 2.0201514416839927e-07,
+            "am": 2.0085541052594635e-07,
+            "et": 1.9567117703900294e-07,
+            "ln": 9.994163008286705e-08,
+            "so": 9.779197540638052e-08,
+            "tg": 5.8643383482603895e-08,
+            "as": 2.3824537009886626e-08,
+            "tt": 2.044996705308222e-08,
+            "lb": 1.6439720695871074e-08,
+            "su": 7.5558661549735e-09,
+            "ha": 5.171429062755806e-09,
+            "uz": 3.9482883629204935e-09,
+            "ba": 1.699709262226179e-09,
+            "mg": 1.2160348283885014e-09,
+            "tk": 1.0204865841245692e-09
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "HER",
+          "normalized": "HER",
+          "char_start": 1,
+          "char_end": 4,
+          "start": -0.5,
+          "end": 0.16000000000000003,
+          "probability": 0.6908487677574158
+        },
+        {
+          "word": "FATHER",
+          "normalized": "FATHER",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 0.16000000000000003,
+          "end": 0.52,
+          "probability": 0.9930962920188904
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 0.6399999999999999,
+          "end": 0.72,
+          "probability": 0.9815903306007385
+        },
+        {
+          "word": "BREADWINNER",
+          "normalized": "BREADWINNER",
+          "char_start": 1,
+          "char_end": 12,
+          "start": 0.72,
+          "end": 1.22,
+          "probability": 0.9778483311335245
+        },
+        {
+          "word": "DIED",
+          "normalized": "DIED",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.36,
+          "end": 1.5,
+          "probability": 0.9960236549377441
+        },
+        {
+          "word": "WHEN",
+          "normalized": "WHEN",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.5,
+          "end": 1.7000000000000002,
+          "probability": 0.9966832995414734
+        },
+        {
+          "word": "SHE",
+          "normalized": "SHE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 1.7000000000000002,
+          "end": 1.8399999999999999,
+          "probability": 0.9931421279907227
+        },
+        {
+          "word": "WAS",
+          "normalized": "WAS",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 1.8399999999999999,
+          "end": 2.0,
+          "probability": 0.9982190728187561
+        },
+        {
+          "word": "BARELY",
+          "normalized": "BARELY",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 2.0,
+          "end": 2.28,
+          "probability": 0.9993482232093811
+        },
+        {
+          "word": "A",
+          "normalized": "A",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 2.28,
+          "end": 2.46,
+          "probability": 0.9893211126327515
+        },
+        {
+          "word": "YEAR",
+          "normalized": "YEAR",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.46,
+          "end": 2.64,
+          "probability": 0.9916307330131531
+        },
+        {
+          "word": "OLD",
+          "normalized": "OLD",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 2.64,
+          "end": 2.98,
+          "probability": 0.9891431927680969
+        },
+        {
+          "word": "PUTTING",
+          "normalized": "PUTTING",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 3.32,
+          "end": 3.48,
+          "probability": 0.9765768051147461
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 3.48,
+          "end": 3.6399999999999997,
+          "probability": 0.9851610660552979
+        },
+        {
+          "word": "FAMILY",
+          "normalized": "FAMILY",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 3.6399999999999997,
+          "end": 3.96,
+          "probability": 0.9981503486633301
+        },
+        {
+          "word": "IN",
+          "normalized": "IN",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 3.96,
+          "end": 4.1,
+          "probability": 0.981429398059845
+        },
+        {
+          "word": "A",
+          "normalized": "A",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 4.1,
+          "end": 4.18,
+          "probability": 0.9890688061714172
+        },
+        {
+          "word": "DIRE",
+          "normalized": "DIRE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 4.18,
+          "end": 4.44,
+          "probability": 0.991477906703949
+        },
+        {
+          "word": "FINANCIAL",
+          "normalized": "FINANCIAL",
+          "char_start": 1,
+          "char_end": 10,
+          "start": 4.44,
+          "end": 4.92,
+          "probability": 0.9452917575836182
+        },
+        {
+          "word": "POSITION",
+          "normalized": "POSITION",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 4.92,
+          "end": 5.5,
+          "probability": 0.9992496371269226
+        }
+      ],
+      "text": "Her father, the breadwinner, died when she was barely a year old, putting the family in a dire financial position.",
+      "language": "en",
+      "language_probability": 0.9949653744697571
+    },
+    {
+      "padding": 1.0,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 0.7599999999999996,
+              "end": 5.1,
+              "text": " Her father, the breadwinner, died when she was barely a year old, putting the family in",
+              "avg_logprob": -0.3015646242326306,
+              "no_speech_prob": 0.09240368008613586,
+              "compression_ratio": 1.2,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " Her",
+                  "start": 0.7599999999999996,
+                  "end": 1.16,
+                  "probability": 0.7285202741622925
+                },
+                {
+                  "word": " father,",
+                  "start": 1.16,
+                  "end": 1.52,
+                  "probability": 0.9922263622283936
+                },
+                {
+                  "word": " the",
+                  "start": 1.64,
+                  "end": 1.72,
+                  "probability": 0.9734864830970764
+                },
+                {
+                  "word": " breadwinner,",
+                  "start": 1.72,
+                  "end": 2.22,
+                  "probability": 0.9809706012407938
+                },
+                {
+                  "word": " died",
+                  "start": 2.36,
+                  "end": 2.5,
+                  "probability": 0.9962444305419922
+                },
+                {
+                  "word": " when",
+                  "start": 2.5,
+                  "end": 2.7,
+                  "probability": 0.9968122839927673
+                },
+                {
+                  "word": " she",
+                  "start": 2.7,
+                  "end": 2.84,
+                  "probability": 0.9928336143493652
+                },
+                {
+                  "word": " was",
+                  "start": 2.84,
+                  "end": 3.0,
+                  "probability": 0.9977349042892456
+                },
+                {
+                  "word": " barely",
+                  "start": 3.0,
+                  "end": 3.26,
+                  "probability": 0.9992056488990784
+                },
+                {
+                  "word": " a",
+                  "start": 3.26,
+                  "end": 3.46,
+                  "probability": 0.991617739200592
+                },
+                {
+                  "word": " year",
+                  "start": 3.46,
+                  "end": 3.64,
+                  "probability": 0.993488073348999
+                },
+                {
+                  "word": " old,",
+                  "start": 3.64,
+                  "end": 3.98,
+                  "probability": 0.9877567291259766
+                },
+                {
+                  "word": " putting",
+                  "start": 4.32,
+                  "end": 4.48,
+                  "probability": 0.9779773950576782
+                },
+                {
+                  "word": " the",
+                  "start": 4.48,
+                  "end": 4.64,
+                  "probability": 0.9880152344703674
+                },
+                {
+                  "word": " family",
+                  "start": 4.64,
+                  "end": 4.96,
+                  "probability": 0.9979914426803589
+                },
+                {
+                  "word": " in",
+                  "start": 4.96,
+                  "end": 5.1,
+                  "probability": 0.985428512096405
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "start": 5.1,
+              "end": 6.5,
+              "text": " a dire financial position.",
+              "avg_logprob": -0.3015646242326306,
+              "no_speech_prob": 0.09240368008613586,
+              "compression_ratio": 1.2,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " a",
+                  "start": 5.1,
+                  "end": 5.18,
+                  "probability": 0.9822672009468079
+                },
+                {
+                  "word": " dire",
+                  "start": 5.18,
+                  "end": 5.44,
+                  "probability": 0.9925547242164612
+                },
+                {
+                  "word": " financial",
+                  "start": 5.44,
+                  "end": 5.94,
+                  "probability": 0.9635443091392517
+                },
+                {
+                  "word": " position.",
+                  "start": 5.94,
+                  "end": 6.5,
+                  "probability": 0.9992842078208923
+                }
+              ]
+            }
+          ],
+          "asr_text": "Her father, the breadwinner, died when she was barely a year old, putting the family in a dire financial position.",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 20,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.2
+          },
+          "language": "en",
+          "language_probability": 0.994277834892273,
+          "all_language_probs": {
+            "en": 0.994277834892273,
+            "zh": 0.001215907745063305,
+            "cy": 0.0004975667106918991,
+            "pt": 0.00048641199828125536,
+            "ko": 0.00043076087604276836,
+            "es": 0.00030226039234548807,
+            "la": 0.0002824355033226311,
+            "nn": 0.00024714021128602326,
+            "it": 0.00021411631314549595,
+            "ja": 0.0001985956187127158,
+            "tl": 0.00017704727360978723,
+            "ar": 0.00016797320859041065,
+            "el": 0.00015131082909647375,
+            "ru": 0.00014724281209055334,
+            "fr": 0.00012876017717644572,
+            "haw": 0.00010216997907264158,
+            "de": 9.373015927849337e-05,
+            "vi": 7.493351586163044e-05,
+            "tr": 6.670301081612706e-05,
+            "mi": 6.376516830641776e-05,
+            "pl": 6.111906259320676e-05,
+            "nl": 5.9486257669050246e-05,
+            "br": 4.809044548892416e-05,
+            "ms": 4.0992839785758406e-05,
+            "jw": 3.5078017390333116e-05,
+            "sn": 2.6073412300320342e-05,
+            "hi": 2.424510421406012e-05,
+            "sv": 2.345286338822916e-05,
+            "km": 2.295631384185981e-05,
+            "fa": 2.1021185602876358e-05,
+            "sl": 1.9592573153204285e-05,
+            "ro": 1.950249497895129e-05,
+            "hu": 1.6857782611623406e-05,
+            "he": 1.4942974303266965e-05,
+            "yo": 1.4494060451397672e-05,
+            "sw": 1.2772154150297865e-05,
+            "bn": 1.2073995094397105e-05,
+            "bo": 1.1816999176517129e-05,
+            "ur": 1.1474879102024715e-05,
+            "bs": 1.0928082701866515e-05,
+            "si": 1.0711125469242688e-05,
+            "id": 1.0629240932757966e-05,
+            "th": 1.0565851880528498e-05,
+            "sa": 9.025058716360945e-06,
+            "yi": 8.256482033175416e-06,
+            "te": 8.031663128349464e-06,
+            "af": 7.985097909113392e-06,
+            "fi": 7.798658771207556e-06,
+            "bg": 7.76485467213206e-06,
+            "da": 6.7444857450027484e-06,
+            "ta": 6.6900852289109025e-06,
+            "gl": 6.548722922161687e-06,
+            "ml": 6.260770533117466e-06,
+            "my": 5.2868499551550485e-06,
+            "hr": 5.06526475874125e-06,
+            "ca": 4.88153227706789e-06,
+            "uk": 4.575758339342428e-06,
+            "sq": 4.0752706809144e-06,
+            "cs": 3.2481041216669837e-06,
+            "ht": 3.0196792977221776e-06,
+            "no": 3.003638312293333e-06,
+            "sr": 2.8495783226389904e-06,
+            "mn": 2.748036422417499e-06,
+            "sk": 2.1424682472570566e-06,
+            "pa": 2.036389332715771e-06,
+            "be": 1.6303952179441694e-06,
+            "az": 1.499617383160512e-06,
+            "is": 1.4772214171898668e-06,
+            "lv": 1.4657591691502603e-06,
+            "oc": 1.1078711850132095e-06,
+            "fo": 1.034501565300161e-06,
+            "ne": 9.724852816361818e-07,
+            "mt": 8.496027703586151e-07,
+            "lt": 8.47413900828542e-07,
+            "ka": 7.939268584777892e-07,
+            "hy": 6.369247671500489e-07,
+            "ps": 5.712090569431894e-07,
+            "mk": 5.46993817351904e-07,
+            "eu": 5.391650574892992e-07,
+            "kn": 3.8189818951650523e-07,
+            "sd": 3.3579681257833727e-07,
+            "lo": 3.2949512274171866e-07,
+            "mr": 3.1013743750918366e-07,
+            "kk": 2.5509677925583674e-07,
+            "gu": 2.0766850639120094e-07,
+            "et": 1.7649456651724904e-07,
+            "am": 1.7468772739448468e-07,
+            "ln": 8.916800453562246e-08,
+            "so": 8.566195219827932e-08,
+            "tg": 5.591795826376256e-08,
+            "as": 3.1322233695618706e-08,
+            "tt": 1.9201497281073898e-08,
+            "lb": 1.8098310405889606e-08,
+            "su": 8.632833115029825e-09,
+            "ha": 5.278151693488553e-09,
+            "uz": 3.422584882173396e-09,
+            "ba": 1.7308233735136014e-09,
+            "mg": 1.2317652453575079e-09,
+            "tk": 1.052933740197659e-09
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "HER",
+          "normalized": "HER",
+          "char_start": 1,
+          "char_end": 4,
+          "start": -0.24000000000000044,
+          "end": 0.15999999999999992,
+          "probability": 0.7285202741622925
+        },
+        {
+          "word": "FATHER",
+          "normalized": "FATHER",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 0.15999999999999992,
+          "end": 0.52,
+          "probability": 0.9922263622283936
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 0.6399999999999999,
+          "end": 0.72,
+          "probability": 0.9734864830970764
+        },
+        {
+          "word": "BREADWINNER",
+          "normalized": "BREADWINNER",
+          "char_start": 1,
+          "char_end": 12,
+          "start": 0.72,
+          "end": 1.2200000000000002,
+          "probability": 0.9809706012407938
+        },
+        {
+          "word": "DIED",
+          "normalized": "DIED",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.3599999999999999,
+          "end": 1.5,
+          "probability": 0.9962444305419922
+        },
+        {
+          "word": "WHEN",
+          "normalized": "WHEN",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 1.5,
+          "end": 1.7000000000000002,
+          "probability": 0.9968122839927673
+        },
+        {
+          "word": "SHE",
+          "normalized": "SHE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 1.7000000000000002,
+          "end": 1.8399999999999999,
+          "probability": 0.9928336143493652
+        },
+        {
+          "word": "WAS",
+          "normalized": "WAS",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 1.8399999999999999,
+          "end": 2.0,
+          "probability": 0.9977349042892456
+        },
+        {
+          "word": "BARELY",
+          "normalized": "BARELY",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 2.0,
+          "end": 2.26,
+          "probability": 0.9992056488990784
+        },
+        {
+          "word": "A",
+          "normalized": "A",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 2.26,
+          "end": 2.46,
+          "probability": 0.991617739200592
+        },
+        {
+          "word": "YEAR",
+          "normalized": "YEAR",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.46,
+          "end": 2.64,
+          "probability": 0.993488073348999
+        },
+        {
+          "word": "OLD",
+          "normalized": "OLD",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 2.64,
+          "end": 2.98,
+          "probability": 0.9877567291259766
+        },
+        {
+          "word": "PUTTING",
+          "normalized": "PUTTING",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 3.3200000000000003,
+          "end": 3.4800000000000004,
+          "probability": 0.9779773950576782
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 3.4800000000000004,
+          "end": 3.6399999999999997,
+          "probability": 0.9880152344703674
+        },
+        {
+          "word": "FAMILY",
+          "normalized": "FAMILY",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 3.6399999999999997,
+          "end": 3.96,
+          "probability": 0.9979914426803589
+        },
+        {
+          "word": "IN",
+          "normalized": "IN",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 3.96,
+          "end": 4.1,
+          "probability": 0.985428512096405
+        },
+        {
+          "word": "A",
+          "normalized": "A",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 4.1,
+          "end": 4.18,
+          "probability": 0.9822672009468079
+        },
+        {
+          "word": "DIRE",
+          "normalized": "DIRE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 4.18,
+          "end": 4.44,
+          "probability": 0.9925547242164612
+        },
+        {
+          "word": "FINANCIAL",
+          "normalized": "FINANCIAL",
+          "char_start": 1,
+          "char_end": 10,
+          "start": 4.44,
+          "end": 4.94,
+          "probability": 0.9635443091392517
+        },
+        {
+          "word": "POSITION",
+          "normalized": "POSITION",
+          "char_start": 1,
+          "char_end": 9,
+          "start": 4.94,
+          "end": 5.5,
+          "probability": 0.9992842078208923
+        }
+      ],
+      "text": "Her father, the breadwinner, died when she was barely a year old, putting the family in a dire financial position.",
+      "language": "en",
+      "language_probability": 0.994277834892273
+    }
+  ],
+  "targets": {
+    "reg": {
+      "status": "unresolved",
+      "word_status": "not_verified",
+      "audio_start": null,
+      "audio_end": null,
+      "frames": [],
+      "reasons": [
+        "run_0:target_text_missing_ambiguous_or_not_in_global_order",
+        "run_1:target_text_missing_ambiguous_or_not_in_global_order",
+        "run_2:target_text_missing_ambiguous_or_not_in_global_order"
+      ],
+      "candidates": [
+        {
+          "passed": false,
+          "reasons": [
+            "target_text_missing_ambiguous_or_not_in_global_order"
+          ],
+          "raw_interval": null,
+          "interval": null,
+          "words": [],
+          "checks": {},
+          "phrase_occurrences": 0
+        },
+        {
+          "passed": false,
+          "reasons": [
+            "target_text_missing_ambiguous_or_not_in_global_order"
+          ],
+          "raw_interval": null,
+          "interval": null,
+          "words": [],
+          "checks": {},
+          "phrase_occurrences": 0
+        },
+        {
+          "passed": false,
+          "reasons": [
+            "target_text_missing_ambiguous_or_not_in_global_order"
+          ],
+          "raw_interval": null,
+          "interval": null,
+          "words": [],
+          "checks": {},
+          "phrase_occurrences": 0
+        }
+      ],
+      "feature_row_source_time_verified": false,
+      "key_text": "in its power to transform",
+      "key_char_start": 86,
+      "key_char_end": 111,
+      "expanded_text": "in its power to transform",
+      "feature_positions": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "cls": {
+      "status": "unresolved",
+      "word_status": "not_verified",
+      "audio_start": null,
+      "audio_end": null,
+      "frames": [],
+      "reasons": [
+        "run_0:target_text_missing_ambiguous_or_not_in_global_order",
+        "run_1:target_text_missing_ambiguous_or_not_in_global_order",
+        "run_2:target_text_missing_ambiguous_or_not_in_global_order"
+      ],
+      "candidates": [
+        {
+          "passed": false,
+          "reasons": [
+            "target_text_missing_ambiguous_or_not_in_global_order"
+          ],
+          "raw_interval": null,
+          "interval": null,
+          "words": [],
+          "checks": {},
+          "phrase_occurrences": 0
+        },
+        {
+          "passed": false,
+          "reasons": [
+            "target_text_missing_ambiguous_or_not_in_global_order"
+          ],
+          "raw_interval": null,
+          "interval": null,
+          "words": [],
+          "checks": {},
+          "phrase_occurrences": 0
+        },
+        {
+          "passed": false,
+          "reasons": [
+            "target_text_missing_ambiguous_or_not_in_global_order"
+          ],
+          "raw_interval": null,
+          "interval": null,
+          "words": [],
+          "checks": {},
+          "phrase_occurrences": 0
+        }
+      ],
+      "feature_row_source_time_verified": false,
+      "key_text": "in its power to transform",
+      "key_char_start": 86,
+      "key_char_end": 111,
+      "expanded_text": "in its power to transform",
+      "feature_positions": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    }
+  },
+  "token_verified": true,
+  "audio_rms": 0.07142192870378494,
+  "scope": "Automatically cross-checked semantic phrase, not original feature pooling time or human-verified accuracy",
+  "global_wer_diagnostic": 1.3529411764705883
+}

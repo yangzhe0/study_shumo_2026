@@ -1,0 +1,2935 @@
+{
+  "id": "03",
+  "video_name": "03.mp4",
+  "video_sha256": "556b83449ac17fd8cb99ed1dcd6f11c287dd6e0198885e88555579f9bcab84f3",
+  "feature_sha256": "237a657ffb78b451b4e504ab8021e6072de404afd83d3b08be1560e98ca62860",
+  "timeline": {
+    "origin": 0.0,
+    "audio_offset": 0.0,
+    "decoded_duration": 9.583,
+    "audio_pts_max_gap": 9.546485268650817e-07,
+    "decoded_duration_error": 6.911564627287703e-06,
+    "video_pts_monotonic": true,
+    "video_frames": 289,
+    "frame_rate_used": false,
+    "passed": true
+  },
+  "vad": [
+    [
+      0.0,
+      9.583
+    ]
+  ],
+  "ctc_words": [
+    {
+      "word": "THERE'S",
+      "normalized": "THERES",
+      "char_start": 0,
+      "char_end": 7,
+      "start": 0.5025,
+      "end": 0.7225,
+      "score": 0.9462063653128487
+    },
+    {
+      "word": "ONE",
+      "normalized": "ONE",
+      "char_start": 8,
+      "char_end": 11,
+      "start": 0.8825,
+      "end": 0.9825,
+      "score": 0.947003960609436
+    },
+    {
+      "word": "LENDER",
+      "normalized": "LENDER",
+      "char_start": 12,
+      "char_end": 18,
+      "start": 1.0425,
+      "end": 1.4025,
+      "score": 0.8508018801609675
+    },
+    {
+      "word": "AT",
+      "normalized": "AT",
+      "char_start": 19,
+      "char_end": 21,
+      "start": 1.5625,
+      "end": 1.6025,
+      "score": 0.9960536062717438
+    },
+    {
+      "word": "THE",
+      "normalized": "THE",
+      "char_start": 22,
+      "char_end": 25,
+      "start": 1.6425,
+      "end": 1.7225,
+      "score": 0.9695114294687907
+    },
+    {
+      "word": "MOMENT",
+      "normalized": "MOMENT",
+      "char_start": 26,
+      "char_end": 32,
+      "start": 1.7825,
+      "end": 2.0825,
+      "score": 0.9613261818885803
+    },
+    {
+      "word": "WHICH",
+      "normalized": "WHICH",
+      "char_start": 33,
+      "char_end": 38,
+      "start": 2.1625,
+      "end": 2.2825,
+      "score": 0.9999181866645813
+    },
+    {
+      "word": "I",
+      "normalized": "I",
+      "char_start": 39,
+      "char_end": 40,
+      "start": 2.3425,
+      "end": 2.3625,
+      "score": 0.9987842440605164
+    },
+    {
+      "word": "THINK",
+      "normalized": "THINK",
+      "char_start": 41,
+      "char_end": 46,
+      "start": 2.4025,
+      "end": 2.5425,
+      "score": 0.9674846291542053
+    },
+    {
+      "word": "IS",
+      "normalized": "IS",
+      "char_start": 47,
+      "char_end": 49,
+      "start": 2.6025,
+      "end": 2.7025,
+      "score": 0.7134290039539337
+    },
+    {
+      "word": "JUST",
+      "normalized": "JUST",
+      "char_start": 50,
+      "char_end": 54,
+      "start": 2.7225,
+      "end": 2.8825,
+      "score": 0.9586935490369797
+    },
+    {
+      "word": "BANKWEST",
+      "normalized": "BANKWEST",
+      "char_start": 55,
+      "char_end": 63,
+      "start": 3.0025,
+      "end": 3.6825,
+      "score": 0.9942744374275208
+    },
+    {
+      "word": "WHO",
+      "normalized": "WHO",
+      "char_start": 64,
+      "char_end": 67,
+      "start": 4.1025,
+      "end": 4.2425,
+      "score": 0.9961700836817423
+    },
+    {
+      "word": "DON'T",
+      "normalized": "DONT",
+      "char_start": 68,
+      "char_end": 73,
+      "start": 4.5225,
+      "end": 4.7425,
+      "score": 0.9858561396598816
+    },
+    {
+      "word": "TAKE",
+      "normalized": "TAKE",
+      "char_start": 74,
+      "char_end": 78,
+      "start": 4.8025,
+      "end": 4.9825,
+      "score": 0.9972071349620819
+    },
+    {
+      "word": "RENTAL",
+      "normalized": "RENTAL",
+      "char_start": 79,
+      "char_end": 85,
+      "start": 5.1425,
+      "end": 5.3825,
+      "score": 0.8308734130114317
+    },
+    {
+      "word": "INCOME",
+      "normalized": "INCOME",
+      "char_start": 86,
+      "char_end": 92,
+      "start": 5.4825,
+      "end": 5.7825,
+      "score": 0.9571965436140696
+    },
+    {
+      "word": "INTO",
+      "normalized": "INTO",
+      "char_start": 93,
+      "char_end": 97,
+      "start": 5.9025,
+      "end": 6.1225,
+      "score": 0.9817065000534058
+    },
+    {
+      "word": "ACCOUNT",
+      "normalized": "ACCOUNT",
+      "char_start": 98,
+      "char_end": 105,
+      "start": 6.2225,
+      "end": 6.5225,
+      "score": 0.9567737919943673
+    },
+    {
+      "word": "THEY",
+      "normalized": "THEY",
+      "char_start": 107,
+      "char_end": 111,
+      "start": 6.8225,
+      "end": 6.9625,
+      "score": 0.942681759595871
+    },
+    {
+      "word": "TAKE",
+      "normalized": "TAKE",
+      "char_start": 112,
+      "char_end": 116,
+      "start": 7.0425,
+      "end": 7.2225,
+      "score": 0.9486441016197205
+    },
+    {
+      "word": "RENTAL",
+      "normalized": "RENTAL",
+      "char_start": 117,
+      "char_end": 123,
+      "start": 7.5025,
+      "end": 7.8025,
+      "score": 0.8195366474489371
+    },
+    {
+      "word": "YIELD",
+      "normalized": "YIELD",
+      "char_start": 124,
+      "char_end": 129,
+      "start": 7.9825,
+      "end": 8.3425,
+      "score": 0.9543442368507385
+    },
+    {
+      "word": "INTO",
+      "normalized": "INTO",
+      "char_start": 130,
+      "char_end": 134,
+      "start": 8.4625,
+      "end": 8.6225,
+      "score": 0.9991894960403442
+    },
+    {
+      "word": "ACCOUNT",
+      "normalized": "ACCOUNT",
+      "char_start": 135,
+      "char_end": 142,
+      "start": 8.7025,
+      "end": 9.0025,
+      "score": 0.9669826541628156
+    }
+  ],
+  "ctc_transcript": "OUNT THERE'S ONE LENDAR AT THE MOMENT WHICH I THINK ITS JUST BANK WEST WHO DON'T TAKE RENTEL INCOME INTO ACCOUNT THEY TAKE RENTEL YIELD INTO ACCOUNT SO THAT",
+  "asr_runs": [
+    {
+      "padding": 0.0,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 0.0,
+              "end": 6.44,
+              "text": " There's one lender at the moment which I think is just bank west who don't take rental income into account",
+              "avg_logprob": -0.2745318081643846,
+              "no_speech_prob": 0.12688186764717102,
+              "compression_ratio": 1.3727272727272728,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " There's",
+                  "start": 0.0,
+                  "end": 0.72,
+                  "probability": 0.6317393481731415
+                },
+                {
+                  "word": " one",
+                  "start": 0.72,
+                  "end": 0.94,
+                  "probability": 0.9805639386177063
+                },
+                {
+                  "word": " lender",
+                  "start": 0.94,
+                  "end": 1.28,
+                  "probability": 0.735835075378418
+                },
+                {
+                  "word": " at",
+                  "start": 1.28,
+                  "end": 1.6,
+                  "probability": 0.935792863368988
+                },
+                {
+                  "word": " the",
+                  "start": 1.6,
+                  "end": 1.72,
+                  "probability": 0.988670825958252
+                },
+                {
+                  "word": " moment",
+                  "start": 1.72,
+                  "end": 2.02,
+                  "probability": 0.9990423321723938
+                },
+                {
+                  "word": " which",
+                  "start": 2.02,
+                  "end": 2.3,
+                  "probability": 0.49842923879623413
+                },
+                {
+                  "word": " I",
+                  "start": 2.3,
+                  "end": 2.38,
+                  "probability": 0.9238311648368835
+                },
+                {
+                  "word": " think",
+                  "start": 2.38,
+                  "end": 2.5,
+                  "probability": 0.9983409643173218
+                },
+                {
+                  "word": " is",
+                  "start": 2.5,
+                  "end": 2.68,
+                  "probability": 0.9642132520675659
+                },
+                {
+                  "word": " just",
+                  "start": 2.68,
+                  "end": 2.84,
+                  "probability": 0.9931743741035461
+                },
+                {
+                  "word": " bank",
+                  "start": 2.84,
+                  "end": 3.16,
+                  "probability": 0.6947829127311707
+                },
+                {
+                  "word": " west",
+                  "start": 3.16,
+                  "end": 3.72,
+                  "probability": 0.35925325751304626
+                },
+                {
+                  "word": " who",
+                  "start": 3.72,
+                  "end": 4.22,
+                  "probability": 0.7965238094329834
+                },
+                {
+                  "word": " don't",
+                  "start": 4.22,
+                  "end": 4.78,
+                  "probability": 0.9860394597053528
+                },
+                {
+                  "word": " take",
+                  "start": 4.78,
+                  "end": 4.98,
+                  "probability": 0.9933713674545288
+                },
+                {
+                  "word": " rental",
+                  "start": 4.98,
+                  "end": 5.34,
+                  "probability": 0.9797731637954712
+                },
+                {
+                  "word": " income",
+                  "start": 5.34,
+                  "end": 5.64,
+                  "probability": 0.9914207458496094
+                },
+                {
+                  "word": " into",
+                  "start": 5.64,
+                  "end": 6.08,
+                  "probability": 0.9848800897598267
+                },
+                {
+                  "word": " account",
+                  "start": 6.08,
+                  "end": 6.44,
+                  "probability": 0.9867337942123413
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "start": 6.44,
+              "end": 9.56,
+              "text": " They take rental yield into account. So that",
+              "avg_logprob": -0.2745318081643846,
+              "no_speech_prob": 0.12688186764717102,
+              "compression_ratio": 1.3727272727272728,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " They",
+                  "start": 6.44,
+                  "end": 6.92,
+                  "probability": 0.057643599808216095
+                },
+                {
+                  "word": " take",
+                  "start": 6.92,
+                  "end": 7.24,
+                  "probability": 0.9948004484176636
+                },
+                {
+                  "word": " rental",
+                  "start": 7.24,
+                  "end": 7.74,
+                  "probability": 0.986868679523468
+                },
+                {
+                  "word": " yield",
+                  "start": 7.74,
+                  "end": 8.24,
+                  "probability": 0.9727557897567749
+                },
+                {
+                  "word": " into",
+                  "start": 8.24,
+                  "end": 8.58,
+                  "probability": 0.987774670124054
+                },
+                {
+                  "word": " account.",
+                  "start": 8.58,
+                  "end": 8.96,
+                  "probability": 0.992341160774231
+                },
+                {
+                  "word": " So",
+                  "start": 9.1,
+                  "end": 9.42,
+                  "probability": 0.9422513842582703
+                },
+                {
+                  "word": " that",
+                  "start": 9.42,
+                  "end": 9.56,
+                  "probability": 0.6872437000274658
+                }
+              ]
+            }
+          ],
+          "asr_text": "There's one lender at the moment which I think is just bank west who don't take rental income into account They take rental yield into account. So that",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 28,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.3727272727272728
+          },
+          "language": "en",
+          "language_probability": 0.9981911778450012,
+          "all_language_probs": {
+            "en": 0.9981911778450012,
+            "ja": 0.00023892938042990863,
+            "cy": 0.00023464305559173226,
+            "ko": 0.00018532713875174522,
+            "pt": 0.00016923897783271968,
+            "mi": 0.00015813215577509254,
+            "zh": 0.00014154828386381269,
+            "es": 0.00010157249198528007,
+            "la": 6.264285912038758e-05,
+            "fr": 5.198508006287739e-05,
+            "nn": 4.774250919581391e-05,
+            "nl": 4.603339039022103e-05,
+            "de": 4.571533645503223e-05,
+            "it": 4.0066046494757757e-05,
+            "vi": 3.992179699707776e-05,
+            "hi": 3.1964249501470476e-05,
+            "ms": 2.8544129236252047e-05,
+            "ru": 2.45143619395094e-05,
+            "el": 1.6387513824156485e-05,
+            "haw": 1.393422826367896e-05,
+            "pl": 1.3698274415219203e-05,
+            "tr": 1.2316407264734153e-05,
+            "ur": 1.15653629109147e-05,
+            "km": 1.0371495591243729e-05,
+            "ar": 7.571538844786119e-06,
+            "tl": 6.745295650034677e-06,
+            "fi": 5.609218533209059e-06,
+            "jw": 5.576267085416475e-06,
+            "sv": 5.356479505280731e-06,
+            "af": 5.137338121130597e-06,
+            "th": 4.850458935834467e-06,
+            "ta": 4.320926564105321e-06,
+            "sw": 4.102911589143332e-06,
+            "id": 4.09719086746918e-06,
+            "sa": 2.104612804032513e-06,
+            "bo": 2.0248241980880266e-06,
+            "hu": 1.8769239886751166e-06,
+            "cs": 1.7479162579547847e-06,
+            "ml": 1.7419421283193515e-06,
+            "da": 1.6980189911919297e-06,
+            "br": 1.6099043023132253e-06,
+            "bn": 1.4305395552582922e-06,
+            "my": 1.1953666216868442e-06,
+            "sl": 1.1869296940858476e-06,
+            "sn": 1.0180688150285278e-06,
+            "si": 9.435408969693526e-07,
+            "he": 9.049573463926208e-07,
+            "yo": 8.467376915177738e-07,
+            "uk": 8.239793487518909e-07,
+            "no": 7.65805395985808e-07,
+            "ht": 6.100532914388168e-07,
+            "fa": 5.476906039802998e-07,
+            "te": 4.65409414118767e-07,
+            "lv": 4.558394550713274e-07,
+            "yi": 4.244128319896845e-07,
+            "gl": 3.743123500044021e-07,
+            "ro": 3.724390182924253e-07,
+            "ca": 3.257511025367421e-07,
+            "sk": 3.1909303288557567e-07,
+            "bg": 2.7598323981692374e-07,
+            "bs": 2.5378619739058195e-07,
+            "is": 2.371322977978707e-07,
+            "pa": 2.203507420972528e-07,
+            "lt": 2.149171081100576e-07,
+            "hr": 1.9163071840466728e-07,
+            "be": 1.811498293591285e-07,
+            "eu": 1.7048166967015277e-07,
+            "az": 1.6730531626762968e-07,
+            "mn": 1.4719849161792808e-07,
+            "sq": 8.138086116105114e-08,
+            "ne": 7.174387661734727e-08,
+            "fo": 6.694488519087827e-08,
+            "hy": 6.64794299609639e-08,
+            "oc": 6.644228278673836e-08,
+            "sr": 5.999390140232208e-08,
+            "mt": 5.9459392076632867e-08,
+            "kn": 4.8442686306771066e-08,
+            "sd": 4.185366009323843e-08,
+            "ka": 3.422681160714092e-08,
+            "et": 2.519345621010416e-08,
+            "kk": 2.3777689150961123e-08,
+            "gu": 2.3509054258852302e-08,
+            "mk": 2.2004320143764744e-08,
+            "lo": 2.1913391989869524e-08,
+            "mr": 1.9876249979233762e-08,
+            "ps": 1.918866487926607e-08,
+            "am": 8.194966483188182e-09,
+            "as": 4.201969439066033e-09,
+            "ln": 3.989812036309104e-09,
+            "lb": 2.049900693634754e-09,
+            "so": 1.952119133008523e-09,
+            "tt": 1.7037894428639788e-09,
+            "tg": 1.4871689435480562e-09,
+            "su": 9.34848642941688e-10,
+            "ha": 4.665423047889306e-10,
+            "uz": 1.972794844151693e-10,
+            "ba": 1.6605691821602875e-10,
+            "mg": 1.5901029104536946e-10,
+            "tk": 8.923736749544275e-11
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "THERE'S",
+          "normalized": "THERES",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 0.0,
+          "end": 0.72,
+          "probability": 0.6317393481731415
+        },
+        {
+          "word": "ONE",
+          "normalized": "ONE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 0.72,
+          "end": 0.94,
+          "probability": 0.9805639386177063
+        },
+        {
+          "word": "LENDER",
+          "normalized": "LENDER",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 0.94,
+          "end": 1.28,
+          "probability": 0.735835075378418
+        },
+        {
+          "word": "AT",
+          "normalized": "AT",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 1.28,
+          "end": 1.6,
+          "probability": 0.935792863368988
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 1.6,
+          "end": 1.72,
+          "probability": 0.988670825958252
+        },
+        {
+          "word": "MOMENT",
+          "normalized": "MOMENT",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 1.72,
+          "end": 2.02,
+          "probability": 0.9990423321723938
+        },
+        {
+          "word": "WHICH",
+          "normalized": "WHICH",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 2.02,
+          "end": 2.3,
+          "probability": 0.49842923879623413
+        },
+        {
+          "word": "I",
+          "normalized": "I",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 2.3,
+          "end": 2.38,
+          "probability": 0.9238311648368835
+        },
+        {
+          "word": "THINK",
+          "normalized": "THINK",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 2.38,
+          "end": 2.5,
+          "probability": 0.9983409643173218
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 2.5,
+          "end": 2.68,
+          "probability": 0.9642132520675659
+        },
+        {
+          "word": "JUST",
+          "normalized": "JUST",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.68,
+          "end": 2.84,
+          "probability": 0.9931743741035461
+        },
+        {
+          "word": "BANK",
+          "normalized": "BANK",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.84,
+          "end": 3.16,
+          "probability": 0.6947829127311707
+        },
+        {
+          "word": "WEST",
+          "normalized": "WEST",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 3.16,
+          "end": 3.72,
+          "probability": 0.35925325751304626
+        },
+        {
+          "word": "WHO",
+          "normalized": "WHO",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 3.72,
+          "end": 4.22,
+          "probability": 0.7965238094329834
+        },
+        {
+          "word": "DON'T",
+          "normalized": "DONT",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 4.22,
+          "end": 4.78,
+          "probability": 0.9860394597053528
+        },
+        {
+          "word": "TAKE",
+          "normalized": "TAKE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 4.78,
+          "end": 4.98,
+          "probability": 0.9933713674545288
+        },
+        {
+          "word": "RENTAL",
+          "normalized": "RENTAL",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 4.98,
+          "end": 5.34,
+          "probability": 0.9797731637954712
+        },
+        {
+          "word": "INCOME",
+          "normalized": "INCOME",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 5.34,
+          "end": 5.64,
+          "probability": 0.9914207458496094
+        },
+        {
+          "word": "INTO",
+          "normalized": "INTO",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 5.64,
+          "end": 6.08,
+          "probability": 0.9848800897598267
+        },
+        {
+          "word": "ACCOUNT",
+          "normalized": "ACCOUNT",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 6.08,
+          "end": 6.44,
+          "probability": 0.9867337942123413
+        },
+        {
+          "word": "THEY",
+          "normalized": "THEY",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 6.44,
+          "end": 6.92,
+          "probability": 0.057643599808216095
+        },
+        {
+          "word": "TAKE",
+          "normalized": "TAKE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 6.92,
+          "end": 7.24,
+          "probability": 0.9948004484176636
+        },
+        {
+          "word": "RENTAL",
+          "normalized": "RENTAL",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 7.24,
+          "end": 7.74,
+          "probability": 0.986868679523468
+        },
+        {
+          "word": "YIELD",
+          "normalized": "YIELD",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 7.74,
+          "end": 8.24,
+          "probability": 0.9727557897567749
+        },
+        {
+          "word": "INTO",
+          "normalized": "INTO",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 8.24,
+          "end": 8.58,
+          "probability": 0.987774670124054
+        },
+        {
+          "word": "ACCOUNT",
+          "normalized": "ACCOUNT",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 8.58,
+          "end": 8.96,
+          "probability": 0.992341160774231
+        },
+        {
+          "word": "SO",
+          "normalized": "SO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 9.1,
+          "end": 9.42,
+          "probability": 0.9422513842582703
+        },
+        {
+          "word": "THAT",
+          "normalized": "THAT",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 9.42,
+          "end": 9.56,
+          "probability": 0.6872437000274658
+        }
+      ],
+      "text": "There's one lender at the moment which I think is just bank west who don't take rental income into account They take rental yield into account. So that",
+      "language": "en",
+      "language_probability": 0.9981911778450012
+    },
+    {
+      "padding": 0.5,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 0.0,
+              "end": 6.96,
+              "text": " There's one lender at the moment which I think is just bank west who don't take rental income into account",
+              "avg_logprob": -0.23890445422795084,
+              "no_speech_prob": 0.1204945370554924,
+              "compression_ratio": 1.3727272727272728,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " There's",
+                  "start": 0.0,
+                  "end": 1.2,
+                  "probability": 0.6903374344110489
+                },
+                {
+                  "word": " one",
+                  "start": 1.2,
+                  "end": 1.44,
+                  "probability": 0.9900261163711548
+                },
+                {
+                  "word": " lender",
+                  "start": 1.44,
+                  "end": 1.78,
+                  "probability": 0.7281824350357056
+                },
+                {
+                  "word": " at",
+                  "start": 1.78,
+                  "end": 2.1,
+                  "probability": 0.9670289754867554
+                },
+                {
+                  "word": " the",
+                  "start": 2.1,
+                  "end": 2.22,
+                  "probability": 0.9955377578735352
+                },
+                {
+                  "word": " moment",
+                  "start": 2.22,
+                  "end": 2.52,
+                  "probability": 0.9990735054016113
+                },
+                {
+                  "word": " which",
+                  "start": 2.52,
+                  "end": 2.8,
+                  "probability": 0.47257745265960693
+                },
+                {
+                  "word": " I",
+                  "start": 2.8,
+                  "end": 2.88,
+                  "probability": 0.928106427192688
+                },
+                {
+                  "word": " think",
+                  "start": 2.88,
+                  "end": 3.0,
+                  "probability": 0.9991113543510437
+                },
+                {
+                  "word": " is",
+                  "start": 3.0,
+                  "end": 3.18,
+                  "probability": 0.9664389491081238
+                },
+                {
+                  "word": " just",
+                  "start": 3.18,
+                  "end": 3.34,
+                  "probability": 0.9954807758331299
+                },
+                {
+                  "word": " bank",
+                  "start": 3.34,
+                  "end": 3.66,
+                  "probability": 0.6898398995399475
+                },
+                {
+                  "word": " west",
+                  "start": 3.66,
+                  "end": 4.22,
+                  "probability": 0.37785255908966064
+                },
+                {
+                  "word": " who",
+                  "start": 4.22,
+                  "end": 4.72,
+                  "probability": 0.8488317728042603
+                },
+                {
+                  "word": " don't",
+                  "start": 4.72,
+                  "end": 5.28,
+                  "probability": 0.9752591550350189
+                },
+                {
+                  "word": " take",
+                  "start": 5.28,
+                  "end": 5.48,
+                  "probability": 0.9899933934211731
+                },
+                {
+                  "word": " rental",
+                  "start": 5.48,
+                  "end": 5.84,
+                  "probability": 0.98051917552948
+                },
+                {
+                  "word": " income",
+                  "start": 5.84,
+                  "end": 6.14,
+                  "probability": 0.994967520236969
+                },
+                {
+                  "word": " into",
+                  "start": 6.14,
+                  "end": 6.58,
+                  "probability": 0.9908936023712158
+                },
+                {
+                  "word": " account",
+                  "start": 6.58,
+                  "end": 6.96,
+                  "probability": 0.9893900752067566
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "start": 6.96,
+              "end": 10.06,
+              "text": " They take rental yield into account. So that",
+              "avg_logprob": -0.23890445422795084,
+              "no_speech_prob": 0.1204945370554924,
+              "compression_ratio": 1.3727272727272728,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " They",
+                  "start": 6.96,
+                  "end": 7.42,
+                  "probability": 0.1145569384098053
+                },
+                {
+                  "word": " take",
+                  "start": 7.42,
+                  "end": 7.74,
+                  "probability": 0.9970142841339111
+                },
+                {
+                  "word": " rental",
+                  "start": 7.74,
+                  "end": 8.24,
+                  "probability": 0.9876319766044617
+                },
+                {
+                  "word": " yield",
+                  "start": 8.24,
+                  "end": 8.72,
+                  "probability": 0.9832842350006104
+                },
+                {
+                  "word": " into",
+                  "start": 8.72,
+                  "end": 9.08,
+                  "probability": 0.9935610294342041
+                },
+                {
+                  "word": " account.",
+                  "start": 9.08,
+                  "end": 9.48,
+                  "probability": 0.9909976720809937
+                },
+                {
+                  "word": " So",
+                  "start": 9.64,
+                  "end": 9.92,
+                  "probability": 0.9696511030197144
+                },
+                {
+                  "word": " that",
+                  "start": 9.92,
+                  "end": 10.06,
+                  "probability": 0.9322739243507385
+                }
+              ]
+            }
+          ],
+          "asr_text": "There's one lender at the moment which I think is just bank west who don't take rental income into account They take rental yield into account. So that",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 28,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.3727272727272728
+          },
+          "language": "en",
+          "language_probability": 0.9969689249992371,
+          "all_language_probs": {
+            "en": 0.9969689249992371,
+            "ja": 0.0006496999994851649,
+            "cy": 0.0004452297871466726,
+            "mi": 0.0003850152716040611,
+            "zh": 0.0002500162518117577,
+            "ko": 0.00024876571842469275,
+            "pt": 0.00013810343807563186,
+            "es": 0.00010043053043773398,
+            "la": 9.121136099565774e-05,
+            "vi": 7.00896853231825e-05,
+            "nl": 6.51784212095663e-05,
+            "fr": 5.85830130148679e-05,
+            "nn": 5.846044950885698e-05,
+            "de": 4.901188367512077e-05,
+            "it": 4.397404336486943e-05,
+            "pl": 4.388786692288704e-05,
+            "hi": 3.583991201594472e-05,
+            "el": 3.564928920241073e-05,
+            "ru": 3.157445462420583e-05,
+            "ms": 2.896241312555503e-05,
+            "haw": 2.3892476747278124e-05,
+            "tr": 1.9518518456607126e-05,
+            "km": 1.8841565179172903e-05,
+            "ur": 1.2243334822414909e-05,
+            "fi": 1.1741993148461916e-05,
+            "ar": 1.073787370842183e-05,
+            "tl": 1.0332304555049632e-05,
+            "jw": 9.755597602634225e-06,
+            "af": 8.68883216753602e-06,
+            "th": 7.675007509533316e-06,
+            "ta": 6.270638095884351e-06,
+            "sw": 6.201147243700689e-06,
+            "sv": 5.629563020193018e-06,
+            "ml": 4.521768460108433e-06,
+            "id": 3.591153699744609e-06,
+            "sa": 3.320871883261134e-06,
+            "bo": 3.122423777313088e-06,
+            "br": 2.6389154754724586e-06,
+            "da": 2.527475317037897e-06,
+            "cs": 2.3340976440522354e-06,
+            "bn": 2.306959686393384e-06,
+            "uk": 1.9453282220638357e-06,
+            "sn": 1.942662265719264e-06,
+            "hu": 1.8824870267053484e-06,
+            "my": 1.7747482843333273e-06,
+            "si": 1.7583679436938837e-06,
+            "yo": 1.5366725847343332e-06,
+            "sl": 1.4483347285931814e-06,
+            "he": 1.1953327430092031e-06,
+            "ht": 1.0602813063087524e-06,
+            "lv": 1.0522178399696713e-06,
+            "fa": 9.937677987181814e-07,
+            "no": 8.57121108310821e-07,
+            "yi": 6.452500542764028e-07,
+            "te": 6.355645609801286e-07,
+            "sk": 6.276437716223882e-07,
+            "ro": 5.904911972720583e-07,
+            "bg": 5.429960765468422e-07,
+            "is": 4.7121682200668147e-07,
+            "gl": 4.5544678073383693e-07,
+            "ca": 4.317679440646316e-07,
+            "pa": 3.718684240539005e-07,
+            "be": 3.518060509577481e-07,
+            "eu": 3.1854156645749754e-07,
+            "bs": 3.1793882726560696e-07,
+            "lt": 3.00023941690597e-07,
+            "az": 2.991821759223967e-07,
+            "hr": 2.6379052542324644e-07,
+            "mn": 1.985904276580186e-07,
+            "fo": 1.50746743088348e-07,
+            "sq": 1.3241242413641885e-07,
+            "hy": 1.251916046385304e-07,
+            "oc": 1.1612512906822303e-07,
+            "mt": 1.1156498658237979e-07,
+            "ne": 9.626239005910975e-08,
+            "sr": 8.395738149147292e-08,
+            "kn": 7.147612990365815e-08,
+            "sd": 6.743284330923416e-08,
+            "kk": 5.8914771727813786e-08,
+            "ka": 5.583899564953754e-08,
+            "gu": 4.365798744743188e-08,
+            "et": 4.3499067459151775e-08,
+            "lo": 4.311776535814715e-08,
+            "mr": 3.32712630779497e-08,
+            "mk": 3.3006426036763514e-08,
+            "ps": 3.005894200214243e-08,
+            "am": 1.8150201341882166e-08,
+            "as": 6.8760699356573696e-09,
+            "ln": 6.6065375392554415e-09,
+            "lb": 4.837550360292653e-09,
+            "so": 3.915565649492692e-09,
+            "tt": 3.62131302722446e-09,
+            "tg": 2.717551073061486e-09,
+            "su": 2.075550842306484e-09,
+            "ha": 1.0675607065024906e-09,
+            "uz": 4.0156880598551936e-10,
+            "ba": 3.2238417491115e-10,
+            "mg": 2.9626551212302843e-10,
+            "tk": 1.6339660180442195e-10
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "THERE'S",
+          "normalized": "THERES",
+          "char_start": 1,
+          "char_end": 8,
+          "start": -0.5,
+          "end": 0.7,
+          "probability": 0.6903374344110489
+        },
+        {
+          "word": "ONE",
+          "normalized": "ONE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 0.7,
+          "end": 0.94,
+          "probability": 0.9900261163711548
+        },
+        {
+          "word": "LENDER",
+          "normalized": "LENDER",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 0.94,
+          "end": 1.28,
+          "probability": 0.7281824350357056
+        },
+        {
+          "word": "AT",
+          "normalized": "AT",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 1.28,
+          "end": 1.6,
+          "probability": 0.9670289754867554
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 1.6,
+          "end": 1.7200000000000002,
+          "probability": 0.9955377578735352
+        },
+        {
+          "word": "MOMENT",
+          "normalized": "MOMENT",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 1.7200000000000002,
+          "end": 2.02,
+          "probability": 0.9990735054016113
+        },
+        {
+          "word": "WHICH",
+          "normalized": "WHICH",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 2.02,
+          "end": 2.3,
+          "probability": 0.47257745265960693
+        },
+        {
+          "word": "I",
+          "normalized": "I",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 2.3,
+          "end": 2.38,
+          "probability": 0.928106427192688
+        },
+        {
+          "word": "THINK",
+          "normalized": "THINK",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 2.38,
+          "end": 2.5,
+          "probability": 0.9991113543510437
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 2.5,
+          "end": 2.68,
+          "probability": 0.9664389491081238
+        },
+        {
+          "word": "JUST",
+          "normalized": "JUST",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.68,
+          "end": 2.84,
+          "probability": 0.9954807758331299
+        },
+        {
+          "word": "BANK",
+          "normalized": "BANK",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.84,
+          "end": 3.16,
+          "probability": 0.6898398995399475
+        },
+        {
+          "word": "WEST",
+          "normalized": "WEST",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 3.16,
+          "end": 3.7199999999999998,
+          "probability": 0.37785255908966064
+        },
+        {
+          "word": "WHO",
+          "normalized": "WHO",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 3.7199999999999998,
+          "end": 4.22,
+          "probability": 0.8488317728042603
+        },
+        {
+          "word": "DON'T",
+          "normalized": "DONT",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 4.22,
+          "end": 4.78,
+          "probability": 0.9752591550350189
+        },
+        {
+          "word": "TAKE",
+          "normalized": "TAKE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 4.78,
+          "end": 4.98,
+          "probability": 0.9899933934211731
+        },
+        {
+          "word": "RENTAL",
+          "normalized": "RENTAL",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 4.98,
+          "end": 5.34,
+          "probability": 0.98051917552948
+        },
+        {
+          "word": "INCOME",
+          "normalized": "INCOME",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 5.34,
+          "end": 5.64,
+          "probability": 0.994967520236969
+        },
+        {
+          "word": "INTO",
+          "normalized": "INTO",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 5.64,
+          "end": 6.08,
+          "probability": 0.9908936023712158
+        },
+        {
+          "word": "ACCOUNT",
+          "normalized": "ACCOUNT",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 6.08,
+          "end": 6.46,
+          "probability": 0.9893900752067566
+        },
+        {
+          "word": "THEY",
+          "normalized": "THEY",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 6.46,
+          "end": 6.92,
+          "probability": 0.1145569384098053
+        },
+        {
+          "word": "TAKE",
+          "normalized": "TAKE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 6.92,
+          "end": 7.24,
+          "probability": 0.9970142841339111
+        },
+        {
+          "word": "RENTAL",
+          "normalized": "RENTAL",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 7.24,
+          "end": 7.74,
+          "probability": 0.9876319766044617
+        },
+        {
+          "word": "YIELD",
+          "normalized": "YIELD",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 7.74,
+          "end": 8.22,
+          "probability": 0.9832842350006104
+        },
+        {
+          "word": "INTO",
+          "normalized": "INTO",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 8.22,
+          "end": 8.58,
+          "probability": 0.9935610294342041
+        },
+        {
+          "word": "ACCOUNT",
+          "normalized": "ACCOUNT",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 8.58,
+          "end": 8.98,
+          "probability": 0.9909976720809937
+        },
+        {
+          "word": "SO",
+          "normalized": "SO",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 9.14,
+          "end": 9.42,
+          "probability": 0.9696511030197144
+        },
+        {
+          "word": "THAT",
+          "normalized": "THAT",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 9.42,
+          "end": 9.56,
+          "probability": 0.9322739243507385
+        }
+      ],
+      "text": "There's one lender at the moment which I think is just bank west who don't take rental income into account They take rental yield into account. So that",
+      "language": "en",
+      "language_probability": 0.9969689249992371
+    },
+    {
+      "padding": 1.0,
+      "accepted": true,
+      "attempts": [
+        {
+          "name": "temperature_fallback",
+          "parameters": {
+            "language": null,
+            "task": "transcribe",
+            "beam_size": 5,
+            "best_of": 3,
+            "temperature": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "condition_on_previous_text": false,
+            "initial_prompt": null,
+            "hotwords": null,
+            "word_timestamps": true,
+            "vad_filter": false,
+            "multilingual": true,
+            "no_speech_threshold": 0.6,
+            "log_prob_threshold": -1.0,
+            "compression_ratio_threshold": 2.4,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0
+          },
+          "segments": [
+            {
+              "id": 1,
+              "start": 1.0200000000000002,
+              "end": 6.34,
+              "text": " There's one lender at the moment which I think is just Bank West who don't take rental",
+              "avg_logprob": -0.2837745921952384,
+              "no_speech_prob": 0.14797580242156982,
+              "compression_ratio": 1.3333333333333333,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " There's",
+                  "start": 1.0200000000000002,
+                  "end": 1.7,
+                  "probability": 0.6647620052099228
+                },
+                {
+                  "word": " one",
+                  "start": 1.7,
+                  "end": 1.94,
+                  "probability": 0.9810106158256531
+                },
+                {
+                  "word": " lender",
+                  "start": 1.94,
+                  "end": 2.28,
+                  "probability": 0.7664307951927185
+                },
+                {
+                  "word": " at",
+                  "start": 2.28,
+                  "end": 2.6,
+                  "probability": 0.9360977411270142
+                },
+                {
+                  "word": " the",
+                  "start": 2.6,
+                  "end": 2.72,
+                  "probability": 0.9953798055648804
+                },
+                {
+                  "word": " moment",
+                  "start": 2.72,
+                  "end": 3.02,
+                  "probability": 0.9991264939308167
+                },
+                {
+                  "word": " which",
+                  "start": 3.02,
+                  "end": 3.3,
+                  "probability": 0.6508866548538208
+                },
+                {
+                  "word": " I",
+                  "start": 3.3,
+                  "end": 3.38,
+                  "probability": 0.8756986260414124
+                },
+                {
+                  "word": " think",
+                  "start": 3.38,
+                  "end": 3.52,
+                  "probability": 0.9984470009803772
+                },
+                {
+                  "word": " is",
+                  "start": 3.52,
+                  "end": 3.68,
+                  "probability": 0.967140793800354
+                },
+                {
+                  "word": " just",
+                  "start": 3.68,
+                  "end": 3.84,
+                  "probability": 0.993416428565979
+                },
+                {
+                  "word": " Bank",
+                  "start": 3.84,
+                  "end": 4.16,
+                  "probability": 0.2369854599237442
+                },
+                {
+                  "word": " West",
+                  "start": 4.16,
+                  "end": 4.7,
+                  "probability": 0.7793303728103638
+                },
+                {
+                  "word": " who",
+                  "start": 4.7,
+                  "end": 5.22,
+                  "probability": 0.7715441584587097
+                },
+                {
+                  "word": " don't",
+                  "start": 5.22,
+                  "end": 5.78,
+                  "probability": 0.9876994788646698
+                },
+                {
+                  "word": " take",
+                  "start": 5.78,
+                  "end": 6.0,
+                  "probability": 0.9966315627098083
+                },
+                {
+                  "word": " rental",
+                  "start": 6.0,
+                  "end": 6.34,
+                  "probability": 0.9780989289283752
+                }
+              ]
+            },
+            {
+              "id": 2,
+              "start": 6.34,
+              "end": 9.96,
+              "text": " income into account, they take rental yield into account.",
+              "avg_logprob": -0.2837745921952384,
+              "no_speech_prob": 0.14797580242156982,
+              "compression_ratio": 1.3333333333333333,
+              "temperature": 0.0,
+              "words": [
+                {
+                  "word": " income",
+                  "start": 6.34,
+                  "end": 6.62,
+                  "probability": 0.9856852293014526
+                },
+                {
+                  "word": " into",
+                  "start": 6.62,
+                  "end": 7.08,
+                  "probability": 0.9820656180381775
+                },
+                {
+                  "word": " account,",
+                  "start": 7.08,
+                  "end": 7.46,
+                  "probability": 0.991513192653656
+                },
+                {
+                  "word": " they",
+                  "start": 7.84,
+                  "end": 7.92,
+                  "probability": 0.9776329398155212
+                },
+                {
+                  "word": " take",
+                  "start": 7.92,
+                  "end": 8.26,
+                  "probability": 0.9961389899253845
+                },
+                {
+                  "word": " rental",
+                  "start": 8.26,
+                  "end": 8.74,
+                  "probability": 0.9848297238349915
+                },
+                {
+                  "word": " yield",
+                  "start": 8.74,
+                  "end": 9.24,
+                  "probability": 0.9523876905441284
+                },
+                {
+                  "word": " into",
+                  "start": 9.24,
+                  "end": 9.58,
+                  "probability": 0.9819029569625854
+                },
+                {
+                  "word": " account.",
+                  "start": 9.58,
+                  "end": 9.96,
+                  "probability": 0.9970568418502808
+                }
+              ]
+            }
+          ],
+          "asr_text": "There's one lender at the moment which I think is just Bank West who don't take rental income into account, they take rental yield into account.",
+          "quality": {
+            "accepted": true,
+            "reasons": [],
+            "repetition": null,
+            "word_count": 26,
+            "invalid_word_timestamps": 0,
+            "max_compression_ratio": 1.3333333333333333
+          },
+          "language": "en",
+          "language_probability": 0.9965987801551819,
+          "all_language_probs": {
+            "en": 0.9965987801551819,
+            "cy": 0.0005520049016922712,
+            "ja": 0.0005411526653915644,
+            "mi": 0.00039647193625569344,
+            "ko": 0.0002577629638835788,
+            "zh": 0.00023553127539344132,
+            "pt": 0.00018097030988428742,
+            "la": 0.0001557363721076399,
+            "es": 0.00010825004574144259,
+            "nn": 0.0001005030280794017,
+            "de": 9.63660204433836e-05,
+            "vi": 8.719546167412773e-05,
+            "nl": 8.481034456053749e-05,
+            "fr": 6.95186827215366e-05,
+            "ru": 5.442432302515954e-05,
+            "it": 5.181895903660916e-05,
+            "hi": 4.59265720564872e-05,
+            "pl": 4.452162465895526e-05,
+            "ms": 4.254855593899265e-05,
+            "haw": 3.8972058973740786e-05,
+            "el": 3.210147042409517e-05,
+            "km": 2.8678290618699975e-05,
+            "tr": 2.117924486810807e-05,
+            "jw": 1.6771426089690067e-05,
+            "ur": 1.6425063222413883e-05,
+            "ar": 1.4829541214567143e-05,
+            "fi": 1.1199766049685422e-05,
+            "th": 1.1178435670444742e-05,
+            "tl": 1.059539590642089e-05,
+            "af": 7.530606126238126e-06,
+            "ta": 7.470463515346637e-06,
+            "sv": 7.392596216959646e-06,
+            "sw": 5.85300222155638e-06,
+            "id": 5.1998185881529935e-06,
+            "sa": 5.174269062990788e-06,
+            "br": 4.741827069665305e-06,
+            "bo": 3.855383511108812e-06,
+            "ml": 3.7253935261105653e-06,
+            "cs": 3.529278274072567e-06,
+            "sn": 3.0881178645358887e-06,
+            "hu": 2.8881408979941625e-06,
+            "bn": 2.8578076580743073e-06,
+            "da": 2.680716761460644e-06,
+            "uk": 2.338463900741772e-06,
+            "my": 2.3200134364742553e-06,
+            "si": 2.1818759705638513e-06,
+            "sl": 1.9277495084679686e-06,
+            "he": 1.7572943988852785e-06,
+            "yo": 1.55433963300311e-06,
+            "lv": 1.4400416148419026e-06,
+            "te": 1.1047343377867946e-06,
+            "no": 1.0984991831719526e-06,
+            "fa": 1.0846746363313287e-06,
+            "ht": 1.0355655604143976e-06,
+            "yi": 9.826103450905066e-07,
+            "ro": 7.78617561536521e-07,
+            "ca": 7.601167908433126e-07,
+            "gl": 7.161293638091593e-07,
+            "is": 7.123115892682108e-07,
+            "bg": 6.49802188945614e-07,
+            "sk": 6.220059844963544e-07,
+            "be": 5.216215868131258e-07,
+            "bs": 4.610403152582876e-07,
+            "eu": 4.196162706193718e-07,
+            "hr": 3.6737503705808194e-07,
+            "az": 3.395512635506748e-07,
+            "pa": 3.3739922855602344e-07,
+            "mn": 3.020261942765501e-07,
+            "lt": 2.810928094731935e-07,
+            "fo": 2.5789532287490147e-07,
+            "hy": 2.0266872979846084e-07,
+            "oc": 2.0143608026046422e-07,
+            "sq": 1.587465874308691e-07,
+            "ne": 1.2038854890761286e-07,
+            "mt": 1.1005601407987342e-07,
+            "sr": 1.0122024463043999e-07,
+            "kn": 8.503998571995908e-08,
+            "sd": 8.284123964585888e-08,
+            "kk": 8.035897991476304e-08,
+            "ka": 7.159173520676632e-08,
+            "lo": 7.146035585492427e-08,
+            "et": 4.741510295502849e-08,
+            "mr": 4.2647897657843714e-08,
+            "ps": 4.1644867110335326e-08,
+            "mk": 4.090268390655183e-08,
+            "gu": 2.861792225417048e-08,
+            "am": 2.1514440007308622e-08,
+            "as": 9.52682022159479e-09,
+            "ln": 7.61934160209421e-09,
+            "lb": 5.89594062461174e-09,
+            "so": 5.28722399195658e-09,
+            "tt": 4.255954699772246e-09,
+            "tg": 3.4503131463026193e-09,
+            "su": 2.3263619919333678e-09,
+            "ha": 1.0843357323153668e-09,
+            "uz": 5.229063293477054e-10,
+            "ba": 3.851656216191657e-10,
+            "mg": 3.245523849670917e-10,
+            "tk": 2.167120788376664e-10
+          },
+          "effective_options": {
+            "beam_size": 5,
+            "best_of": 3,
+            "patience": 1,
+            "length_penalty": 1,
+            "repetition_penalty": 1.05,
+            "no_repeat_ngram_size": 0,
+            "log_prob_threshold": -1.0,
+            "no_speech_threshold": 0.6,
+            "compression_ratio_threshold": 2.4,
+            "condition_on_previous_text": false,
+            "prompt_reset_on_temperature": 0.5,
+            "temperatures": [
+              0.0,
+              0.2,
+              0.4,
+              0.6,
+              0.8,
+              1.0
+            ],
+            "initial_prompt": null,
+            "prefix": null,
+            "suppress_blank": true,
+            "suppress_tokens": [
+              1,
+              2,
+              7,
+              8,
+              9,
+              10,
+              14,
+              25,
+              26,
+              27,
+              28,
+              29,
+              31,
+              58,
+              59,
+              60,
+              61,
+              62,
+              63,
+              90,
+              91,
+              92,
+              93,
+              359,
+              503,
+              522,
+              542,
+              873,
+              893,
+              902,
+              918,
+              922,
+              931,
+              1350,
+              1853,
+              1982,
+              2460,
+              2627,
+              3246,
+              3253,
+              3268,
+              3536,
+              3846,
+              3961,
+              4183,
+              4667,
+              6585,
+              6647,
+              7273,
+              9061,
+              9383,
+              10428,
+              10929,
+              11938,
+              12033,
+              12331,
+              12562,
+              13793,
+              14157,
+              14635,
+              15265,
+              15618,
+              16553,
+              16604,
+              18362,
+              18956,
+              20075,
+              21675,
+              22520,
+              26130,
+              26161,
+              26435,
+              28279,
+              29464,
+              31650,
+              32302,
+              32470,
+              36865,
+              42863,
+              47425,
+              49870,
+              50254,
+              50258,
+              50358,
+              50359,
+              50360,
+              50361
+            ],
+            "without_timestamps": false,
+            "max_initial_timestamp": 1.0,
+            "word_timestamps": true,
+            "prepend_punctuations": "\"'“¿([{-",
+            "append_punctuations": "\"'.。,，!！?？:：”)]}、",
+            "multilingual": true,
+            "max_new_tokens": null,
+            "clip_timestamps": [
+              0.0
+            ],
+            "hallucination_silence_threshold": null,
+            "hotwords": null
+          }
+        }
+      ],
+      "words": [
+        {
+          "word": "THERE'S",
+          "normalized": "THERES",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 0.02000000000000024,
+          "end": 0.7,
+          "probability": 0.6647620052099228
+        },
+        {
+          "word": "ONE",
+          "normalized": "ONE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 0.7,
+          "end": 0.94,
+          "probability": 0.9810106158256531
+        },
+        {
+          "word": "LENDER",
+          "normalized": "LENDER",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 0.94,
+          "end": 1.2799999999999998,
+          "probability": 0.7664307951927185
+        },
+        {
+          "word": "AT",
+          "normalized": "AT",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 1.2799999999999998,
+          "end": 1.6,
+          "probability": 0.9360977411270142
+        },
+        {
+          "word": "THE",
+          "normalized": "THE",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 1.6,
+          "end": 1.7200000000000002,
+          "probability": 0.9953798055648804
+        },
+        {
+          "word": "MOMENT",
+          "normalized": "MOMENT",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 1.7200000000000002,
+          "end": 2.02,
+          "probability": 0.9991264939308167
+        },
+        {
+          "word": "WHICH",
+          "normalized": "WHICH",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 2.02,
+          "end": 2.3,
+          "probability": 0.6508866548538208
+        },
+        {
+          "word": "I",
+          "normalized": "I",
+          "char_start": 1,
+          "char_end": 2,
+          "start": 2.3,
+          "end": 2.38,
+          "probability": 0.8756986260414124
+        },
+        {
+          "word": "THINK",
+          "normalized": "THINK",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 2.38,
+          "end": 2.52,
+          "probability": 0.9984470009803772
+        },
+        {
+          "word": "IS",
+          "normalized": "IS",
+          "char_start": 1,
+          "char_end": 3,
+          "start": 2.52,
+          "end": 2.68,
+          "probability": 0.967140793800354
+        },
+        {
+          "word": "JUST",
+          "normalized": "JUST",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.68,
+          "end": 2.84,
+          "probability": 0.993416428565979
+        },
+        {
+          "word": "BANK",
+          "normalized": "BANK",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 2.84,
+          "end": 3.16,
+          "probability": 0.2369854599237442
+        },
+        {
+          "word": "WEST",
+          "normalized": "WEST",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 3.16,
+          "end": 3.7,
+          "probability": 0.7793303728103638
+        },
+        {
+          "word": "WHO",
+          "normalized": "WHO",
+          "char_start": 1,
+          "char_end": 4,
+          "start": 3.7,
+          "end": 4.22,
+          "probability": 0.7715441584587097
+        },
+        {
+          "word": "DON'T",
+          "normalized": "DONT",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 4.22,
+          "end": 4.78,
+          "probability": 0.9876994788646698
+        },
+        {
+          "word": "TAKE",
+          "normalized": "TAKE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 4.78,
+          "end": 5.0,
+          "probability": 0.9966315627098083
+        },
+        {
+          "word": "RENTAL",
+          "normalized": "RENTAL",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 5.0,
+          "end": 5.34,
+          "probability": 0.9780989289283752
+        },
+        {
+          "word": "INCOME",
+          "normalized": "INCOME",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 5.34,
+          "end": 5.62,
+          "probability": 0.9856852293014526
+        },
+        {
+          "word": "INTO",
+          "normalized": "INTO",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 5.62,
+          "end": 6.08,
+          "probability": 0.9820656180381775
+        },
+        {
+          "word": "ACCOUNT",
+          "normalized": "ACCOUNT",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 6.08,
+          "end": 6.46,
+          "probability": 0.991513192653656
+        },
+        {
+          "word": "THEY",
+          "normalized": "THEY",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 6.84,
+          "end": 6.92,
+          "probability": 0.9776329398155212
+        },
+        {
+          "word": "TAKE",
+          "normalized": "TAKE",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 6.92,
+          "end": 7.26,
+          "probability": 0.9961389899253845
+        },
+        {
+          "word": "RENTAL",
+          "normalized": "RENTAL",
+          "char_start": 1,
+          "char_end": 7,
+          "start": 7.26,
+          "end": 7.74,
+          "probability": 0.9848297238349915
+        },
+        {
+          "word": "YIELD",
+          "normalized": "YIELD",
+          "char_start": 1,
+          "char_end": 6,
+          "start": 7.74,
+          "end": 8.24,
+          "probability": 0.9523876905441284
+        },
+        {
+          "word": "INTO",
+          "normalized": "INTO",
+          "char_start": 1,
+          "char_end": 5,
+          "start": 8.24,
+          "end": 8.58,
+          "probability": 0.9819029569625854
+        },
+        {
+          "word": "ACCOUNT",
+          "normalized": "ACCOUNT",
+          "char_start": 1,
+          "char_end": 8,
+          "start": 8.58,
+          "end": 8.96,
+          "probability": 0.9970568418502808
+        }
+      ],
+      "text": "There's one lender at the moment which I think is just Bank West who don't take rental income into account, they take rental yield into account.",
+      "language": "en",
+      "language_probability": 0.9965987801551819
+    }
+  ],
+  "targets": {
+    "reg": {
+      "status": "unresolved",
+      "word_status": "not_verified",
+      "audio_start": null,
+      "audio_end": null,
+      "frames": [],
+      "reasons": [
+        "run_0:word_probability",
+        "run_0:phrase_boundary_agreement",
+        "run_1:word_probability",
+        "run_1:phrase_boundary_agreement",
+        "run_2:phrase_boundary_agreement"
+      ],
+      "candidates": [
+        {
+          "passed": false,
+          "reasons": [
+            "word_probability",
+            "phrase_boundary_agreement"
+          ],
+          "raw_interval": [
+            5.64,
+            7.24
+          ],
+          "interval": [
+            5.64,
+            7.24
+          ],
+          "words": [
+            {
+              "word": "INTO",
+              "normalized": "INTO",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 5.64,
+              "end": 6.08,
+              "probability": 0.9848800897598267,
+              "raw_start": 5.64,
+              "raw_end": 6.08
+            },
+            {
+              "word": "ACCOUNT",
+              "normalized": "ACCOUNT",
+              "char_start": 1,
+              "char_end": 8,
+              "start": 6.08,
+              "end": 6.44,
+              "probability": 0.9867337942123413,
+              "raw_start": 6.08,
+              "raw_end": 6.44
+            },
+            {
+              "word": "THEY",
+              "normalized": "THEY",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 6.44,
+              "end": 6.92,
+              "probability": 0.057643599808216095,
+              "raw_start": 6.44,
+              "raw_end": 6.92
+            },
+            {
+              "word": "TAKE",
+              "normalized": "TAKE",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 6.92,
+              "end": 7.24,
+              "probability": 0.9948004484176636,
+              "raw_start": 6.92,
+              "raw_end": 7.24
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": false,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": false
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            5.9025,
+            7.2225
+          ],
+          "ctc_mean_score": 0.9574515383158411,
+          "endpoint_delta": 0.2625000000000002,
+          "word_delta": 0.3824999999999994,
+          "word_boundaries_consistent": false
+        },
+        {
+          "passed": false,
+          "reasons": [
+            "word_probability",
+            "phrase_boundary_agreement"
+          ],
+          "raw_interval": [
+            5.64,
+            7.24
+          ],
+          "interval": [
+            5.64,
+            7.24
+          ],
+          "words": [
+            {
+              "word": "INTO",
+              "normalized": "INTO",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 5.64,
+              "end": 6.08,
+              "probability": 0.9908936023712158,
+              "raw_start": 5.64,
+              "raw_end": 6.08
+            },
+            {
+              "word": "ACCOUNT",
+              "normalized": "ACCOUNT",
+              "char_start": 1,
+              "char_end": 8,
+              "start": 6.08,
+              "end": 6.46,
+              "probability": 0.9893900752067566,
+              "raw_start": 6.08,
+              "raw_end": 6.46
+            },
+            {
+              "word": "THEY",
+              "normalized": "THEY",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 6.46,
+              "end": 6.92,
+              "probability": 0.1145569384098053,
+              "raw_start": 6.46,
+              "raw_end": 6.92
+            },
+            {
+              "word": "TAKE",
+              "normalized": "TAKE",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 6.92,
+              "end": 7.24,
+              "probability": 0.9970142841339111,
+              "raw_start": 6.92,
+              "raw_end": 7.24
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": false,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": false
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            5.9025,
+            7.2225
+          ],
+          "ctc_mean_score": 0.9574515383158411,
+          "endpoint_delta": 0.2625000000000002,
+          "word_delta": 0.3624999999999998,
+          "word_boundaries_consistent": false
+        },
+        {
+          "passed": false,
+          "reasons": [
+            "phrase_boundary_agreement"
+          ],
+          "raw_interval": [
+            5.62,
+            7.26
+          ],
+          "interval": [
+            5.62,
+            7.26
+          ],
+          "words": [
+            {
+              "word": "INTO",
+              "normalized": "INTO",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 5.62,
+              "end": 6.08,
+              "probability": 0.9820656180381775,
+              "raw_start": 5.62,
+              "raw_end": 6.08
+            },
+            {
+              "word": "ACCOUNT",
+              "normalized": "ACCOUNT",
+              "char_start": 1,
+              "char_end": 8,
+              "start": 6.08,
+              "end": 6.46,
+              "probability": 0.991513192653656,
+              "raw_start": 6.08,
+              "raw_end": 6.46
+            },
+            {
+              "word": "THEY",
+              "normalized": "THEY",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 6.84,
+              "end": 6.92,
+              "probability": 0.9776329398155212,
+              "raw_start": 6.84,
+              "raw_end": 6.92
+            },
+            {
+              "word": "TAKE",
+              "normalized": "TAKE",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 6.92,
+              "end": 7.26,
+              "probability": 0.9961389899253845,
+              "raw_start": 6.92,
+              "raw_end": 7.26
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": false
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            5.9025,
+            7.2225
+          ],
+          "ctc_mean_score": 0.9574515383158411,
+          "endpoint_delta": 0.28249999999999975,
+          "word_delta": 0.28249999999999975,
+          "word_boundaries_consistent": false
+        }
+      ],
+      "feature_row_source_time_verified": false,
+      "key_text": "into account, they take",
+      "key_char_start": 93,
+      "key_char_end": 116,
+      "expanded_text": "into account, they take",
+      "feature_positions": [
+        24,
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    "cls": {
+      "status": "phrase_verified",
+      "word_status": "uncertain",
+      "audio_start": 4.98,
+      "audio_end": 6.44,
+      "frames": [
+        {
+          "position": "start",
+          "index": 150,
+          "pts": 5.0,
+          "absolute_pts": 5.0
+        },
+        {
+          "position": "mid",
+          "index": 171,
+          "pts": 5.7,
+          "absolute_pts": 5.7
+        },
+        {
+          "position": "end",
+          "index": 193,
+          "pts": 6.433333,
+          "absolute_pts": 6.433333
+        }
+      ],
+      "reasons": [],
+      "candidates": [
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            4.98,
+            6.44
+          ],
+          "interval": [
+            4.98,
+            6.44
+          ],
+          "words": [
+            {
+              "word": "RENTAL",
+              "normalized": "RENTAL",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 4.98,
+              "end": 5.34,
+              "probability": 0.9797731637954712,
+              "raw_start": 4.98,
+              "raw_end": 5.34
+            },
+            {
+              "word": "INCOME",
+              "normalized": "INCOME",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 5.34,
+              "end": 5.64,
+              "probability": 0.9914207458496094,
+              "raw_start": 5.34,
+              "raw_end": 5.64
+            },
+            {
+              "word": "INTO",
+              "normalized": "INTO",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 5.64,
+              "end": 6.08,
+              "probability": 0.9848800897598267,
+              "raw_start": 5.64,
+              "raw_end": 6.08
+            },
+            {
+              "word": "ACCOUNT",
+              "normalized": "ACCOUNT",
+              "char_start": 1,
+              "char_end": 8,
+              "start": 6.08,
+              "end": 6.44,
+              "probability": 0.9867337942123413,
+              "raw_start": 6.08,
+              "raw_end": 6.44
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            5.1425,
+            6.5225
+          ],
+          "ctc_mean_score": 0.9316375621683186,
+          "endpoint_delta": 0.16249999999999964,
+          "word_delta": 0.2625000000000002,
+          "word_boundaries_consistent": false
+        },
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            4.98,
+            6.46
+          ],
+          "interval": [
+            4.98,
+            6.46
+          ],
+          "words": [
+            {
+              "word": "RENTAL",
+              "normalized": "RENTAL",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 4.98,
+              "end": 5.34,
+              "probability": 0.98051917552948,
+              "raw_start": 4.98,
+              "raw_end": 5.34
+            },
+            {
+              "word": "INCOME",
+              "normalized": "INCOME",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 5.34,
+              "end": 5.64,
+              "probability": 0.994967520236969,
+              "raw_start": 5.34,
+              "raw_end": 5.64
+            },
+            {
+              "word": "INTO",
+              "normalized": "INTO",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 5.64,
+              "end": 6.08,
+              "probability": 0.9908936023712158,
+              "raw_start": 5.64,
+              "raw_end": 6.08
+            },
+            {
+              "word": "ACCOUNT",
+              "normalized": "ACCOUNT",
+              "char_start": 1,
+              "char_end": 8,
+              "start": 6.08,
+              "end": 6.46,
+              "probability": 0.9893900752067566,
+              "raw_start": 6.08,
+              "raw_end": 6.46
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            5.1425,
+            6.5225
+          ],
+          "ctc_mean_score": 0.9316375621683186,
+          "endpoint_delta": 0.16249999999999964,
+          "word_delta": 0.2625000000000002,
+          "word_boundaries_consistent": false
+        },
+        {
+          "passed": true,
+          "reasons": [],
+          "raw_interval": [
+            5.0,
+            6.46
+          ],
+          "interval": [
+            5.0,
+            6.46
+          ],
+          "words": [
+            {
+              "word": "RENTAL",
+              "normalized": "RENTAL",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 5.0,
+              "end": 5.34,
+              "probability": 0.9780989289283752,
+              "raw_start": 5.0,
+              "raw_end": 5.34
+            },
+            {
+              "word": "INCOME",
+              "normalized": "INCOME",
+              "char_start": 1,
+              "char_end": 7,
+              "start": 5.34,
+              "end": 5.62,
+              "probability": 0.9856852293014526,
+              "raw_start": 5.34,
+              "raw_end": 5.62
+            },
+            {
+              "word": "INTO",
+              "normalized": "INTO",
+              "char_start": 1,
+              "char_end": 5,
+              "start": 5.62,
+              "end": 6.08,
+              "probability": 0.9820656180381775,
+              "raw_start": 5.62,
+              "raw_end": 6.08
+            },
+            {
+              "word": "ACCOUNT",
+              "normalized": "ACCOUNT",
+              "char_start": 1,
+              "char_end": 8,
+              "start": 6.08,
+              "end": 6.46,
+              "probability": 0.991513192653656,
+              "raw_start": 6.08,
+              "raw_end": 6.46
+            }
+          ],
+          "checks": {
+            "english": true,
+            "word_probability": true,
+            "vad_overlap": true,
+            "timestamps": true,
+            "order": true,
+            "interword_gap": true,
+            "ctc_mean_score": true,
+            "phrase_boundary_agreement": true
+          },
+          "phrase_occurrences": 1,
+          "ctc_interval": [
+            5.1425,
+            6.5225
+          ],
+          "ctc_mean_score": 0.9316375621683186,
+          "endpoint_delta": 0.14250000000000007,
+          "word_delta": 0.28249999999999975,
+          "word_boundaries_consistent": false
+        }
+      ],
+      "feature_row_source_time_verified": false,
+      "stability_max_drift": 0.019999999999999574,
+      "key_text": "rental income into account,",
+      "key_char_start": 79,
+      "key_char_end": 106,
+      "expanded_text": "rental income into account",
+      "feature_positions": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    }
+  },
+  "token_verified": true,
+  "audio_rms": 0.11445041000843048,
+  "scope": "Automatically cross-checked semantic phrase, not original feature pooling time or human-verified accuracy",
+  "global_wer_diagnostic": 0.16
+}

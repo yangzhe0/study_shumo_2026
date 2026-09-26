@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "fresh_inference_rows": 20,
+  "selected_windows_recomputed": 40,
+  "text_spans_verified": 40,
+  "required_media_targets": 6,
+  "raw_audio_clips_verified": 6,
+  "decoded_video_frames": 18,
+  "html_cards": 20,
+  "official_feature_pooling_times_recovered": false,
+  "manual_timestamp_accuracy_measured": false,
+  "source_model_unchanged": true,
+  "published_files": 27,
+  "run": "runs/release_20260926"
+}
