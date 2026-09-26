@@ -1,0 +1,193 @@
+{
+  "valid_n": 728,
+  "fields": {
+    "raw_text": {
+      "type": "ndarray",
+      "shape": [
+        728
+      ],
+      "dtype": "<U1570"
+    },
+    "audio": {
+      "type": "ndarray",
+      "shape": [
+        728,
+        50,
+        74
+      ],
+      "dtype": "float64"
+    },
+    "vision": {
+      "type": "ndarray",
+      "shape": [
+        728,
+        50,
+        35
+      ],
+      "dtype": "float64"
+    },
+    "id": {
+      "type": "list",
+      "shape": [
+        728
+      ],
+      "dtype": "<U16"
+    },
+    "text_bert": {
+      "type": "ndarray",
+      "shape": [
+        728,
+        3,
+        50
+      ],
+      "dtype": "int64"
+    },
+    "classification_labels": {
+      "type": "ndarray",
+      "shape": [
+        728
+      ],
+      "dtype": "float64"
+    },
+    "regression_labels": {
+      "type": "ndarray",
+      "shape": [
+        728
+      ],
+      "dtype": "float64"
+    },
+    "text": {
+      "type": "ndarray",
+      "shape": [
+        728,
+        50,
+        768
+      ],
+      "dtype": "float32"
+    }
+  },
+  "tokenizer_path": "/home/yz/数学建模比赛/yz/.cache/bert-base-uncased",
+  "tokenizer_class": "BertTokenizerFast",
+  "vocab_size": 30522,
+  "tokenizer_and_bert_hashes": {
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "config.json": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+    "tokenizer_config.json": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10",
+    "tokenizer.json": "ce64fce797c24f68df90b40a3f74f579b336a493db14bd583fd520ea0d8c9a98",
+    "model.safetensors": "68d45e234eb4a928074dfd868cead0219ab85354cc53d20e772753c6bb9169d3"
+  },
+  "retokenization_matches": {
+    "input_ids": 728,
+    "attention_mask": 728,
+    "token_type_ids": 728
+  },
+  "special_ids": {
+    "CLS": 101,
+    "SEP": 102,
+    "PAD": 0
+  },
+  "all_token_type_ids_zero": true,
+  "content_lengths": {
+    "min": 1,
+    "max": 48
+  },
+  "truncated_sample_count": 44,
+  "truncated_ids": [
+    "-qDkUB0GgYY$_$5",
+    "102858$_$4",
+    "125344$_$0",
+    "128059$_$7",
+    "128059$_$6",
+    "216097$_$7",
+    "225770$_$3",
+    "236021$_$2",
+    "236021$_$4",
+    "241629$_$8",
+    "243646$_$12",
+    "252998$_$4",
+    "258654$_$1",
+    "258654$_$3",
+    "266791$_$21",
+    "272624$_$10",
+    "272624$_$16",
+    "33170$_$1",
+    "3MFNIag0wNE$_$12",
+    "4dV3slGSc60$_$22",
+    "6ZA8I83x-oY$_$2",
+    "84140$_$5",
+    "89835$_$4",
+    "JAnRCQ9A0vI$_$1",
+    "JAnRCQ9A0vI$_$2",
+    "JAnRCQ9A0vI$_$8",
+    "JOK1SSmPtFw$_$0",
+    "TYJzg5IJN8o$_$11",
+    "VinxKpWioTo$_$1",
+    "WmQF5RmbsVQ$_$6",
+    "_gr7o5ynhnw$_$15",
+    "eOiC1kb17P4$_$0",
+    "kvUb78Rdzdc$_$3",
+    "mHGaQ_nv9UY$_$13",
+    "mHGaQ_nv9UY$_$22",
+    "rf0yDSeVEUA$_$1",
+    "rf0yDSeVEUA$_$3",
+    "rojyUp4FPSg$_$26",
+    "tQ-CIfgj-Js$_$3",
+    "uacdDoBtT1k$_$0",
+    "vU0a4F36Ksw$_$0",
+    "wosolsrH3sM$_$6",
+    "x-zGBp7axao$_$3",
+    "xjsaS-LeZ14$_$6"
+  ],
+  "selected_text_ids": [
+    "f_ZJ7L14oYQ$_$11",
+    "b1LEcg6z66g$_$4",
+    "270254$_$8",
+    "wF8980oGklk$_$3",
+    "zjYEBwXGD8I$_$4",
+    "f_ZJ7L14oYQ$_$27",
+    "237009$_$7",
+    "188343$_$13",
+    "VinxKpWioTo$_$5",
+    "MCsvw5-7lVE$_$4",
+    "E8MuzHUhUHk$_$16",
+    "130456$_$6",
+    "FB_b1dm0SRY$_$8",
+    "mjpCK2Edsv8$_$0",
+    "1HK7Nea0PFo$_$1",
+    "bpvYdXVlgvc$_$6",
+    "goMtnNHQ_z4$_$1",
+    "ET1cU5_A2YM$_$1",
+    "_BvNNdEkhZA$_$14",
+    "MjaaudUc5-4$_$1"
+  ],
+  "feature_validation_n": 20,
+  "feature_max_abs_error": 1.621246337890625e-05,
+  "numeric_tolerance_atol": 2e-05,
+  "numeric_tolerance_rtol": 0,
+  "official_timestamp_fields": [],
+  "text_feature_position_conclusion": "empirically reproduced corresponding BERT hidden-state rows on 20 selected valid samples; shape alone is insufficient; no original extraction manifest in pickle",
+  "timestamps_conclusion": "aligned特征本身不存在官方时间戳映射字段",
+  "protected_hashes_before": {
+    "/home/yz/数学建模比赛/Q3/outputs_q3_final/m3_weighted_alpha075_seed42_final.pt": "4a89a9b28feedf73bb382eb2de8461761f5892ee011cf16c993feb4e45a6d24e",
+    "/home/yz/数学建模比赛/Q3/outputs_q3_final/model_config.json": "46d99c4cd08cfaa14f011c5d2c74db77b75f41dd4a665b7cef9692062a8e1b49",
+    "/home/yz/数学建模比赛/Q3/outputs_q3_final/preprocessing.npz": "c946c7054f3292d7620e62710196f8c6239aef2d926ea9462c845410a1fe8e27",
+    "/home/yz/数学建模比赛/Q3/outputs_q3_final/local_evidence_valid.csv": "99ee19f610f1900c5eae6ae7bfb82fe51ff6aefdbf571b647d9343d9bc40c05f",
+    "/home/yz/数学建模比赛/Q3/outputs_q3_final/evidence_faithfulness_valid.csv": "b095238963801e7b68c5c83cf8d213a0321da8d13a94901a6fa3ba6f587bdd5e"
+  },
+  "protected_hashes_after": {
+    "/home/yz/数学建模比赛/Q3/outputs_q3_final/m3_weighted_alpha075_seed42_final.pt": "4a89a9b28feedf73bb382eb2de8461761f5892ee011cf16c993feb4e45a6d24e",
+    "/home/yz/数学建模比赛/Q3/outputs_q3_final/model_config.json": "46d99c4cd08cfaa14f011c5d2c74db77b75f41dd4a665b7cef9692062a8e1b49",
+    "/home/yz/数学建模比赛/Q3/outputs_q3_final/preprocessing.npz": "c946c7054f3292d7620e62710196f8c6239aef2d926ea9462c845410a1fe8e27",
+    "/home/yz/数学建模比赛/Q3/outputs_q3_final/local_evidence_valid.csv": "99ee19f610f1900c5eae6ae7bfb82fe51ff6aefdbf571b647d9343d9bc40c05f",
+    "/home/yz/数学建模比赛/Q3/outputs_q3_final/evidence_faithfulness_valid.csv": "b095238963801e7b68c5c83cf8d213a0321da8d13a94901a6fa3ba6f587bdd5e"
+  },
+  "checks": {
+    "training": false,
+    "final_model_inference": false,
+    "final_model_changed": false,
+    "test_entry_accessed": false,
+    "attachment4_accessed": false,
+    "forced_alignment_executed": false,
+    "media_timestamps_fabricated": false
+  }
+}

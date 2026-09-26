@@ -1,0 +1,373 @@
+{
+  "schema": "q1-alignment-experiment/1.0",
+  "created_at": "2026-09-25T14:14:56.865967+00:00",
+  "samples": 100,
+  "experiment_release": "Q1-current-ASR-20260924",
+  "configurations": {
+    "baseline": {
+      "schema_version": "q1-config/2.0",
+      "window_sec": 0.5,
+      "time_unit": "integer_microseconds",
+      "presentation_policy": "honor_edit_list",
+      "official_text_policy": "immutable; ASR diagnostics only",
+      "threshold_status": "engineering_defaults_not_human_calibrated",
+      "quality": {
+        "min_speech_sec": 0.12,
+        "language_confident": 0.8,
+        "english_candidate": 0.5,
+        "asr_mean_word_probability": 0.6,
+        "asr_low_word_probability": 0.35,
+        "asr_avg_logprob_min": -1.0,
+        "asr_compression_ratio_max": 2.4,
+        "clip_fraction_max": 0.05,
+        "official_match_normal": 0.8,
+        "official_match_mismatch": 0.5,
+        "extra_word_fraction": 0.15,
+        "min_extra_words": 2
+      },
+      "alignment": {
+        "min_word_probability": 0.5,
+        "min_contiguous_matched_units": 2,
+        "min_vad_overlap_fraction": 0.1,
+        "ctc_comparison_tolerance_sec": 0.25
+      },
+      "vision": {
+        "sampling": "all_native_decoded_frames_with_original_PTS",
+        "feature": "468_landmarks_centered_and_scaled_per_frame",
+        "blur_laplacian_variance_min": 4.0,
+        "brightness_min": 8.0,
+        "brightness_max": 247.0,
+        "quality_proxy_resolution": [
+          160,
+          90
+        ],
+        "threshold_status": "global_frame_proxies_not_calibrated_face_occlusion_detection"
+      }
+    },
+    "window_0p25": {
+      "schema_version": "q1-config/2.0",
+      "window_sec": 0.25,
+      "time_unit": "integer_microseconds",
+      "presentation_policy": "honor_edit_list",
+      "official_text_policy": "immutable; ASR diagnostics only",
+      "threshold_status": "engineering_defaults_not_human_calibrated",
+      "quality": {
+        "min_speech_sec": 0.12,
+        "language_confident": 0.8,
+        "english_candidate": 0.5,
+        "asr_mean_word_probability": 0.6,
+        "asr_low_word_probability": 0.35,
+        "asr_avg_logprob_min": -1.0,
+        "asr_compression_ratio_max": 2.4,
+        "clip_fraction_max": 0.05,
+        "official_match_normal": 0.8,
+        "official_match_mismatch": 0.5,
+        "extra_word_fraction": 0.15,
+        "min_extra_words": 2
+      },
+      "alignment": {
+        "min_word_probability": 0.5,
+        "min_contiguous_matched_units": 2,
+        "min_vad_overlap_fraction": 0.1,
+        "ctc_comparison_tolerance_sec": 0.25
+      },
+      "vision": {
+        "sampling": "all_native_decoded_frames_with_original_PTS",
+        "feature": "468_landmarks_centered_and_scaled_per_frame",
+        "blur_laplacian_variance_min": 4.0,
+        "brightness_min": 8.0,
+        "brightness_max": 247.0,
+        "quality_proxy_resolution": [
+          160,
+          90
+        ],
+        "threshold_status": "global_frame_proxies_not_calibrated_face_occlusion_detection"
+      }
+    },
+    "window_1p0": {
+      "schema_version": "q1-config/2.0",
+      "window_sec": 1.0,
+      "time_unit": "integer_microseconds",
+      "presentation_policy": "honor_edit_list",
+      "official_text_policy": "immutable; ASR diagnostics only",
+      "threshold_status": "engineering_defaults_not_human_calibrated",
+      "quality": {
+        "min_speech_sec": 0.12,
+        "language_confident": 0.8,
+        "english_candidate": 0.5,
+        "asr_mean_word_probability": 0.6,
+        "asr_low_word_probability": 0.35,
+        "asr_avg_logprob_min": -1.0,
+        "asr_compression_ratio_max": 2.4,
+        "clip_fraction_max": 0.05,
+        "official_match_normal": 0.8,
+        "official_match_mismatch": 0.5,
+        "extra_word_fraction": 0.15,
+        "min_extra_words": 2
+      },
+      "alignment": {
+        "min_word_probability": 0.5,
+        "min_contiguous_matched_units": 2,
+        "min_vad_overlap_fraction": 0.1,
+        "ctc_comparison_tolerance_sec": 0.25
+      },
+      "vision": {
+        "sampling": "all_native_decoded_frames_with_original_PTS",
+        "feature": "468_landmarks_centered_and_scaled_per_frame",
+        "blur_laplacian_variance_min": 4.0,
+        "brightness_min": 8.0,
+        "brightness_max": 247.0,
+        "quality_proxy_resolution": [
+          160,
+          90
+        ],
+        "threshold_status": "global_frame_proxies_not_calibrated_face_occlusion_detection"
+      }
+    },
+    "match_0p75": {
+      "schema_version": "q1-config/2.0",
+      "window_sec": 0.5,
+      "time_unit": "integer_microseconds",
+      "presentation_policy": "honor_edit_list",
+      "official_text_policy": "immutable; ASR diagnostics only",
+      "threshold_status": "engineering_defaults_not_human_calibrated",
+      "quality": {
+        "min_speech_sec": 0.12,
+        "language_confident": 0.8,
+        "english_candidate": 0.5,
+        "asr_mean_word_probability": 0.6,
+        "asr_low_word_probability": 0.35,
+        "asr_avg_logprob_min": -1.0,
+        "asr_compression_ratio_max": 2.4,
+        "clip_fraction_max": 0.05,
+        "official_match_normal": 0.75,
+        "official_match_mismatch": 0.5,
+        "extra_word_fraction": 0.15,
+        "min_extra_words": 2
+      },
+      "alignment": {
+        "min_word_probability": 0.5,
+        "min_contiguous_matched_units": 2,
+        "min_vad_overlap_fraction": 0.1,
+        "ctc_comparison_tolerance_sec": 0.25
+      },
+      "vision": {
+        "sampling": "all_native_decoded_frames_with_original_PTS",
+        "feature": "468_landmarks_centered_and_scaled_per_frame",
+        "blur_laplacian_variance_min": 4.0,
+        "brightness_min": 8.0,
+        "brightness_max": 247.0,
+        "quality_proxy_resolution": [
+          160,
+          90
+        ],
+        "threshold_status": "global_frame_proxies_not_calibrated_face_occlusion_detection"
+      }
+    },
+    "match_0p85": {
+      "schema_version": "q1-config/2.0",
+      "window_sec": 0.5,
+      "time_unit": "integer_microseconds",
+      "presentation_policy": "honor_edit_list",
+      "official_text_policy": "immutable; ASR diagnostics only",
+      "threshold_status": "engineering_defaults_not_human_calibrated",
+      "quality": {
+        "min_speech_sec": 0.12,
+        "language_confident": 0.8,
+        "english_candidate": 0.5,
+        "asr_mean_word_probability": 0.6,
+        "asr_low_word_probability": 0.35,
+        "asr_avg_logprob_min": -1.0,
+        "asr_compression_ratio_max": 2.4,
+        "clip_fraction_max": 0.05,
+        "official_match_normal": 0.85,
+        "official_match_mismatch": 0.5,
+        "extra_word_fraction": 0.15,
+        "min_extra_words": 2
+      },
+      "alignment": {
+        "min_word_probability": 0.5,
+        "min_contiguous_matched_units": 2,
+        "min_vad_overlap_fraction": 0.1,
+        "ctc_comparison_tolerance_sec": 0.25
+      },
+      "vision": {
+        "sampling": "all_native_decoded_frames_with_original_PTS",
+        "feature": "468_landmarks_centered_and_scaled_per_frame",
+        "blur_laplacian_variance_min": 4.0,
+        "brightness_min": 8.0,
+        "brightness_max": 247.0,
+        "quality_proxy_resolution": [
+          160,
+          90
+        ],
+        "threshold_status": "global_frame_proxies_not_calibrated_face_occlusion_detection"
+      }
+    },
+    "prob_0p4": {
+      "schema_version": "q1-config/2.0",
+      "window_sec": 0.5,
+      "time_unit": "integer_microseconds",
+      "presentation_policy": "honor_edit_list",
+      "official_text_policy": "immutable; ASR diagnostics only",
+      "threshold_status": "engineering_defaults_not_human_calibrated",
+      "quality": {
+        "min_speech_sec": 0.12,
+        "language_confident": 0.8,
+        "english_candidate": 0.5,
+        "asr_mean_word_probability": 0.6,
+        "asr_low_word_probability": 0.35,
+        "asr_avg_logprob_min": -1.0,
+        "asr_compression_ratio_max": 2.4,
+        "clip_fraction_max": 0.05,
+        "official_match_normal": 0.8,
+        "official_match_mismatch": 0.5,
+        "extra_word_fraction": 0.15,
+        "min_extra_words": 2
+      },
+      "alignment": {
+        "min_word_probability": 0.4,
+        "min_contiguous_matched_units": 2,
+        "min_vad_overlap_fraction": 0.1,
+        "ctc_comparison_tolerance_sec": 0.25
+      },
+      "vision": {
+        "sampling": "all_native_decoded_frames_with_original_PTS",
+        "feature": "468_landmarks_centered_and_scaled_per_frame",
+        "blur_laplacian_variance_min": 4.0,
+        "brightness_min": 8.0,
+        "brightness_max": 247.0,
+        "quality_proxy_resolution": [
+          160,
+          90
+        ],
+        "threshold_status": "global_frame_proxies_not_calibrated_face_occlusion_detection"
+      }
+    },
+    "prob_0p6": {
+      "schema_version": "q1-config/2.0",
+      "window_sec": 0.5,
+      "time_unit": "integer_microseconds",
+      "presentation_policy": "honor_edit_list",
+      "official_text_policy": "immutable; ASR diagnostics only",
+      "threshold_status": "engineering_defaults_not_human_calibrated",
+      "quality": {
+        "min_speech_sec": 0.12,
+        "language_confident": 0.8,
+        "english_candidate": 0.5,
+        "asr_mean_word_probability": 0.6,
+        "asr_low_word_probability": 0.35,
+        "asr_avg_logprob_min": -1.0,
+        "asr_compression_ratio_max": 2.4,
+        "clip_fraction_max": 0.05,
+        "official_match_normal": 0.8,
+        "official_match_mismatch": 0.5,
+        "extra_word_fraction": 0.15,
+        "min_extra_words": 2
+      },
+      "alignment": {
+        "min_word_probability": 0.6,
+        "min_contiguous_matched_units": 2,
+        "min_vad_overlap_fraction": 0.1,
+        "ctc_comparison_tolerance_sec": 0.25
+      },
+      "vision": {
+        "sampling": "all_native_decoded_frames_with_original_PTS",
+        "feature": "468_landmarks_centered_and_scaled_per_frame",
+        "blur_laplacian_variance_min": 4.0,
+        "brightness_min": 8.0,
+        "brightness_max": 247.0,
+        "quality_proxy_resolution": [
+          160,
+          90
+        ],
+        "threshold_status": "global_frame_proxies_not_calibrated_face_occlusion_detection"
+      }
+    },
+    "vad_0p05": {
+      "schema_version": "q1-config/2.0",
+      "window_sec": 0.5,
+      "time_unit": "integer_microseconds",
+      "presentation_policy": "honor_edit_list",
+      "official_text_policy": "immutable; ASR diagnostics only",
+      "threshold_status": "engineering_defaults_not_human_calibrated",
+      "quality": {
+        "min_speech_sec": 0.12,
+        "language_confident": 0.8,
+        "english_candidate": 0.5,
+        "asr_mean_word_probability": 0.6,
+        "asr_low_word_probability": 0.35,
+        "asr_avg_logprob_min": -1.0,
+        "asr_compression_ratio_max": 2.4,
+        "clip_fraction_max": 0.05,
+        "official_match_normal": 0.8,
+        "official_match_mismatch": 0.5,
+        "extra_word_fraction": 0.15,
+        "min_extra_words": 2
+      },
+      "alignment": {
+        "min_word_probability": 0.5,
+        "min_contiguous_matched_units": 2,
+        "min_vad_overlap_fraction": 0.05,
+        "ctc_comparison_tolerance_sec": 0.25
+      },
+      "vision": {
+        "sampling": "all_native_decoded_frames_with_original_PTS",
+        "feature": "468_landmarks_centered_and_scaled_per_frame",
+        "blur_laplacian_variance_min": 4.0,
+        "brightness_min": 8.0,
+        "brightness_max": 247.0,
+        "quality_proxy_resolution": [
+          160,
+          90
+        ],
+        "threshold_status": "global_frame_proxies_not_calibrated_face_occlusion_detection"
+      }
+    },
+    "vad_0p2": {
+      "schema_version": "q1-config/2.0",
+      "window_sec": 0.5,
+      "time_unit": "integer_microseconds",
+      "presentation_policy": "honor_edit_list",
+      "official_text_policy": "immutable; ASR diagnostics only",
+      "threshold_status": "engineering_defaults_not_human_calibrated",
+      "quality": {
+        "min_speech_sec": 0.12,
+        "language_confident": 0.8,
+        "english_candidate": 0.5,
+        "asr_mean_word_probability": 0.6,
+        "asr_low_word_probability": 0.35,
+        "asr_avg_logprob_min": -1.0,
+        "asr_compression_ratio_max": 2.4,
+        "clip_fraction_max": 0.05,
+        "official_match_normal": 0.8,
+        "official_match_mismatch": 0.5,
+        "extra_word_fraction": 0.15,
+        "min_extra_words": 2
+      },
+      "alignment": {
+        "min_word_probability": 0.5,
+        "min_contiguous_matched_units": 2,
+        "min_vad_overlap_fraction": 0.2,
+        "ctc_comparison_tolerance_sec": 0.25
+      },
+      "vision": {
+        "sampling": "all_native_decoded_frames_with_original_PTS",
+        "feature": "468_landmarks_centered_and_scaled_per_frame",
+        "blur_laplacian_variance_min": 4.0,
+        "brightness_min": 8.0,
+        "brightness_max": 247.0,
+        "quality_proxy_resolution": [
+          160,
+          90
+        ],
+        "threshold_status": "global_frame_proxies_not_calibrated_face_occlusion_detection"
+      }
+    }
+  },
+  "coverage": "sum actual durations of valid windows / sum actual presentation durations; joint uses mask intersection",
+  "distortion": "sample-equal mean normalized RMSE; per-sample per-channel variance on represented native observations; variance<=1e-12 excluded",
+  "sparse": "valid window with fewer than 10 acoustic observations or fewer than 3 valid face observations",
+  "independence": "same input snapshots; one factor at a time; common retained words compared separately; no sentiment labels used",
+  "selection": "descriptive sensitivity; preserve baseline absent stable multi-metric improvement; no claimed global optimum"
+}

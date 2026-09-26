@@ -1,0 +1,77 @@
+{
+  "requirements-tokenizer.txt": {
+    "original_sha256": "324dda245b2f7a3155ea8e89382c0baa20b961b423d8ffb59f5b14ef93d76b93",
+    "current_sha256": "1fea39728e747462cd94d29965d3edd8638fb2dc140d4c16bb3d9d0bfde52d8f",
+    "source": "Q3_作者原始材料/Q3_up/requirements-tokenizer.txt"
+  },
+  "requirements-media-optional.txt": {
+    "original_sha256": "57503f84e98a45fa41951a1ef4a41f3758478225385ce886137129d58a25ec82",
+    "current_sha256": "8b325ecb91adb169b25ca1830404da09d668716856f8f9e11055928ea498ebfc",
+    "source": "Q3_作者原始材料/Q3_up/requirements-media-optional.txt"
+  },
+  "requirements.txt": {
+    "original_sha256": "10d72899a5159663f96cab261951ecea6ebb5be45e84cadee995b09836038dd3",
+    "current_sha256": "23229c2d2e1e244ac6fb475b861f5a277a17b491ceed06c0382bb9ecd3c519c5",
+    "source": "Q3_作者原始材料/Q3_up/requirements.txt"
+  },
+  "run.py": {
+    "original_sha256": "f33aa32d5e2d106e7a6802c8e70bd85f165db08b35d2827fffb8db0a85026b16",
+    "current_sha256": "00a9f15282a08043f47255a73ae6db5153c292e0ef084dd552732e7226c14eb0",
+    "source": "Q3_作者原始材料/Q3_up/run.py"
+  },
+  "runtime/support.py": {
+    "original_sha256": "6d93d0540e2c955edfeb9b6b1998d701209284916aa3db9de0e9fe06414219bc",
+    "current_sha256": "778c75e627d0e95d1f577801b2358c4d954952803bbbed12d684461acfd46878",
+    "source": "Q3_作者原始材料/Q3_up/runtime/support.py"
+  },
+  "runtime/attribution.py": {
+    "original_sha256": "f74b5356eab44269a7fc2b53ee9ad240b5b424e874c5dffce3fc1debe8d82dd9",
+    "current_sha256": "89f580939830f2e5c62a382d975f801f3eaf8bf1f145d1cfe3de65abebf3b5d3",
+    "source": "Q3_作者原始材料/Q3_up/runtime/attribution.py"
+  },
+  "runtime/infer_features.py": {
+    "original_sha256": "2c9271ce57760398f6e7402189ace804601906cd70dcb85097c50ff6299cae1e",
+    "current_sha256": "088e5ee5152479ce97939471ccd1aa63bc2f0fd8e946461ce0a87a41c0c9f49f",
+    "source": "Q3_作者原始材料/Q3_up/runtime/infer_features.py"
+  },
+  "provenance/source_hashes.json": {
+    "original_sha256": "b2f9674a168f4246b14404ef7a927ec51dc5b7281a8baac3b6b6a71de44fbf82",
+    "current_sha256": "c5cd27de5d91aa86f42b1ddb32c6f2aaf9a6857472725f66d8ad8b1c511c9650",
+    "source": "Q3_作者原始材料/Q3_up/provenance/source_hashes.json"
+  },
+  "figure_sources/plots/distribution_figures.py": {
+    "original_sha256": "a68b59dc2b3ba0d348d0c4d8a3f61b7f7e0a827a2f1bf2171e46cf7680967ce6",
+    "current_sha256": "f2ac1a3f89f207c43b5e9118fdf6b62a7b6f88d2f3ffd55591c33dd60cb0028b",
+    "source": "Q3_作者原始材料/Q3_up/figure_sources/plots/distribution_figures.py"
+  },
+  "figure_sources/plots/style_config.py": {
+    "original_sha256": "2be02036f027396c231f524187bb265331e1c1103d00ee5b82b558d4cedc0e0f",
+    "current_sha256": "1b7e779fc383a1ccb104716661a919f9c2323ec041836e0d8114378132785316",
+    "source": "Q3_作者原始材料/Q3_up/figure_sources/plots/style_config.py"
+  },
+  "figure_sources/plots/results_figures.py": {
+    "original_sha256": "bfe1517395f10b7902dbb8a070de2af43535cf6f1dce246971011b5747247d23",
+    "current_sha256": "98f9a8d48ac6916cda71c0e3ebca4cdeebc8155d9d55fbe75b0561ceeac8dc62",
+    "source": "Q3_作者原始材料/Q3_up/figure_sources/plots/results_figures.py"
+  },
+  "figure_sources/plots/model_tradeoff.py": {
+    "original_sha256": "91575fba1f9b25e62256de073aa6e6244a811f6e495423a4fb1cf450f3f148dd",
+    "current_sha256": "d788a04199d71ba59f50f65833689ff603d5812aa89663655c29546c2997564f",
+    "source": "Q3_作者原始材料/Q3_up/figure_sources/plots/model_tradeoff.py"
+  },
+  "figure_sources/picture/q3_plot_style.py": {
+    "original_sha256": "6fcd71ac63f5b30136ae32df27e4bcdab8a80f345c55b9d96204b53de566b850",
+    "current_sha256": "87e8fb7eef7ad853c55e6ab057ceb909c999f57f33c18622818f67806382d7e9",
+    "source": "Q3_作者原始材料/Q3_up/figure_sources/picture/q3_plot_style.py"
+  },
+  "figure_sources/picture/add_method_figures.py": {
+    "original_sha256": "e4307dd4fecc46407b68dcc98f0d2588c29d948c6c94684d508ad0c2db50b413",
+    "current_sha256": "a5aa16cc294f237369ab3b290d9493e245da966f42c307267235a74c9f0a9813",
+    "source": "Q3_作者原始材料/Q3_up/figure_sources/picture/add_method_figures.py"
+  },
+  "figure_sources/picture/restyle_paper_figures.py": {
+    "original_sha256": "f2e710f56e03d5d35efa3751e5fcdf917ae2bcd709f2c9c502d5e1c830c23a10",
+    "current_sha256": "a43b748eaf10a0593775a86135062464fc022fb219983418562ed02ef819e823",
+    "source": "Q3_作者原始材料/Q3_up/figure_sources/picture/restyle_paper_figures.py"
+  }
+}

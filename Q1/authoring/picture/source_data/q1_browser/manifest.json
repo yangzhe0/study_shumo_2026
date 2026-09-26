@@ -1,0 +1,122 @@
+[
+  {
+    "path": "final/fig_q1_browser_c1.png",
+    "sha256": "c553d5f061d1f6b1fb714938ac75ea2a8011a953f2ce90350b54784e4518bedb"
+  },
+  {
+    "path": "final/fig_q1_browser_c1.pdf",
+    "sha256": "b0d5c1d2bd3255e9600fc406a08d38676bd7be16d16945a55dcd8ac6c4a17b7b"
+  },
+  {
+    "path": "src/fig_q1_browser_c1.html",
+    "sha256": "7eb9e3d392ec01a98b5a5bdd0dba733203cae4e71e24d1dada69eaa74d3a5ede"
+  },
+  {
+    "path": "final/fig_q1_browser_c2.png",
+    "sha256": "03f8a9932e1aac1d8b534af6431a4e6e74e5a9f2e2fe3f9df4ad8e5dff45a1fd"
+  },
+  {
+    "path": "final/fig_q1_browser_c2.pdf",
+    "sha256": "034da96edc0941e8e65a1416086bd96099b5bccb43d02d81039cda00b9f47b20"
+  },
+  {
+    "path": "src/fig_q1_browser_c2.html",
+    "sha256": "dd1983870db3dba5e835afab1a08f4601a7c59d7ccf0e93498da0305e3f16645"
+  },
+  {
+    "path": "final/fig_q1_browser_c3.png",
+    "sha256": "039aa0c5f1a4a139bd49375860b63175c8cc28d689937ce66a08eac1d4668327"
+  },
+  {
+    "path": "final/fig_q1_browser_c3.pdf",
+    "sha256": "393db635130bcc01ba5933ff36a48201245e84557a74ec5d230d708cefcd526a"
+  },
+  {
+    "path": "src/fig_q1_browser_c3.html",
+    "sha256": "38354cff992f51bdc7fd8c369627da796abfa8afe9d3e0c97b053df52f0bc1fb"
+  },
+  {
+    "path": "final/fig_q1_browser_overview.png",
+    "sha256": "97f93c7b4904ac4f06e056539666d53251558ebec60cac749c38d1170929dae8"
+  },
+  {
+    "path": "src/build_q1_browser_figures.py",
+    "sha256": "dea9f12b3f6a5f4ef5e21076a709139bd879567dd2d3eb8d0f5682ff45e8aa06"
+  },
+  {
+    "path": "src/render_q1_browser.cjs",
+    "sha256": "9833241896f218db5186e0d84875d2c8d23027afa4cb4d515ff30ac9bda8a013"
+  },
+  {
+    "path": "source_data/q1_browser/audio_descriptors.png",
+    "sha256": "a406ea36a2a43a1686f1ca9b1b109fc8fe00197442f2bb72dbe87e9cc0e40044"
+  },
+  {
+    "path": "source_data/q1_browser/bert_words.png",
+    "sha256": "7ad2497f87a39dc43dc0670ee80c94e393ce9f7a4b998668e1f715097a176840"
+  },
+  {
+    "path": "source_data/q1_browser/feature_inputs.npz",
+    "sha256": "b3c84a9adab7c18a1acfda315d00c0eea55c09c9ebe7d94e5a7c1ccf2a968510"
+  },
+  {
+    "path": "source_data/q1_browser/output_audio.png",
+    "sha256": "edf3084e165e9507855a5bca75c10871988257aef7ce6f37e7b8eb89cda4eb1d"
+  },
+  {
+    "path": "source_data/q1_browser/output_text.png",
+    "sha256": "7a0eaa8c024b36b17f17699ad070c2ebfc102b05cd2bb918f26bd97e44e31980"
+  },
+  {
+    "path": "source_data/q1_browser/output_vision.png",
+    "sha256": "a5030a85f3d09af89837ae9d6646097f8f719cb06493e86c1ac4abeca538ba8b"
+  },
+  {
+    "path": "source_data/q1_browser/README.md",
+    "sha256": "6a6ea2c445a21e7d24cfe8be770d8849129709b18d7bb76cbd9a3a64dcdf4b3d"
+  },
+  {
+    "path": "source_data/q1_browser/render_qa.json",
+    "sha256": "89cc603d48f50d33642ed7812b716fa3456d663cb3e6d6d959951baebc8ca9f0"
+  },
+  {
+    "path": "source_data/q1_visual_pipeline/assets.json",
+    "sha256": "0114b3d6ad542cc6e370296d19a5f20dfaad8906983a8ad1acfd3c0bb41b40de"
+  },
+  {
+    "path": "source_data/q1_visual_pipeline/native_observations.json",
+    "sha256": "fba5c1edce14eaa83fc9ff9fc2df77cbaff1ad419142522cbb969ce72967d5d6"
+  },
+  {
+    "path": "source_data/q1_visual_pipeline/face_40.png",
+    "sha256": "20c36da62ae3cd965c54649f9bcf64ef99be3a00ba4467449b24cb8201161af9"
+  },
+  {
+    "path": "source_data/q1_visual_pipeline/frame_40.png",
+    "sha256": "f8c0acfcc6a0c9adff5078e463d276a789fad3f9ffa73cd979cc9533c1aa4d1c"
+  },
+  {
+    "path": "source_data/q1_visual_pipeline/spectrogram.png",
+    "sha256": "f61c01471388ba363fc46a6082a54502a49927c7472ed8d946e9d44bb589c214"
+  },
+  {
+    "path": "assets/fonts/NotoSansCJKsc-Regular.otf",
+    "sha256": "4ec315d3a6eaebf28565d8a463ac7dcd56d4fcfe29d512846f567f727f35cc3d"
+  },
+  {
+    "path": "assets/fonts/NotoSansCJKsc-Medium.otf",
+    "sha256": "ca094f6b0001fb048ca39ddd797a0cdb0179e1e55c6561e111c49c3e6a61d7b7"
+  },
+  {
+    "path": "assets/fonts/LICENSE.txt",
+    "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+  },
+  {
+    "path": "assets/fonts/SOURCE.md",
+    "sha256": "bdbc875b372fb5be87598d0dbd82b17196c4e9770f94fe15e17afa21dc444faf"
+  },
+  {
+    "path": "source_data/q1_pipeline/server_style_guide.md",
+    "sha256": "91095beaa6c2d7d8d5c3afced14da4574de5d65b6caaec54963cade797e1d0d3"
+  }
+]

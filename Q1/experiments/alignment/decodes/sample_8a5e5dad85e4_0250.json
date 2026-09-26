@@ -1,0 +1,219 @@
+{
+  "signature": {
+    "sample_id": "-wny0OAz3g8$_$0",
+    "audio_sha256": "9fe3a1a6f793e582bf1ed9876a604b878b8010464bccf725f255501c8f010813",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_8a5e5dad85e4",
+  "started_at": "2026-09-25T14:16:57.837422+00:00",
+  "input_samples": 52384,
+  "transformed_samples": 56384,
+  "transformed_pcm_sha256": "e7a434727d4fe7823d234af63e60a921d557552be6d08aa5e3d71273c3c120cc",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " Trade",
+      "start": 0.0,
+      "end": 0.72,
+      "probability": 0.5441434979438782
+    },
+    {
+      "word": " labor",
+      "start": 0.72,
+      "end": 0.9,
+      "probability": 0.4495335519313812
+    },
+    {
+      "word": " unions",
+      "start": 0.9,
+      "end": 1.24,
+      "probability": 0.99469393491745
+    },
+    {
+      "word": " didn't",
+      "start": 1.24,
+      "end": 1.62,
+      "probability": 0.9863161146640778
+    },
+    {
+      "word": " allow",
+      "start": 1.62,
+      "end": 1.84,
+      "probability": 0.9959641695022583
+    },
+    {
+      "word": " black",
+      "start": 1.84,
+      "end": 2.2,
+      "probability": 0.7823717594146729
+    },
+    {
+      "word": " workers",
+      "start": 2.2,
+      "end": 2.48,
+      "probability": 0.9678041338920593
+    },
+    {
+      "word": " to",
+      "start": 2.48,
+      "end": 2.66,
+      "probability": 0.9969815611839294
+    },
+    {
+      "word": " join.",
+      "start": 2.66,
+      "end": 2.92,
+      "probability": 0.9974488615989685
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 2.92,
+      "text": " Trade labor unions didn't allow black workers to join.",
+      "avg_logprob": -0.3946053981781006,
+      "compression_ratio": 0.8852459016393442,
+      "no_speech_prob": 0.13587018847465515,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Trade",
+          "start": 0.0,
+          "end": 0.72,
+          "probability": 0.5441434979438782
+        },
+        {
+          "word": " labor",
+          "start": 0.72,
+          "end": 0.9,
+          "probability": 0.4495335519313812
+        },
+        {
+          "word": " unions",
+          "start": 0.9,
+          "end": 1.24,
+          "probability": 0.99469393491745
+        },
+        {
+          "word": " didn't",
+          "start": 1.24,
+          "end": 1.62,
+          "probability": 0.9863161146640778
+        },
+        {
+          "word": " allow",
+          "start": 1.62,
+          "end": 1.84,
+          "probability": 0.9959641695022583
+        },
+        {
+          "word": " black",
+          "start": 1.84,
+          "end": 2.2,
+          "probability": 0.7823717594146729
+        },
+        {
+          "word": " workers",
+          "start": 2.2,
+          "end": 2.48,
+          "probability": 0.9678041338920593
+        },
+        {
+          "word": " to",
+          "start": 2.48,
+          "end": 2.66,
+          "probability": 0.9969815611839294
+        },
+        {
+          "word": " join.",
+          "start": 2.66,
+          "end": 2.92,
+          "probability": 0.9974488615989685
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 9,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 0.8852459016393442
+  },
+  "text": "Trade labor unions didn't allow black workers to join.",
+  "language_probability": 0.9957614541053772,
+  "vad_intervals": [
+    {
+      "start": 9248,
+      "end": 56384
+    }
+  ],
+  "speech_sec": 2.946,
+  "elapsed_sec": 1.88139,
+  "completed_at": "2026-09-25T14:16:59.718685+00:00"
+}

@@ -1,0 +1,54 @@
+# 本机环境、缓存与私密配置
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# 官方原始数据保留在本机；题面文档仍纳入版本管理
+/题目/E题数据/
+
+# 公共预训练模型：保留来源、哈希、配置与词表，排除大权重
+/weights/**/*.bin
+/weights/**/*.safetensors
+/weights/**/*.pt
+/weights/**/*.pth
+/weights/**/.cache/
+
+# 独立复验运行、协作临时目录、交付暂存及本机环境
+/复核报告/
+/Q3_temp/
+/final_release/
+/Q2/runtime/
+/environment/local/
+/environment/cache/
+
+# 共享论文编译缓存；正文、参考副本、正式图件及PDF保留
+/latex/**/*.aux
+/latex/**/*.log
+/latex/**/*.synctex.gz
+/latex/**/*.fls
+/latex/**/*.fdb_latexmk
+/latex/**/*.xdv
+/latex/**/*.toc
+/latex/**/*.out
+/latex/**/*.bbl
+/latex/**/*.blg
+/latex/**/*.bcf
+/latex/**/*.run.xml
+
+# 论坛抓取运行日志（题面答复及抓取源码保留）
+/数论坛/整理日志.log
+
+# Q1/Q2/Q3代码、配置、正式模型、结果和冻结证据均纳入管理。
+# 不全局忽略pt、npz、csv、json或log，以免漏掉正式模型与证据。

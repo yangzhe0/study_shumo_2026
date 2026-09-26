@@ -1,0 +1,351 @@
+{
+  "signature": {
+    "sample_id": "-aNfi7CP8vM$_$7",
+    "audio_sha256": "c53608697b475ad4202771cb083beaccfbc8be90529e97d81a83c26c2c62b3e3",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_ee914784c644",
+  "started_at": "2026-09-25T14:14:10.083014+00:00",
+  "input_samples": 136603,
+  "transformed_samples": 144603,
+  "transformed_pcm_sha256": "0a1eb815348704b2828a31ac86123b3dff789c6eb3030355529e4e67a7209306",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " Maybe",
+      "start": 0.0,
+      "end": 1.22,
+      "probability": 0.6101718544960022
+    },
+    {
+      "word": " they",
+      "start": 1.22,
+      "end": 1.38,
+      "probability": 0.9775956869125366
+    },
+    {
+      "word": " have",
+      "start": 1.38,
+      "end": 2.36,
+      "probability": 0.9787499308586121
+    },
+    {
+      "word": " no",
+      "start": 2.36,
+      "end": 2.54,
+      "probability": 0.8776973485946655
+    },
+    {
+      "word": " political",
+      "start": 2.54,
+      "end": 3.0,
+      "probability": 0.9802929759025574
+    },
+    {
+      "word": " party",
+      "start": 3.0,
+      "end": 3.42,
+      "probability": 0.9769997596740723
+    },
+    {
+      "word": " affiliation.",
+      "start": 3.42,
+      "end": 4.34,
+      "probability": 0.9886578619480133
+    },
+    {
+      "word": " They're",
+      "start": 4.86,
+      "end": 4.92,
+      "probability": 0.889093667268753
+    },
+    {
+      "word": " not",
+      "start": 4.92,
+      "end": 5.06,
+      "probability": 0.9917137622833252
+    },
+    {
+      "word": " interested",
+      "start": 5.06,
+      "end": 5.6,
+      "probability": 0.9949057102203369
+    },
+    {
+      "word": " in",
+      "start": 5.6,
+      "end": 5.78,
+      "probability": 0.999291181564331
+    },
+    {
+      "word": " politics,",
+      "start": 5.78,
+      "end": 6.24,
+      "probability": 0.9966480135917664
+    },
+    {
+      "word": " they",
+      "start": 6.52,
+      "end": 6.6,
+      "probability": 0.9484161138534546
+    },
+    {
+      "word": " could",
+      "start": 6.6,
+      "end": 6.76,
+      "probability": 0.9192442297935486
+    },
+    {
+      "word": " care",
+      "start": 6.76,
+      "end": 6.98,
+      "probability": 0.9936745166778564
+    },
+    {
+      "word": " less",
+      "start": 6.98,
+      "end": 7.22,
+      "probability": 0.9981110095977783
+    },
+    {
+      "word": " about",
+      "start": 7.22,
+      "end": 7.56,
+      "probability": 0.9989157915115356
+    },
+    {
+      "word": " politics.",
+      "start": 7.56,
+      "end": 8.14,
+      "probability": 0.9979373216629028
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.34,
+      "text": " Maybe they have no political party affiliation.",
+      "avg_logprob": -0.2942477415005366,
+      "compression_ratio": 1.2371134020618557,
+      "no_speech_prob": 0.12218686938285828,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Maybe",
+          "start": 0.0,
+          "end": 1.22,
+          "probability": 0.6101718544960022
+        },
+        {
+          "word": " they",
+          "start": 1.22,
+          "end": 1.38,
+          "probability": 0.9775956869125366
+        },
+        {
+          "word": " have",
+          "start": 1.38,
+          "end": 2.36,
+          "probability": 0.9787499308586121
+        },
+        {
+          "word": " no",
+          "start": 2.36,
+          "end": 2.54,
+          "probability": 0.8776973485946655
+        },
+        {
+          "word": " political",
+          "start": 2.54,
+          "end": 3.0,
+          "probability": 0.9802929759025574
+        },
+        {
+          "word": " party",
+          "start": 3.0,
+          "end": 3.42,
+          "probability": 0.9769997596740723
+        },
+        {
+          "word": " affiliation.",
+          "start": 3.42,
+          "end": 4.34,
+          "probability": 0.9886578619480133
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.86,
+      "end": 6.24,
+      "text": " They're not interested in politics,",
+      "avg_logprob": -0.2942477415005366,
+      "compression_ratio": 1.2371134020618557,
+      "no_speech_prob": 0.12218686938285828,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " They're",
+          "start": 4.86,
+          "end": 4.92,
+          "probability": 0.889093667268753
+        },
+        {
+          "word": " not",
+          "start": 4.92,
+          "end": 5.06,
+          "probability": 0.9917137622833252
+        },
+        {
+          "word": " interested",
+          "start": 5.06,
+          "end": 5.6,
+          "probability": 0.9949057102203369
+        },
+        {
+          "word": " in",
+          "start": 5.6,
+          "end": 5.78,
+          "probability": 0.999291181564331
+        },
+        {
+          "word": " politics,",
+          "start": 5.78,
+          "end": 6.24,
+          "probability": 0.9966480135917664
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 6.52,
+      "end": 8.14,
+      "text": " they could care less about politics.",
+      "avg_logprob": -0.2942477415005366,
+      "compression_ratio": 1.2371134020618557,
+      "no_speech_prob": 0.12218686938285828,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " they",
+          "start": 6.52,
+          "end": 6.6,
+          "probability": 0.9484161138534546
+        },
+        {
+          "word": " could",
+          "start": 6.6,
+          "end": 6.76,
+          "probability": 0.9192442297935486
+        },
+        {
+          "word": " care",
+          "start": 6.76,
+          "end": 6.98,
+          "probability": 0.9936745166778564
+        },
+        {
+          "word": " less",
+          "start": 6.98,
+          "end": 7.22,
+          "probability": 0.9981110095977783
+        },
+        {
+          "word": " about",
+          "start": 7.22,
+          "end": 7.56,
+          "probability": 0.9989157915115356
+        },
+        {
+          "word": " politics.",
+          "start": 7.56,
+          "end": 8.14,
+          "probability": 0.9979373216629028
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 18,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.2371134020618557
+  },
+  "text": "Maybe they have no political party affiliation. They're not interested in politics, they could care less about politics.",
+  "language_probability": 0.9952045679092407,
+  "vad_intervals": [
+    {
+      "start": 15904,
+      "end": 144603
+    }
+  ],
+  "speech_sec": 8.0436875,
+  "elapsed_sec": 1.53085,
+  "completed_at": "2026-09-25T14:14:11.613048+00:00"
+}

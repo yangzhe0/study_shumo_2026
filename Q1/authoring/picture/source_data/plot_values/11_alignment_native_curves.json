@@ -1,0 +1,3915 @@
+{
+  "figure": "11_alignment_native_curves",
+  "sources": [
+    "experiments/alignment/typical_curves.csv"
+  ],
+  "note": "All three window widths use identical row-wise vertical scales and the same original sample. Horizontal segments are real window means.",
+  "values": [
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.01",
+      "end_sec": "",
+      "value": "0.5996463894844055"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.02",
+      "end_sec": "",
+      "value": "0.5542827248573303"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.03",
+      "end_sec": "",
+      "value": "0.4938011169433594"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.04",
+      "end_sec": "",
+      "value": "0.43749430775642395"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.05",
+      "end_sec": "",
+      "value": "0.39803484082221985"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.060000000000000005",
+      "end_sec": "",
+      "value": "0.3752732574939728"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.07",
+      "end_sec": "",
+      "value": "0.377031534910202"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.08",
+      "end_sec": "",
+      "value": "0.39090847969055176"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.09",
+      "end_sec": "",
+      "value": "0.4056204855442047"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.1",
+      "end_sec": "",
+      "value": "0.40986284613609314"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.11",
+      "end_sec": "",
+      "value": "0.42153266072273254"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.12",
+      "end_sec": "",
+      "value": "0.4222179353237152"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.13",
+      "end_sec": "",
+      "value": "0.4153417646884918"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.14",
+      "end_sec": "",
+      "value": "0.3889714181423187"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.15000000000000002",
+      "end_sec": "",
+      "value": "0.3673008978366852"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.16",
+      "end_sec": "",
+      "value": "0.47024330496788025"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.16999999999999998",
+      "end_sec": "",
+      "value": "0.5974531173706055"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.18",
+      "end_sec": "",
+      "value": "0.7443292140960693"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.19",
+      "end_sec": "",
+      "value": "0.7760899066925049"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.2",
+      "end_sec": "",
+      "value": "0.7959558963775635"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.21000000000000002",
+      "end_sec": "",
+      "value": "0.8062602877616882"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.22",
+      "end_sec": "",
+      "value": "0.8237683773040771"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.22999999999999998",
+      "end_sec": "",
+      "value": "0.8396868705749512"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.24",
+      "end_sec": "",
+      "value": "0.8640428185462952"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.25",
+      "end_sec": "",
+      "value": "0.8867676258087158"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.26",
+      "end_sec": "",
+      "value": "0.9176111221313477"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.27",
+      "end_sec": "",
+      "value": "0.9163455963134766"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.28",
+      "end_sec": "",
+      "value": "0.9110391736030579"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.29000000000000004",
+      "end_sec": "",
+      "value": "0.9164279103279114"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.3",
+      "end_sec": "",
+      "value": "0.9484667181968689"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.31",
+      "end_sec": "",
+      "value": "0.9446971416473389"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.32",
+      "end_sec": "",
+      "value": "0.9290108680725098"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.33",
+      "end_sec": "",
+      "value": "0.8903688788414001"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.33999999999999997",
+      "end_sec": "",
+      "value": "0.8363274931907654"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.35",
+      "end_sec": "",
+      "value": "0.7845444679260254"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.36",
+      "end_sec": "",
+      "value": "0.7447430491447449"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.37",
+      "end_sec": "",
+      "value": "0.737208902835846"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.38",
+      "end_sec": "",
+      "value": "0.7159577012062073"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.39",
+      "end_sec": "",
+      "value": "0.679252564907074"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.4",
+      "end_sec": "",
+      "value": "0.6238395571708679"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.41000000000000003",
+      "end_sec": "",
+      "value": "0.5403997302055359"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.42",
+      "end_sec": "",
+      "value": "0.47665712237358093"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.43",
+      "end_sec": "",
+      "value": "0.4256027936935425"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.44",
+      "end_sec": "",
+      "value": "0.4404878318309784"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.45",
+      "end_sec": "",
+      "value": "0.4082924425601959"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.45999999999999996",
+      "end_sec": "",
+      "value": "0.3764866888523102"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.47",
+      "end_sec": "",
+      "value": "0.37277233600616455"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.48",
+      "end_sec": "",
+      "value": "0.35071516036987305"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.49",
+      "end_sec": "",
+      "value": "0.3772622048854828"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.5",
+      "end_sec": "",
+      "value": "0.33601102232933044"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.51",
+      "end_sec": "",
+      "value": "0.3692566156387329"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.52",
+      "end_sec": "",
+      "value": "0.3909797966480255"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.53",
+      "end_sec": "",
+      "value": "0.4334585964679718"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.54",
+      "end_sec": "",
+      "value": "0.47702035307884216"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.55",
+      "end_sec": "",
+      "value": "0.5756209492683411"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.56",
+      "end_sec": "",
+      "value": "0.7953190803527832"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.5700000000000001",
+      "end_sec": "",
+      "value": "1.0362114906311035"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.58",
+      "end_sec": "",
+      "value": "1.1793012619018555"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.59",
+      "end_sec": "",
+      "value": "1.2157737016677856"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.6",
+      "end_sec": "",
+      "value": "1.2355930805206299"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.61",
+      "end_sec": "",
+      "value": "1.266602873802185"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.62",
+      "end_sec": "",
+      "value": "1.2471643686294556"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.63",
+      "end_sec": "",
+      "value": "1.1807122230529785"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.64",
+      "end_sec": "",
+      "value": "1.044098138809204"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.65",
+      "end_sec": "",
+      "value": "0.8414058685302734"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.66",
+      "end_sec": "",
+      "value": "0.6371423006057739"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.67",
+      "end_sec": "",
+      "value": "0.4931586682796478"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.6799999999999999",
+      "end_sec": "",
+      "value": "0.4223237931728363"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.69",
+      "end_sec": "",
+      "value": "0.41910234093666077"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.7",
+      "end_sec": "",
+      "value": "0.43670618534088135"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.71",
+      "end_sec": "",
+      "value": "0.4503670632839203"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.72",
+      "end_sec": "",
+      "value": "0.5831383466720581"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.73",
+      "end_sec": "",
+      "value": "0.7682521939277649"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.74",
+      "end_sec": "",
+      "value": "0.9697116017341614"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.75",
+      "end_sec": "",
+      "value": "1.0129321813583374"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.76",
+      "end_sec": "",
+      "value": "0.9999940991401672"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.77",
+      "end_sec": "",
+      "value": "1.0043827295303345"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.78",
+      "end_sec": "",
+      "value": "1.0125412940979004"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.79",
+      "end_sec": "",
+      "value": "1.0301860570907593"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.8",
+      "end_sec": "",
+      "value": "1.047707200050354"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.81",
+      "end_sec": "",
+      "value": "1.0671414136886597"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.8200000000000001",
+      "end_sec": "",
+      "value": "1.0922178030014038"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.83",
+      "end_sec": "",
+      "value": "1.1081516742706299"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.84",
+      "end_sec": "",
+      "value": "1.112612247467041"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.85",
+      "end_sec": "",
+      "value": "1.095266342163086"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.86",
+      "end_sec": "",
+      "value": "1.0658456087112427"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.87",
+      "end_sec": "",
+      "value": "1.0474497079849243"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.88",
+      "end_sec": "",
+      "value": "1.029971718788147"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.89",
+      "end_sec": "",
+      "value": "1.0213783979415894"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.9",
+      "end_sec": "",
+      "value": "0.9906726479530334"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.91",
+      "end_sec": "",
+      "value": "0.9451653361320496"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.92",
+      "end_sec": "",
+      "value": "0.8911774158477783"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.9299999999999999",
+      "end_sec": "",
+      "value": "0.8651931881904602"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.94",
+      "end_sec": "",
+      "value": "0.869862973690033"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.95",
+      "end_sec": "",
+      "value": "0.87379390001297"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.96",
+      "end_sec": "",
+      "value": "0.8812272548675537"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.97",
+      "end_sec": "",
+      "value": "0.8847170472145081"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.98",
+      "end_sec": "",
+      "value": "0.884578287601471"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "0.99",
+      "end_sec": "",
+      "value": "0.8783676028251648"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.0",
+      "end_sec": "",
+      "value": "0.8585755228996277"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.01",
+      "end_sec": "",
+      "value": "0.8227553367614746"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.02",
+      "end_sec": "",
+      "value": "0.7537591457366943"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.03",
+      "end_sec": "",
+      "value": "0.6681502461433411"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.04",
+      "end_sec": "",
+      "value": "0.5789362788200378"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.05",
+      "end_sec": "",
+      "value": "0.5176715850830078"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.06",
+      "end_sec": "",
+      "value": "0.491106241941452"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.07",
+      "end_sec": "",
+      "value": "0.4811667501926422"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.08",
+      "end_sec": "",
+      "value": "0.44847676157951355"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.09",
+      "end_sec": "",
+      "value": "0.4101308286190033"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.1",
+      "end_sec": "",
+      "value": "0.3722282350063324"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.11",
+      "end_sec": "",
+      "value": "0.35343384742736816"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.12",
+      "end_sec": "",
+      "value": "0.3316771686077118"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.1300000000000001",
+      "end_sec": "",
+      "value": "0.32104018330574036"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.14",
+      "end_sec": "",
+      "value": "0.37982845306396484"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.15",
+      "end_sec": "",
+      "value": "0.4472633898258209"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.16",
+      "end_sec": "",
+      "value": "0.5375849008560181"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.17",
+      "end_sec": "",
+      "value": "0.5518468022346497"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.18",
+      "end_sec": "",
+      "value": "0.6012038588523865"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.19",
+      "end_sec": "",
+      "value": "0.6212092041969299"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.2",
+      "end_sec": "",
+      "value": "0.7680124640464783"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.21",
+      "end_sec": "",
+      "value": "0.8438234925270081"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.22",
+      "end_sec": "",
+      "value": "0.8780729174613953"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.23",
+      "end_sec": "",
+      "value": "0.7731723189353943"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.24",
+      "end_sec": "",
+      "value": "0.6692911982536316"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.25",
+      "end_sec": "",
+      "value": "0.6003614664077759"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.26",
+      "end_sec": "",
+      "value": "0.5584690570831299"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.27",
+      "end_sec": "",
+      "value": "0.5181950926780701"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.28",
+      "end_sec": "",
+      "value": "0.4786500930786133"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.29",
+      "end_sec": "",
+      "value": "0.4452529847621918"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.3",
+      "end_sec": "",
+      "value": "0.4277445375919342"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.31",
+      "end_sec": "",
+      "value": "0.4214695394039154"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.32",
+      "end_sec": "",
+      "value": "0.4035983383655548"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.33",
+      "end_sec": "",
+      "value": "0.4201536476612091"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.34",
+      "end_sec": "",
+      "value": "0.43130195140838623"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.35",
+      "end_sec": "",
+      "value": "0.43801799416542053"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.36",
+      "end_sec": "",
+      "value": "0.40825650095939636"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.3699999999999999",
+      "end_sec": "",
+      "value": "0.36851420998573303"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.3800000000000001",
+      "end_sec": "",
+      "value": "0.33584466576576233"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.39",
+      "end_sec": "",
+      "value": "0.3252876102924347"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.4",
+      "end_sec": "",
+      "value": "0.3288268744945526"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.41",
+      "end_sec": "",
+      "value": "0.33948954939842224"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.42",
+      "end_sec": "",
+      "value": "0.34645166993141174"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.43",
+      "end_sec": "",
+      "value": "0.38028624653816223"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.44",
+      "end_sec": "",
+      "value": "0.42480579018592834"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.45",
+      "end_sec": "",
+      "value": "0.4875890016555786"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.46",
+      "end_sec": "",
+      "value": "0.5391040444374084"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.47",
+      "end_sec": "",
+      "value": "0.5854277014732361"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.48",
+      "end_sec": "",
+      "value": "0.6226008534431458"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.49",
+      "end_sec": "",
+      "value": "0.6411412358283997"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.5",
+      "end_sec": "",
+      "value": "0.6250463128089905"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.51",
+      "end_sec": "",
+      "value": "0.5826275944709778"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.52",
+      "end_sec": "",
+      "value": "0.5237677693367004"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.53",
+      "end_sec": "",
+      "value": "0.47812652587890625"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.54",
+      "end_sec": "",
+      "value": "0.5292694568634033"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.55",
+      "end_sec": "",
+      "value": "0.6098876595497131"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.56",
+      "end_sec": "",
+      "value": "0.6984339356422424"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.57",
+      "end_sec": "",
+      "value": "0.6798350811004639"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.5799999999999998",
+      "end_sec": "",
+      "value": "0.6566058993339539"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.59",
+      "end_sec": "",
+      "value": "0.6410978436470032"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.5999999999999999",
+      "end_sec": "",
+      "value": "0.6480633616447449"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.61",
+      "end_sec": "",
+      "value": "0.6482928395271301"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.6199999999999999",
+      "end_sec": "",
+      "value": "0.6566565632820129"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.6300000000000001",
+      "end_sec": "",
+      "value": "0.6556547284126282"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.64",
+      "end_sec": "",
+      "value": "0.6178221702575684"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.6500000000000001",
+      "end_sec": "",
+      "value": "0.5529776215553284"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.66",
+      "end_sec": "",
+      "value": "0.497339129447937"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.6700000000000002",
+      "end_sec": "",
+      "value": "0.4619492292404175"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.68",
+      "end_sec": "",
+      "value": "0.4281977117061615"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.69",
+      "end_sec": "",
+      "value": "0.41350555419921875"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.7",
+      "end_sec": "",
+      "value": "0.4402520954608917"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.71",
+      "end_sec": "",
+      "value": "0.5395699143409729"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.72",
+      "end_sec": "",
+      "value": "0.6561093926429749"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.73",
+      "end_sec": "",
+      "value": "0.7152950167655945"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.74",
+      "end_sec": "",
+      "value": "0.6639294028282166"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.75",
+      "end_sec": "",
+      "value": "0.560879647731781"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.76",
+      "end_sec": "",
+      "value": "0.47862252593040466"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.77",
+      "end_sec": "",
+      "value": "0.4494088888168335"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.78",
+      "end_sec": "",
+      "value": "0.4419761598110199"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.79",
+      "end_sec": "",
+      "value": "0.45589303970336914"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.8",
+      "end_sec": "",
+      "value": "0.4587900638580322"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.81",
+      "end_sec": "",
+      "value": "0.47341254353523254"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.82",
+      "end_sec": "",
+      "value": "0.4639035165309906"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.8299999999999998",
+      "end_sec": "",
+      "value": "0.4712716341018677"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.84",
+      "end_sec": "",
+      "value": "0.46967756748199463"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.8499999999999999",
+      "end_sec": "",
+      "value": "0.4893059730529785"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.86",
+      "end_sec": "",
+      "value": "0.4576280117034912"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.8699999999999999",
+      "end_sec": "",
+      "value": "0.4244648516178131"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.8800000000000001",
+      "end_sec": "",
+      "value": "0.5569372773170471"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.89",
+      "end_sec": "",
+      "value": "0.6984989643096924"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.9000000000000001",
+      "end_sec": "",
+      "value": "0.8209756016731262"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.91",
+      "end_sec": "",
+      "value": "0.770343005657196"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.9200000000000002",
+      "end_sec": "",
+      "value": "0.7293813228607178"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.93",
+      "end_sec": "",
+      "value": "0.7249660491943359"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.94",
+      "end_sec": "",
+      "value": "0.7242062091827393"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.95",
+      "end_sec": "",
+      "value": "0.737464189529419"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.96",
+      "end_sec": "",
+      "value": "0.7219123840332031"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.97",
+      "end_sec": "",
+      "value": "0.6980617046356201"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.98",
+      "end_sec": "",
+      "value": "0.6567645072937012"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "1.99",
+      "end_sec": "",
+      "value": "0.57149738073349"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.0",
+      "end_sec": "",
+      "value": "0.47881773114204407"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.01",
+      "end_sec": "",
+      "value": "0.4125126302242279"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.0199999999999996",
+      "end_sec": "",
+      "value": "0.40127602219581604"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.0300000000000002",
+      "end_sec": "",
+      "value": "0.40975213050842285"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.04",
+      "end_sec": "",
+      "value": "0.39987120032310486"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.05",
+      "end_sec": "",
+      "value": "0.4027598202228546"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.0599999999999996",
+      "end_sec": "",
+      "value": "0.38821759819984436"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.0700000000000003",
+      "end_sec": "",
+      "value": "0.396520733833313"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.08",
+      "end_sec": "",
+      "value": "0.38989385962486267"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.09",
+      "end_sec": "",
+      "value": "0.3910791575908661"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.0999999999999996",
+      "end_sec": "",
+      "value": "0.35931387543678284"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.1100000000000003",
+      "end_sec": "",
+      "value": "0.377004474401474"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.12",
+      "end_sec": "",
+      "value": "0.3443044126033783"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.13",
+      "end_sec": "",
+      "value": "0.3491710126399994"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.1399999999999997",
+      "end_sec": "",
+      "value": "0.4664723575115204"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.1500000000000004",
+      "end_sec": "",
+      "value": "0.4902718961238861"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.16",
+      "end_sec": "",
+      "value": "0.4624979496002197"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.17",
+      "end_sec": "",
+      "value": "0.3230688273906708"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.1799999999999997",
+      "end_sec": "",
+      "value": "0.3257169723510742"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.1900000000000004",
+      "end_sec": "",
+      "value": "0.4309205114841461"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.2",
+      "end_sec": "",
+      "value": "0.40893492102622986"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.21",
+      "end_sec": "",
+      "value": "0.38075169920921326"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.2199999999999998",
+      "end_sec": "",
+      "value": "0.281421422958374"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.2300000000000004",
+      "end_sec": "",
+      "value": "0.2581234276294708"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.24",
+      "end_sec": "",
+      "value": "0.250409871339798"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.25",
+      "end_sec": "",
+      "value": "0.24512828886508942"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.26",
+      "end_sec": "",
+      "value": "0.2411840409040451"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.27",
+      "end_sec": "",
+      "value": "0.23950344324111938"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.2800000000000002",
+      "end_sec": "",
+      "value": "0.24962158501148224"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.29",
+      "end_sec": "",
+      "value": "0.2543932795524597"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.3",
+      "end_sec": "",
+      "value": "0.2614504396915436"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.5700000000000003",
+      "end_sec": "",
+      "value": "0.3964292109012604"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.58",
+      "end_sec": "",
+      "value": "0.4794841706752777"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.59",
+      "end_sec": "",
+      "value": "0.630459725856781"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.5999999999999996",
+      "end_sec": "",
+      "value": "0.6058664321899414"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.6100000000000003",
+      "end_sec": "",
+      "value": "0.6966907382011414"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.62",
+      "end_sec": "",
+      "value": "0.6587357521057129"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.63",
+      "end_sec": "",
+      "value": "0.7089395523071289"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.6399999999999997",
+      "end_sec": "",
+      "value": "0.6933566927909851"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.6500000000000004",
+      "end_sec": "",
+      "value": "0.6517813801765442"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.66",
+      "end_sec": "",
+      "value": "0.5869322419166565"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.67",
+      "end_sec": "",
+      "value": "0.548754870891571"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.6799999999999997",
+      "end_sec": "",
+      "value": "0.5404563546180725"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.6900000000000004",
+      "end_sec": "",
+      "value": "0.5232673287391663"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.7",
+      "end_sec": "",
+      "value": "0.4870262145996094"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.71",
+      "end_sec": "",
+      "value": "0.45450007915496826"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.7199999999999998",
+      "end_sec": "",
+      "value": "0.43088793754577637"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.73",
+      "end_sec": "",
+      "value": "0.4665355682373047"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.74",
+      "end_sec": "",
+      "value": "0.5376025438308716"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.75",
+      "end_sec": "",
+      "value": "0.6367374062538147"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.76",
+      "end_sec": "",
+      "value": "0.6978201270103455"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.77",
+      "end_sec": "",
+      "value": "0.6929559111595154"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.7800000000000002",
+      "end_sec": "",
+      "value": "0.6628372669219971"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.79",
+      "end_sec": "",
+      "value": "0.6349136829376221"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.8",
+      "end_sec": "",
+      "value": "0.648555338382721"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.8099999999999996",
+      "end_sec": "",
+      "value": "0.6555497646331787"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.8200000000000003",
+      "end_sec": "",
+      "value": "0.6903976798057556"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.83",
+      "end_sec": "",
+      "value": "0.7670185565948486"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.84",
+      "end_sec": "",
+      "value": "0.8498207926750183"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.8499999999999996",
+      "end_sec": "",
+      "value": "0.8947434425354004"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.8600000000000003",
+      "end_sec": "",
+      "value": "0.7986195087432861"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.87",
+      "end_sec": "",
+      "value": "0.6798901557922363"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.88",
+      "end_sec": "",
+      "value": "0.5476763844490051"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.8899999999999997",
+      "end_sec": "",
+      "value": "0.4993058741092682"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.9000000000000004",
+      "end_sec": "",
+      "value": "0.48149582743644714"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.91",
+      "end_sec": "",
+      "value": "0.49112367630004883"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.92",
+      "end_sec": "",
+      "value": "0.5158219933509827"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.9299999999999997",
+      "end_sec": "",
+      "value": "0.5435629487037659"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.9400000000000004",
+      "end_sec": "",
+      "value": "0.6217978596687317"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.95",
+      "end_sec": "",
+      "value": "0.7667393088340759"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.96",
+      "end_sec": "",
+      "value": "0.967151939868927"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.9699999999999998",
+      "end_sec": "",
+      "value": "1.1406453847885132"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.98",
+      "end_sec": "",
+      "value": "1.2061833143234253"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "2.99",
+      "end_sec": "",
+      "value": "1.198984980583191"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.0",
+      "end_sec": "",
+      "value": "1.1536422967910767"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.01",
+      "end_sec": "",
+      "value": "1.141848087310791"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.0199999999999996",
+      "end_sec": "",
+      "value": "1.1057631969451904"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.0300000000000002",
+      "end_sec": "",
+      "value": "1.0604923963546753"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.04",
+      "end_sec": "",
+      "value": "0.9399688839912415"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.05",
+      "end_sec": "",
+      "value": "0.7368641495704651"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.0599999999999996",
+      "end_sec": "",
+      "value": "0.5128750205039978"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.0700000000000003",
+      "end_sec": "",
+      "value": "0.33501699566841125"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.08",
+      "end_sec": "",
+      "value": "0.27753639221191406"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.09",
+      "end_sec": "",
+      "value": "0.27356258034706116"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.0999999999999996",
+      "end_sec": "",
+      "value": "0.299422025680542"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.1100000000000003",
+      "end_sec": "",
+      "value": "0.327324241399765"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.12",
+      "end_sec": "",
+      "value": "0.36769890785217285"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.13",
+      "end_sec": "",
+      "value": "0.3913894593715668"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.1399999999999997",
+      "end_sec": "",
+      "value": "0.4075640141963959"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.1500000000000004",
+      "end_sec": "",
+      "value": "0.3860170841217041"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.16",
+      "end_sec": "",
+      "value": "0.36443638801574707"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.17",
+      "end_sec": "",
+      "value": "0.3315783143043518"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.1799999999999997",
+      "end_sec": "",
+      "value": "0.31292524933815"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.1900000000000004",
+      "end_sec": "",
+      "value": "0.3365490138530731"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.2",
+      "end_sec": "",
+      "value": "0.33026576042175293"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.21",
+      "end_sec": "",
+      "value": "0.3144150674343109"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.2199999999999998",
+      "end_sec": "",
+      "value": "0.262416273355484"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.2300000000000004",
+      "end_sec": "",
+      "value": "0.2716865539550781"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.24",
+      "end_sec": "",
+      "value": "0.30084291100502014"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.25",
+      "end_sec": "",
+      "value": "0.39650285243988037"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.26",
+      "end_sec": "",
+      "value": "0.5250957608222961"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.27",
+      "end_sec": "",
+      "value": "0.676089346408844"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.2800000000000002",
+      "end_sec": "",
+      "value": "0.7950692772865295"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.29",
+      "end_sec": "",
+      "value": "0.8681486248970032"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.3",
+      "end_sec": "",
+      "value": "0.9182147979736328"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.3099999999999996",
+      "end_sec": "",
+      "value": "0.9702621102333069"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.3200000000000003",
+      "end_sec": "",
+      "value": "1.0373421907424927"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.33",
+      "end_sec": "",
+      "value": "1.0899100303649902"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.34",
+      "end_sec": "",
+      "value": "1.0828725099563599"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.3499999999999996",
+      "end_sec": "",
+      "value": "1.0566904544830322"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.3600000000000003",
+      "end_sec": "",
+      "value": "1.0336133241653442"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.37",
+      "end_sec": "",
+      "value": "1.058111310005188"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.38",
+      "end_sec": "",
+      "value": "1.0606495141983032"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.3899999999999997",
+      "end_sec": "",
+      "value": "1.0462790727615356"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.4000000000000004",
+      "end_sec": "",
+      "value": "1.0174378156661987"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.41",
+      "end_sec": "",
+      "value": "0.9815924763679504"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.42",
+      "end_sec": "",
+      "value": "0.9413815140724182"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.4299999999999997",
+      "end_sec": "",
+      "value": "0.8525230288505554"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.4400000000000004",
+      "end_sec": "",
+      "value": "0.7662656903266907"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.45",
+      "end_sec": "",
+      "value": "0.8009700179100037"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.46",
+      "end_sec": "",
+      "value": "0.9417821764945984"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.4699999999999998",
+      "end_sec": "",
+      "value": "1.101313591003418"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.48",
+      "end_sec": "",
+      "value": "1.1170731782913208"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.49",
+      "end_sec": "",
+      "value": "1.0762139558792114"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.5",
+      "end_sec": "",
+      "value": "0.9907000660896301"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.51",
+      "end_sec": "",
+      "value": "0.9926139712333679"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.52",
+      "end_sec": "",
+      "value": "0.9839575886726379"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.5300000000000002",
+      "end_sec": "",
+      "value": "1.0068755149841309"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.54",
+      "end_sec": "",
+      "value": "0.9549105763435364"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.55",
+      "end_sec": "",
+      "value": "0.9076763987541199"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.5599999999999996",
+      "end_sec": "",
+      "value": "0.8556492924690247"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.5700000000000003",
+      "end_sec": "",
+      "value": "0.8135237097740173"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.58",
+      "end_sec": "",
+      "value": "0.7509393095970154"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.59",
+      "end_sec": "",
+      "value": "0.6789764761924744"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.5999999999999996",
+      "end_sec": "",
+      "value": "0.6256596446037292"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.6100000000000003",
+      "end_sec": "",
+      "value": "0.5674311518669128"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.62",
+      "end_sec": "",
+      "value": "0.520702064037323"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.63",
+      "end_sec": "",
+      "value": "0.4491168260574341"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.6399999999999997",
+      "end_sec": "",
+      "value": "0.3930421769618988"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.6500000000000004",
+      "end_sec": "",
+      "value": "0.3324739634990692"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.66",
+      "end_sec": "",
+      "value": "0.29719436168670654"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.67",
+      "end_sec": "",
+      "value": "0.2639176547527313"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.6799999999999997",
+      "end_sec": "",
+      "value": "0.23951061069965363"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.6900000000000004",
+      "end_sec": "",
+      "value": "0.2128399759531021"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.7",
+      "end_sec": "",
+      "value": "0.19608354568481445"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.71",
+      "end_sec": "",
+      "value": "0.19219905138015747"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.7199999999999998",
+      "end_sec": "",
+      "value": "0.1927480697631836"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.73",
+      "end_sec": "",
+      "value": "0.1964760273694992"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.74",
+      "end_sec": "",
+      "value": "0.19768871366977692"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.75",
+      "end_sec": "",
+      "value": "0.19590146839618683"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.76",
+      "end_sec": "",
+      "value": "0.19986073672771454"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.77",
+      "end_sec": "",
+      "value": "0.1972271054983139"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.7800000000000002",
+      "end_sec": "",
+      "value": "0.1907111257314682"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.79",
+      "end_sec": "",
+      "value": "0.1759859174489975"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.8",
+      "end_sec": "",
+      "value": "0.16998447477817535"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.8099999999999996",
+      "end_sec": "",
+      "value": "0.16854596138000488"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.8200000000000003",
+      "end_sec": "",
+      "value": "0.17234903573989868"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.83",
+      "end_sec": "",
+      "value": "0.17132987082004547"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.84",
+      "end_sec": "",
+      "value": "0.17703008651733398"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.8499999999999996",
+      "end_sec": "",
+      "value": "0.18486912548542023"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.8600000000000003",
+      "end_sec": "",
+      "value": "0.2200009822845459"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.87",
+      "end_sec": "",
+      "value": "0.29715099930763245"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.88",
+      "end_sec": "",
+      "value": "0.3760673999786377"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.8899999999999997",
+      "end_sec": "",
+      "value": "0.4498016834259033"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.9000000000000004",
+      "end_sec": "",
+      "value": "0.4821055829524994"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.91",
+      "end_sec": "",
+      "value": "0.5044336915016174"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.92",
+      "end_sec": "",
+      "value": "0.5251306891441345"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.9299999999999997",
+      "end_sec": "",
+      "value": "0.532662570476532"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.9400000000000004",
+      "end_sec": "",
+      "value": "0.5459911227226257"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.95",
+      "end_sec": "",
+      "value": "0.549157440662384"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.96",
+      "end_sec": "",
+      "value": "0.6606833338737488"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.9699999999999998",
+      "end_sec": "",
+      "value": "0.8118464946746826"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "3.98",
+      "end_sec": "",
+      "value": "0.9933133125305176"
+    },
+    {
+      "modality": "audio",
+      "kind": "native",
+      "time_sec": "4.009031",
+      "end_sec": "",
+      "value": "1.031751036643982"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_0p25",
+      "time_sec": "0.0",
+      "end_sec": "0.25",
+      "value": "0.5489646196365356"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_0p25",
+      "time_sec": "0.25",
+      "end_sec": "0.5",
+      "value": "0.6860514283180237"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_0p25",
+      "time_sec": "0.5",
+      "end_sec": "0.75",
+      "value": "0.7521771788597107"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_0p25",
+      "time_sec": "0.75",
+      "end_sec": "1.0",
+      "value": "0.9885016083717346"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_0p25",
+      "time_sec": "1.0",
+      "end_sec": "1.25",
+      "value": "0.5792166590690613"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_0p25",
+      "time_sec": "1.25",
+      "end_sec": "1.5",
+      "value": "0.45107361674308777"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_0p25",
+      "time_sec": "1.5",
+      "end_sec": "1.75",
+      "value": "0.5848125219345093"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_0p25",
+      "time_sec": "1.75",
+      "end_sec": "2.0",
+      "value": "0.5802497267723083"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_0p25",
+      "time_sec": "2.0",
+      "end_sec": "2.25",
+      "value": "0.38316336274147034"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_0p25",
+      "time_sec": "2.25",
+      "end_sec": "2.5",
+      "value": "0.24854683876037598"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_0p25",
+      "time_sec": "2.5",
+      "end_sec": "2.75",
+      "value": "0.5609837174415588"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_0p25",
+      "time_sec": "2.75",
+      "end_sec": "3.0",
+      "value": "0.7316139340400696"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_0p25",
+      "time_sec": "3.0",
+      "end_sec": "3.25",
+      "value": "0.5016840100288391"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_0p25",
+      "time_sec": "3.25",
+      "end_sec": "3.5",
+      "value": "0.9284562468528748"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_0p25",
+      "time_sec": "3.5",
+      "end_sec": "3.75",
+      "value": "0.5525163412094116"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_0p25",
+      "time_sec": "3.75",
+      "end_sec": "4.0",
+      "value": "0.37300586700439453"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_0p25",
+      "time_sec": "4.0",
+      "end_sec": "4.130013",
+      "value": "1.031751036643982"
+    },
+    {
+      "modality": "audio",
+      "kind": "baseline",
+      "time_sec": "0.0",
+      "end_sec": "0.5",
+      "value": "0.6189067959785461"
+    },
+    {
+      "modality": "audio",
+      "kind": "baseline",
+      "time_sec": "0.5",
+      "end_sec": "1.0",
+      "value": "0.8703392148017883"
+    },
+    {
+      "modality": "audio",
+      "kind": "baseline",
+      "time_sec": "1.0",
+      "end_sec": "1.5",
+      "value": "0.5151451826095581"
+    },
+    {
+      "modality": "audio",
+      "kind": "baseline",
+      "time_sec": "1.5",
+      "end_sec": "2.0",
+      "value": "0.582531213760376"
+    },
+    {
+      "modality": "audio",
+      "kind": "baseline",
+      "time_sec": "2.0",
+      "end_sec": "2.5",
+      "value": "0.35710862278938293"
+    },
+    {
+      "modality": "audio",
+      "kind": "baseline",
+      "time_sec": "2.5",
+      "end_sec": "3.0",
+      "value": "0.6601872444152832"
+    },
+    {
+      "modality": "audio",
+      "kind": "baseline",
+      "time_sec": "3.0",
+      "end_sec": "3.5",
+      "value": "0.7150701880455017"
+    },
+    {
+      "modality": "audio",
+      "kind": "baseline",
+      "time_sec": "3.5",
+      "end_sec": "4.0",
+      "value": "0.4645928740501404"
+    },
+    {
+      "modality": "audio",
+      "kind": "baseline",
+      "time_sec": "4.0",
+      "end_sec": "4.130013",
+      "value": "1.031751036643982"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_1p0",
+      "time_sec": "0.0",
+      "end_sec": "1.0",
+      "value": "0.7458930015563965"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_1p0",
+      "time_sec": "1.0",
+      "end_sec": "2.0",
+      "value": "0.5488381385803223"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_1p0",
+      "time_sec": "2.0",
+      "end_sec": "3.0",
+      "value": "0.5332220196723938"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_1p0",
+      "time_sec": "3.0",
+      "end_sec": "4.0",
+      "value": "0.5910964608192444"
+    },
+    {
+      "modality": "audio",
+      "kind": "window_1p0",
+      "time_sec": "4.0",
+      "end_sec": "4.130013",
+      "value": "1.031751036643982"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.0",
+      "end_sec": "",
+      "value": "-0.1324915885925293"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.033333",
+      "end_sec": "",
+      "value": "-0.1861392855644226"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.066667",
+      "end_sec": "",
+      "value": "-0.2735801935195923"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.1",
+      "end_sec": "",
+      "value": "-0.32683509588241577"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.133333",
+      "end_sec": "",
+      "value": "-0.2917516231536865"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.166667",
+      "end_sec": "",
+      "value": "-0.314410924911499"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.2",
+      "end_sec": "",
+      "value": "-0.33058321475982666"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.233333",
+      "end_sec": "",
+      "value": "-0.3107414245605469"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.266667",
+      "end_sec": "",
+      "value": "-0.2253144383430481"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.3",
+      "end_sec": "",
+      "value": "-0.23225778341293335"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.333333",
+      "end_sec": "",
+      "value": "-0.2296431064605713"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.366667",
+      "end_sec": "",
+      "value": "-0.1966896653175354"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.4",
+      "end_sec": "",
+      "value": "-0.20188814401626587"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.433333",
+      "end_sec": "",
+      "value": "-0.016553401947021484"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.466667",
+      "end_sec": "",
+      "value": "-0.037296950817108154"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.5",
+      "end_sec": "",
+      "value": "-0.14893275499343872"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.533333",
+      "end_sec": "",
+      "value": "-0.11708438396453857"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.566667",
+      "end_sec": "",
+      "value": "-0.06208258867263794"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.6",
+      "end_sec": "",
+      "value": "-0.05292719602584839"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.633333",
+      "end_sec": "",
+      "value": "-0.048823773860931396"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.666667",
+      "end_sec": "",
+      "value": "-0.045519351959228516"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.7",
+      "end_sec": "",
+      "value": "-0.04354274272918701"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.733333",
+      "end_sec": "",
+      "value": "-0.041388869285583496"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.766667",
+      "end_sec": "",
+      "value": "-0.043131113052368164"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.8",
+      "end_sec": "",
+      "value": "-0.04524749517440796"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.833333",
+      "end_sec": "",
+      "value": "-0.03958725929260254"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.866667",
+      "end_sec": "",
+      "value": "-0.04537159204483032"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.9",
+      "end_sec": "",
+      "value": "-0.04200124740600586"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.933333",
+      "end_sec": "",
+      "value": "-0.04531174898147583"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "0.966667",
+      "end_sec": "",
+      "value": "-0.04371851682662964"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.0",
+      "end_sec": "",
+      "value": "-0.05162125825881958"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.033333",
+      "end_sec": "",
+      "value": "-0.07297670841217041"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.066667",
+      "end_sec": "",
+      "value": "-0.10494047403335571"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.1",
+      "end_sec": "",
+      "value": "-0.1239519715309143"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.133333",
+      "end_sec": "",
+      "value": "-0.12461167573928833"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.166667",
+      "end_sec": "",
+      "value": "-0.12082147598266602"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.2",
+      "end_sec": "",
+      "value": "-0.10848277807235718"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.233333",
+      "end_sec": "",
+      "value": "-0.11105620861053467"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.266667",
+      "end_sec": "",
+      "value": "-0.09274810552597046"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.3",
+      "end_sec": "",
+      "value": "-0.09835213422775269"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.333333",
+      "end_sec": "",
+      "value": "-0.09777015447616577"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.366667",
+      "end_sec": "",
+      "value": "-0.09602320194244385"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.4",
+      "end_sec": "",
+      "value": "-0.09897726774215698"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.433333",
+      "end_sec": "",
+      "value": "-0.05230635404586792"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.466667",
+      "end_sec": "",
+      "value": "-0.048278868198394775"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.5",
+      "end_sec": "",
+      "value": "-0.03988701105117798"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.533333",
+      "end_sec": "",
+      "value": "-0.03268170356750488"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.566667",
+      "end_sec": "",
+      "value": "-0.036903560161590576"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.6",
+      "end_sec": "",
+      "value": "-0.053030431270599365"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.633333",
+      "end_sec": "",
+      "value": "-0.05772364139556885"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.666667",
+      "end_sec": "",
+      "value": "-0.1135098934173584"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.7",
+      "end_sec": "",
+      "value": "-0.14235252141952515"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.733333",
+      "end_sec": "",
+      "value": "-0.18813151121139526"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.766667",
+      "end_sec": "",
+      "value": "-0.20461434125900269"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.8",
+      "end_sec": "",
+      "value": "-0.20926469564437866"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.833333",
+      "end_sec": "",
+      "value": "-0.20327699184417725"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.866667",
+      "end_sec": "",
+      "value": "-0.07548350095748901"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.9",
+      "end_sec": "",
+      "value": "-0.031681835651397705"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.933333",
+      "end_sec": "",
+      "value": "-0.029244303703308105"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "1.966667",
+      "end_sec": "",
+      "value": "-0.03088468313217163"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.0",
+      "end_sec": "",
+      "value": "-0.037489235401153564"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.033333",
+      "end_sec": "",
+      "value": "-0.07227367162704468"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.066667",
+      "end_sec": "",
+      "value": "-0.11925321817398071"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.1",
+      "end_sec": "",
+      "value": "-0.13311529159545898"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.133333",
+      "end_sec": "",
+      "value": "-0.12509793043136597"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.166667",
+      "end_sec": "",
+      "value": "-0.13434642553329468"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.2",
+      "end_sec": "",
+      "value": "-0.1408066749572754"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.233333",
+      "end_sec": "",
+      "value": "-0.147671639919281"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.266667",
+      "end_sec": "",
+      "value": "-0.1514011025428772"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.3",
+      "end_sec": "",
+      "value": "-0.14736050367355347"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.333333",
+      "end_sec": "",
+      "value": "-0.1427881121635437"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.366667",
+      "end_sec": "",
+      "value": "-0.14311134815216064"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.4",
+      "end_sec": "",
+      "value": "-0.1471530795097351"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.433333",
+      "end_sec": "",
+      "value": "-0.16532355546951294"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.466667",
+      "end_sec": "",
+      "value": "-0.16110020875930786"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.5",
+      "end_sec": "",
+      "value": "-0.12970924377441406"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.533333",
+      "end_sec": "",
+      "value": "-0.12086284160614014"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.566667",
+      "end_sec": "",
+      "value": "-0.13196146488189697"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.6",
+      "end_sec": "",
+      "value": "-0.14390528202056885"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.633333",
+      "end_sec": "",
+      "value": "-0.14006394147872925"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.666667",
+      "end_sec": "",
+      "value": "-0.021373510360717773"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.7",
+      "end_sec": "",
+      "value": "-0.01815009117126465"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.733333",
+      "end_sec": "",
+      "value": "-0.03546178340911865"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.766667",
+      "end_sec": "",
+      "value": "-0.03014320135116577"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.8",
+      "end_sec": "",
+      "value": "-0.029659509658813477"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.833333",
+      "end_sec": "",
+      "value": "-0.0245627760887146"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.866667",
+      "end_sec": "",
+      "value": "-0.11174851655960083"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.9",
+      "end_sec": "",
+      "value": "-0.13138717412948608"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.933333",
+      "end_sec": "",
+      "value": "-0.09566962718963623"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "2.966667",
+      "end_sec": "",
+      "value": "-0.0990186333656311"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.0",
+      "end_sec": "",
+      "value": "-0.09021651744842529"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.033333",
+      "end_sec": "",
+      "value": "-0.06741344928741455"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.066667",
+      "end_sec": "",
+      "value": "-0.03715723752975464"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.1",
+      "end_sec": "",
+      "value": "-0.029092252254486084"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.133333",
+      "end_sec": "",
+      "value": "-0.029446840286254883"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.166667",
+      "end_sec": "",
+      "value": "-0.039915502071380615"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.2",
+      "end_sec": "",
+      "value": "-0.05521947145462036"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.233333",
+      "end_sec": "",
+      "value": "-0.06422871351242065"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.266667",
+      "end_sec": "",
+      "value": "-0.097042977809906"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.3",
+      "end_sec": "",
+      "value": "-0.07687383890151978"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.333333",
+      "end_sec": "",
+      "value": "-0.1526581048965454"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.366667",
+      "end_sec": "",
+      "value": "-0.18026816844940186"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.4",
+      "end_sec": "",
+      "value": "-0.1839478611946106"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.433333",
+      "end_sec": "",
+      "value": "-0.13511788845062256"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.466667",
+      "end_sec": "",
+      "value": "-0.11085325479507446"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.5",
+      "end_sec": "",
+      "value": "-0.06100058555603027"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.533333",
+      "end_sec": "",
+      "value": "-0.03334766626358032"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.566667",
+      "end_sec": "",
+      "value": "-0.033197760581970215"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.6",
+      "end_sec": "",
+      "value": "-0.033198416233062744"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.633333",
+      "end_sec": "",
+      "value": "-0.041059017181396484"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.666667",
+      "end_sec": "",
+      "value": "-0.042117297649383545"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.7",
+      "end_sec": "",
+      "value": "-0.22717678546905518"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.733333",
+      "end_sec": "",
+      "value": "-0.18504124879837036"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.766667",
+      "end_sec": "",
+      "value": "-0.08553999662399292"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.8",
+      "end_sec": "",
+      "value": "-0.104930579662323"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.833333",
+      "end_sec": "",
+      "value": "-0.07464838027954102"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.866667",
+      "end_sec": "",
+      "value": "-0.08863544464111328"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.9",
+      "end_sec": "",
+      "value": "-0.12684881687164307"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.933333",
+      "end_sec": "",
+      "value": "-0.1510636806488037"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "3.966667",
+      "end_sec": "",
+      "value": "-0.1371854543685913"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "4.0",
+      "end_sec": "",
+      "value": "-0.09526509046554565"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "4.033333",
+      "end_sec": "",
+      "value": "-0.06378936767578125"
+    },
+    {
+      "modality": "vision",
+      "kind": "native",
+      "time_sec": "4.066667",
+      "end_sec": "",
+      "value": "-0.10441869497299194"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_0p25",
+      "time_sec": "0.0",
+      "end_sec": "0.25",
+      "value": "-0.2708165645599365"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_0p25",
+      "time_sec": "0.25",
+      "end_sec": "0.5",
+      "value": "-0.1628062129020691"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_0p25",
+      "time_sec": "0.5",
+      "end_sec": "0.75",
+      "value": "-0.07003772258758545"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_0p25",
+      "time_sec": "0.75",
+      "end_sec": "1.0",
+      "value": "-0.04348123073577881"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_0p25",
+      "time_sec": "1.0",
+      "end_sec": "1.25",
+      "value": "-0.10230779647827148"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_0p25",
+      "time_sec": "1.25",
+      "end_sec": "1.5",
+      "value": "-0.08349376916885376"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_0p25",
+      "time_sec": "1.5",
+      "end_sec": "1.75",
+      "value": "-0.08302754163742065"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_0p25",
+      "time_sec": "1.75",
+      "end_sec": "2.0",
+      "value": "-0.11206430196762085"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_0p25",
+      "time_sec": "2.0",
+      "end_sec": "2.25",
+      "value": "-0.11375671625137329"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_0p25",
+      "time_sec": "2.25",
+      "end_sec": "2.5",
+      "value": "-0.15117686986923218"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_0p25",
+      "time_sec": "2.5",
+      "end_sec": "2.75",
+      "value": "-0.09268605709075928"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_0p25",
+      "time_sec": "2.75",
+      "end_sec": "3.0",
+      "value": "-0.07459855079650879"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_0p25",
+      "time_sec": "3.0",
+      "end_sec": "3.25",
+      "value": "-0.051586270332336426"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_0p25",
+      "time_sec": "3.25",
+      "end_sec": "3.5",
+      "value": "-0.1338232159614563"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_0p25",
+      "time_sec": "3.5",
+      "end_sec": "3.75",
+      "value": "-0.08201730251312256"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_0p25",
+      "time_sec": "3.75",
+      "end_sec": "4.0",
+      "value": "-0.10983604192733765"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_0p25",
+      "time_sec": "4.0",
+      "end_sec": "4.130013",
+      "value": "-0.08782440423965454"
+    },
+    {
+      "modality": "vision",
+      "kind": "baseline",
+      "time_sec": "0.0",
+      "end_sec": "0.5",
+      "value": "-0.2204117774963379"
+    },
+    {
+      "modality": "vision",
+      "kind": "baseline",
+      "time_sec": "0.5",
+      "end_sec": "1.0",
+      "value": "-0.05764484405517578"
+    },
+    {
+      "modality": "vision",
+      "kind": "baseline",
+      "time_sec": "1.0",
+      "end_sec": "1.5",
+      "value": "-0.09352779388427734"
+    },
+    {
+      "modality": "vision",
+      "kind": "baseline",
+      "time_sec": "1.5",
+      "end_sec": "2.0",
+      "value": "-0.09657794237136841"
+    },
+    {
+      "modality": "vision",
+      "kind": "baseline",
+      "time_sec": "2.0",
+      "end_sec": "2.5",
+      "value": "-0.13121944665908813"
+    },
+    {
+      "modality": "vision",
+      "kind": "baseline",
+      "time_sec": "2.5",
+      "end_sec": "3.0",
+      "value": "-0.08424520492553711"
+    },
+    {
+      "modality": "vision",
+      "kind": "baseline",
+      "time_sec": "3.0",
+      "end_sec": "3.5",
+      "value": "-0.08996337652206421"
+    },
+    {
+      "modality": "vision",
+      "kind": "baseline",
+      "time_sec": "3.5",
+      "end_sec": "4.0",
+      "value": "-0.09499943256378174"
+    },
+    {
+      "modality": "vision",
+      "kind": "baseline",
+      "time_sec": "4.0",
+      "end_sec": "4.130013",
+      "value": "-0.08782440423965454"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_1p0",
+      "time_sec": "0.0",
+      "end_sec": "1.0",
+      "value": "-0.13902819156646729"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_1p0",
+      "time_sec": "1.0",
+      "end_sec": "2.0",
+      "value": "-0.09505283832550049"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_1p0",
+      "time_sec": "2.0",
+      "end_sec": "3.0",
+      "value": "-0.10773223638534546"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_1p0",
+      "time_sec": "3.0",
+      "end_sec": "4.0",
+      "value": "-0.09248131513595581"
+    },
+    {
+      "modality": "vision",
+      "kind": "window_1p0",
+      "time_sec": "4.0",
+      "end_sec": "4.130013",
+      "value": "-0.08782440423965454"
+    }
+  ]
+}

@@ -1,0 +1,499 @@
+{
+  "signature": {
+    "sample_id": "-s9qJ7ATP7w$_$7",
+    "audio_sha256": "db0387795e988e588ead9c4795c56e4753dd0f9c0c21fff2b4b5d25d30462ccd",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_e1fcd4468ec1",
+  "started_at": "2026-09-25T14:19:39.175266+00:00",
+  "input_samples": 109417,
+  "transformed_samples": 113417,
+  "transformed_pcm_sha256": "79f6c906b775aed547d082824fc588e1b224526a52ef2b3144e8bae3e4ecff6f",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " I",
+      "start": 0.5399999999999999,
+      "end": 0.86,
+      "probability": 0.5917244553565979
+    },
+    {
+      "word": " used",
+      "start": 0.86,
+      "end": 0.98,
+      "probability": 0.9759705066680908
+    },
+    {
+      "word": " to",
+      "start": 0.98,
+      "end": 1.12,
+      "probability": 0.9985600113868713
+    },
+    {
+      "word": " work",
+      "start": 1.12,
+      "end": 1.22,
+      "probability": 0.9957568049430847
+    },
+    {
+      "word": " for",
+      "start": 1.22,
+      "end": 1.38,
+      "probability": 0.9921574592590332
+    },
+    {
+      "word": " Warren",
+      "start": 1.38,
+      "end": 1.6,
+      "probability": 0.9653574824333191
+    },
+    {
+      "word": " Avis.",
+      "start": 1.6,
+      "end": 1.92,
+      "probability": 0.743748813867569
+    },
+    {
+      "word": " The",
+      "start": 2.16,
+      "end": 2.24,
+      "probability": 0.9200525879859924
+    },
+    {
+      "word": " guy",
+      "start": 2.24,
+      "end": 2.38,
+      "probability": 0.9270989298820496
+    },
+    {
+      "word": " who",
+      "start": 2.38,
+      "end": 2.52,
+      "probability": 0.9205304384231567
+    },
+    {
+      "word": " started",
+      "start": 2.52,
+      "end": 2.62,
+      "probability": 0.7805628776550293
+    },
+    {
+      "word": " Avis",
+      "start": 2.62,
+      "end": 2.94,
+      "probability": 0.9062191247940063
+    },
+    {
+      "word": " Renekar",
+      "start": 2.94,
+      "end": 3.4,
+      "probability": 0.6801932056744894
+    },
+    {
+      "word": " and",
+      "start": 3.4,
+      "end": 3.54,
+      "probability": 0.5022484064102173
+    },
+    {
+      "word": " he",
+      "start": 3.54,
+      "end": 3.62,
+      "probability": 0.9961251616477966
+    },
+    {
+      "word": " sets",
+      "start": 3.62,
+      "end": 3.78,
+      "probability": 0.8930944800376892
+    },
+    {
+      "word": " me",
+      "start": 3.78,
+      "end": 4.0,
+      "probability": 0.9974057078361511
+    },
+    {
+      "word": " one",
+      "start": 4.0,
+      "end": 4.2,
+      "probability": 0.9643700122833252
+    },
+    {
+      "word": " day,",
+      "start": 4.2,
+      "end": 4.42,
+      "probability": 0.996640682220459
+    },
+    {
+      "word": " Robert",
+      "start": 4.98,
+      "end": 5.24,
+      "probability": 0.34317418932914734
+    },
+    {
+      "word": " what's",
+      "start": 5.24,
+      "end": 5.6,
+      "probability": 0.5173213388770819
+    },
+    {
+      "word": " the",
+      "start": 5.6,
+      "end": 5.68,
+      "probability": 0.9972265362739563
+    },
+    {
+      "word": " purpose",
+      "start": 5.68,
+      "end": 5.96,
+      "probability": 0.9980156421661377
+    },
+    {
+      "word": " of",
+      "start": 5.96,
+      "end": 6.16,
+      "probability": 0.99863201379776
+    },
+    {
+      "word": " business?",
+      "start": 6.16,
+      "end": 6.44,
+      "probability": 0.9723745584487915
+    },
+    {
+      "word": " And",
+      "start": 6.6,
+      "end": 6.68,
+      "probability": 0.7040482759475708
+    },
+    {
+      "word": " I",
+      "start": 6.68,
+      "end": 6.78,
+      "probability": 0.9936823844909668
+    },
+    {
+      "word": " said",
+      "start": 6.78,
+      "end": 6.94,
+      "probability": 0.9899424314498901
+    },
+    {
+      "word": " oh...",
+      "start": 6.94,
+      "end": 7.06,
+      "probability": 0.2328094094991684
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.5399999999999999,
+      "end": 1.92,
+      "text": " I used to work for Warren Avis.",
+      "avg_logprob": -0.3765111895317727,
+      "compression_ratio": 1.2100840336134453,
+      "no_speech_prob": 0.2854068875312805,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " I",
+          "start": 0.5399999999999999,
+          "end": 0.86,
+          "probability": 0.5917244553565979
+        },
+        {
+          "word": " used",
+          "start": 0.86,
+          "end": 0.98,
+          "probability": 0.9759705066680908
+        },
+        {
+          "word": " to",
+          "start": 0.98,
+          "end": 1.12,
+          "probability": 0.9985600113868713
+        },
+        {
+          "word": " work",
+          "start": 1.12,
+          "end": 1.22,
+          "probability": 0.9957568049430847
+        },
+        {
+          "word": " for",
+          "start": 1.22,
+          "end": 1.38,
+          "probability": 0.9921574592590332
+        },
+        {
+          "word": " Warren",
+          "start": 1.38,
+          "end": 1.6,
+          "probability": 0.9653574824333191
+        },
+        {
+          "word": " Avis.",
+          "start": 1.6,
+          "end": 1.92,
+          "probability": 0.743748813867569
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 2.16,
+      "end": 4.42,
+      "text": " The guy who started Avis Renekar and he sets me one day,",
+      "avg_logprob": -0.3765111895317727,
+      "compression_ratio": 1.2100840336134453,
+      "no_speech_prob": 0.2854068875312805,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " The",
+          "start": 2.16,
+          "end": 2.24,
+          "probability": 0.9200525879859924
+        },
+        {
+          "word": " guy",
+          "start": 2.24,
+          "end": 2.38,
+          "probability": 0.9270989298820496
+        },
+        {
+          "word": " who",
+          "start": 2.38,
+          "end": 2.52,
+          "probability": 0.9205304384231567
+        },
+        {
+          "word": " started",
+          "start": 2.52,
+          "end": 2.62,
+          "probability": 0.7805628776550293
+        },
+        {
+          "word": " Avis",
+          "start": 2.62,
+          "end": 2.94,
+          "probability": 0.9062191247940063
+        },
+        {
+          "word": " Renekar",
+          "start": 2.94,
+          "end": 3.4,
+          "probability": 0.6801932056744894
+        },
+        {
+          "word": " and",
+          "start": 3.4,
+          "end": 3.54,
+          "probability": 0.5022484064102173
+        },
+        {
+          "word": " he",
+          "start": 3.54,
+          "end": 3.62,
+          "probability": 0.9961251616477966
+        },
+        {
+          "word": " sets",
+          "start": 3.62,
+          "end": 3.78,
+          "probability": 0.8930944800376892
+        },
+        {
+          "word": " me",
+          "start": 3.78,
+          "end": 4.0,
+          "probability": 0.9974057078361511
+        },
+        {
+          "word": " one",
+          "start": 4.0,
+          "end": 4.2,
+          "probability": 0.9643700122833252
+        },
+        {
+          "word": " day,",
+          "start": 4.2,
+          "end": 4.42,
+          "probability": 0.996640682220459
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 4.98,
+      "end": 6.44,
+      "text": " Robert what's the purpose of business?",
+      "avg_logprob": -0.3765111895317727,
+      "compression_ratio": 1.2100840336134453,
+      "no_speech_prob": 0.2854068875312805,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Robert",
+          "start": 4.98,
+          "end": 5.24,
+          "probability": 0.34317418932914734
+        },
+        {
+          "word": " what's",
+          "start": 5.24,
+          "end": 5.6,
+          "probability": 0.5173213388770819
+        },
+        {
+          "word": " the",
+          "start": 5.6,
+          "end": 5.68,
+          "probability": 0.9972265362739563
+        },
+        {
+          "word": " purpose",
+          "start": 5.68,
+          "end": 5.96,
+          "probability": 0.9980156421661377
+        },
+        {
+          "word": " of",
+          "start": 5.96,
+          "end": 6.16,
+          "probability": 0.99863201379776
+        },
+        {
+          "word": " business?",
+          "start": 6.16,
+          "end": 6.44,
+          "probability": 0.9723745584487915
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 6.6,
+      "end": 7.06,
+      "text": " And I said oh...",
+      "avg_logprob": -0.3765111895317727,
+      "compression_ratio": 1.2100840336134453,
+      "no_speech_prob": 0.2854068875312805,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " And",
+          "start": 6.6,
+          "end": 6.68,
+          "probability": 0.7040482759475708
+        },
+        {
+          "word": " I",
+          "start": 6.68,
+          "end": 6.78,
+          "probability": 0.9936823844909668
+        },
+        {
+          "word": " said",
+          "start": 6.78,
+          "end": 6.94,
+          "probability": 0.9899424314498901
+        },
+        {
+          "word": " oh...",
+          "start": 6.94,
+          "end": 7.06,
+          "probability": 0.2328094094991684
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 29,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.2100840336134453
+  },
+  "text": "I used to work for Warren Avis. The guy who started Avis Renekar and he sets me one day, Robert what's the purpose of business? And I said oh...",
+  "language_probability": 0.9858307242393494,
+  "vad_intervals": [
+    {
+      "start": 4128,
+      "end": 8160
+    },
+    {
+      "start": 12320,
+      "end": 113417
+    }
+  ],
+  "speech_sec": 6.5705625,
+  "elapsed_sec": 2.26397,
+  "completed_at": "2026-09-25T14:19:41.439242+00:00"
+}

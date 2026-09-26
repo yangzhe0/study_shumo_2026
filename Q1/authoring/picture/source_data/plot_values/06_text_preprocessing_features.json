@@ -1,0 +1,94 @@
+{
+  "figure": "06_text_preprocessing_features",
+  "sources": [
+    "experiments/text/metrics.csv",
+    "experiments/text/token_cosines.csv",
+    "experiments/text/summary.json"
+  ],
+  "note": "A = original; B = identity annotations removed; C = B plus standalone quotation marks removed.",
+  "values": {
+    "counts": [
+      0,
+      1,
+      4
+    ],
+    "token_comparison": {
+      "B": [
+        {
+          "sample_id": "-HwX2H8Z4hY$_$2",
+          "variant": "B",
+          "raw_start": "30",
+          "raw_end": "34",
+          "token_id": "2298",
+          "text": "Look",
+          "cosine": "0.8699768505351559"
+        },
+        {
+          "sample_id": "-HwX2H8Z4hY$_$2",
+          "variant": "B",
+          "raw_start": "35",
+          "raw_end": "37",
+          "token_id": "2012",
+          "text": "at",
+          "cosine": "0.8749954355733404"
+        },
+        {
+          "sample_id": "-HwX2H8Z4hY$_$2",
+          "variant": "B",
+          "raw_start": "38",
+          "raw_end": "41",
+          "token_id": "1996",
+          "text": "the",
+          "cosine": "0.796845899399564"
+        },
+        {
+          "sample_id": "-HwX2H8Z4hY$_$2",
+          "variant": "B",
+          "raw_start": "42",
+          "raw_end": "48",
+          "token_id": "2501",
+          "text": "record",
+          "cosine": "0.7959463874603746"
+        }
+      ],
+      "C": [
+        {
+          "sample_id": "-HwX2H8Z4hY$_$2",
+          "variant": "C",
+          "raw_start": "30",
+          "raw_end": "34",
+          "token_id": "2298",
+          "text": "Look",
+          "cosine": "0.845866206635728"
+        },
+        {
+          "sample_id": "-HwX2H8Z4hY$_$2",
+          "variant": "C",
+          "raw_start": "35",
+          "raw_end": "37",
+          "token_id": "2012",
+          "text": "at",
+          "cosine": "0.8947636512891938"
+        },
+        {
+          "sample_id": "-HwX2H8Z4hY$_$2",
+          "variant": "C",
+          "raw_start": "38",
+          "raw_end": "41",
+          "token_id": "1996",
+          "text": "the",
+          "cosine": "0.8202219769715317"
+        },
+        {
+          "sample_id": "-HwX2H8Z4hY$_$2",
+          "variant": "C",
+          "raw_start": "42",
+          "raw_end": "48",
+          "token_id": "2501",
+          "text": "record",
+          "cosine": "0.8142460718430516"
+        }
+      ]
+    }
+  }
+}

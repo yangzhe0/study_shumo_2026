@@ -1,0 +1,375 @@
+{
+  "signature": {
+    "sample_id": "-vxjVxOeScU$_$4",
+    "audio_sha256": "2dcae413d2c6a5f95c574e46c69774be1e2050e17cfb9438faac31e0836d5ae1",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_c6aa12817a24",
+  "started_at": "2026-09-25T14:16:38.923706+00:00",
+  "input_samples": 144592,
+  "transformed_samples": 148592,
+  "transformed_pcm_sha256": "446e1938aea70bfed98b36d0ad4417b371ab1cdcb4197d5d881a6f389e0fd30d",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " You're",
+      "start": 0.0,
+      "end": 0.88,
+      "probability": 0.573278397321701
+    },
+    {
+      "word": " gonna",
+      "start": 0.88,
+      "end": 0.96,
+      "probability": 0.5246641635894775
+    },
+    {
+      "word": " talk",
+      "start": 0.96,
+      "end": 1.22,
+      "probability": 0.994170069694519
+    },
+    {
+      "word": " about",
+      "start": 1.22,
+      "end": 1.68,
+      "probability": 0.9995517134666443
+    },
+    {
+      "word": " their",
+      "start": 1.68,
+      "end": 2.24,
+      "probability": 0.9955607652664185
+    },
+    {
+      "word": " life,",
+      "start": 2.24,
+      "end": 2.76,
+      "probability": 0.9960513710975647
+    },
+    {
+      "word": " their",
+      "start": 2.78,
+      "end": 3.34,
+      "probability": 0.9966256618499756
+    },
+    {
+      "word": " marriage",
+      "start": 3.34,
+      "end": 3.88,
+      "probability": 0.9978916049003601
+    },
+    {
+      "word": " and",
+      "start": 3.88,
+      "end": 5.02,
+      "probability": 0.22989334166049957
+    },
+    {
+      "word": " usually",
+      "start": 5.02,
+      "end": 5.54,
+      "probability": 0.9607581496238708
+    },
+    {
+      "word": " how",
+      "start": 5.54,
+      "end": 5.98,
+      "probability": 0.9238404631614685
+    },
+    {
+      "word": " amazing",
+      "start": 5.98,
+      "end": 6.38,
+      "probability": 0.9928471446037292
+    },
+    {
+      "word": " it",
+      "start": 6.38,
+      "end": 6.76,
+      "probability": 0.9952587485313416
+    },
+    {
+      "word": " is",
+      "start": 6.76,
+      "end": 6.98,
+      "probability": 0.9979585409164429
+    },
+    {
+      "word": " that",
+      "start": 6.98,
+      "end": 7.16,
+      "probability": 0.9837904572486877
+    },
+    {
+      "word": " they've",
+      "start": 7.16,
+      "end": 7.4,
+      "probability": 0.9878374934196472
+    },
+    {
+      "word": " stayed",
+      "start": 7.4,
+      "end": 7.58,
+      "probability": 0.9951497912406921
+    },
+    {
+      "word": " together",
+      "start": 7.58,
+      "end": 8.1,
+      "probability": 0.9984656572341919
+    },
+    {
+      "word": " this",
+      "start": 8.1,
+      "end": 8.34,
+      "probability": 0.9932340979576111
+    },
+    {
+      "word": " long",
+      "start": 8.34,
+      "end": 8.66,
+      "probability": 0.9959273934364319
+    },
+    {
+      "word": " wedding",
+      "start": 8.66,
+      "end": 8.96,
+      "probability": 0.16439464688301086
+    },
+    {
+      "word": " in",
+      "start": 8.96,
+      "end": 9.26,
+      "probability": 0.45394718647003174
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 9.26,
+      "text": " You're gonna talk about their life, their marriage and usually how amazing it is that they've stayed together this long wedding in",
+      "avg_logprob": -0.31515735600675854,
+      "compression_ratio": 1.2621359223300972,
+      "no_speech_prob": 0.19967930018901825,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " You're",
+          "start": 0.0,
+          "end": 0.88,
+          "probability": 0.573278397321701
+        },
+        {
+          "word": " gonna",
+          "start": 0.88,
+          "end": 0.96,
+          "probability": 0.5246641635894775
+        },
+        {
+          "word": " talk",
+          "start": 0.96,
+          "end": 1.22,
+          "probability": 0.994170069694519
+        },
+        {
+          "word": " about",
+          "start": 1.22,
+          "end": 1.68,
+          "probability": 0.9995517134666443
+        },
+        {
+          "word": " their",
+          "start": 1.68,
+          "end": 2.24,
+          "probability": 0.9955607652664185
+        },
+        {
+          "word": " life,",
+          "start": 2.24,
+          "end": 2.76,
+          "probability": 0.9960513710975647
+        },
+        {
+          "word": " their",
+          "start": 2.78,
+          "end": 3.34,
+          "probability": 0.9966256618499756
+        },
+        {
+          "word": " marriage",
+          "start": 3.34,
+          "end": 3.88,
+          "probability": 0.9978916049003601
+        },
+        {
+          "word": " and",
+          "start": 3.88,
+          "end": 5.02,
+          "probability": 0.22989334166049957
+        },
+        {
+          "word": " usually",
+          "start": 5.02,
+          "end": 5.54,
+          "probability": 0.9607581496238708
+        },
+        {
+          "word": " how",
+          "start": 5.54,
+          "end": 5.98,
+          "probability": 0.9238404631614685
+        },
+        {
+          "word": " amazing",
+          "start": 5.98,
+          "end": 6.38,
+          "probability": 0.9928471446037292
+        },
+        {
+          "word": " it",
+          "start": 6.38,
+          "end": 6.76,
+          "probability": 0.9952587485313416
+        },
+        {
+          "word": " is",
+          "start": 6.76,
+          "end": 6.98,
+          "probability": 0.9979585409164429
+        },
+        {
+          "word": " that",
+          "start": 6.98,
+          "end": 7.16,
+          "probability": 0.9837904572486877
+        },
+        {
+          "word": " they've",
+          "start": 7.16,
+          "end": 7.4,
+          "probability": 0.9878374934196472
+        },
+        {
+          "word": " stayed",
+          "start": 7.4,
+          "end": 7.58,
+          "probability": 0.9951497912406921
+        },
+        {
+          "word": " together",
+          "start": 7.58,
+          "end": 8.1,
+          "probability": 0.9984656572341919
+        },
+        {
+          "word": " this",
+          "start": 8.1,
+          "end": 8.34,
+          "probability": 0.9932340979576111
+        },
+        {
+          "word": " long",
+          "start": 8.34,
+          "end": 8.66,
+          "probability": 0.9959273934364319
+        },
+        {
+          "word": " wedding",
+          "start": 8.66,
+          "end": 8.96,
+          "probability": 0.16439464688301086
+        },
+        {
+          "word": " in",
+          "start": 8.96,
+          "end": 9.26,
+          "probability": 0.45394718647003174
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 22,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.2621359223300972
+  },
+  "text": "You're gonna talk about their life, their marriage and usually how amazing it is that they've stayed together this long wedding in",
+  "language_probability": 0.9906456470489502,
+  "vad_intervals": [
+    {
+      "start": 4128,
+      "end": 148592
+    }
+  ],
+  "speech_sec": 9.029,
+  "elapsed_sec": 2.25943,
+  "completed_at": "2026-09-25T14:16:41.182637+00:00"
+}

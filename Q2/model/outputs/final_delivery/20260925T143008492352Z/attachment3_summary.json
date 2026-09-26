@@ -1,0 +1,13 @@
+{
+  "n": 30,
+  "predicted_class_counts": {
+    "Negative": 6,
+    "Neutral": 4,
+    "Positive": 20
+  },
+  "predicted_strength_mean": 0.26857244968414307,
+  "predicted_strength_min": -0.9044994711875916,
+  "predicted_strength_max": 1.2754967212677002,
+  "labels_available": false,
+  "accuracy_reported": false
+}

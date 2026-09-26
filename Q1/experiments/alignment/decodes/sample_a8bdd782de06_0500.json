@@ -1,0 +1,391 @@
+{
+  "signature": {
+    "sample_id": "-UuX1xuaiiE$_$6",
+    "audio_sha256": "e7d459bad9b6149cca05b461855ed05983603cda1db47c021b36caba32f2460a",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_a8bdd782de06",
+  "started_at": "2026-09-25T14:14:03.918237+00:00",
+  "input_samples": 127101,
+  "transformed_samples": 135101,
+  "transformed_pcm_sha256": "d5f8a76aee868cb5f9b761a0d40017a810542c324be0f9d2df27943c69ec27b3",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " I",
+      "start": 0.6600000000000006,
+      "end": 1.12,
+      "probability": 0.7889915108680725
+    },
+    {
+      "word": " ended",
+      "start": 1.12,
+      "end": 1.28,
+      "probability": 0.9157199263572693
+    },
+    {
+      "word": " up",
+      "start": 1.28,
+      "end": 1.42,
+      "probability": 0.9978016018867493
+    },
+    {
+      "word": " going",
+      "start": 1.42,
+      "end": 1.56,
+      "probability": 0.9889323711395264
+    },
+    {
+      "word": " to",
+      "start": 1.56,
+      "end": 1.72,
+      "probability": 0.992445170879364
+    },
+    {
+      "word": " work",
+      "start": 1.72,
+      "end": 1.9,
+      "probability": 0.99908447265625
+    },
+    {
+      "word": " for",
+      "start": 1.9,
+      "end": 2.22,
+      "probability": 0.9547567367553711
+    },
+    {
+      "word": " the",
+      "start": 2.22,
+      "end": 2.42,
+      "probability": 0.9922230839729309
+    },
+    {
+      "word": " U",
+      "start": 2.42,
+      "end": 2.58,
+      "probability": 0.5109854936599731
+    },
+    {
+      "word": ".S.",
+      "start": 2.58,
+      "end": 2.64,
+      "probability": 0.9933556020259857
+    },
+    {
+      "word": " Government",
+      "start": 3.04,
+      "end": 3.04,
+      "probability": 0.4722691476345062
+    },
+    {
+      "word": " as",
+      "start": 3.04,
+      "end": 3.38,
+      "probability": 0.9522486925125122
+    },
+    {
+      "word": " an",
+      "start": 3.38,
+      "end": 3.54,
+      "probability": 0.9351032972335815
+    },
+    {
+      "word": " intelligence",
+      "start": 3.54,
+      "end": 3.86,
+      "probability": 0.9222739338874817
+    },
+    {
+      "word": " analyst,",
+      "start": 3.86,
+      "end": 4.48,
+      "probability": 0.9841131567955017
+    },
+    {
+      "word": " specializing",
+      "start": 4.8,
+      "end": 6.06,
+      "probability": 0.9620141983032227
+    },
+    {
+      "word": " in",
+      "start": 6.06,
+      "end": 6.34,
+      "probability": 0.9980587363243103
+    },
+    {
+      "word": " war",
+      "start": 6.34,
+      "end": 6.52,
+      "probability": 0.9561764597892761
+    },
+    {
+      "word": " crimes",
+      "start": 6.52,
+      "end": 6.8,
+      "probability": 0.996392548084259
+    },
+    {
+      "word": " and",
+      "start": 6.8,
+      "end": 6.96,
+      "probability": 0.9365161061286926
+    },
+    {
+      "word": " human",
+      "start": 6.96,
+      "end": 7.12,
+      "probability": 0.9976003766059875
+    },
+    {
+      "word": " rights",
+      "start": 7.12,
+      "end": 7.38,
+      "probability": 0.9990174770355225
+    },
+    {
+      "word": " issues",
+      "start": 7.38,
+      "end": 7.7,
+      "probability": 0.9989752769470215
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.6600000000000006,
+      "end": 7.7,
+      "text": " I ended up going to work for the U.S. Government as an intelligence analyst, specializing in war crimes and human rights issues",
+      "avg_logprob": -0.23599072049061456,
+      "compression_ratio": 1.165137614678899,
+      "no_speech_prob": 0.07125344127416611,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " I",
+          "start": 0.6600000000000006,
+          "end": 1.12,
+          "probability": 0.7889915108680725
+        },
+        {
+          "word": " ended",
+          "start": 1.12,
+          "end": 1.28,
+          "probability": 0.9157199263572693
+        },
+        {
+          "word": " up",
+          "start": 1.28,
+          "end": 1.42,
+          "probability": 0.9978016018867493
+        },
+        {
+          "word": " going",
+          "start": 1.42,
+          "end": 1.56,
+          "probability": 0.9889323711395264
+        },
+        {
+          "word": " to",
+          "start": 1.56,
+          "end": 1.72,
+          "probability": 0.992445170879364
+        },
+        {
+          "word": " work",
+          "start": 1.72,
+          "end": 1.9,
+          "probability": 0.99908447265625
+        },
+        {
+          "word": " for",
+          "start": 1.9,
+          "end": 2.22,
+          "probability": 0.9547567367553711
+        },
+        {
+          "word": " the",
+          "start": 2.22,
+          "end": 2.42,
+          "probability": 0.9922230839729309
+        },
+        {
+          "word": " U",
+          "start": 2.42,
+          "end": 2.58,
+          "probability": 0.5109854936599731
+        },
+        {
+          "word": ".S.",
+          "start": 2.58,
+          "end": 2.64,
+          "probability": 0.9933556020259857
+        },
+        {
+          "word": " Government",
+          "start": 3.04,
+          "end": 3.04,
+          "probability": 0.4722691476345062
+        },
+        {
+          "word": " as",
+          "start": 3.04,
+          "end": 3.38,
+          "probability": 0.9522486925125122
+        },
+        {
+          "word": " an",
+          "start": 3.38,
+          "end": 3.54,
+          "probability": 0.9351032972335815
+        },
+        {
+          "word": " intelligence",
+          "start": 3.54,
+          "end": 3.86,
+          "probability": 0.9222739338874817
+        },
+        {
+          "word": " analyst,",
+          "start": 3.86,
+          "end": 4.48,
+          "probability": 0.9841131567955017
+        },
+        {
+          "word": " specializing",
+          "start": 4.8,
+          "end": 6.06,
+          "probability": 0.9620141983032227
+        },
+        {
+          "word": " in",
+          "start": 6.06,
+          "end": 6.34,
+          "probability": 0.9980587363243103
+        },
+        {
+          "word": " war",
+          "start": 6.34,
+          "end": 6.52,
+          "probability": 0.9561764597892761
+        },
+        {
+          "word": " crimes",
+          "start": 6.52,
+          "end": 6.8,
+          "probability": 0.996392548084259
+        },
+        {
+          "word": " and",
+          "start": 6.8,
+          "end": 6.96,
+          "probability": 0.9365161061286926
+        },
+        {
+          "word": " human",
+          "start": 6.96,
+          "end": 7.12,
+          "probability": 0.9976003766059875
+        },
+        {
+          "word": " rights",
+          "start": 7.12,
+          "end": 7.38,
+          "probability": 0.9990174770355225
+        },
+        {
+          "word": " issues",
+          "start": 7.38,
+          "end": 7.7,
+          "probability": 0.9989752769470215
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 23,
+    "invalid_word_timestamps": 1,
+    "max_compression_ratio": 1.165137614678899
+  },
+  "text": "I ended up going to work for the U.S. Government as an intelligence analyst, specializing in war crimes and human rights issues",
+  "language_probability": 0.9884810447692871,
+  "vad_intervals": [
+    {
+      "start": 16416,
+      "end": 75744
+    },
+    {
+      "start": 81440,
+      "end": 128992
+    }
+  ],
+  "speech_sec": 6.68,
+  "elapsed_sec": 1.55229,
+  "completed_at": "2026-09-25T14:14:05.470023+00:00"
+}

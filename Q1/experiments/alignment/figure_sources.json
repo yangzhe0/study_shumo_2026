@@ -1,0 +1,23 @@
+{
+  "figures": {
+    "09_alignment_shift": [
+      "shift_words.csv",
+      "shift_summary.csv"
+    ],
+    "10_alignment_window_tradeoff": [
+      "parameter_summary.csv"
+    ],
+    "11_alignment_native_curves": [
+      "typical_curves.csv"
+    ]
+  },
+  "source_sha256": {
+    "shift_words.csv": "8060d4221cb9da3d5af803729a8e398e9b7ea73bd1f664dbfa094b9a7d4f08e1",
+    "shift_summary.csv": "47c0c91f1dcbbbbb108c4fa8eab8e4276358e9be922d041fce7af2e79b8a3605",
+    "parameter_summary.csv": "4c33a0a2924d3eef9ab7c4390e426846fdfb1f9c090ea03f9061815ed3419cf5",
+    "typical_curves.csv": "99c06813f26d2395d2a0eba9da003619fa36374672cd7394efa82ba3b3b7f32e"
+  },
+  "script_sha256": "58a256bce128d9b70881e58357a42637c95ed0ebe9afb0673e79cfd7403a6422",
+  "font": "Noto Sans CJK SC; OFL license in tools/fonts/LICENSE.txt",
+  "scope": "Descriptive whole-cohort measurements, no confidence bands or predictive accuracy claims."
+}

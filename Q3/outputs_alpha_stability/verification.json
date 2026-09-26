@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "prediction_metrics_independently_recomputed": true,
+  "summary_std_ddof": 1,
+  "best_epoch_verified_against_history": true,
+  "runs": [
+    {
+      "alpha": 0.5,
+      "seed": 42,
+      "best_epoch": 5,
+      "prediction_rows": 728,
+      "metrics_verified": true
+    },
+    {
+      "alpha": 0.5,
+      "seed": 2026,
+      "best_epoch": 4,
+      "prediction_rows": 728,
+      "metrics_verified": true
+    },
+    {
+      "alpha": 0.5,
+      "seed": 3407,
+      "best_epoch": 5,
+      "prediction_rows": 728,
+      "metrics_verified": true
+    },
+    {
+      "alpha": 0.75,
+      "seed": 42,
+      "best_epoch": 5,
+      "prediction_rows": 728,
+      "metrics_verified": true
+    },
+    {
+      "alpha": 0.75,
+      "seed": 2026,
+      "best_epoch": 4,
+      "prediction_rows": 728,
+      "metrics_verified": true
+    },
+    {
+      "alpha": 0.75,
+      "seed": 3407,
+      "best_epoch": 4,
+      "prediction_rows": 728,
+      "metrics_verified": true
+    }
+  ]
+}

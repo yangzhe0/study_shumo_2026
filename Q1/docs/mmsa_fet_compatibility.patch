@@ -1,0 +1,249 @@
+diff --git a/src/MSA_FET/__init__.py b/src/MSA_FET/__init__.py
+index a307f13..a8a024c 100644
+--- a/src/MSA_FET/__init__.py
++++ b/src/MSA_FET/__init__.py
+@@ -1,3 +1,8 @@
+ from .single import FeatureExtractionTool
+-from .dataset import run_dataset
+-from .utils import *
+\ No newline at end of file
++from .utils import *
++
++
++def run_dataset(*args, **kwargs):
++    """Load dataset-only dependencies when batch extraction is requested."""
++    from .dataset import run_dataset as _run_dataset
++    return _run_dataset(*args, **kwargs)
+diff --git a/src/MSA_FET/extractors/text/bert.py b/src/MSA_FET/extractors/text/bert.py
+index af58855..fb9b73b 100644
+--- a/src/MSA_FET/extractors/text/bert.py
++++ b/src/MSA_FET/extractors/text/bert.py
+@@ -17,6 +17,7 @@ class bertExtractor(baseTextExtractor):
+             self.device = self.config.get('device', torch.device('cpu'))
+             self.tokenizer = BertTokenizerFast.from_pretrained(self.config['pretrained'])
+             self.model = BertModel.from_pretrained(self.config['pretrained']).to(self.device)
++            self.model.eval()
+             self.finetune = self.config.get('finetune', False)
+         except Exception as e:
+             logger.error("Failed to initialize bertExtractor.")
+@@ -67,4 +68,4 @@ class bertExtractor(baseTextExtractor):
+             return encoding.word_ids()
+         except Exception as e:
+             self.logger.error(f"Failed to get tokens with BERT for '{text}'.")
+-            raise e
+\ No newline at end of file
++            raise e
+diff --git a/src/MSA_FET/extractors/video/mediapipe.py b/src/MSA_FET/extractors/video/mediapipe.py
+index e41f7cf..5aed1f7 100644
+--- a/src/MSA_FET/extractors/video/mediapipe.py
++++ b/src/MSA_FET/extractors/video/mediapipe.py
+@@ -27,17 +27,28 @@ class mediapipeExtractor(baseVideoExtractor):
+                     thickness=1, circle_radius=1
+                 )
+             if 'holistic' in self.args:
+-                self.kwargs = self.args['holistic']
++                self.kwargs = self.args['holistic'].copy()
+                 self.method = mp.solutions.holistic.Holistic
++                face_count = 478 if self.kwargs.get('refine_face_landmarks', False) else 468
++                self.landmark_groups = [('face', face_count), ('pose', 33),
++                                        ('left_hand', 21), ('right_hand', 21)]
+             elif 'face_mesh' in self.args:
+-                self.kwargs = self.args['face_mesh']
++                self.kwargs = self.args['face_mesh'].copy()
+                 self.kwargs['max_num_faces'] = 1
+                 self.method = mp.solutions.face_mesh.FaceMesh
++                face_count = 478 if self.kwargs.get('refine_landmarks', False) else 468
++                self.landmark_groups = [('face', face_count)]
++            else:
++                raise ValueError('MediaPipe requires face_mesh or holistic configuration.')
++            self.feature_dim = sum(count for _, count in self.landmark_groups) * 3
++            self.frame_indices = np.empty(0, dtype=np.int64)
++            self.valid_mask = np.empty(0, dtype=bool)
++            self.timestamps = np.empty(0, dtype=np.float64)
+         except Exception as e:
+             self.logger.error("Failed to initialize mediapipeExtractor.")
+             raise e
+ 
+-    def extract(self, img_dir, video_name=None):
++    def extract(self, img_dir, video_name=None, tool_output=False):
+         """
+         Function:
+             Extract features from video file using MediaPipe.
+@@ -51,14 +62,33 @@ class mediapipeExtractor(baseVideoExtractor):
+         """
+         try:
+             video_result = []
++            frame_indices, valid_mask = [], []
++            fps = float(self.config['fps'])
++            if fps <= 0:
++                raise ValueError('Video extraction fps must be positive.')
++            # FFmpeg numbers sampled images from 1. Preserve those sample
++            # positions even when a face is not detected; these are not the
++            # original source video's frame indices.
++            image_paths = sorted(glob(osp.join(img_dir, '*.bmp')),
++                                 key=lambda path: int(Path(path).stem))
+             with self.method(static_image_mode=False, **self.kwargs) as method:
+-                for image_path in sorted(glob(osp.join(img_dir, '*.bmp'))):
++                for image_path in image_paths:
+                     name = Path(image_path).stem
+-                    image = cv2.cvtColor(cv2.imread(image_path), cv2.COLOR_BGR2RGB)
++                    frame_indices.append(int(name) - 1)
++                    valid_mask.append(False)
++                    # cv2.imread cannot reliably open non-ASCII Windows paths.
++                    encoded = np.fromfile(image_path, dtype=np.uint8)
++                    image = cv2.imdecode(encoded, cv2.IMREAD_COLOR) if encoded.size else None
++                    if image is None:
++                        self.logger.warning(f'Could not decode sampled image {image_path}.')
++                        video_result.append(np.zeros(self.feature_dim, dtype=np.float32))
++                        continue
++                    image = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
+                     result = method.process(image)
+                     if 'holistic' in self.args:
+                         if not result.face_landmarks:
+                             self.logger.debug(f"No face detected in {image_path}.")
++                            video_result.append(np.zeros(self.feature_dim, dtype=np.float32))
+                             continue
+                         if self.args['visualize']:
+                             assert video_name is not None, \
+@@ -127,9 +157,11 @@ class mediapipeExtractor(baseVideoExtractor):
+                         else:
+                             res_image.extend([0]*21*3)
+                         video_result.append(res_image)
++                        valid_mask[-1] = True
+                     elif 'face_mesh' in self.args:
+                         if not result.multi_face_landmarks:
+                             self.logger.debug(f"No face detected in {image_path}.")
++                            video_result.append(np.zeros(self.feature_dim, dtype=np.float32))
+                             continue
+                         if self.args['visualize']:
+                             assert video_name is not None, \
+@@ -161,9 +193,25 @@ class mediapipeExtractor(baseVideoExtractor):
+                             res_image.append(landmark.y)
+                             res_image.append(landmark.z)
+                         video_result.append(res_image)
+-                video_result = np.array(video_result)
++                        valid_mask[-1] = True
++                self.frame_indices = np.asarray(frame_indices, dtype=np.int64)
++                self.valid_mask = np.asarray(valid_mask, dtype=bool)
++                # Nominal time on the FFmpeg-resampled clip timeline. Source
++                # stream PTS/offsets must be retained separately by the caller.
++                self.timestamps = self.frame_indices.astype(np.float64) / fps
++                video_result = np.asarray(video_result, dtype=np.float32).reshape(
++                    len(image_paths), self.feature_dim)
+                 return video_result
+ 
+         except Exception as e:
+             self.logger.error(f"Failed to extract video features with MediaPipe from {video_name}.")
+             raise e
++
++    def get_timestamps(self):
++        return self.timestamps.copy()
++
++    def get_feature_names(self):
++        return [f'{group}_{index}_{axis}'
++                for group, count in self.landmark_groups
++                for index in range(count)
++                for axis in ('x', 'y', 'z')]
+diff --git a/src/MSA_FET/single.py b/src/MSA_FET/single.py
+index ec2b496..08d0c01 100644
+--- a/src/MSA_FET/single.py
++++ b/src/MSA_FET/single.py
+@@ -3,6 +3,7 @@ import logging
+ import os
+ import pickle
+ import shutil
++import subprocess
+ import time
+ from glob import glob
+ from logging.handlers import RotatingFileHandler
+@@ -112,7 +113,6 @@ class FeatureExtractionTool(object):
+         self.logger.addHandler(ch)
+ 
+     def _init_extractors(self) -> None:
+-        from .aligner import Aligner
+         from .extractors import (AUDIO_EXTRACTOR_MAP, TEXT_EXTRACTOR_MAP,
+                                  VIDEO_EXTRACTOR_MAP)
+         if 'audio' in self.config and self.audio_extractor is None:
+@@ -131,6 +131,7 @@ class FeatureExtractionTool(object):
+             extractor_name = text_cfg['model']
+             self.text_extractor = TEXT_EXTRACTOR_MAP[extractor_name](text_cfg, self.logger)
+         if 'align' in self.config and self.aligner is None:
++            from .aligner import Aligner
+             align_cfg = self.config['align']
+             self.aligner = Aligner(align_cfg, self.logger)
+     
+@@ -147,10 +148,56 @@ class FeatureExtractionTool(object):
+             os.remove(tmp_audio_file)
+         return audio_result
+ 
++    def _extract_native_frames(self, in_file : Path) -> tuple[np.ndarray, np.ndarray]:
++        """Decode every source frame once and retain the source display times."""
++        video_config = self.config['video']
++        if video_config['tool'] != 'mediapipe':
++            raise ValueError("frame_mode='native' currently supports MediaPipe only.")
++        if video_config.get('multiFace', {}).get('enable', False):
++            raise ValueError("frame_mode='native' cannot be combined with active speaker detection.")
++        probe = subprocess.run(
++            ['ffprobe', '-v', 'error', '-select_streams', 'v:0',
++             '-show_entries', 'frame=best_effort_timestamp_time,duration_time,pkt_duration_time',
++             '-of', 'json', str(in_file)],
++            stdout=subprocess.PIPE, stderr=subprocess.PIPE, check=True,
++        )
++        frames = json.loads(probe.stdout)['frames']
++        if not frames:
++            raise ValueError('Native frame extraction found no video frames.')
++        pts = np.asarray([float(frame['best_effort_timestamp_time']) for frame in frames], dtype=np.float64)
++        # Require explicit duration metadata instead of silently guessing the
++        # final frame's end from a nominal FPS or the container duration.
++        durations = np.asarray([
++            float(frame.get('duration_time', frame.get('pkt_duration_time', 'nan')))
++            for frame in frames
++        ], dtype=np.float64)
++        if not np.isfinite(pts).all() or (np.diff(pts) <= 0).any():
++            raise ValueError('Native frame PTS must be finite and strictly increasing.')
++        if not np.isfinite(durations).all() or (durations <= 0).any():
++            raise ValueError('Native frame durations are missing or invalid; explicit handling is required.')
++        # A failed earlier extraction must not contribute leftover numbered
++        # pictures to this source video's frame sequence.
++        for old_image in self.tmp_dir.glob('*.bmp'):
++            if old_image.stem.isdecimal():
++                old_image.unlink()
++        subprocess.run(
++            ['ffmpeg', '-v', 'error', '-i', str(in_file), '-map', '0:v:0',
++             '-fps_mode', 'passthrough', '-start_number', '1', '-y',
++             str(self.tmp_dir / '%06d.bmp')],
++            stdout=subprocess.PIPE, stderr=subprocess.PIPE, check=True,
++        )
++        image_count = sum(1 for image in self.tmp_dir.glob('*.bmp') if image.stem.isdecimal())
++        if image_count != len(pts):
++            raise ValueError(f'Native frame count mismatch: ffprobe={len(pts)}, decoded={image_count}.')
++        return pts, durations
++
+     def _video_extract_single(self, in_file : Path, keep_tmp_file : bool = False) -> np.ndarray:
+         # extract images from video
+         fps = self.config['video']['fps']
+-        if self.config['video'].get('multiFace', {}).get('enable', False):
++        native_times = None
++        if self.config['video'].get('frame_mode') == 'native':
++            native_times = self._extract_native_frames(in_file)
++        elif self.config['video'].get('multiFace', {}).get('enable', False):
+             # enable Active Speaker Detection
+             from .ASD import run_ASD
+             run_ASD(in_file, self.tmp_dir, fps, self.config['video']['multiFace'])
+@@ -160,6 +207,16 @@ class FeatureExtractionTool(object):
+         # extract video features
+         name = 'video_' + Path(in_file).stem
+         video_result = self.video_extractor.extract(self.tmp_dir, name, tool_output=self.verbose>0)
++        if native_times is not None:
++            pts, durations = native_times
++            if len(video_result) != len(pts):
++                raise ValueError('Native MediaPipe features must retain every source frame.')
++            self.video_extractor.source_frame_pts_sec = pts.copy()
++            self.video_extractor.source_frame_origin_sec = float(pts[0])
++            self.video_extractor.source_frame_duration_sec = durations.copy()
++            self.video_extractor.timestamps = pts - pts[0]
++            self.video_extractor.source_frame_end_sec = pts - pts[0] + durations
++            self.video_extractor.frame_indices = np.arange(len(pts), dtype=np.int64)
+         # delete tmp images
+         if not keep_tmp_file:
+             for image_path in glob(str(self.tmp_dir / '*.bmp')):

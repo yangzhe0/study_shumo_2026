@@ -1,0 +1,379 @@
+{
+  "signature": {
+    "sample_id": "-egA8-b7-3M$_$1",
+    "audio_sha256": "1d69f382da340612638305cb67b62d648af1ad4d209d941bcd482406171f1ef4",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_1e7b7bf0f411",
+  "started_at": "2026-09-25T14:14:51.646558+00:00",
+  "input_samples": 162496,
+  "transformed_samples": 162496,
+  "transformed_pcm_sha256": "6b2215050365877e17397e53a0931f0cfca40f0da0cf1a5aa6cec9ce80f0731d",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " I",
+      "start": 0.0,
+      "end": 0.62,
+      "probability": 0.40027302503585815
+    },
+    {
+      "word": " have",
+      "start": 0.62,
+      "end": 0.84,
+      "probability": 0.6077048778533936
+    },
+    {
+      "word": " started",
+      "start": 0.84,
+      "end": 1.6,
+      "probability": 0.9904242157936096
+    },
+    {
+      "word": " a",
+      "start": 1.6,
+      "end": 1.8,
+      "probability": 0.989854633808136
+    },
+    {
+      "word": " successful",
+      "start": 1.8,
+      "end": 2.32,
+      "probability": 0.9946174025535583
+    },
+    {
+      "word": " legal",
+      "start": 2.32,
+      "end": 2.66,
+      "probability": 0.6710202097892761
+    },
+    {
+      "word": " nurse",
+      "start": 2.66,
+      "end": 2.9,
+      "probability": 0.9881520867347717
+    },
+    {
+      "word": " consulting",
+      "start": 2.9,
+      "end": 3.42,
+      "probability": 0.8745402693748474
+    },
+    {
+      "word": " business",
+      "start": 3.42,
+      "end": 3.96,
+      "probability": 0.9957952499389648
+    },
+    {
+      "word": " in",
+      "start": 3.96,
+      "end": 4.58,
+      "probability": 0.9777194261550903
+    },
+    {
+      "word": " 1989.",
+      "start": 4.58,
+      "end": 5.54,
+      "probability": 0.9875801801681519
+    },
+    {
+      "word": " I'm",
+      "start": 6.3,
+      "end": 6.56,
+      "probability": 0.7902316451072693
+    },
+    {
+      "word": " mentor",
+      "start": 6.56,
+      "end": 6.82,
+      "probability": 0.39562439918518066
+    },
+    {
+      "word": " nurses",
+      "start": 6.82,
+      "end": 7.22,
+      "probability": 0.9629649519920349
+    },
+    {
+      "word": " who",
+      "start": 7.22,
+      "end": 7.46,
+      "probability": 0.9810919761657715
+    },
+    {
+      "word": " want",
+      "start": 7.46,
+      "end": 7.7,
+      "probability": 0.9967340230941772
+    },
+    {
+      "word": " to",
+      "start": 7.7,
+      "end": 7.9,
+      "probability": 0.9964935183525085
+    },
+    {
+      "word": " become",
+      "start": 7.9,
+      "end": 8.18,
+      "probability": 0.9962957501411438
+    },
+    {
+      "word": " legal",
+      "start": 8.18,
+      "end": 8.46,
+      "probability": 0.9885295033454895
+    },
+    {
+      "word": " nurse",
+      "start": 8.46,
+      "end": 8.78,
+      "probability": 0.9928737878799438
+    },
+    {
+      "word": " consultants",
+      "start": 8.78,
+      "end": 9.32,
+      "probability": 0.9902163743972778
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.54,
+      "text": " I have started a successful legal nurse consulting business in 1989.",
+      "avg_logprob": -0.3389360010623932,
+      "compression_ratio": 1.303030303030303,
+      "no_speech_prob": 0.030819540843367577,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " I",
+          "start": 0.0,
+          "end": 0.62,
+          "probability": 0.40027302503585815
+        },
+        {
+          "word": " have",
+          "start": 0.62,
+          "end": 0.84,
+          "probability": 0.6077048778533936
+        },
+        {
+          "word": " started",
+          "start": 0.84,
+          "end": 1.6,
+          "probability": 0.9904242157936096
+        },
+        {
+          "word": " a",
+          "start": 1.6,
+          "end": 1.8,
+          "probability": 0.989854633808136
+        },
+        {
+          "word": " successful",
+          "start": 1.8,
+          "end": 2.32,
+          "probability": 0.9946174025535583
+        },
+        {
+          "word": " legal",
+          "start": 2.32,
+          "end": 2.66,
+          "probability": 0.6710202097892761
+        },
+        {
+          "word": " nurse",
+          "start": 2.66,
+          "end": 2.9,
+          "probability": 0.9881520867347717
+        },
+        {
+          "word": " consulting",
+          "start": 2.9,
+          "end": 3.42,
+          "probability": 0.8745402693748474
+        },
+        {
+          "word": " business",
+          "start": 3.42,
+          "end": 3.96,
+          "probability": 0.9957952499389648
+        },
+        {
+          "word": " in",
+          "start": 3.96,
+          "end": 4.58,
+          "probability": 0.9777194261550903
+        },
+        {
+          "word": " 1989.",
+          "start": 4.58,
+          "end": 5.54,
+          "probability": 0.9875801801681519
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 6.3,
+      "end": 9.32,
+      "text": " I'm mentor nurses who want to become legal nurse consultants",
+      "avg_logprob": -0.3389360010623932,
+      "compression_ratio": 1.303030303030303,
+      "no_speech_prob": 0.030819540843367577,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " I'm",
+          "start": 6.3,
+          "end": 6.56,
+          "probability": 0.7902316451072693
+        },
+        {
+          "word": " mentor",
+          "start": 6.56,
+          "end": 6.82,
+          "probability": 0.39562439918518066
+        },
+        {
+          "word": " nurses",
+          "start": 6.82,
+          "end": 7.22,
+          "probability": 0.9629649519920349
+        },
+        {
+          "word": " who",
+          "start": 7.22,
+          "end": 7.46,
+          "probability": 0.9810919761657715
+        },
+        {
+          "word": " want",
+          "start": 7.46,
+          "end": 7.7,
+          "probability": 0.9967340230941772
+        },
+        {
+          "word": " to",
+          "start": 7.7,
+          "end": 7.9,
+          "probability": 0.9964935183525085
+        },
+        {
+          "word": " become",
+          "start": 7.9,
+          "end": 8.18,
+          "probability": 0.9962957501411438
+        },
+        {
+          "word": " legal",
+          "start": 8.18,
+          "end": 8.46,
+          "probability": 0.9885295033454895
+        },
+        {
+          "word": " nurse",
+          "start": 8.46,
+          "end": 8.78,
+          "probability": 0.9928737878799438
+        },
+        {
+          "word": " consultants",
+          "start": 8.78,
+          "end": 9.32,
+          "probability": 0.9902163743972778
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 21,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.303030303030303
+  },
+  "text": "I have started a successful legal nurse consulting business in 1989. I'm mentor nurses who want to become legal nurse consultants",
+  "language_probability": 0.9893577694892883,
+  "vad_intervals": [
+    {
+      "start": 0,
+      "end": 95200
+    },
+    {
+      "start": 100896,
+      "end": 156640
+    }
+  ],
+  "speech_sec": 9.434,
+  "elapsed_sec": 2.29209,
+  "completed_at": "2026-09-25T14:14:53.938602+00:00"
+}

@@ -1,0 +1,231 @@
+{
+  "signature": {
+    "sample_id": "-iRBcNs9oI8$_$6",
+    "audio_sha256": "fcec82f1e2c510fa36e9b04cccbd7232db292ad01fc1954d6ec573d977c29e5c",
+    "shift_sec": 1.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_841d2f0b2bb5",
+  "started_at": "2026-09-25T14:15:27.167136+00:00",
+  "input_samples": 45127,
+  "transformed_samples": 61127,
+  "transformed_pcm_sha256": "ab219f0de7a1ea016dbbdd431d9afc9166359588ea5ebc4551b138c2647fdd6f",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " to",
+      "start": 0.0,
+      "end": 0.0,
+      "probability": 0.1665332168340683
+    },
+    {
+      "word": " help",
+      "start": 0.0,
+      "end": 1.14,
+      "probability": 0.9691258668899536
+    },
+    {
+      "word": " you",
+      "start": 1.14,
+      "end": 1.32,
+      "probability": 0.984031617641449
+    },
+    {
+      "word": " if",
+      "start": 1.32,
+      "end": 1.54,
+      "probability": 0.9049890637397766
+    },
+    {
+      "word": " you",
+      "start": 1.54,
+      "end": 1.62,
+      "probability": 0.9987996816635132
+    },
+    {
+      "word": " have",
+      "start": 1.62,
+      "end": 1.74,
+      "probability": 0.9954099059104919
+    },
+    {
+      "word": " an",
+      "start": 1.74,
+      "end": 1.88,
+      "probability": 0.9919187426567078
+    },
+    {
+      "word": " English",
+      "start": 1.88,
+      "end": 2.16,
+      "probability": 0.9506126642227173
+    },
+    {
+      "word": " job",
+      "start": 2.16,
+      "end": 2.64,
+      "probability": 0.9341551661491394
+    },
+    {
+      "word": " interview.",
+      "start": 2.64,
+      "end": 3.46,
+      "probability": 0.9980688691139221
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 3.46,
+      "text": " to help you if you have an English job interview.",
+      "avg_logprob": -0.4648922639233725,
+      "compression_ratio": 0.9245283018867925,
+      "no_speech_prob": 0.13746237754821777,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " to",
+          "start": 0.0,
+          "end": 0.0,
+          "probability": 0.1665332168340683
+        },
+        {
+          "word": " help",
+          "start": 0.0,
+          "end": 1.14,
+          "probability": 0.9691258668899536
+        },
+        {
+          "word": " you",
+          "start": 1.14,
+          "end": 1.32,
+          "probability": 0.984031617641449
+        },
+        {
+          "word": " if",
+          "start": 1.32,
+          "end": 1.54,
+          "probability": 0.9049890637397766
+        },
+        {
+          "word": " you",
+          "start": 1.54,
+          "end": 1.62,
+          "probability": 0.9987996816635132
+        },
+        {
+          "word": " have",
+          "start": 1.62,
+          "end": 1.74,
+          "probability": 0.9954099059104919
+        },
+        {
+          "word": " an",
+          "start": 1.74,
+          "end": 1.88,
+          "probability": 0.9919187426567078
+        },
+        {
+          "word": " English",
+          "start": 1.88,
+          "end": 2.16,
+          "probability": 0.9506126642227173
+        },
+        {
+          "word": " job",
+          "start": 2.16,
+          "end": 2.64,
+          "probability": 0.9341551661491394
+        },
+        {
+          "word": " interview.",
+          "start": 2.64,
+          "end": 3.46,
+          "probability": 0.9980688691139221
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 10,
+    "invalid_word_timestamps": 1,
+    "max_compression_ratio": 0.9245283018867925
+  },
+  "text": "to help you if you have an English job interview.",
+  "language_probability": 0.991683840751648,
+  "vad_intervals": [
+    {
+      "start": 15392,
+      "end": 61127
+    }
+  ],
+  "speech_sec": 2.8584375,
+  "elapsed_sec": 2.11979,
+  "completed_at": "2026-09-25T14:15:29.287362+00:00"
+}

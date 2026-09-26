@@ -1,0 +1,379 @@
+{
+  "signature": {
+    "sample_id": "-I_e4mIh0yE$_$3",
+    "audio_sha256": "0d1c446206c68b71e48e7124d5229b2b20ef702cf234d547ad523e3e02ff6300",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_137c460938c0",
+  "started_at": "2026-09-25T14:17:36.829860+00:00",
+  "input_samples": 143910,
+  "transformed_samples": 143910,
+  "transformed_pcm_sha256": "f281a5aa86a98ab1b0060caadcb56fdd2d5f48b6773e819ceaf7efadbbfd6228",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " It's",
+      "start": 0.0,
+      "end": 0.76,
+      "probability": 0.7785217761993408
+    },
+    {
+      "word": " perceived",
+      "start": 0.76,
+      "end": 1.28,
+      "probability": 0.9797612428665161
+    },
+    {
+      "word": " that",
+      "start": 1.28,
+      "end": 1.64,
+      "probability": 0.9524198174476624
+    },
+    {
+      "word": " you've",
+      "start": 1.64,
+      "end": 1.86,
+      "probability": 0.971073567867279
+    },
+    {
+      "word": " actually",
+      "start": 1.86,
+      "end": 2.1,
+      "probability": 0.9427408576011658
+    },
+    {
+      "word": " learned",
+      "start": 2.1,
+      "end": 3.94,
+      "probability": 0.7677181959152222
+    },
+    {
+      "word": " something",
+      "start": 3.94,
+      "end": 4.62,
+      "probability": 0.9925510883331299
+    },
+    {
+      "word": " over",
+      "start": 4.62,
+      "end": 5.56,
+      "probability": 0.9312793016433716
+    },
+    {
+      "word": " the",
+      "start": 5.56,
+      "end": 5.68,
+      "probability": 0.9864885210990906
+    },
+    {
+      "word": " course",
+      "start": 5.68,
+      "end": 5.84,
+      "probability": 0.9983891248703003
+    },
+    {
+      "word": " of",
+      "start": 5.84,
+      "end": 6.04,
+      "probability": 0.9986048340797424
+    },
+    {
+      "word": " your",
+      "start": 6.04,
+      "end": 6.12,
+      "probability": 0.9769555330276489
+    },
+    {
+      "word": " career",
+      "start": 6.12,
+      "end": 6.38,
+      "probability": 0.9996199607849121
+    },
+    {
+      "word": " and",
+      "start": 6.38,
+      "end": 6.54,
+      "probability": 0.6402980089187622
+    },
+    {
+      "word": " that",
+      "start": 6.54,
+      "end": 6.64,
+      "probability": 0.7195289134979248
+    },
+    {
+      "word": " you",
+      "start": 6.64,
+      "end": 6.78,
+      "probability": 0.9837596416473389
+    },
+    {
+      "word": " won't",
+      "start": 6.78,
+      "end": 7.04,
+      "probability": 0.9209723770618439
+    },
+    {
+      "word": " make",
+      "start": 7.04,
+      "end": 7.42,
+      "probability": 0.9785639047622681
+    },
+    {
+      "word": " the",
+      "start": 7.42,
+      "end": 7.6,
+      "probability": 0.9436934590339661
+    },
+    {
+      "word": " mistake",
+      "start": 7.6,
+      "end": 7.86,
+      "probability": 0.980027973651886
+    },
+    {
+      "word": " twice.",
+      "start": 7.86,
+      "end": 8.36,
+      "probability": 0.9930398464202881
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 6.54,
+      "text": " It's perceived that you've actually learned something over the course of your career and",
+      "avg_logprob": -0.25503539144992826,
+      "compression_ratio": 1.1,
+      "no_speech_prob": 0.14375334978103638,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " It's",
+          "start": 0.0,
+          "end": 0.76,
+          "probability": 0.7785217761993408
+        },
+        {
+          "word": " perceived",
+          "start": 0.76,
+          "end": 1.28,
+          "probability": 0.9797612428665161
+        },
+        {
+          "word": " that",
+          "start": 1.28,
+          "end": 1.64,
+          "probability": 0.9524198174476624
+        },
+        {
+          "word": " you've",
+          "start": 1.64,
+          "end": 1.86,
+          "probability": 0.971073567867279
+        },
+        {
+          "word": " actually",
+          "start": 1.86,
+          "end": 2.1,
+          "probability": 0.9427408576011658
+        },
+        {
+          "word": " learned",
+          "start": 2.1,
+          "end": 3.94,
+          "probability": 0.7677181959152222
+        },
+        {
+          "word": " something",
+          "start": 3.94,
+          "end": 4.62,
+          "probability": 0.9925510883331299
+        },
+        {
+          "word": " over",
+          "start": 4.62,
+          "end": 5.56,
+          "probability": 0.9312793016433716
+        },
+        {
+          "word": " the",
+          "start": 5.56,
+          "end": 5.68,
+          "probability": 0.9864885210990906
+        },
+        {
+          "word": " course",
+          "start": 5.68,
+          "end": 5.84,
+          "probability": 0.9983891248703003
+        },
+        {
+          "word": " of",
+          "start": 5.84,
+          "end": 6.04,
+          "probability": 0.9986048340797424
+        },
+        {
+          "word": " your",
+          "start": 6.04,
+          "end": 6.12,
+          "probability": 0.9769555330276489
+        },
+        {
+          "word": " career",
+          "start": 6.12,
+          "end": 6.38,
+          "probability": 0.9996199607849121
+        },
+        {
+          "word": " and",
+          "start": 6.38,
+          "end": 6.54,
+          "probability": 0.6402980089187622
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 6.54,
+      "end": 8.36,
+      "text": " that you won't make the mistake twice.",
+      "avg_logprob": -0.34918682277202606,
+      "compression_ratio": 0.9047619047619048,
+      "no_speech_prob": 0.08563380688428879,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " that",
+          "start": 6.54,
+          "end": 6.64,
+          "probability": 0.7195289134979248
+        },
+        {
+          "word": " you",
+          "start": 6.64,
+          "end": 6.78,
+          "probability": 0.9837596416473389
+        },
+        {
+          "word": " won't",
+          "start": 6.78,
+          "end": 7.04,
+          "probability": 0.9209723770618439
+        },
+        {
+          "word": " make",
+          "start": 7.04,
+          "end": 7.42,
+          "probability": 0.9785639047622681
+        },
+        {
+          "word": " the",
+          "start": 7.42,
+          "end": 7.6,
+          "probability": 0.9436934590339661
+        },
+        {
+          "word": " mistake",
+          "start": 7.6,
+          "end": 7.86,
+          "probability": 0.980027973651886
+        },
+        {
+          "word": " twice.",
+          "start": 7.86,
+          "end": 8.36,
+          "probability": 0.9930398464202881
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 21,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.1
+  },
+  "text": "It's perceived that you've actually learned something over the course of your career and that you won't make the mistake twice.",
+  "language_probability": 0.990221381187439,
+  "vad_intervals": [
+    {
+      "start": 8224,
+      "end": 76768
+    },
+    {
+      "start": 80416,
+      "end": 143910
+    }
+  ],
+  "speech_sec": 8.252375,
+  "elapsed_sec": 3.14195,
+  "completed_at": "2026-09-25T14:17:39.971443+00:00"
+}

@@ -1,0 +1,133 @@
+{
+  "model": "M3",
+  "model_name": "BiGRU + Dynamic Modality Experts",
+  "seed": 42,
+  "alpha": 0.75,
+  "class_weight_alpha": 0.75,
+  "class_order": [
+    "Negative",
+    "Neutral",
+    "Positive"
+  ],
+  "class_weights": {
+    "Negative": 1.1251723139732,
+    "Neutral": 1.350631855766565,
+    "Positive": 0.7468812202232288
+  },
+  "projection_dimension": 128,
+  "bigru_hidden_size_per_direction": 64,
+  "bigru_output_dimension": 128,
+  "bigru_layers": 1,
+  "bidirectional": true,
+  "expert_structure": {
+    "count": 3,
+    "independent_parameters": true,
+    "residual": true,
+    "layers": "Linear(128,16) -> ReLU -> Dropout(0.2) -> Linear(16,128) + input"
+  },
+  "router_structure": "Concat(3*128) -> Linear(384,64) -> ReLU -> Linear(64,3) -> softmax; weighted sum of expert outputs",
+  "pooling": "mean over valid content positions",
+  "classification_head": "Linear(128,3)",
+  "regression_head": "Linear(128,1) -> 3*tanh",
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "batch_size": 32,
+  "lambda_reg": 1.0,
+  "classification_loss": "weighted CrossEntropyLoss, reduction=mean",
+  "regression_loss": "SmoothL1Loss beta=1",
+  "epochs_max": 50,
+  "early_stopping_patience": 8,
+  "gradient_clip": 1.0,
+  "checkpoint_original_path": "/home/yz/数学建模比赛/Q3/outputs_alpha_search/alpha_0.75/M3_seed42/best_model.pt",
+  "checkpoint_original_sha256": "4a89a9b28feedf73bb382eb2de8461761f5892ee011cf16c993feb4e45a6d24e",
+  "checkpoint_final_path": "/home/yz/数学建模比赛/Q3/outputs_q3_final/m3_weighted_alpha075_seed42_final.pt",
+  "best_epoch": 5,
+  "valid_metrics": {
+    "best_epoch": 5,
+    "accuracy": 0.6346153846153846,
+    "macro_f1": 0.616090392303848,
+    "mae": 0.6025254726409912,
+    "pearson": 0.6362708933232398,
+    "valid_loss": 1.141420107621413,
+    "neutral_precision": 0.455,
+    "neutral_recall": 0.4945652173913043,
+    "neutral_f1": 0.4739583333333333,
+    "positive_recall": 0.6982248520710059
+  },
+  "valid_per_class": {
+    "Negative": {
+      "precision": 0.678391959798995,
+      "recall": 0.6553398058252428,
+      "f1-score": 0.6666666666666666,
+      "support": 206.0
+    },
+    "Neutral": {
+      "precision": 0.455,
+      "recall": 0.4945652173913043,
+      "f1-score": 0.4739583333333333,
+      "support": 184.0
+    },
+    "Positive": {
+      "precision": 0.7173252279635258,
+      "recall": 0.6982248520710059,
+      "f1-score": 0.7076461769115442,
+      "support": 338.0
+    }
+  },
+  "valid_n": 728,
+  "verification": {
+    "passes": 1,
+    "metrics_match": true,
+    "atol": 1e-07,
+    "rtol": 0,
+    "predicted_classes_match": true,
+    "predicted_strengths_match": true,
+    "model_parameters_unchanged": true
+  },
+  "preprocessing": {
+    "path": "/home/yz/数学建模比赛/Q3/outputs_q3_final/preprocessing.npz",
+    "original_path": "/home/yz/数学建模比赛/Q3/outputs_alpha_search/preprocessing.npz",
+    "sha256": "c946c7054f3292d7620e62710196f8c6239aef2d926ea9462c845410a1fe8e27",
+    "fit_source": "attachment2 train only, reused without refitting",
+    "rule": "text_bert mask; remove CLS/SEP; standardize per feature; preserve original all-zero rows"
+  },
+  "original_training_config": {
+    "data": "/home/yz/数学建模比赛/题目/E题数据/附件2-数据集特征文件/aligned_50.pkl",
+    "output": "/home/yz/数学建模比赛/Q3/outputs_alpha_search/alpha_0.75",
+    "seeds": [
+      42
+    ],
+    "models": [
+      "M3"
+    ],
+    "batch_size": 32,
+    "epochs": 50,
+    "patience": 8,
+    "lr": 0.0001,
+    "weight_decay": 0.01,
+    "lambda_reg": 1.0,
+    "gradient_clip": 1.0,
+    "projection_dim": 128,
+    "gru_hidden_per_direction": 64,
+    "dropout": 0.2,
+    "router_hidden": 64,
+    "m2_shared_bottleneck": 48,
+    "m3_expert_bottleneck": 16,
+    "threads": 4,
+    "class_weights": [
+      1.1251723139732,
+      1.350631855766565,
+      0.7468812202232288
+    ],
+    "class_weight_alpha": 0.75,
+    "classification_loss": "weighted CrossEntropyLoss, reduction=mean",
+    "class_weight_source": "attachment2 train classification_labels only"
+  },
+  "data_sha256": "66e867aa74bc70a844e806e5571e371c9abb4a35f9e2887ce9b4d97ff2cb8fcd",
+  "training_performed": false,
+  "test_evaluated": false,
+  "attachment4_accessed": false,
+  "copied_without_reserialization": true,
+  "model_status": "user-selected final predictor; interpretation not started"
+}

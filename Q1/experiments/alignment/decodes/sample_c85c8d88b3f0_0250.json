@@ -1,0 +1,651 @@
+{
+  "signature": {
+    "sample_id": "-571d8cVauQ$_$5",
+    "audio_sha256": "fbf1619c0921d4d9c27a419222b6dbd1809bce64a97e9a1ac63feac0646fa2f7",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_c85c8d88b3f0",
+  "started_at": "2026-09-25T14:17:28.242657+00:00",
+  "input_samples": 241840,
+  "transformed_samples": 245840,
+  "transformed_pcm_sha256": "c5a88e0ca306330898572be65e6e324863f66733232b217388a3d2122a9e8765",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " So",
+      "start": 0.0,
+      "end": 0.86,
+      "probability": 0.38472360372543335
+    },
+    {
+      "word": " very",
+      "start": 0.86,
+      "end": 1.12,
+      "probability": 0.5865448117256165
+    },
+    {
+      "word": " important",
+      "start": 1.12,
+      "end": 1.56,
+      "probability": 0.9964585900306702
+    },
+    {
+      "word": " to",
+      "start": 1.56,
+      "end": 1.72,
+      "probability": 0.9855242371559143
+    },
+    {
+      "word": " go",
+      "start": 1.72,
+      "end": 1.98,
+      "probability": 0.9944149255752563
+    },
+    {
+      "word": " out",
+      "start": 1.98,
+      "end": 2.26,
+      "probability": 0.9899126887321472
+    },
+    {
+      "word": " to",
+      "start": 2.26,
+      "end": 2.82,
+      "probability": 0.9182986617088318
+    },
+    {
+      "word": " the",
+      "start": 2.82,
+      "end": 2.98,
+      "probability": 0.9986206293106079
+    },
+    {
+      "word": " locations",
+      "start": 2.98,
+      "end": 3.5,
+      "probability": 0.9805418252944946
+    },
+    {
+      "word": " walk",
+      "start": 3.5,
+      "end": 4.14,
+      "probability": 0.15953688323497772
+    },
+    {
+      "word": " around",
+      "start": 4.14,
+      "end": 4.64,
+      "probability": 0.9841379523277283
+    },
+    {
+      "word": " talk",
+      "start": 4.64,
+      "end": 5.12,
+      "probability": 0.6586025357246399
+    },
+    {
+      "word": " with",
+      "start": 5.12,
+      "end": 5.32,
+      "probability": 0.9946686625480652
+    },
+    {
+      "word": " the",
+      "start": 5.32,
+      "end": 5.46,
+      "probability": 0.989538311958313
+    },
+    {
+      "word": " owners",
+      "start": 5.46,
+      "end": 5.7,
+      "probability": 0.9806868433952332
+    },
+    {
+      "word": " if",
+      "start": 5.7,
+      "end": 5.96,
+      "probability": 0.9034083485603333
+    },
+    {
+      "word": " you",
+      "start": 5.96,
+      "end": 6.06,
+      "probability": 0.9950463771820068
+    },
+    {
+      "word": " can",
+      "start": 6.06,
+      "end": 6.38,
+      "probability": 0.996310293674469
+    },
+    {
+      "word": " tell",
+      "start": 6.38,
+      "end": 6.86,
+      "probability": 0.5351961255073547
+    },
+    {
+      "word": " them",
+      "start": 6.86,
+      "end": 7.02,
+      "probability": 0.9986377358436584
+    },
+    {
+      "word": " what",
+      "start": 7.02,
+      "end": 7.2,
+      "probability": 0.9911419153213501
+    },
+    {
+      "word": " you're",
+      "start": 7.2,
+      "end": 7.34,
+      "probability": 0.9885726869106293
+    },
+    {
+      "word": " doing",
+      "start": 7.34,
+      "end": 7.6,
+      "probability": 0.9992190599441528
+    },
+    {
+      "word": " Build",
+      "start": 7.6,
+      "end": 8.06,
+      "probability": 0.02513279765844345
+    },
+    {
+      "word": " a",
+      "start": 8.06,
+      "end": 8.26,
+      "probability": 0.9899991154670715
+    },
+    {
+      "word": " little",
+      "start": 8.26,
+      "end": 8.42,
+      "probability": 0.9939813017845154
+    },
+    {
+      "word": " excitement",
+      "start": 8.42,
+      "end": 8.94,
+      "probability": 0.9907660484313965
+    },
+    {
+      "word": " put",
+      "start": 8.94,
+      "end": 9.76,
+      "probability": 0.6605784893035889
+    },
+    {
+      "word": " a",
+      "start": 9.76,
+      "end": 9.86,
+      "probability": 0.9639765620231628
+    },
+    {
+      "word": " little",
+      "start": 9.86,
+      "end": 10.0,
+      "probability": 0.9967488050460815
+    },
+    {
+      "word": " glitz",
+      "start": 10.0,
+      "end": 10.4,
+      "probability": 0.9251063168048859
+    },
+    {
+      "word": " on",
+      "start": 10.4,
+      "end": 10.56,
+      "probability": 0.996590256690979
+    },
+    {
+      "word": " there",
+      "start": 10.56,
+      "end": 10.8,
+      "probability": 0.9957734942436218
+    },
+    {
+      "word": " and",
+      "start": 10.8,
+      "end": 11.58,
+      "probability": 0.8933916091918945
+    },
+    {
+      "word": " let",
+      "start": 11.58,
+      "end": 11.88,
+      "probability": 0.7519708275794983
+    },
+    {
+      "word": " everybody",
+      "start": 11.88,
+      "end": 12.2,
+      "probability": 0.9924945831298828
+    },
+    {
+      "word": " know",
+      "start": 12.2,
+      "end": 12.5,
+      "probability": 0.9975947737693787
+    },
+    {
+      "word": " this",
+      "start": 12.5,
+      "end": 13.08,
+      "probability": 0.5688887238502502
+    },
+    {
+      "word": " is",
+      "start": 13.08,
+      "end": 13.26,
+      "probability": 0.9932546019554138
+    },
+    {
+      "word": " a",
+      "start": 13.26,
+      "end": 13.46,
+      "probability": 0.9979362487792969
+    },
+    {
+      "word": " very",
+      "start": 13.46,
+      "end": 13.78,
+      "probability": 0.9939925074577332
+    },
+    {
+      "word": " valuable",
+      "start": 13.78,
+      "end": 14.24,
+      "probability": 0.9965571165084839
+    },
+    {
+      "word": " spot",
+      "start": 14.24,
+      "end": 14.68,
+      "probability": 0.9915972352027893
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 7.6,
+      "text": " So very important to go out to the locations walk around talk with the owners if you can tell them what you're doing",
+      "avg_logprob": -0.32749648511409757,
+      "compression_ratio": 1.4605263157894737,
+      "no_speech_prob": 0.1263749897480011,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " So",
+          "start": 0.0,
+          "end": 0.86,
+          "probability": 0.38472360372543335
+        },
+        {
+          "word": " very",
+          "start": 0.86,
+          "end": 1.12,
+          "probability": 0.5865448117256165
+        },
+        {
+          "word": " important",
+          "start": 1.12,
+          "end": 1.56,
+          "probability": 0.9964585900306702
+        },
+        {
+          "word": " to",
+          "start": 1.56,
+          "end": 1.72,
+          "probability": 0.9855242371559143
+        },
+        {
+          "word": " go",
+          "start": 1.72,
+          "end": 1.98,
+          "probability": 0.9944149255752563
+        },
+        {
+          "word": " out",
+          "start": 1.98,
+          "end": 2.26,
+          "probability": 0.9899126887321472
+        },
+        {
+          "word": " to",
+          "start": 2.26,
+          "end": 2.82,
+          "probability": 0.9182986617088318
+        },
+        {
+          "word": " the",
+          "start": 2.82,
+          "end": 2.98,
+          "probability": 0.9986206293106079
+        },
+        {
+          "word": " locations",
+          "start": 2.98,
+          "end": 3.5,
+          "probability": 0.9805418252944946
+        },
+        {
+          "word": " walk",
+          "start": 3.5,
+          "end": 4.14,
+          "probability": 0.15953688323497772
+        },
+        {
+          "word": " around",
+          "start": 4.14,
+          "end": 4.64,
+          "probability": 0.9841379523277283
+        },
+        {
+          "word": " talk",
+          "start": 4.64,
+          "end": 5.12,
+          "probability": 0.6586025357246399
+        },
+        {
+          "word": " with",
+          "start": 5.12,
+          "end": 5.32,
+          "probability": 0.9946686625480652
+        },
+        {
+          "word": " the",
+          "start": 5.32,
+          "end": 5.46,
+          "probability": 0.989538311958313
+        },
+        {
+          "word": " owners",
+          "start": 5.46,
+          "end": 5.7,
+          "probability": 0.9806868433952332
+        },
+        {
+          "word": " if",
+          "start": 5.7,
+          "end": 5.96,
+          "probability": 0.9034083485603333
+        },
+        {
+          "word": " you",
+          "start": 5.96,
+          "end": 6.06,
+          "probability": 0.9950463771820068
+        },
+        {
+          "word": " can",
+          "start": 6.06,
+          "end": 6.38,
+          "probability": 0.996310293674469
+        },
+        {
+          "word": " tell",
+          "start": 6.38,
+          "end": 6.86,
+          "probability": 0.5351961255073547
+        },
+        {
+          "word": " them",
+          "start": 6.86,
+          "end": 7.02,
+          "probability": 0.9986377358436584
+        },
+        {
+          "word": " what",
+          "start": 7.02,
+          "end": 7.2,
+          "probability": 0.9911419153213501
+        },
+        {
+          "word": " you're",
+          "start": 7.2,
+          "end": 7.34,
+          "probability": 0.9885726869106293
+        },
+        {
+          "word": " doing",
+          "start": 7.34,
+          "end": 7.6,
+          "probability": 0.9992190599441528
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7.6,
+      "end": 14.68,
+      "text": " Build a little excitement put a little glitz on there and let everybody know this is a very valuable spot",
+      "avg_logprob": -0.32749648511409757,
+      "compression_ratio": 1.4605263157894737,
+      "no_speech_prob": 0.1263749897480011,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Build",
+          "start": 7.6,
+          "end": 8.06,
+          "probability": 0.02513279765844345
+        },
+        {
+          "word": " a",
+          "start": 8.06,
+          "end": 8.26,
+          "probability": 0.9899991154670715
+        },
+        {
+          "word": " little",
+          "start": 8.26,
+          "end": 8.42,
+          "probability": 0.9939813017845154
+        },
+        {
+          "word": " excitement",
+          "start": 8.42,
+          "end": 8.94,
+          "probability": 0.9907660484313965
+        },
+        {
+          "word": " put",
+          "start": 8.94,
+          "end": 9.76,
+          "probability": 0.6605784893035889
+        },
+        {
+          "word": " a",
+          "start": 9.76,
+          "end": 9.86,
+          "probability": 0.9639765620231628
+        },
+        {
+          "word": " little",
+          "start": 9.86,
+          "end": 10.0,
+          "probability": 0.9967488050460815
+        },
+        {
+          "word": " glitz",
+          "start": 10.0,
+          "end": 10.4,
+          "probability": 0.9251063168048859
+        },
+        {
+          "word": " on",
+          "start": 10.4,
+          "end": 10.56,
+          "probability": 0.996590256690979
+        },
+        {
+          "word": " there",
+          "start": 10.56,
+          "end": 10.8,
+          "probability": 0.9957734942436218
+        },
+        {
+          "word": " and",
+          "start": 10.8,
+          "end": 11.58,
+          "probability": 0.8933916091918945
+        },
+        {
+          "word": " let",
+          "start": 11.58,
+          "end": 11.88,
+          "probability": 0.7519708275794983
+        },
+        {
+          "word": " everybody",
+          "start": 11.88,
+          "end": 12.2,
+          "probability": 0.9924945831298828
+        },
+        {
+          "word": " know",
+          "start": 12.2,
+          "end": 12.5,
+          "probability": 0.9975947737693787
+        },
+        {
+          "word": " this",
+          "start": 12.5,
+          "end": 13.08,
+          "probability": 0.5688887238502502
+        },
+        {
+          "word": " is",
+          "start": 13.08,
+          "end": 13.26,
+          "probability": 0.9932546019554138
+        },
+        {
+          "word": " a",
+          "start": 13.26,
+          "end": 13.46,
+          "probability": 0.9979362487792969
+        },
+        {
+          "word": " very",
+          "start": 13.46,
+          "end": 13.78,
+          "probability": 0.9939925074577332
+        },
+        {
+          "word": " valuable",
+          "start": 13.78,
+          "end": 14.24,
+          "probability": 0.9965571165084839
+        },
+        {
+          "word": " spot",
+          "start": 14.24,
+          "end": 14.68,
+          "probability": 0.9915972352027893
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 43,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.4605263157894737
+  },
+  "text": "So very important to go out to the locations walk around talk with the owners if you can tell them what you're doing Build a little excitement put a little glitz on there and let everybody know this is a very valuable spot",
+  "language_probability": 0.9946491122245789,
+  "vad_intervals": [
+    {
+      "start": 4128,
+      "end": 147936
+    },
+    {
+      "start": 154656,
+      "end": 179168
+    },
+    {
+      "start": 182816,
+      "end": 204256
+    },
+    {
+      "start": 207392,
+      "end": 245840
+    }
+  ],
+  "speech_sec": 14.263,
+  "elapsed_sec": 2.54283,
+  "completed_at": "2026-09-25T14:17:30.784901+00:00"
+}

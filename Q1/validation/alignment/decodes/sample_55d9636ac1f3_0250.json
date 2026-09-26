@@ -1,0 +1,335 @@
+{
+  "signature": {
+    "sample_id": "-lzEya4AM_4$_$5",
+    "audio_sha256": "2f6130d5ccf9b1959e1ca5903af2bf56397af21ac980d7cea14b7b685c7ab3d3",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_55d9636ac1f3",
+  "started_at": "2026-09-25T14:15:38.799847+00:00",
+  "input_samples": 121115,
+  "transformed_samples": 125115,
+  "transformed_pcm_sha256": "8e03ad172c7e009a2ae7b55ce69ee9b22e0df49caf2a0d5526d20c8bd1aac549",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " If",
+      "start": 0.0,
+      "end": 0.86,
+      "probability": 0.5635549426078796
+    },
+    {
+      "word": " it",
+      "start": 0.86,
+      "end": 0.96,
+      "probability": 0.9863572120666504
+    },
+    {
+      "word": " falls",
+      "start": 0.96,
+      "end": 1.22,
+      "probability": 0.9940974712371826
+    },
+    {
+      "word": " into",
+      "start": 1.22,
+      "end": 1.44,
+      "probability": 0.8588764667510986
+    },
+    {
+      "word": " any",
+      "start": 1.44,
+      "end": 1.96,
+      "probability": 0.9701955914497375
+    },
+    {
+      "word": " of",
+      "start": 1.96,
+      "end": 2.12,
+      "probability": 0.9966161847114563
+    },
+    {
+      "word": " those",
+      "start": 2.12,
+      "end": 2.26,
+      "probability": 0.9912625551223755
+    },
+    {
+      "word": " three",
+      "start": 2.26,
+      "end": 2.52,
+      "probability": 0.9723438620567322
+    },
+    {
+      "word": " categories,",
+      "start": 2.52,
+      "end": 3.02,
+      "probability": 0.9970651268959045
+    },
+    {
+      "word": " inducing",
+      "start": 3.66,
+      "end": 4.52,
+      "probability": 0.996567040681839
+    },
+    {
+      "word": " nausea",
+      "start": 4.52,
+      "end": 5.72,
+      "probability": 0.6203964948654175
+    },
+    {
+      "word": " and",
+      "start": 5.72,
+      "end": 5.8,
+      "probability": 0.9729342460632324
+    },
+    {
+      "word": " vomiting",
+      "start": 5.8,
+      "end": 6.12,
+      "probability": 0.9974998831748962
+    },
+    {
+      "word": " would",
+      "start": 6.12,
+      "end": 6.58,
+      "probability": 0.8805207014083862
+    },
+    {
+      "word": " be",
+      "start": 6.58,
+      "end": 6.7,
+      "probability": 0.9981462955474854
+    },
+    {
+      "word": " your",
+      "start": 6.7,
+      "end": 6.82,
+      "probability": 0.9960011839866638
+    },
+    {
+      "word": " next",
+      "start": 6.82,
+      "end": 7.08,
+      "probability": 0.9978291392326355
+    },
+    {
+      "word": " step.",
+      "start": 7.08,
+      "end": 7.28,
+      "probability": 0.9917048215866089
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 7.28,
+      "text": " If it falls into any of those three categories, inducing nausea and vomiting would be your next step.",
+      "avg_logprob": -0.2778300762176514,
+      "compression_ratio": 1.10989010989011,
+      "no_speech_prob": 0.059534620493650436,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " If",
+          "start": 0.0,
+          "end": 0.86,
+          "probability": 0.5635549426078796
+        },
+        {
+          "word": " it",
+          "start": 0.86,
+          "end": 0.96,
+          "probability": 0.9863572120666504
+        },
+        {
+          "word": " falls",
+          "start": 0.96,
+          "end": 1.22,
+          "probability": 0.9940974712371826
+        },
+        {
+          "word": " into",
+          "start": 1.22,
+          "end": 1.44,
+          "probability": 0.8588764667510986
+        },
+        {
+          "word": " any",
+          "start": 1.44,
+          "end": 1.96,
+          "probability": 0.9701955914497375
+        },
+        {
+          "word": " of",
+          "start": 1.96,
+          "end": 2.12,
+          "probability": 0.9966161847114563
+        },
+        {
+          "word": " those",
+          "start": 2.12,
+          "end": 2.26,
+          "probability": 0.9912625551223755
+        },
+        {
+          "word": " three",
+          "start": 2.26,
+          "end": 2.52,
+          "probability": 0.9723438620567322
+        },
+        {
+          "word": " categories,",
+          "start": 2.52,
+          "end": 3.02,
+          "probability": 0.9970651268959045
+        },
+        {
+          "word": " inducing",
+          "start": 3.66,
+          "end": 4.52,
+          "probability": 0.996567040681839
+        },
+        {
+          "word": " nausea",
+          "start": 4.52,
+          "end": 5.72,
+          "probability": 0.6203964948654175
+        },
+        {
+          "word": " and",
+          "start": 5.72,
+          "end": 5.8,
+          "probability": 0.9729342460632324
+        },
+        {
+          "word": " vomiting",
+          "start": 5.8,
+          "end": 6.12,
+          "probability": 0.9974998831748962
+        },
+        {
+          "word": " would",
+          "start": 6.12,
+          "end": 6.58,
+          "probability": 0.8805207014083862
+        },
+        {
+          "word": " be",
+          "start": 6.58,
+          "end": 6.7,
+          "probability": 0.9981462955474854
+        },
+        {
+          "word": " your",
+          "start": 6.7,
+          "end": 6.82,
+          "probability": 0.9960011839866638
+        },
+        {
+          "word": " next",
+          "start": 6.82,
+          "end": 7.08,
+          "probability": 0.9978291392326355
+        },
+        {
+          "word": " step.",
+          "start": 7.08,
+          "end": 7.28,
+          "probability": 0.9917048215866089
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 18,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.10989010989011
+  },
+  "text": "If it falls into any of those three categories, inducing nausea and vomiting would be your next step.",
+  "language_probability": 0.9987881779670715,
+  "vad_intervals": [
+    {
+      "start": 11808,
+      "end": 53216
+    },
+    {
+      "start": 60960,
+      "end": 74208
+    },
+    {
+      "start": 83488,
+      "end": 118240
+    }
+  ],
+  "speech_sec": 5.588,
+  "elapsed_sec": 2.26636,
+  "completed_at": "2026-09-25T14:15:41.065890+00:00"
+}

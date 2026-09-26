@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "samples": 100,
+  "arrays_compared": 2600,
+  "comparison": "dtype and exact element equality",
+  "padded_arrays_checked": true,
+  "omitted_derived_arrays_reconstructed_and_checked": 200,
+  "quality_metrics_equal": true,
+  "automatic_diagnostic_table_equal": true,
+  "alignment_and_window_mapping_equal": true,
+  "frame_to_window_masks_independently_recomputed": true,
+  "totals": {
+    "time_windows": 1627,
+    "text_valid_windows": 1017,
+    "audio_valid_windows": 1477,
+    "vision_valid_windows": 1431,
+    "timed_positions": 1395,
+    "native_video_frames": 23241,
+    "valid_face_frames": 20472
+  }
+}

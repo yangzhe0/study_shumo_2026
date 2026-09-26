@@ -1,0 +1,22 @@
+--- Q3_作者原始材料/Q3_up/figure_sources/plots/results_figures.py
++++ Q3/figure_sources/plots/results_figures.py
+@@ -1,4 +1,6 @@
+ from pathlib import Path
++import os
++OUTPUT=Path(os.environ['Q3_FIGURE_OUTPUT'])
+ import json,hashlib
+ import numpy as np
+ import pandas as pd
+@@ -6,10 +8,10 @@
+ matplotlib.use('Agg')
+ import matplotlib.pyplot as plt
+ from matplotlib import font_manager as fm
+-ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'picture/final';OUT.mkdir(exist_ok=True)
++ROOT=Path(__file__).resolve().parents[2];OUT=OUTPUT/'figures';OUT.mkdir(exist_ok=True)
+ from style_config import apply_style,export,MODALITY,CLASS
+ apply_style()
+-paths=[ROOT/'outputs_q3_final/modality_ablation_valid.csv',ROOT/'viewer/assets/data.json']
++paths=[ROOT/'outputs_q3_final/modality_ablation_valid.csv',ROOT/'figure_sources/data/site_data.json']
+ hashes={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}
+ d=pd.read_csv(paths[0]);assert len(d)==728
+ cm=np.zeros((3,3),int)

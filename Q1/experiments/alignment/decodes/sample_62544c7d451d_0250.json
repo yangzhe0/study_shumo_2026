@@ -1,0 +1,243 @@
+{
+  "signature": {
+    "sample_id": "-iRBcNs9oI8$_$7",
+    "audio_sha256": "effe39b27877760a14a8b94329c6124754636267e5e91e6467c490aa50c38c1b",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_62544c7d451d",
+  "started_at": "2026-09-25T14:15:22.285806+00:00",
+  "input_samples": 64092,
+  "transformed_samples": 68092,
+  "transformed_pcm_sha256": "1bda1410c256251fa9d8f6a2f86ed4d2bc9d70c45e31138f35ea667ef6d534c0",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " And",
+      "start": 1.0399999999999998,
+      "end": 1.64,
+      "probability": 0.23708604276180267
+    },
+    {
+      "word": " the",
+      "start": 1.64,
+      "end": 1.76,
+      "probability": 0.7088086009025574
+    },
+    {
+      "word": " secret",
+      "start": 1.76,
+      "end": 2.14,
+      "probability": 0.9196956157684326
+    },
+    {
+      "word": " will",
+      "start": 2.14,
+      "end": 2.74,
+      "probability": 0.9739246964454651
+    },
+    {
+      "word": " also",
+      "start": 2.74,
+      "end": 3.06,
+      "probability": 0.9943471550941467
+    },
+    {
+      "word": " help",
+      "start": 3.06,
+      "end": 3.28,
+      "probability": 0.9978427886962891
+    },
+    {
+      "word": " you",
+      "start": 3.28,
+      "end": 3.56,
+      "probability": 0.9831393361091614
+    },
+    {
+      "word": " if",
+      "start": 3.56,
+      "end": 3.92,
+      "probability": 0.8455907106399536
+    },
+    {
+      "word": " you",
+      "start": 3.92,
+      "end": 4.06,
+      "probability": 0.9870398640632629
+    },
+    {
+      "word": " ever",
+      "start": 4.06,
+      "end": 4.22,
+      "probability": 0.4256320297718048
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.0399999999999998,
+      "end": 4.22,
+      "text": " And the secret will also help you if you ever",
+      "avg_logprob": -0.4191759549654447,
+      "compression_ratio": 0.9183673469387755,
+      "no_speech_prob": 0.23481935262680054,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " And",
+          "start": 1.0399999999999998,
+          "end": 1.64,
+          "probability": 0.23708604276180267
+        },
+        {
+          "word": " the",
+          "start": 1.64,
+          "end": 1.76,
+          "probability": 0.7088086009025574
+        },
+        {
+          "word": " secret",
+          "start": 1.76,
+          "end": 2.14,
+          "probability": 0.9196956157684326
+        },
+        {
+          "word": " will",
+          "start": 2.14,
+          "end": 2.74,
+          "probability": 0.9739246964454651
+        },
+        {
+          "word": " also",
+          "start": 2.74,
+          "end": 3.06,
+          "probability": 0.9943471550941467
+        },
+        {
+          "word": " help",
+          "start": 3.06,
+          "end": 3.28,
+          "probability": 0.9978427886962891
+        },
+        {
+          "word": " you",
+          "start": 3.28,
+          "end": 3.56,
+          "probability": 0.9831393361091614
+        },
+        {
+          "word": " if",
+          "start": 3.56,
+          "end": 3.92,
+          "probability": 0.8455907106399536
+        },
+        {
+          "word": " you",
+          "start": 3.92,
+          "end": 4.06,
+          "probability": 0.9870398640632629
+        },
+        {
+          "word": " ever",
+          "start": 4.06,
+          "end": 4.22,
+          "probability": 0.4256320297718048
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 10,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 0.9183673469387755
+  },
+  "text": "And the secret will also help you if you ever",
+  "language_probability": 0.988666296005249,
+  "vad_intervals": [
+    {
+      "start": 4128,
+      "end": 13280
+    },
+    {
+      "start": 16416,
+      "end": 19424
+    },
+    {
+      "start": 24608,
+      "end": 37344
+    },
+    {
+      "start": 42016,
+      "end": 68092
+    }
+  ],
+  "speech_sec": 3.18575,
+  "elapsed_sec": 2.16134,
+  "completed_at": "2026-09-25T14:15:24.446785+00:00"
+}

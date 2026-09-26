@@ -1,0 +1,10 @@
+﻿字段,批量形状／类型,含义与缺失约定
+sample_id / valid_length,"(100,)；字符串／int32",样本键和真实窗口数；样本位置不因缺失而删除
+text_feature,"(100,59,768)；float32",文本窗口表示；无有效词或padding时填零
+audio_feature,"(100,59,25)；float32",有效语音窗口表示；无有效语音或padding时填零
+vision_feature,"(100,59,1404)；float32",人脸几何窗口表示；无有效人脸或padding时填零
+time_mask,"(100,59)；bool",真实时间窗为1；padding为0
+text_mask / audio_mask / vision_mask,"各(100,59)；bool",各模态独立标记；真实窗口内也允许为0
+time_index_us,"(100,59,2)；int64","左闭右开边界，单位微秒；padding为[-1,-1]"
+audio_observed_feature / audio_observed_mask,"(100,59,25)／(100,59)",完整音频观测及布尔掩码；不要求处于VAD语音区间
+official_label,"(100,)；float64",保留原标签；不参与质量门控

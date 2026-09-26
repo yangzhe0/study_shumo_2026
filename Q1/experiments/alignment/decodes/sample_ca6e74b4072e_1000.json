@@ -1,0 +1,351 @@
+{
+  "signature": {
+    "sample_id": "-tPCytz4rww$_$18",
+    "audio_sha256": "ba5cc5a5c1f7d3ac8a0282bdc900e63d144a85af42349aeb90b15304d5a1c41d",
+    "shift_sec": 1.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_ca6e74b4072e",
+  "started_at": "2026-09-25T14:16:45.029924+00:00",
+  "input_samples": 105101,
+  "transformed_samples": 121101,
+  "transformed_pcm_sha256": "c62924267495f3de04fd552fe66bcbafee38cc1487d3f82b0a74c9f61c9ed625",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " do",
+      "start": 1.06,
+      "end": 1.6,
+      "probability": 0.20492415130138397
+    },
+    {
+      "word": " so",
+      "start": 1.6,
+      "end": 1.9,
+      "probability": 0.9633962512016296
+    },
+    {
+      "word": " and",
+      "start": 1.9,
+      "end": 2.58,
+      "probability": 0.482755571603775
+    },
+    {
+      "word": " as",
+      "start": 2.58,
+      "end": 2.78,
+      "probability": 0.9862226843833923
+    },
+    {
+      "word": " well",
+      "start": 2.78,
+      "end": 2.98,
+      "probability": 0.9953082203865051
+    },
+    {
+      "word": " you'll",
+      "start": 2.98,
+      "end": 3.76,
+      "probability": 0.7805003821849823
+    },
+    {
+      "word": " also",
+      "start": 3.76,
+      "end": 4.0,
+      "probability": 0.9971441626548767
+    },
+    {
+      "word": " want",
+      "start": 4.0,
+      "end": 4.26,
+      "probability": 0.9969083666801453
+    },
+    {
+      "word": " to",
+      "start": 4.26,
+      "end": 4.54,
+      "probability": 0.997340738773346
+    },
+    {
+      "word": " remove",
+      "start": 4.54,
+      "end": 4.84,
+      "probability": 0.9986288547515869
+    },
+    {
+      "word": " any",
+      "start": 4.84,
+      "end": 5.12,
+      "probability": 0.9978640675544739
+    },
+    {
+      "word": " clutter",
+      "start": 5.12,
+      "end": 5.42,
+      "probability": 0.9928433299064636
+    },
+    {
+      "word": " from",
+      "start": 5.42,
+      "end": 5.68,
+      "probability": 0.9982359409332275
+    },
+    {
+      "word": " the",
+      "start": 5.68,
+      "end": 5.8,
+      "probability": 0.9941129088401794
+    },
+    {
+      "word": " home",
+      "start": 5.8,
+      "end": 5.94,
+      "probability": 0.9828003644943237
+    },
+    {
+      "word": " that",
+      "start": 5.94,
+      "end": 6.1,
+      "probability": 0.9818889498710632
+    },
+    {
+      "word": " you've",
+      "start": 6.1,
+      "end": 6.34,
+      "probability": 0.4955502152442932
+    },
+    {
+      "word": " accumulated",
+      "start": 6.34,
+      "end": 6.84,
+      "probability": 0.9730818867683411
+    },
+    {
+      "word": " over",
+      "start": 6.84,
+      "end": 7.54,
+      "probability": 0.9767851233482361
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.06,
+      "end": 6.1,
+      "text": " do so and as well you'll also want to remove any clutter from the home that",
+      "avg_logprob": -0.29131804193769184,
+      "compression_ratio": 1.0869565217391304,
+      "no_speech_prob": 0.1355944275856018,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " do",
+          "start": 1.06,
+          "end": 1.6,
+          "probability": 0.20492415130138397
+        },
+        {
+          "word": " so",
+          "start": 1.6,
+          "end": 1.9,
+          "probability": 0.9633962512016296
+        },
+        {
+          "word": " and",
+          "start": 1.9,
+          "end": 2.58,
+          "probability": 0.482755571603775
+        },
+        {
+          "word": " as",
+          "start": 2.58,
+          "end": 2.78,
+          "probability": 0.9862226843833923
+        },
+        {
+          "word": " well",
+          "start": 2.78,
+          "end": 2.98,
+          "probability": 0.9953082203865051
+        },
+        {
+          "word": " you'll",
+          "start": 2.98,
+          "end": 3.76,
+          "probability": 0.7805003821849823
+        },
+        {
+          "word": " also",
+          "start": 3.76,
+          "end": 4.0,
+          "probability": 0.9971441626548767
+        },
+        {
+          "word": " want",
+          "start": 4.0,
+          "end": 4.26,
+          "probability": 0.9969083666801453
+        },
+        {
+          "word": " to",
+          "start": 4.26,
+          "end": 4.54,
+          "probability": 0.997340738773346
+        },
+        {
+          "word": " remove",
+          "start": 4.54,
+          "end": 4.84,
+          "probability": 0.9986288547515869
+        },
+        {
+          "word": " any",
+          "start": 4.84,
+          "end": 5.12,
+          "probability": 0.9978640675544739
+        },
+        {
+          "word": " clutter",
+          "start": 5.12,
+          "end": 5.42,
+          "probability": 0.9928433299064636
+        },
+        {
+          "word": " from",
+          "start": 5.42,
+          "end": 5.68,
+          "probability": 0.9982359409332275
+        },
+        {
+          "word": " the",
+          "start": 5.68,
+          "end": 5.8,
+          "probability": 0.9941129088401794
+        },
+        {
+          "word": " home",
+          "start": 5.8,
+          "end": 5.94,
+          "probability": 0.9828003644943237
+        },
+        {
+          "word": " that",
+          "start": 5.94,
+          "end": 6.1,
+          "probability": 0.9818889498710632
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 6.1,
+      "end": 7.54,
+      "text": " you've accumulated over",
+      "avg_logprob": -0.6442199604851859,
+      "compression_ratio": 0.7419354838709677,
+      "no_speech_prob": 0.13077412545681,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " you've",
+          "start": 6.1,
+          "end": 6.34,
+          "probability": 0.4955502152442932
+        },
+        {
+          "word": " accumulated",
+          "start": 6.34,
+          "end": 6.84,
+          "probability": 0.9730818867683411
+        },
+        {
+          "word": " over",
+          "start": 6.84,
+          "end": 7.54,
+          "probability": 0.9767851233482361
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 19,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.0869565217391304
+  },
+  "text": "do so and as well you'll also want to remove any clutter from the home that you've accumulated over",
+  "language_probability": 0.992672860622406,
+  "vad_intervals": [
+    {
+      "start": 15392,
+      "end": 121101
+    }
+  ],
+  "speech_sec": 6.6068125,
+  "elapsed_sec": 3.01142,
+  "completed_at": "2026-09-25T14:16:48.041211+00:00"
+}

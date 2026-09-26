@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "delivery_revision": "Q1-delivery-20260925-r3",
+  "protected_baseline_files_unchanged": 504,
+  "final_feature_files_unchanged": 100,
+  "asr_bytes_unchanged": true,
+  "experiment_verification": "experiments/alignment/verification.json",
+  "pdf_verification": "evidence/alignment_pdf_checks.json",
+  "archive": "Q1_delivery_20260925_r3.zip",
+  "archive_sha256": "94b007376bb8f825655d782dfcac7efae7791d857cda3bc6c8874cec2a59f6b6",
+  "archive_manifest_files_verified": 1116,
+  "archive_byte_size": 40432125,
+  "baseline_r2_archive_unchanged": true,
+  "completed_at_utc": "2026-09-25T14:43:25.953607+00:00"
+}

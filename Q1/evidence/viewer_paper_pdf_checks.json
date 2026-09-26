@@ -1,0 +1,51 @@
+{
+  "revision": "viewer-paper-cases-20260925",
+  "scope": "替换论文中的图4.4和图4.6并重新编译两版PDF",
+  "figures": {
+    "4.4": {
+      "sample_id": "-UuX1xuaiiE$_$3",
+      "asset": "paper/figures/04_normal_correspondence_paper.png",
+      "svg_asset": "paper/figures/04_normal_correspondence_paper.svg",
+      "sha256": "f6e14f486743846b1547ae0909dc3e31e8d5ee1586e50a6b6d5f6b51fba1b59d",
+      "png_pixels": [2400, 2451],
+      "png_dpi": 381,
+      "pages": {"official": 19, "working": 25}
+    },
+    "4.6": {
+      "sample_id": "-iRBcNs9oI8$_$6",
+      "asset": "paper/figures/05_mismatch_case_paper.png",
+      "svg_asset": "paper/figures/05_mismatch_case_paper.svg",
+      "sha256": "729f153ad67da41260110b1bb26b88485b0c5e695ec6ca824522d1b96bb9d147",
+      "png_pixels": [2400, 2423],
+      "png_dpi": 381,
+      "pages": {"official": 23, "working": 29}
+    }
+  },
+  "pdfs": {
+    "official": {
+      "path": "paper/问题1官方提交版.pdf",
+      "pages": 32,
+      "sha256": "baa0a94841319de13881520d05be6650debf10248867b1f9e94684be13b55dbc"
+    },
+    "working": {
+      "path": "paper/问题1正式章节.pdf",
+      "pages": 39,
+      "sha256": "395fafc2c94dee6aebd7e10bd9670d1d906ef05ac86d7a2fe7df4cc8a7ff2175"
+    }
+  },
+  "checks": {
+    "caption_and_cross_reference_text": "passed",
+    "visual_page_render": "passed",
+    "no_overfull_box": "passed",
+    "preserved_inputs_checked": 118,
+    "preserved_inputs_unchanged": 118,
+    "source_numeric_sequence_unchanged": true,
+    "source_formula_sequence_unchanged": true,
+    "qa_renders": [
+      "output/q1_paper_viewer_figures_20260925/rendered/official_p19.png",
+      "output/q1_paper_viewer_figures_20260925/rendered/official_p23.png",
+      "output/q1_paper_viewer_figures_20260925/rendered/working_p25.png",
+      "output/q1_paper_viewer_figures_20260925/rendered/work_p29.png"
+    ]
+  }
+}

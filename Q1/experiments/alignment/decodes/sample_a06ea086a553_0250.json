@@ -1,0 +1,951 @@
+{
+  "signature": {
+    "sample_id": "-a55Q6RWvTA$_$3",
+    "audio_sha256": "4eea5b2fb28c306b86985e687f80ac4bd783a869cee80eca19ace2f2239c9f9b",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_a06ea086a553",
+  "started_at": "2026-09-25T14:14:03.485110+00:00",
+  "input_samples": 353333,
+  "transformed_samples": 357333,
+  "transformed_pcm_sha256": "85a23a96ae54791af9d9bfd77a1e0175ec73ba947d50d0d18c4f56e45158bc63",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " And",
+      "start": 0.0,
+      "end": 1.02,
+      "probability": 0.45784592628479004
+    },
+    {
+      "word": " if",
+      "start": 1.02,
+      "end": 1.42,
+      "probability": 0.7939236760139465
+    },
+    {
+      "word": " you",
+      "start": 1.42,
+      "end": 1.54,
+      "probability": 0.9967319965362549
+    },
+    {
+      "word": " clip",
+      "start": 1.54,
+      "end": 1.88,
+      "probability": 0.9076278805732727
+    },
+    {
+      "word": " coupons,",
+      "start": 1.88,
+      "end": 2.6,
+      "probability": 0.9695610105991364
+    },
+    {
+      "word": " if",
+      "start": 2.6,
+      "end": 3.02,
+      "probability": 0.9815142750740051
+    },
+    {
+      "word": " you",
+      "start": 3.02,
+      "end": 3.16,
+      "probability": 0.9976951479911804
+    },
+    {
+      "word": " don't",
+      "start": 3.16,
+      "end": 3.54,
+      "probability": 0.9957618713378906
+    },
+    {
+      "word": " go",
+      "start": 3.54,
+      "end": 3.7,
+      "probability": 0.9795871376991272
+    },
+    {
+      "word": " out",
+      "start": 3.7,
+      "end": 3.9,
+      "probability": 0.9902025461196899
+    },
+    {
+      "word": " for",
+      "start": 3.9,
+      "end": 4.08,
+      "probability": 0.9971274733543396
+    },
+    {
+      "word": " dinner",
+      "start": 4.08,
+      "end": 4.4,
+      "probability": 0.9890227317810059
+    },
+    {
+      "word": " and",
+      "start": 4.4,
+      "end": 4.76,
+      "probability": 0.9072161912918091
+    },
+    {
+      "word": " movies",
+      "start": 4.76,
+      "end": 5.22,
+      "probability": 0.9946457147598267
+    },
+    {
+      "word": " and",
+      "start": 5.22,
+      "end": 5.56,
+      "probability": 0.893104076385498
+    },
+    {
+      "word": " things",
+      "start": 5.56,
+      "end": 5.76,
+      "probability": 0.9882268309593201
+    },
+    {
+      "word": " of",
+      "start": 5.76,
+      "end": 5.9,
+      "probability": 0.9660250544548035
+    },
+    {
+      "word": " that",
+      "start": 5.9,
+      "end": 6.02,
+      "probability": 0.9959121942520142
+    },
+    {
+      "word": " nature.",
+      "start": 6.02,
+      "end": 6.44,
+      "probability": 0.9981777667999268
+    },
+    {
+      "word": " And",
+      "start": 7.2,
+      "end": 7.22,
+      "probability": 0.9040710926055908
+    },
+    {
+      "word": " try",
+      "start": 7.22,
+      "end": 7.54,
+      "probability": 0.9924501180648804
+    },
+    {
+      "word": " to",
+      "start": 7.54,
+      "end": 7.68,
+      "probability": 0.995352029800415
+    },
+    {
+      "word": " take",
+      "start": 7.68,
+      "end": 7.9,
+      "probability": 0.9937268495559692
+    },
+    {
+      "word": " up",
+      "start": 7.9,
+      "end": 8.02,
+      "probability": 0.9949955940246582
+    },
+    {
+      "word": " things",
+      "start": 8.02,
+      "end": 8.32,
+      "probability": 0.9929106831550598
+    },
+    {
+      "word": " in",
+      "start": 8.32,
+      "end": 8.64,
+      "probability": 0.9955386519432068
+    },
+    {
+      "word": " life",
+      "start": 8.64,
+      "end": 8.94,
+      "probability": 0.998073935508728
+    },
+    {
+      "word": " that",
+      "start": 8.94,
+      "end": 9.22,
+      "probability": 0.9705440402030945
+    },
+    {
+      "word": " well",
+      "start": 9.22,
+      "end": 9.44,
+      "probability": 0.5391618013381958
+    },
+    {
+      "word": " they",
+      "start": 9.44,
+      "end": 9.8,
+      "probability": 0.3215239346027374
+    },
+    {
+      "word": " always",
+      "start": 9.8,
+      "end": 10.08,
+      "probability": 0.991442859172821
+    },
+    {
+      "word": " say",
+      "start": 10.08,
+      "end": 10.36,
+      "probability": 0.9971877932548523
+    },
+    {
+      "word": " the",
+      "start": 10.36,
+      "end": 10.52,
+      "probability": 0.4992119073867798
+    },
+    {
+      "word": " best",
+      "start": 10.52,
+      "end": 10.76,
+      "probability": 0.9986082911491394
+    },
+    {
+      "word": " things",
+      "start": 10.76,
+      "end": 10.98,
+      "probability": 0.9586580395698547
+    },
+    {
+      "word": " in",
+      "start": 10.98,
+      "end": 11.12,
+      "probability": 0.9913705587387085
+    },
+    {
+      "word": " life",
+      "start": 11.12,
+      "end": 11.36,
+      "probability": 0.9981663823127747
+    },
+    {
+      "word": " are",
+      "start": 11.36,
+      "end": 11.52,
+      "probability": 0.9376035928726196
+    },
+    {
+      "word": " free",
+      "start": 11.52,
+      "end": 11.92,
+      "probability": 0.968572199344635
+    },
+    {
+      "word": " reading",
+      "start": 11.92,
+      "end": 12.86,
+      "probability": 0.17807763814926147
+    },
+    {
+      "word": " a",
+      "start": 12.86,
+      "end": 13.06,
+      "probability": 0.9925314784049988
+    },
+    {
+      "word": " book",
+      "start": 13.06,
+      "end": 13.36,
+      "probability": 0.9990554451942444
+    },
+    {
+      "word": " going",
+      "start": 13.36,
+      "end": 14.8,
+      "probability": 0.5117788910865784
+    },
+    {
+      "word": " for",
+      "start": 14.8,
+      "end": 14.98,
+      "probability": 0.985231876373291
+    },
+    {
+      "word": " a",
+      "start": 14.98,
+      "end": 15.08,
+      "probability": 0.9684656262397766
+    },
+    {
+      "word": " nice",
+      "start": 15.08,
+      "end": 15.24,
+      "probability": 0.9992179870605469
+    },
+    {
+      "word": " walk",
+      "start": 15.24,
+      "end": 15.62,
+      "probability": 0.9954723119735718
+    },
+    {
+      "word": " and",
+      "start": 15.62,
+      "end": 15.88,
+      "probability": 0.7731918096542358
+    },
+    {
+      "word": " of",
+      "start": 15.88,
+      "end": 15.92,
+      "probability": 0.945507824420929
+    },
+    {
+      "word": " course",
+      "start": 15.92,
+      "end": 16.04,
+      "probability": 0.9979009628295898
+    },
+    {
+      "word": " combining",
+      "start": 16.04,
+      "end": 16.56,
+      "probability": 0.9856158494949341
+    },
+    {
+      "word": " exercise",
+      "start": 16.56,
+      "end": 17.28,
+      "probability": 0.9593318700790405
+    },
+    {
+      "word": " and",
+      "start": 17.28,
+      "end": 17.56,
+      "probability": 0.9258016347885132
+    },
+    {
+      "word": " various",
+      "start": 17.56,
+      "end": 17.76,
+      "probability": 0.9986222982406616
+    },
+    {
+      "word": " things",
+      "start": 17.76,
+      "end": 18.04,
+      "probability": 0.9958080053329468
+    },
+    {
+      "word": " of",
+      "start": 18.04,
+      "end": 18.2,
+      "probability": 0.716519296169281
+    },
+    {
+      "word": " that",
+      "start": 18.2,
+      "end": 18.28,
+      "probability": 0.9696884751319885
+    },
+    {
+      "word": " nature",
+      "start": 18.28,
+      "end": 18.7,
+      "probability": 0.9829897880554199
+    },
+    {
+      "word": " where",
+      "start": 18.7,
+      "end": 19.3,
+      "probability": 0.5785508155822754
+    },
+    {
+      "word": " you're",
+      "start": 19.3,
+      "end": 19.44,
+      "probability": 0.9744422137737274
+    },
+    {
+      "word": " not",
+      "start": 19.44,
+      "end": 19.6,
+      "probability": 0.9979062080383301
+    },
+    {
+      "word": " spending",
+      "start": 19.6,
+      "end": 20.14,
+      "probability": 0.9973353743553162
+    },
+    {
+      "word": " spending",
+      "start": 20.14,
+      "end": 20.24,
+      "probability": 0.0674065500497818
+    },
+    {
+      "word": " money",
+      "start": 20.24,
+      "end": 20.76,
+      "probability": 0.9845103621482849
+    },
+    {
+      "word": " per",
+      "start": 20.76,
+      "end": 21.26,
+      "probability": 0.9904094934463501
+    },
+    {
+      "word": " se.",
+      "start": 21.26,
+      "end": 21.66,
+      "probability": 0.7263714075088501
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.9,
+      "text": " And if you clip coupons, if you don't go out for dinner and movies and things of",
+      "avg_logprob": -0.25674891162228275,
+      "compression_ratio": 1.6898395721925135,
+      "no_speech_prob": 0.051185328513383865,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " And",
+          "start": 0.0,
+          "end": 1.02,
+          "probability": 0.45784592628479004
+        },
+        {
+          "word": " if",
+          "start": 1.02,
+          "end": 1.42,
+          "probability": 0.7939236760139465
+        },
+        {
+          "word": " you",
+          "start": 1.42,
+          "end": 1.54,
+          "probability": 0.9967319965362549
+        },
+        {
+          "word": " clip",
+          "start": 1.54,
+          "end": 1.88,
+          "probability": 0.9076278805732727
+        },
+        {
+          "word": " coupons,",
+          "start": 1.88,
+          "end": 2.6,
+          "probability": 0.9695610105991364
+        },
+        {
+          "word": " if",
+          "start": 2.6,
+          "end": 3.02,
+          "probability": 0.9815142750740051
+        },
+        {
+          "word": " you",
+          "start": 3.02,
+          "end": 3.16,
+          "probability": 0.9976951479911804
+        },
+        {
+          "word": " don't",
+          "start": 3.16,
+          "end": 3.54,
+          "probability": 0.9957618713378906
+        },
+        {
+          "word": " go",
+          "start": 3.54,
+          "end": 3.7,
+          "probability": 0.9795871376991272
+        },
+        {
+          "word": " out",
+          "start": 3.7,
+          "end": 3.9,
+          "probability": 0.9902025461196899
+        },
+        {
+          "word": " for",
+          "start": 3.9,
+          "end": 4.08,
+          "probability": 0.9971274733543396
+        },
+        {
+          "word": " dinner",
+          "start": 4.08,
+          "end": 4.4,
+          "probability": 0.9890227317810059
+        },
+        {
+          "word": " and",
+          "start": 4.4,
+          "end": 4.76,
+          "probability": 0.9072161912918091
+        },
+        {
+          "word": " movies",
+          "start": 4.76,
+          "end": 5.22,
+          "probability": 0.9946457147598267
+        },
+        {
+          "word": " and",
+          "start": 5.22,
+          "end": 5.56,
+          "probability": 0.893104076385498
+        },
+        {
+          "word": " things",
+          "start": 5.56,
+          "end": 5.76,
+          "probability": 0.9882268309593201
+        },
+        {
+          "word": " of",
+          "start": 5.76,
+          "end": 5.9,
+          "probability": 0.9660250544548035
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.9,
+      "end": 10.76,
+      "text": " that nature. And try to take up things in life that well they always say the best",
+      "avg_logprob": -0.25674891162228275,
+      "compression_ratio": 1.6898395721925135,
+      "no_speech_prob": 0.051185328513383865,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " that",
+          "start": 5.9,
+          "end": 6.02,
+          "probability": 0.9959121942520142
+        },
+        {
+          "word": " nature.",
+          "start": 6.02,
+          "end": 6.44,
+          "probability": 0.9981777667999268
+        },
+        {
+          "word": " And",
+          "start": 7.2,
+          "end": 7.22,
+          "probability": 0.9040710926055908
+        },
+        {
+          "word": " try",
+          "start": 7.22,
+          "end": 7.54,
+          "probability": 0.9924501180648804
+        },
+        {
+          "word": " to",
+          "start": 7.54,
+          "end": 7.68,
+          "probability": 0.995352029800415
+        },
+        {
+          "word": " take",
+          "start": 7.68,
+          "end": 7.9,
+          "probability": 0.9937268495559692
+        },
+        {
+          "word": " up",
+          "start": 7.9,
+          "end": 8.02,
+          "probability": 0.9949955940246582
+        },
+        {
+          "word": " things",
+          "start": 8.02,
+          "end": 8.32,
+          "probability": 0.9929106831550598
+        },
+        {
+          "word": " in",
+          "start": 8.32,
+          "end": 8.64,
+          "probability": 0.9955386519432068
+        },
+        {
+          "word": " life",
+          "start": 8.64,
+          "end": 8.94,
+          "probability": 0.998073935508728
+        },
+        {
+          "word": " that",
+          "start": 8.94,
+          "end": 9.22,
+          "probability": 0.9705440402030945
+        },
+        {
+          "word": " well",
+          "start": 9.22,
+          "end": 9.44,
+          "probability": 0.5391618013381958
+        },
+        {
+          "word": " they",
+          "start": 9.44,
+          "end": 9.8,
+          "probability": 0.3215239346027374
+        },
+        {
+          "word": " always",
+          "start": 9.8,
+          "end": 10.08,
+          "probability": 0.991442859172821
+        },
+        {
+          "word": " say",
+          "start": 10.08,
+          "end": 10.36,
+          "probability": 0.9971877932548523
+        },
+        {
+          "word": " the",
+          "start": 10.36,
+          "end": 10.52,
+          "probability": 0.4992119073867798
+        },
+        {
+          "word": " best",
+          "start": 10.52,
+          "end": 10.76,
+          "probability": 0.9986082911491394
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 10.76,
+      "end": 16.04,
+      "text": " things in life are free reading a book going for a nice walk and of course",
+      "avg_logprob": -0.25674891162228275,
+      "compression_ratio": 1.6898395721925135,
+      "no_speech_prob": 0.051185328513383865,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " things",
+          "start": 10.76,
+          "end": 10.98,
+          "probability": 0.9586580395698547
+        },
+        {
+          "word": " in",
+          "start": 10.98,
+          "end": 11.12,
+          "probability": 0.9913705587387085
+        },
+        {
+          "word": " life",
+          "start": 11.12,
+          "end": 11.36,
+          "probability": 0.9981663823127747
+        },
+        {
+          "word": " are",
+          "start": 11.36,
+          "end": 11.52,
+          "probability": 0.9376035928726196
+        },
+        {
+          "word": " free",
+          "start": 11.52,
+          "end": 11.92,
+          "probability": 0.968572199344635
+        },
+        {
+          "word": " reading",
+          "start": 11.92,
+          "end": 12.86,
+          "probability": 0.17807763814926147
+        },
+        {
+          "word": " a",
+          "start": 12.86,
+          "end": 13.06,
+          "probability": 0.9925314784049988
+        },
+        {
+          "word": " book",
+          "start": 13.06,
+          "end": 13.36,
+          "probability": 0.9990554451942444
+        },
+        {
+          "word": " going",
+          "start": 13.36,
+          "end": 14.8,
+          "probability": 0.5117788910865784
+        },
+        {
+          "word": " for",
+          "start": 14.8,
+          "end": 14.98,
+          "probability": 0.985231876373291
+        },
+        {
+          "word": " a",
+          "start": 14.98,
+          "end": 15.08,
+          "probability": 0.9684656262397766
+        },
+        {
+          "word": " nice",
+          "start": 15.08,
+          "end": 15.24,
+          "probability": 0.9992179870605469
+        },
+        {
+          "word": " walk",
+          "start": 15.24,
+          "end": 15.62,
+          "probability": 0.9954723119735718
+        },
+        {
+          "word": " and",
+          "start": 15.62,
+          "end": 15.88,
+          "probability": 0.7731918096542358
+        },
+        {
+          "word": " of",
+          "start": 15.88,
+          "end": 15.92,
+          "probability": 0.945507824420929
+        },
+        {
+          "word": " course",
+          "start": 15.92,
+          "end": 16.04,
+          "probability": 0.9979009628295898
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 16.04,
+      "end": 20.14,
+      "text": " combining exercise and various things of that nature where you're not spending",
+      "avg_logprob": -0.25674891162228275,
+      "compression_ratio": 1.6898395721925135,
+      "no_speech_prob": 0.051185328513383865,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " combining",
+          "start": 16.04,
+          "end": 16.56,
+          "probability": 0.9856158494949341
+        },
+        {
+          "word": " exercise",
+          "start": 16.56,
+          "end": 17.28,
+          "probability": 0.9593318700790405
+        },
+        {
+          "word": " and",
+          "start": 17.28,
+          "end": 17.56,
+          "probability": 0.9258016347885132
+        },
+        {
+          "word": " various",
+          "start": 17.56,
+          "end": 17.76,
+          "probability": 0.9986222982406616
+        },
+        {
+          "word": " things",
+          "start": 17.76,
+          "end": 18.04,
+          "probability": 0.9958080053329468
+        },
+        {
+          "word": " of",
+          "start": 18.04,
+          "end": 18.2,
+          "probability": 0.716519296169281
+        },
+        {
+          "word": " that",
+          "start": 18.2,
+          "end": 18.28,
+          "probability": 0.9696884751319885
+        },
+        {
+          "word": " nature",
+          "start": 18.28,
+          "end": 18.7,
+          "probability": 0.9829897880554199
+        },
+        {
+          "word": " where",
+          "start": 18.7,
+          "end": 19.3,
+          "probability": 0.5785508155822754
+        },
+        {
+          "word": " you're",
+          "start": 19.3,
+          "end": 19.44,
+          "probability": 0.9744422137737274
+        },
+        {
+          "word": " not",
+          "start": 19.44,
+          "end": 19.6,
+          "probability": 0.9979062080383301
+        },
+        {
+          "word": " spending",
+          "start": 19.6,
+          "end": 20.14,
+          "probability": 0.9973353743553162
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 20.14,
+      "end": 21.66,
+      "text": " spending money per se.",
+      "avg_logprob": -0.8637110963463783,
+      "compression_ratio": 0.7333333333333333,
+      "no_speech_prob": 0.13771182298660278,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " spending",
+          "start": 20.14,
+          "end": 20.24,
+          "probability": 0.0674065500497818
+        },
+        {
+          "word": " money",
+          "start": 20.24,
+          "end": 20.76,
+          "probability": 0.9845103621482849
+        },
+        {
+          "word": " per",
+          "start": 20.76,
+          "end": 21.26,
+          "probability": 0.9904094934463501
+        },
+        {
+          "word": " se.",
+          "start": 21.26,
+          "end": 21.66,
+          "probability": 0.7263714075088501
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 66,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.6898395721925135
+  },
+  "text": "And if you clip coupons, if you don't go out for dinner and movies and things of that nature. And try to take up things in life that well they always say the best things in life are free reading a book going for a nice walk and of course combining exercise and various things of that nature where you're not spending spending money per se.",
+  "language_probability": 0.9983053207397461,
+  "vad_intervals": [
+    {
+      "start": 7712,
+      "end": 357333
+    }
+  ],
+  "speech_sec": 21.8513125,
+  "elapsed_sec": 3.0256,
+  "completed_at": "2026-09-25T14:14:06.509722+00:00"
+}

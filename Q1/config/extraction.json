@@ -1,0 +1,31 @@
+{
+  "audio": {
+    "tool": "opensmile",
+    "sample_rate": 16000,
+    "args": {
+      "feature_set": "eGeMAPSv02",
+      "feature_level": "LowLevelDescriptors",
+      "start": null,
+      "end": null
+    }
+  },
+  "video": {
+    "tool": "mediapipe",
+    "fps": 30,
+    "frame_mode": "native",
+    "args": {
+      "face_mesh": {
+        "refine_landmarks": false,
+        "min_detection_confidence": 0.5,
+        "min_tracking_confidence": 0.5
+      },
+      "visualize": false
+    }
+  },
+  "text": {
+    "model": "bert",
+    "device": "cpu",
+    "pretrained": "../weights/bert",
+    "args": {}
+  }
+}

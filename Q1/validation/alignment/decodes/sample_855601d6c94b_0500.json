@@ -1,0 +1,451 @@
+{
+  "signature": {
+    "sample_id": "-tPCytz4rww$_$12",
+    "audio_sha256": "99ada5162a4ec64b711168611047cbb34d6c7f404d03cd9ad8188c6ffb1da327",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_855601d6c94b",
+  "started_at": "2026-09-25T14:16:31.641509+00:00",
+  "input_samples": 187776,
+  "transformed_samples": 195776,
+  "transformed_pcm_sha256": "ff805428262a4d7b78692dcdde8349795c73be92433945e511fc03c0c3c7f305",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " square",
+      "start": 0.0,
+      "end": 0.68,
+      "probability": 0.3131848871707916
+    },
+    {
+      "word": " feet,",
+      "start": 0.68,
+      "end": 0.9,
+      "probability": 0.9971399307250977
+    },
+    {
+      "word": " no",
+      "start": 0.92,
+      "end": 1.12,
+      "probability": 0.9841898083686829
+    },
+    {
+      "word": " less",
+      "start": 1.12,
+      "end": 1.34,
+      "probability": 0.9993107318878174
+    },
+    {
+      "word": " than",
+      "start": 1.34,
+      "end": 1.56,
+      "probability": 0.9604016542434692
+    },
+    {
+      "word": " 800",
+      "start": 1.56,
+      "end": 2.08,
+      "probability": 0.9604153037071228
+    },
+    {
+      "word": " square",
+      "start": 2.08,
+      "end": 2.4,
+      "probability": 0.9939372539520264
+    },
+    {
+      "word": " feet.",
+      "start": 2.4,
+      "end": 2.7,
+      "probability": 0.999423623085022
+    },
+    {
+      "word": " It's",
+      "start": 3.14,
+      "end": 3.18,
+      "probability": 0.694976806640625
+    },
+    {
+      "word": " going",
+      "start": 3.18,
+      "end": 3.24,
+      "probability": 0.7810792922973633
+    },
+    {
+      "word": " to",
+      "start": 3.24,
+      "end": 3.28,
+      "probability": 0.9969785213470459
+    },
+    {
+      "word": " be",
+      "start": 3.28,
+      "end": 3.36,
+      "probability": 0.9973594546318054
+    },
+    {
+      "word": " similar",
+      "start": 3.36,
+      "end": 3.8,
+      "probability": 0.9816039800643921
+    },
+    {
+      "word": " with",
+      "start": 3.8,
+      "end": 6.22,
+      "probability": 0.4050399959087372
+    },
+    {
+      "word": " bedrooms",
+      "start": 6.22,
+      "end": 6.64,
+      "probability": 0.9630770087242126
+    },
+    {
+      "word": " and",
+      "start": 6.64,
+      "end": 6.84,
+      "probability": 0.977380096912384
+    },
+    {
+      "word": " bathrooms",
+      "start": 6.84,
+      "end": 7.2,
+      "probability": 0.9940454959869385
+    },
+    {
+      "word": " as",
+      "start": 7.2,
+      "end": 7.5,
+      "probability": 0.9046949148178101
+    },
+    {
+      "word": " well",
+      "start": 7.5,
+      "end": 7.7,
+      "probability": 0.9980089068412781
+    },
+    {
+      "word": " and",
+      "start": 7.7,
+      "end": 8.5,
+      "probability": 0.41367462277412415
+    },
+    {
+      "word": " hopefully",
+      "start": 8.5,
+      "end": 9.16,
+      "probability": 0.9693499207496643
+    },
+    {
+      "word": " the",
+      "start": 9.16,
+      "end": 9.42,
+      "probability": 0.9691857695579529
+    },
+    {
+      "word": " complexes",
+      "start": 9.42,
+      "end": 10.28,
+      "probability": 0.5571342706680298
+    },
+    {
+      "word": " have",
+      "start": 10.28,
+      "end": 10.5,
+      "probability": 0.8417680263519287
+    },
+    {
+      "word": " similar",
+      "start": 10.5,
+      "end": 10.94,
+      "probability": 0.9895435571670532
+    },
+    {
+      "word": " amenities",
+      "start": 10.94,
+      "end": 11.46,
+      "probability": 0.9824250340461731
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 2.7,
+      "text": " square feet, no less than 800 square feet.",
+      "avg_logprob": -0.38098882883787155,
+      "compression_ratio": 1.3275862068965518,
+      "no_speech_prob": 0.08178190141916275,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " square",
+          "start": 0.0,
+          "end": 0.68,
+          "probability": 0.3131848871707916
+        },
+        {
+          "word": " feet,",
+          "start": 0.68,
+          "end": 0.9,
+          "probability": 0.9971399307250977
+        },
+        {
+          "word": " no",
+          "start": 0.92,
+          "end": 1.12,
+          "probability": 0.9841898083686829
+        },
+        {
+          "word": " less",
+          "start": 1.12,
+          "end": 1.34,
+          "probability": 0.9993107318878174
+        },
+        {
+          "word": " than",
+          "start": 1.34,
+          "end": 1.56,
+          "probability": 0.9604016542434692
+        },
+        {
+          "word": " 800",
+          "start": 1.56,
+          "end": 2.08,
+          "probability": 0.9604153037071228
+        },
+        {
+          "word": " square",
+          "start": 2.08,
+          "end": 2.4,
+          "probability": 0.9939372539520264
+        },
+        {
+          "word": " feet.",
+          "start": 2.4,
+          "end": 2.7,
+          "probability": 0.999423623085022
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3.14,
+      "end": 7.7,
+      "text": " It's going to be similar with bedrooms and bathrooms as well",
+      "avg_logprob": -0.38098882883787155,
+      "compression_ratio": 1.3275862068965518,
+      "no_speech_prob": 0.08178190141916275,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " It's",
+          "start": 3.14,
+          "end": 3.18,
+          "probability": 0.694976806640625
+        },
+        {
+          "word": " going",
+          "start": 3.18,
+          "end": 3.24,
+          "probability": 0.7810792922973633
+        },
+        {
+          "word": " to",
+          "start": 3.24,
+          "end": 3.28,
+          "probability": 0.9969785213470459
+        },
+        {
+          "word": " be",
+          "start": 3.28,
+          "end": 3.36,
+          "probability": 0.9973594546318054
+        },
+        {
+          "word": " similar",
+          "start": 3.36,
+          "end": 3.8,
+          "probability": 0.9816039800643921
+        },
+        {
+          "word": " with",
+          "start": 3.8,
+          "end": 6.22,
+          "probability": 0.4050399959087372
+        },
+        {
+          "word": " bedrooms",
+          "start": 6.22,
+          "end": 6.64,
+          "probability": 0.9630770087242126
+        },
+        {
+          "word": " and",
+          "start": 6.64,
+          "end": 6.84,
+          "probability": 0.977380096912384
+        },
+        {
+          "word": " bathrooms",
+          "start": 6.84,
+          "end": 7.2,
+          "probability": 0.9940454959869385
+        },
+        {
+          "word": " as",
+          "start": 7.2,
+          "end": 7.5,
+          "probability": 0.9046949148178101
+        },
+        {
+          "word": " well",
+          "start": 7.5,
+          "end": 7.7,
+          "probability": 0.9980089068412781
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 7.7,
+      "end": 11.46,
+      "text": " and hopefully the complexes have similar amenities",
+      "avg_logprob": -0.38098882883787155,
+      "compression_ratio": 1.3275862068965518,
+      "no_speech_prob": 0.08178190141916275,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " and",
+          "start": 7.7,
+          "end": 8.5,
+          "probability": 0.41367462277412415
+        },
+        {
+          "word": " hopefully",
+          "start": 8.5,
+          "end": 9.16,
+          "probability": 0.9693499207496643
+        },
+        {
+          "word": " the",
+          "start": 9.16,
+          "end": 9.42,
+          "probability": 0.9691857695579529
+        },
+        {
+          "word": " complexes",
+          "start": 9.42,
+          "end": 10.28,
+          "probability": 0.5571342706680298
+        },
+        {
+          "word": " have",
+          "start": 10.28,
+          "end": 10.5,
+          "probability": 0.8417680263519287
+        },
+        {
+          "word": " similar",
+          "start": 10.5,
+          "end": 10.94,
+          "probability": 0.9895435571670532
+        },
+        {
+          "word": " amenities",
+          "start": 10.94,
+          "end": 11.46,
+          "probability": 0.9824250340461731
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 26,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.3275862068965518
+  },
+  "text": "square feet, no less than 800 square feet. It's going to be similar with bedrooms and bathrooms as well and hopefully the complexes have similar amenities",
+  "language_probability": 0.9971005320549011,
+  "vad_intervals": [
+    {
+      "start": 9248,
+      "end": 77792
+    },
+    {
+      "start": 85536,
+      "end": 195776
+    }
+  ],
+  "speech_sec": 11.174,
+  "elapsed_sec": 2.12085,
+  "completed_at": "2026-09-25T14:16:33.761697+00:00"
+}

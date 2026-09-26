@@ -1,0 +1,33 @@
+{
+  "sample_id": "-HwX2H8Z4hY$_$5",
+  "key": "sample_2cb3964c1452",
+  "quality_flag": "Q0",
+  "quality_flags": [
+    "Q0"
+  ],
+  "reasons": [
+    "automatically_consistent_candidate"
+  ],
+  "metrics": {
+    "official_match_ratio": 1.0,
+    "official_normalized_units": 9,
+    "asr_normalized_units": 9,
+    "ordered_matched_units": 9,
+    "extra_asr_units": 0,
+    "mean_asr_word_probability": 0.9774196810192533,
+    "mean_segment_logprob": -0.3043326506247887,
+    "max_compression_ratio": 1.0138888888888888,
+    "language": "en",
+    "language_probability": 0.9955829977989197,
+    "vad_speech_sec": 4.539999999999999,
+    "vad_speech_ratio": 0.8189033189033188,
+    "audio_rms": 0.09055626160260326,
+    "audio_peak": 0.5203857421875,
+    "clipped_fraction": 0.0,
+    "invalid_asr_word_timestamps": 0,
+    "confident_nonenglish_windows": 0
+  },
+  "manual_status": "pending",
+  "evidence_status": "model_only",
+  "visual_flags": []
+}

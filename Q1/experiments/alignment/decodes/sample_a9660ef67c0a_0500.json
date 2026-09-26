@@ -1,0 +1,411 @@
+{
+  "signature": {
+    "sample_id": "-s9qJ7ATP7w$_$0",
+    "audio_sha256": "288b3c5f141452513f4a115cf5612572bc3066e0e40cfcadcff1ec76c726a6ef",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_a9660ef67c0a",
+  "started_at": "2026-09-25T14:19:25.686255+00:00",
+  "input_samples": 107360,
+  "transformed_samples": 115360,
+  "transformed_pcm_sha256": "e6c42cb38eaaf19f989f6586e4ee1f1c88c81454f1413c4f2a407b0ae40c3aee",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " They",
+      "start": 0.0,
+      "end": 0.64,
+      "probability": 0.21271313726902008
+    },
+    {
+      "word": " have",
+      "start": 0.64,
+      "end": 0.72,
+      "probability": 0.6905116438865662
+    },
+    {
+      "word": " doubt,",
+      "start": 0.72,
+      "end": 0.98,
+      "probability": 0.7708066701889038
+    },
+    {
+      "word": " they",
+      "start": 1.28,
+      "end": 1.3,
+      "probability": 0.9890273809432983
+    },
+    {
+      "word": " have",
+      "start": 1.3,
+      "end": 1.42,
+      "probability": 0.9793590903282166
+    },
+    {
+      "word": " fear.",
+      "start": 1.42,
+      "end": 1.76,
+      "probability": 0.9980523586273193
+    },
+    {
+      "word": " They",
+      "start": 2.26,
+      "end": 2.3,
+      "probability": 0.974172830581665
+    },
+    {
+      "word": " lose",
+      "start": 2.3,
+      "end": 2.52,
+      "probability": 0.9160265922546387
+    },
+    {
+      "word": " in",
+      "start": 2.52,
+      "end": 2.74,
+      "probability": 0.9291025996208191
+    },
+    {
+      "word": " a",
+      "start": 2.74,
+      "end": 2.8,
+      "probability": 0.9627177119255066
+    },
+    {
+      "word": " Ferrari",
+      "start": 2.8,
+      "end": 3.08,
+      "probability": 0.9692749977111816
+    },
+    {
+      "word": " race",
+      "start": 3.08,
+      "end": 3.52,
+      "probability": 0.9893023371696472
+    },
+    {
+      "word": " or",
+      "start": 3.52,
+      "end": 3.7,
+      "probability": 0.526334822177887
+    },
+    {
+      "word": " they",
+      "start": 3.7,
+      "end": 3.8,
+      "probability": 0.8088316917419434
+    },
+    {
+      "word": " lose",
+      "start": 3.8,
+      "end": 4.08,
+      "probability": 0.9883221983909607
+    },
+    {
+      "word": " in",
+      "start": 4.08,
+      "end": 4.36,
+      "probability": 0.933955729007721
+    },
+    {
+      "word": " race",
+      "start": 4.36,
+      "end": 5.16,
+      "probability": 0.4402028024196625
+    },
+    {
+      "word": " and",
+      "start": 5.16,
+      "end": 5.76,
+      "probability": 0.6020464301109314
+    },
+    {
+      "word": " then",
+      "start": 5.76,
+      "end": 5.86,
+      "probability": 0.9309067130088806
+    },
+    {
+      "word": " they",
+      "start": 5.86,
+      "end": 6.02,
+      "probability": 0.9879438877105713
+    },
+    {
+      "word": " just",
+      "start": 6.02,
+      "end": 6.2,
+      "probability": 0.9893045425415039
+    },
+    {
+      "word": " give",
+      "start": 6.2,
+      "end": 6.38,
+      "probability": 0.9886564016342163
+    },
+    {
+      "word": " up.",
+      "start": 6.38,
+      "end": 6.64,
+      "probability": 0.9986490607261658
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 1.76,
+      "text": " They have doubt, they have fear.",
+      "avg_logprob": -0.3282618956132369,
+      "compression_ratio": 1.2823529411764707,
+      "no_speech_prob": 0.15218579769134521,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " They",
+          "start": 0.0,
+          "end": 0.64,
+          "probability": 0.21271313726902008
+        },
+        {
+          "word": " have",
+          "start": 0.64,
+          "end": 0.72,
+          "probability": 0.6905116438865662
+        },
+        {
+          "word": " doubt,",
+          "start": 0.72,
+          "end": 0.98,
+          "probability": 0.7708066701889038
+        },
+        {
+          "word": " they",
+          "start": 1.28,
+          "end": 1.3,
+          "probability": 0.9890273809432983
+        },
+        {
+          "word": " have",
+          "start": 1.3,
+          "end": 1.42,
+          "probability": 0.9793590903282166
+        },
+        {
+          "word": " fear.",
+          "start": 1.42,
+          "end": 1.76,
+          "probability": 0.9980523586273193
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 2.26,
+      "end": 5.16,
+      "text": " They lose in a Ferrari race or they lose in race",
+      "avg_logprob": -0.3282618956132369,
+      "compression_ratio": 1.2823529411764707,
+      "no_speech_prob": 0.15218579769134521,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " They",
+          "start": 2.26,
+          "end": 2.3,
+          "probability": 0.974172830581665
+        },
+        {
+          "word": " lose",
+          "start": 2.3,
+          "end": 2.52,
+          "probability": 0.9160265922546387
+        },
+        {
+          "word": " in",
+          "start": 2.52,
+          "end": 2.74,
+          "probability": 0.9291025996208191
+        },
+        {
+          "word": " a",
+          "start": 2.74,
+          "end": 2.8,
+          "probability": 0.9627177119255066
+        },
+        {
+          "word": " Ferrari",
+          "start": 2.8,
+          "end": 3.08,
+          "probability": 0.9692749977111816
+        },
+        {
+          "word": " race",
+          "start": 3.08,
+          "end": 3.52,
+          "probability": 0.9893023371696472
+        },
+        {
+          "word": " or",
+          "start": 3.52,
+          "end": 3.7,
+          "probability": 0.526334822177887
+        },
+        {
+          "word": " they",
+          "start": 3.7,
+          "end": 3.8,
+          "probability": 0.8088316917419434
+        },
+        {
+          "word": " lose",
+          "start": 3.8,
+          "end": 4.08,
+          "probability": 0.9883221983909607
+        },
+        {
+          "word": " in",
+          "start": 4.08,
+          "end": 4.36,
+          "probability": 0.933955729007721
+        },
+        {
+          "word": " race",
+          "start": 4.36,
+          "end": 5.16,
+          "probability": 0.4402028024196625
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 5.16,
+      "end": 6.64,
+      "text": " and then they just give up.",
+      "avg_logprob": -0.3282618956132369,
+      "compression_ratio": 1.2823529411764707,
+      "no_speech_prob": 0.15218579769134521,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " and",
+          "start": 5.16,
+          "end": 5.76,
+          "probability": 0.6020464301109314
+        },
+        {
+          "word": " then",
+          "start": 5.76,
+          "end": 5.86,
+          "probability": 0.9309067130088806
+        },
+        {
+          "word": " they",
+          "start": 5.86,
+          "end": 6.02,
+          "probability": 0.9879438877105713
+        },
+        {
+          "word": " just",
+          "start": 6.02,
+          "end": 6.2,
+          "probability": 0.9893045425415039
+        },
+        {
+          "word": " give",
+          "start": 6.2,
+          "end": 6.38,
+          "probability": 0.9886564016342163
+        },
+        {
+          "word": " up.",
+          "start": 6.38,
+          "end": 6.64,
+          "probability": 0.9986490607261658
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 23,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.2823529411764707
+  },
+  "text": "They have doubt, they have fear. They lose in a Ferrari race or they lose in race and then they just give up.",
+  "language_probability": 0.9877395033836365,
+  "vad_intervals": [
+    {
+      "start": 8224,
+      "end": 108512
+    }
+  ],
+  "speech_sec": 6.268,
+  "elapsed_sec": 2.25147,
+  "completed_at": "2026-09-25T14:19:27.937149+00:00"
+}

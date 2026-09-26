@@ -1,0 +1,66 @@
+{
+  "complete": true,
+  "valid_n": 728,
+  "test_n": 727,
+  "attachment3_n": 30,
+  "valid_metrics_recomputed": {
+    "accuracy": 0.6497252747252747,
+    "macro_f1": 0.6181630161082367,
+    "mae": 0.5636945520703064,
+    "pearson": 0.6847717920832495,
+    "confusion_matrix": [
+      [
+        139,
+        31,
+        36
+      ],
+      [
+        34,
+        76,
+        74
+      ],
+      [
+        36,
+        44,
+        258
+      ]
+    ]
+  },
+  "test_metrics_recomputed": {
+    "accuracy": 0.6685006877579092,
+    "macro_f1": 0.6103784480637161,
+    "mae": 0.6036460566059161,
+    "pearson": 0.7056240447389633,
+    "confusion_matrix": [
+      [
+        148,
+        33,
+        26
+      ],
+      [
+        37,
+        52,
+        69
+      ],
+      [
+        30,
+        46,
+        286
+      ]
+    ]
+  },
+  "attachment3_counts": {
+    "Negative": 6,
+    "Neutral": 4,
+    "Positive": 20
+  },
+  "attachment3_opposite_polarity_strength_sign_ids": [
+    "附件3_08"
+  ],
+  "attachment3_raw_input_hashes_match_manifest": true,
+  "csv_hashes": {
+    "valid_clean_predictions.csv": "bf077b4cc199d2d79aa404a038644fdafe03f1e49aa5ff28c194885885192f0d",
+    "attachment2_test_predictions.csv": "b1feb418aa626134eb5f646957ceb61ea4cfddd68043fb72b5fb6316e1644697",
+    "attachment3_predictions.csv": "168f19d3370ed3e97176656bcb04d76dfb5ec4342bbecc71500b427569d076de"
+  }
+}

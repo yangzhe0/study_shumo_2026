@@ -1,0 +1,96 @@
+{
+  "sample_count": 1,
+  "keys_equal": true,
+  "arrays": {
+    "text": {
+      "shape_equal": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "audio": {
+      "shape_equal": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "vision": {
+      "shape_equal": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "text_bert": {
+      "shape_equal": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "token_to_word": {
+      "shape_equal": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "audio_timestamps": {
+      "shape_equal": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "vision_timestamps": {
+      "shape_equal": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "vision_valid": {
+      "shape_equal": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "vision_sample_indices": {
+      "shape_equal": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "source_video_pts": {
+      "shape_equal": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "source_video_frame_end": {
+      "shape_equal": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "word_text": {
+      "shape_equal": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "word_audio": {
+      "shape_equal": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "word_vision": {
+      "shape_equal": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "word_audio_valid": {
+      "shape_equal": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "word_vision_valid": {
+      "shape_equal": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "word_alignment_valid": {
+      "shape_equal": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "word_timestamps": {
+      "shape_equal": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    }
+  }
+}

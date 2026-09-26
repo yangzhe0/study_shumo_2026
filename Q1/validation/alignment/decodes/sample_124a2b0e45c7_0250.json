@@ -1,0 +1,231 @@
+{
+  "signature": {
+    "sample_id": "-egA8-b7-3M$_$9",
+    "audio_sha256": "118f8c3465875393ffbaeaf13dd8f809e6963db21e9eccfcb8ad59652acd48c1",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_124a2b0e45c7",
+  "started_at": "2026-09-25T14:15:03.986272+00:00",
+  "input_samples": 78976,
+  "transformed_samples": 82976,
+  "transformed_pcm_sha256": "27135f55943db6daddb8eba58e0c06ecbc3778db66267dc3329e280081e7e179",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " Secondly,",
+      "start": 0.0,
+      "end": 1.06,
+      "probability": 0.9015681147575378
+    },
+    {
+      "word": " another",
+      "start": 1.44,
+      "end": 1.8,
+      "probability": 0.994870662689209
+    },
+    {
+      "word": " goal",
+      "start": 1.8,
+      "end": 2.1,
+      "probability": 0.9900688529014587
+    },
+    {
+      "word": " of",
+      "start": 2.1,
+      "end": 2.3,
+      "probability": 0.991629421710968
+    },
+    {
+      "word": " exhibiting",
+      "start": 2.3,
+      "end": 2.76,
+      "probability": 0.9918517172336578
+    },
+    {
+      "word": " is",
+      "start": 2.76,
+      "end": 3.02,
+      "probability": 0.9813294410705566
+    },
+    {
+      "word": " building",
+      "start": 3.02,
+      "end": 3.44,
+      "probability": 0.9874324798583984
+    },
+    {
+      "word": " your",
+      "start": 3.44,
+      "end": 3.66,
+      "probability": 0.9897023439407349
+    },
+    {
+      "word": " company",
+      "start": 3.66,
+      "end": 4.04,
+      "probability": 0.9926470518112183
+    },
+    {
+      "word": " image.",
+      "start": 4.04,
+      "end": 4.54,
+      "probability": 0.9976529479026794
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.54,
+      "text": " Secondly, another goal of exhibiting is building your company image.",
+      "avg_logprob": -0.3256636764854193,
+      "compression_ratio": 0.9577464788732394,
+      "no_speech_prob": 0.09876330941915512,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Secondly,",
+          "start": 0.0,
+          "end": 1.06,
+          "probability": 0.9015681147575378
+        },
+        {
+          "word": " another",
+          "start": 1.44,
+          "end": 1.8,
+          "probability": 0.994870662689209
+        },
+        {
+          "word": " goal",
+          "start": 1.8,
+          "end": 2.1,
+          "probability": 0.9900688529014587
+        },
+        {
+          "word": " of",
+          "start": 2.1,
+          "end": 2.3,
+          "probability": 0.991629421710968
+        },
+        {
+          "word": " exhibiting",
+          "start": 2.3,
+          "end": 2.76,
+          "probability": 0.9918517172336578
+        },
+        {
+          "word": " is",
+          "start": 2.76,
+          "end": 3.02,
+          "probability": 0.9813294410705566
+        },
+        {
+          "word": " building",
+          "start": 3.02,
+          "end": 3.44,
+          "probability": 0.9874324798583984
+        },
+        {
+          "word": " your",
+          "start": 3.44,
+          "end": 3.66,
+          "probability": 0.9897023439407349
+        },
+        {
+          "word": " company",
+          "start": 3.66,
+          "end": 4.04,
+          "probability": 0.9926470518112183
+        },
+        {
+          "word": " image.",
+          "start": 4.04,
+          "end": 4.54,
+          "probability": 0.9976529479026794
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 10,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 0.9577464788732394
+  },
+  "text": "Secondly, another goal of exhibiting is building your company image.",
+  "language_probability": 0.9867975115776062,
+  "vad_intervals": [
+    {
+      "start": 11808,
+      "end": 76768
+    }
+  ],
+  "speech_sec": 4.06,
+  "elapsed_sec": 2.30597,
+  "completed_at": "2026-09-25T14:15:06.291942+00:00"
+}

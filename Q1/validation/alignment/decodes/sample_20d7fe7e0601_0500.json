@@ -1,0 +1,379 @@
+{
+  "signature": {
+    "sample_id": "-egA8-b7-3M$_$20",
+    "audio_sha256": "b728c48039dc12d51b7c6e466bff357ce951296a32cdbebbd282e4701718d26c",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_20d7fe7e0601",
+  "started_at": "2026-09-25T14:15:12.889790+00:00",
+  "input_samples": 103591,
+  "transformed_samples": 111591,
+  "transformed_pcm_sha256": "5b3c921b0fc952ad6270a5a4c744d51d4dcccf2a88d45856f2e5f43463682abc",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " Now",
+      "start": 0.76,
+      "end": 1.22,
+      "probability": 0.8642699718475342
+    },
+    {
+      "word": " you've",
+      "start": 1.22,
+      "end": 1.42,
+      "probability": 0.8615716695785522
+    },
+    {
+      "word": " got",
+      "start": 1.42,
+      "end": 1.56,
+      "probability": 0.9882674813270569
+    },
+    {
+      "word": " a",
+      "start": 1.56,
+      "end": 1.74,
+      "probability": 0.9832738637924194
+    },
+    {
+      "word": " face",
+      "start": 1.74,
+      "end": 2.0,
+      "probability": 0.9918547868728638
+    },
+    {
+      "word": " that",
+      "start": 2.0,
+      "end": 2.24,
+      "probability": 0.9341368675231934
+    },
+    {
+      "word": " you",
+      "start": 2.24,
+      "end": 2.38,
+      "probability": 0.9856790900230408
+    },
+    {
+      "word": " can",
+      "start": 2.38,
+      "end": 2.56,
+      "probability": 0.9646867513656616
+    },
+    {
+      "word": " connect",
+      "start": 2.56,
+      "end": 2.88,
+      "probability": 0.9976862668991089
+    },
+    {
+      "word": " with",
+      "start": 2.88,
+      "end": 3.16,
+      "probability": 0.9938024282455444
+    },
+    {
+      "word": " a",
+      "start": 3.16,
+      "end": 3.32,
+      "probability": 0.9761196374893188
+    },
+    {
+      "word": " voice",
+      "start": 3.32,
+      "end": 3.64,
+      "probability": 0.9870714545249939
+    },
+    {
+      "word": " and",
+      "start": 3.64,
+      "end": 4.52,
+      "probability": 0.544938325881958
+    },
+    {
+      "word": " that",
+      "start": 4.52,
+      "end": 4.72,
+      "probability": 0.9946287274360657
+    },
+    {
+      "word": " makes",
+      "start": 4.72,
+      "end": 4.9,
+      "probability": 0.9932056665420532
+    },
+    {
+      "word": " you",
+      "start": 4.9,
+      "end": 5.12,
+      "probability": 0.9941762685775757
+    },
+    {
+      "word": " closer",
+      "start": 5.12,
+      "end": 5.54,
+      "probability": 0.9938275218009949
+    },
+    {
+      "word": " to",
+      "start": 5.54,
+      "end": 5.78,
+      "probability": 0.9991133809089661
+    },
+    {
+      "word": " of",
+      "start": 5.78,
+      "end": 5.86,
+      "probability": 0.2325333207845688
+    },
+    {
+      "word": " that",
+      "start": 5.86,
+      "end": 5.98,
+      "probability": 0.965345025062561
+    },
+    {
+      "word": " client.",
+      "start": 5.98,
+      "end": 6.38,
+      "probability": 0.9891802072525024
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.76,
+      "end": 5.78,
+      "text": " Now you've got a face that you can connect with a voice and that makes you closer to",
+      "avg_logprob": -0.24531504900559134,
+      "compression_ratio": 1.135135135135135,
+      "no_speech_prob": 0.07669321447610855,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Now",
+          "start": 0.76,
+          "end": 1.22,
+          "probability": 0.8642699718475342
+        },
+        {
+          "word": " you've",
+          "start": 1.22,
+          "end": 1.42,
+          "probability": 0.8615716695785522
+        },
+        {
+          "word": " got",
+          "start": 1.42,
+          "end": 1.56,
+          "probability": 0.9882674813270569
+        },
+        {
+          "word": " a",
+          "start": 1.56,
+          "end": 1.74,
+          "probability": 0.9832738637924194
+        },
+        {
+          "word": " face",
+          "start": 1.74,
+          "end": 2.0,
+          "probability": 0.9918547868728638
+        },
+        {
+          "word": " that",
+          "start": 2.0,
+          "end": 2.24,
+          "probability": 0.9341368675231934
+        },
+        {
+          "word": " you",
+          "start": 2.24,
+          "end": 2.38,
+          "probability": 0.9856790900230408
+        },
+        {
+          "word": " can",
+          "start": 2.38,
+          "end": 2.56,
+          "probability": 0.9646867513656616
+        },
+        {
+          "word": " connect",
+          "start": 2.56,
+          "end": 2.88,
+          "probability": 0.9976862668991089
+        },
+        {
+          "word": " with",
+          "start": 2.88,
+          "end": 3.16,
+          "probability": 0.9938024282455444
+        },
+        {
+          "word": " a",
+          "start": 3.16,
+          "end": 3.32,
+          "probability": 0.9761196374893188
+        },
+        {
+          "word": " voice",
+          "start": 3.32,
+          "end": 3.64,
+          "probability": 0.9870714545249939
+        },
+        {
+          "word": " and",
+          "start": 3.64,
+          "end": 4.52,
+          "probability": 0.544938325881958
+        },
+        {
+          "word": " that",
+          "start": 4.52,
+          "end": 4.72,
+          "probability": 0.9946287274360657
+        },
+        {
+          "word": " makes",
+          "start": 4.72,
+          "end": 4.9,
+          "probability": 0.9932056665420532
+        },
+        {
+          "word": " you",
+          "start": 4.9,
+          "end": 5.12,
+          "probability": 0.9941762685775757
+        },
+        {
+          "word": " closer",
+          "start": 5.12,
+          "end": 5.54,
+          "probability": 0.9938275218009949
+        },
+        {
+          "word": " to",
+          "start": 5.54,
+          "end": 5.78,
+          "probability": 0.9991133809089661
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.78,
+      "end": 6.38,
+      "text": " of that client.",
+      "avg_logprob": -0.6411101307187762,
+      "compression_ratio": 0.6521739130434783,
+      "no_speech_prob": 0.08270754665136337,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " of",
+          "start": 5.78,
+          "end": 5.86,
+          "probability": 0.2325333207845688
+        },
+        {
+          "word": " that",
+          "start": 5.86,
+          "end": 5.98,
+          "probability": 0.965345025062561
+        },
+        {
+          "word": " client.",
+          "start": 5.98,
+          "end": 6.38,
+          "probability": 0.9891802072525024
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 21,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.135135135135135
+  },
+  "text": "Now you've got a face that you can connect with a voice and that makes you closer to of that client.",
+  "language_probability": 0.9787917137145996,
+  "vad_intervals": [
+    {
+      "start": 15392,
+      "end": 64480
+    },
+    {
+      "start": 70176,
+      "end": 104416
+    }
+  ],
+  "speech_sec": 5.208,
+  "elapsed_sec": 3.53786,
+  "completed_at": "2026-09-25T14:15:16.426873+00:00"
+}

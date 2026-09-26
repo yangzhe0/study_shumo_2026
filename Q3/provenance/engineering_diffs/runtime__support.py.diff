@@ -1,0 +1,8 @@
+--- Q3_作者原始材料/Q3_up/runtime/support.py
++++ Q3/runtime/support.py
+@@ -8,4 +8,5 @@
+  return p
+ def tokenize_existing(final):
+  py=os.environ.get('Q3_TOKENIZER_PYTHON',sys.executable)
++ if Path(py).resolve()!=Path(sys.executable).resolve():raise ValueError('Use the same MS interpreter for tokenization')
+  return json.loads(subprocess.check_output([py,'-B',str(ROOT/'runtime/tokenizer_worker.py'),str(ROOT)],text=True))

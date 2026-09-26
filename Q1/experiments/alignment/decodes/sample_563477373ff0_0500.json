@@ -1,0 +1,311 @@
+{
+  "signature": {
+    "sample_id": "-MeTTeMJBNc$_$13",
+    "audio_sha256": "af3ee21f69d94c6cd2311f1e602f03a43ee581e91fb8d6ed2669f0acd4ea0975",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_563477373ff0",
+  "started_at": "2026-09-25T14:18:42.321826+00:00",
+  "input_samples": 84080,
+  "transformed_samples": 92080,
+  "transformed_pcm_sha256": "db946a774049f1162e466faa33c9ba9374c35f377a756bea1791bca33b9fb57f",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " For",
+      "start": 0.0,
+      "end": 0.56,
+      "probability": 0.39527711272239685
+    },
+    {
+      "word": " it",
+      "start": 0.56,
+      "end": 0.68,
+      "probability": 0.47201940417289734
+    },
+    {
+      "word": " is,",
+      "start": 0.68,
+      "end": 1.02,
+      "probability": 0.8821648359298706
+    },
+    {
+      "word": " just",
+      "start": 1.42,
+      "end": 1.7,
+      "probability": 0.6601797342300415
+    },
+    {
+      "word": " needs",
+      "start": 1.7,
+      "end": 2.02,
+      "probability": 0.8918742537498474
+    },
+    {
+      "word": " to",
+      "start": 2.02,
+      "end": 2.28,
+      "probability": 0.9922410249710083
+    },
+    {
+      "word": " be",
+      "start": 2.28,
+      "end": 2.42,
+      "probability": 0.9963072538375854
+    },
+    {
+      "word": " a",
+      "start": 2.42,
+      "end": 2.54,
+      "probability": 0.989237368106842
+    },
+    {
+      "word": " simple",
+      "start": 2.54,
+      "end": 3.0,
+      "probability": 0.9838927984237671
+    },
+    {
+      "word": " statement",
+      "start": 3.0,
+      "end": 3.58,
+      "probability": 0.9980979561805725
+    },
+    {
+      "word": " and",
+      "start": 3.58,
+      "end": 4.16,
+      "probability": 0.6560867428779602
+    },
+    {
+      "word": " then",
+      "start": 4.16,
+      "end": 4.26,
+      "probability": 0.959291934967041
+    },
+    {
+      "word": " you",
+      "start": 4.26,
+      "end": 4.38,
+      "probability": 0.9820365309715271
+    },
+    {
+      "word": " present",
+      "start": 4.38,
+      "end": 4.74,
+      "probability": 0.9921854138374329
+    },
+    {
+      "word": " the",
+      "start": 4.74,
+      "end": 4.98,
+      "probability": 0.9962449669837952
+    },
+    {
+      "word": " gift.",
+      "start": 4.98,
+      "end": 5.22,
+      "probability": 0.9828421473503113
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.22,
+      "text": " For it is, just needs to be a simple statement and then you present the gift.",
+      "avg_logprob": -0.33946468716575984,
+      "compression_ratio": 1.0547945205479452,
+      "no_speech_prob": 0.027034899219870567,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " For",
+          "start": 0.0,
+          "end": 0.56,
+          "probability": 0.39527711272239685
+        },
+        {
+          "word": " it",
+          "start": 0.56,
+          "end": 0.68,
+          "probability": 0.47201940417289734
+        },
+        {
+          "word": " is,",
+          "start": 0.68,
+          "end": 1.02,
+          "probability": 0.8821648359298706
+        },
+        {
+          "word": " just",
+          "start": 1.42,
+          "end": 1.7,
+          "probability": 0.6601797342300415
+        },
+        {
+          "word": " needs",
+          "start": 1.7,
+          "end": 2.02,
+          "probability": 0.8918742537498474
+        },
+        {
+          "word": " to",
+          "start": 2.02,
+          "end": 2.28,
+          "probability": 0.9922410249710083
+        },
+        {
+          "word": " be",
+          "start": 2.28,
+          "end": 2.42,
+          "probability": 0.9963072538375854
+        },
+        {
+          "word": " a",
+          "start": 2.42,
+          "end": 2.54,
+          "probability": 0.989237368106842
+        },
+        {
+          "word": " simple",
+          "start": 2.54,
+          "end": 3.0,
+          "probability": 0.9838927984237671
+        },
+        {
+          "word": " statement",
+          "start": 3.0,
+          "end": 3.58,
+          "probability": 0.9980979561805725
+        },
+        {
+          "word": " and",
+          "start": 3.58,
+          "end": 4.16,
+          "probability": 0.6560867428779602
+        },
+        {
+          "word": " then",
+          "start": 4.16,
+          "end": 4.26,
+          "probability": 0.959291934967041
+        },
+        {
+          "word": " you",
+          "start": 4.26,
+          "end": 4.38,
+          "probability": 0.9820365309715271
+        },
+        {
+          "word": " present",
+          "start": 4.38,
+          "end": 4.74,
+          "probability": 0.9921854138374329
+        },
+        {
+          "word": " the",
+          "start": 4.74,
+          "end": 4.98,
+          "probability": 0.9962449669837952
+        },
+        {
+          "word": " gift.",
+          "start": 4.98,
+          "end": 5.22,
+          "probability": 0.9828421473503113
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 16,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.0547945205479452
+  },
+  "text": "For it is, just needs to be a simple statement and then you present the gift.",
+  "language_probability": 0.9980079531669617,
+  "vad_intervals": [
+    {
+      "start": 7712,
+      "end": 20960
+    },
+    {
+      "start": 24608,
+      "end": 61408
+    },
+    {
+      "start": 65056,
+      "end": 88032
+    }
+  ],
+  "speech_sec": 4.564,
+  "elapsed_sec": 2.08403,
+  "completed_at": "2026-09-25T14:18:44.406156+00:00"
+}

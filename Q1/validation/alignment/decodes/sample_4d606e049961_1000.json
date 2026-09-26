@@ -1,0 +1,715 @@
+{
+  "signature": {
+    "sample_id": "-AUZQgSxyPQ$_$2",
+    "audio_sha256": "00413f1063e0ed99197084ce6a3313e8fea7ca0cd7361179c0e9ed6d4c38aace",
+    "shift_sec": 1.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_4d606e049961",
+  "started_at": "2026-09-25T14:18:29.934887+00:00",
+  "input_samples": 358473,
+  "transformed_samples": 374473,
+  "transformed_pcm_sha256": "8635e6fe9d04f5333bd3efbc677e5732da290b81f78d4a6aa28dbd804854ee37",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " The",
+      "start": 0.0,
+      "end": 1.58,
+      "probability": 0.8993668556213379
+    },
+    {
+      "word": " perfect",
+      "start": 1.58,
+      "end": 1.86,
+      "probability": 0.9908445477485657
+    },
+    {
+      "word": " sole",
+      "start": 1.86,
+      "end": 2.2,
+      "probability": 0.3413734436035156
+    },
+    {
+      "word": " made",
+      "start": 2.2,
+      "end": 2.44,
+      "probability": 0.5870534777641296
+    },
+    {
+      "word": " to",
+      "start": 2.44,
+      "end": 2.7,
+      "probability": 0.9908623695373535
+    },
+    {
+      "word": " a",
+      "start": 2.7,
+      "end": 2.8,
+      "probability": 0.6013801097869873
+    },
+    {
+      "word": " clear",
+      "start": 2.8,
+      "end": 3.02,
+      "probability": 0.6966652870178223
+    },
+    {
+      "word": "-sign",
+      "start": 3.02,
+      "end": 3.34,
+      "probability": 0.6396448810895284
+    },
+    {
+      "word": " it,",
+      "start": 3.34,
+      "end": 3.6,
+      "probability": 0.8156428933143616
+    },
+    {
+      "word": " spot",
+      "start": 3.96,
+      "end": 4.34,
+      "probability": 0.8573801517486572
+    },
+    {
+      "word": " therapy",
+      "start": 4.34,
+      "end": 4.86,
+      "probability": 0.9773589372634888
+    },
+    {
+      "word": " brush.",
+      "start": 4.86,
+      "end": 5.38,
+      "probability": 0.9890308976173401
+    },
+    {
+      "word": " This",
+      "start": 5.96,
+      "end": 6.08,
+      "probability": 0.9711432456970215
+    },
+    {
+      "word": " gentle",
+      "start": 6.08,
+      "end": 6.5,
+      "probability": 0.9904091358184814
+    },
+    {
+      "word": " pH",
+      "start": 6.5,
+      "end": 6.94,
+      "probability": 0.5540784597396851
+    },
+    {
+      "word": " balanced",
+      "start": 6.94,
+      "end": 7.44,
+      "probability": 0.24601949751377106
+    },
+    {
+      "word": " and",
+      "start": 7.44,
+      "end": 7.8,
+      "probability": 0.8696998953819275
+    },
+    {
+      "word": " hydrating",
+      "start": 7.8,
+      "end": 8.4,
+      "probability": 0.9950695335865021
+    },
+    {
+      "word": " exfoliant",
+      "start": 8.4,
+      "end": 9.32,
+      "probability": 0.933707982301712
+    },
+    {
+      "word": " contains",
+      "start": 9.32,
+      "end": 10.02,
+      "probability": 0.9584522843360901
+    },
+    {
+      "word": " mojoba",
+      "start": 10.02,
+      "end": 10.86,
+      "probability": 0.6126650323470434
+    },
+    {
+      "word": " in",
+      "start": 10.86,
+      "end": 11.34,
+      "probability": 0.08772008121013641
+    },
+    {
+      "word": " a",
+      "start": 11.34,
+      "end": 11.5,
+      "probability": 0.9350360631942749
+    },
+    {
+      "word": " kai",
+      "start": 11.5,
+      "end": 11.82,
+      "probability": 0.4972771406173706
+    },
+    {
+      "word": " fruit",
+      "start": 11.82,
+      "end": 12.26,
+      "probability": 0.8632692098617554
+    },
+    {
+      "word": " oil",
+      "start": 12.26,
+      "end": 12.56,
+      "probability": 0.594793975353241
+    },
+    {
+      "word": " with",
+      "start": 12.56,
+      "end": 13.56,
+      "probability": 0.43287307024002075
+    },
+    {
+      "word": " bamboo",
+      "start": 13.56,
+      "end": 14.0,
+      "probability": 0.9447728395462036
+    },
+    {
+      "word": " and",
+      "start": 14.0,
+      "end": 14.62,
+      "probability": 0.9887202382087708
+    },
+    {
+      "word": " prickly",
+      "start": 14.62,
+      "end": 15.06,
+      "probability": 0.9600844979286194
+    },
+    {
+      "word": " bare",
+      "start": 15.06,
+      "end": 15.32,
+      "probability": 0.7033399343490601
+    },
+    {
+      "word": " extracts.",
+      "start": 15.32,
+      "end": 16.4,
+      "probability": 0.9212774634361267
+    },
+    {
+      "word": " These",
+      "start": 16.62,
+      "end": 16.82,
+      "probability": 0.966109037399292
+    },
+    {
+      "word": " deliver",
+      "start": 16.82,
+      "end": 17.22,
+      "probability": 0.9218083620071411
+    },
+    {
+      "word": " intense",
+      "start": 17.22,
+      "end": 17.72,
+      "probability": 0.9976932406425476
+    },
+    {
+      "word": " healing",
+      "start": 17.72,
+      "end": 18.3,
+      "probability": 0.9941133856773376
+    },
+    {
+      "word": " while",
+      "start": 18.3,
+      "end": 18.96,
+      "probability": 0.5919644832611084
+    },
+    {
+      "word": " smooth",
+      "start": 18.96,
+      "end": 19.32,
+      "probability": 0.9956002235412598
+    },
+    {
+      "word": " granules",
+      "start": 19.32,
+      "end": 19.82,
+      "probability": 0.9742574095726013
+    },
+    {
+      "word": " buff",
+      "start": 19.82,
+      "end": 20.22,
+      "probability": 0.7291074991226196
+    },
+    {
+      "word": " away",
+      "start": 20.22,
+      "end": 20.54,
+      "probability": 0.9860600233078003
+    },
+    {
+      "word": " dead",
+      "start": 20.54,
+      "end": 21.28,
+      "probability": 0.8209449052810669
+    },
+    {
+      "word": " dry",
+      "start": 21.28,
+      "end": 21.94,
+      "probability": 0.7135189175605774
+    },
+    {
+      "word": " skin",
+      "start": 21.94,
+      "end": 22.4,
+      "probability": 0.9979447722434998
+    },
+    {
+      "word": " cells",
+      "start": 22.4,
+      "end": 22.7,
+      "probability": 0.9923761487007141
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 6.94,
+      "text": " The perfect sole made to a clear-sign it, spot therapy brush. This gentle pH",
+      "avg_logprob": -0.382497697623808,
+      "compression_ratio": 1.4324324324324325,
+      "no_speech_prob": 0.04644988849759102,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " The",
+          "start": 0.0,
+          "end": 1.58,
+          "probability": 0.8993668556213379
+        },
+        {
+          "word": " perfect",
+          "start": 1.58,
+          "end": 1.86,
+          "probability": 0.9908445477485657
+        },
+        {
+          "word": " sole",
+          "start": 1.86,
+          "end": 2.2,
+          "probability": 0.3413734436035156
+        },
+        {
+          "word": " made",
+          "start": 2.2,
+          "end": 2.44,
+          "probability": 0.5870534777641296
+        },
+        {
+          "word": " to",
+          "start": 2.44,
+          "end": 2.7,
+          "probability": 0.9908623695373535
+        },
+        {
+          "word": " a",
+          "start": 2.7,
+          "end": 2.8,
+          "probability": 0.6013801097869873
+        },
+        {
+          "word": " clear",
+          "start": 2.8,
+          "end": 3.02,
+          "probability": 0.6966652870178223
+        },
+        {
+          "word": "-sign",
+          "start": 3.02,
+          "end": 3.34,
+          "probability": 0.6396448810895284
+        },
+        {
+          "word": " it,",
+          "start": 3.34,
+          "end": 3.6,
+          "probability": 0.8156428933143616
+        },
+        {
+          "word": " spot",
+          "start": 3.96,
+          "end": 4.34,
+          "probability": 0.8573801517486572
+        },
+        {
+          "word": " therapy",
+          "start": 4.34,
+          "end": 4.86,
+          "probability": 0.9773589372634888
+        },
+        {
+          "word": " brush.",
+          "start": 4.86,
+          "end": 5.38,
+          "probability": 0.9890308976173401
+        },
+        {
+          "word": " This",
+          "start": 5.96,
+          "end": 6.08,
+          "probability": 0.9711432456970215
+        },
+        {
+          "word": " gentle",
+          "start": 6.08,
+          "end": 6.5,
+          "probability": 0.9904091358184814
+        },
+        {
+          "word": " pH",
+          "start": 6.5,
+          "end": 6.94,
+          "probability": 0.5540784597396851
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 6.94,
+      "end": 14.0,
+      "text": " balanced and hydrating exfoliant contains mojoba in a kai fruit oil with bamboo",
+      "avg_logprob": -0.382497697623808,
+      "compression_ratio": 1.4324324324324325,
+      "no_speech_prob": 0.04644988849759102,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " balanced",
+          "start": 6.94,
+          "end": 7.44,
+          "probability": 0.24601949751377106
+        },
+        {
+          "word": " and",
+          "start": 7.44,
+          "end": 7.8,
+          "probability": 0.8696998953819275
+        },
+        {
+          "word": " hydrating",
+          "start": 7.8,
+          "end": 8.4,
+          "probability": 0.9950695335865021
+        },
+        {
+          "word": " exfoliant",
+          "start": 8.4,
+          "end": 9.32,
+          "probability": 0.933707982301712
+        },
+        {
+          "word": " contains",
+          "start": 9.32,
+          "end": 10.02,
+          "probability": 0.9584522843360901
+        },
+        {
+          "word": " mojoba",
+          "start": 10.02,
+          "end": 10.86,
+          "probability": 0.6126650323470434
+        },
+        {
+          "word": " in",
+          "start": 10.86,
+          "end": 11.34,
+          "probability": 0.08772008121013641
+        },
+        {
+          "word": " a",
+          "start": 11.34,
+          "end": 11.5,
+          "probability": 0.9350360631942749
+        },
+        {
+          "word": " kai",
+          "start": 11.5,
+          "end": 11.82,
+          "probability": 0.4972771406173706
+        },
+        {
+          "word": " fruit",
+          "start": 11.82,
+          "end": 12.26,
+          "probability": 0.8632692098617554
+        },
+        {
+          "word": " oil",
+          "start": 12.26,
+          "end": 12.56,
+          "probability": 0.594793975353241
+        },
+        {
+          "word": " with",
+          "start": 12.56,
+          "end": 13.56,
+          "probability": 0.43287307024002075
+        },
+        {
+          "word": " bamboo",
+          "start": 13.56,
+          "end": 14.0,
+          "probability": 0.9447728395462036
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 14.0,
+      "end": 19.82,
+      "text": " and prickly bare extracts. These deliver intense healing while smooth granules",
+      "avg_logprob": -0.382497697623808,
+      "compression_ratio": 1.4324324324324325,
+      "no_speech_prob": 0.04644988849759102,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " and",
+          "start": 14.0,
+          "end": 14.62,
+          "probability": 0.9887202382087708
+        },
+        {
+          "word": " prickly",
+          "start": 14.62,
+          "end": 15.06,
+          "probability": 0.9600844979286194
+        },
+        {
+          "word": " bare",
+          "start": 15.06,
+          "end": 15.32,
+          "probability": 0.7033399343490601
+        },
+        {
+          "word": " extracts.",
+          "start": 15.32,
+          "end": 16.4,
+          "probability": 0.9212774634361267
+        },
+        {
+          "word": " These",
+          "start": 16.62,
+          "end": 16.82,
+          "probability": 0.966109037399292
+        },
+        {
+          "word": " deliver",
+          "start": 16.82,
+          "end": 17.22,
+          "probability": 0.9218083620071411
+        },
+        {
+          "word": " intense",
+          "start": 17.22,
+          "end": 17.72,
+          "probability": 0.9976932406425476
+        },
+        {
+          "word": " healing",
+          "start": 17.72,
+          "end": 18.3,
+          "probability": 0.9941133856773376
+        },
+        {
+          "word": " while",
+          "start": 18.3,
+          "end": 18.96,
+          "probability": 0.5919644832611084
+        },
+        {
+          "word": " smooth",
+          "start": 18.96,
+          "end": 19.32,
+          "probability": 0.9956002235412598
+        },
+        {
+          "word": " granules",
+          "start": 19.32,
+          "end": 19.82,
+          "probability": 0.9742574095726013
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 19.82,
+      "end": 22.7,
+      "text": " buff away dead dry skin cells",
+      "avg_logprob": -0.382497697623808,
+      "compression_ratio": 1.4324324324324325,
+      "no_speech_prob": 0.04644988849759102,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " buff",
+          "start": 19.82,
+          "end": 20.22,
+          "probability": 0.7291074991226196
+        },
+        {
+          "word": " away",
+          "start": 20.22,
+          "end": 20.54,
+          "probability": 0.9860600233078003
+        },
+        {
+          "word": " dead",
+          "start": 20.54,
+          "end": 21.28,
+          "probability": 0.8209449052810669
+        },
+        {
+          "word": " dry",
+          "start": 21.28,
+          "end": 21.94,
+          "probability": 0.7135189175605774
+        },
+        {
+          "word": " skin",
+          "start": 21.94,
+          "end": 22.4,
+          "probability": 0.9979447722434998
+        },
+        {
+          "word": " cells",
+          "start": 22.4,
+          "end": 22.7,
+          "probability": 0.9923761487007141
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 45,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.4324324324324325
+  },
+  "text": "The perfect sole made to a clear-sign it, spot therapy brush. This gentle pH balanced and hydrating exfoliant contains mojoba in a kai fruit oil with bamboo and prickly bare extracts. These deliver intense healing while smooth granules buff away dead dry skin cells",
+  "language_probability": 0.9941964149475098,
+  "vad_intervals": [
+    {
+      "start": 23584,
+      "end": 59872
+    },
+    {
+      "start": 64544,
+      "end": 89568
+    },
+    {
+      "start": 94752,
+      "end": 151008
+    },
+    {
+      "start": 156192,
+      "end": 206304
+    },
+    {
+      "start": 213024,
+      "end": 261088
+    },
+    {
+      "start": 266784,
+      "end": 294880
+    },
+    {
+      "start": 301088,
+      "end": 333792
+    },
+    {
+      "start": 337952,
+      "end": 371168
+    }
+  ],
+  "speech_sec": 19.36,
+  "elapsed_sec": 2.65603,
+  "completed_at": "2026-09-25T14:18:32.589858+00:00"
+}

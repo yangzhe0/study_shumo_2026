@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "model_ast_matches_all_frozen_training_snapshots": true,
+  "input_training_and_inference_helper_ast_matches_verified_source": true,
+  "three_checkpoint_and_normalization_hashes_match_freeze": true,
+  "attachment3_input_hash_count": 30,
+  "official_attachment3_csv_sha256": "168f19d3370ed3e97176656bcb04d76dfb5ec4342bbecc71500b427569d076de",
+  "staging_replay_exact": true,
+  "cache_generator_check_only_passed": true,
+  "full_retraining_not_repeated": true,
+  "relative_markdown_links_checked": true,
+  "personal_absolute_path_leaks": [],
+  "python_bytecode_or_failed_runs_in_package": false,
+  "source_data_and_bert_weights_bundled": false,
+  "native_unknown_not_automatically_masked": true,
+  "aligned_text_content_limit_wordpieces": 48
+}

@@ -1,0 +1,179 @@
+{
+  "id": "14",
+  "target": "reg",
+  "raw_text": "He is the co-founder of Rossen and Vettese Limited and the former Executive Director of Uniform Final Examination (UFE) courses at Toronto's York University.",
+  "key_text_fragment": "Limited and the former Executive",
+  "key_words": [
+    "LIMITED",
+    "AND",
+    "THE",
+    "FORMER",
+    "EXECUTIVE"
+  ],
+  "prealignment_checks": {
+    "transcript_matches_speech": false,
+    "effective_human_speech": true,
+    "no_blocking_long_silence": true,
+    "language_correspondence_reliable": false,
+    "key_words_locatable": true,
+    "evidence_note": "Unprompted English ASR WER=0.440000; normalized key words=['LIMITED', 'AND', 'THE', 'FORMER', 'EXECUTIVE']; exact occurrence count=1. No human review of this Attachment4 sample."
+  },
+  "time_reference": {
+    "unit": "seconds from container format start_time",
+    "format_origin": 0.0,
+    "audio_origin": 0.0,
+    "video_time_base": "1/15360",
+    "reported_avg_frame_rate": "30/1",
+    "frame_rate_used_for_mapping": false,
+    "ctc_stride_samples": 320,
+    "ctc_receptive_field_samples": 400
+  },
+  "prealignment_observations": {
+    "blind_asr": "HE'S A COFOUNDER OF RAWSEN AND VITESTE LIMITED AND THE FORMER EXECUTIVE DIRECTOR OF UNIFORM FINAL EXAMINATION COURSES U F AT TORONO'S YORK UNIVERSITY",
+    "wer": 0.44,
+    "key_max_interword_gap": 0.3600000000000003,
+    "audio_pts_max_discontinuity": 9.54648527340396e-07,
+    "timeline_ok": true,
+    "greedy_words": [
+      {
+        "word": "HE'S",
+        "start": 0.5025,
+        "end": 0.6425
+      },
+      {
+        "word": "A",
+        "start": 0.7225,
+        "end": 0.7425
+      },
+      {
+        "word": "COFOUNDER",
+        "start": 0.7825,
+        "end": 1.3225
+      },
+      {
+        "word": "OF",
+        "start": 1.4025,
+        "end": 1.4425
+      },
+      {
+        "word": "RAWSEN",
+        "start": 1.5825,
+        "end": 1.9625
+      },
+      {
+        "word": "AND",
+        "start": 2.0425,
+        "end": 2.1025
+      },
+      {
+        "word": "VITESTE",
+        "start": 2.1425,
+        "end": 2.4625
+      },
+      {
+        "word": "LIMITED",
+        "start": 2.5425,
+        "end": 2.8425
+      },
+      {
+        "word": "AND",
+        "start": 3.2025,
+        "end": 3.2625
+      },
+      {
+        "word": "THE",
+        "start": 3.3225,
+        "end": 3.3825
+      },
+      {
+        "word": "FORMER",
+        "start": 3.4625,
+        "end": 3.7625
+      },
+      {
+        "word": "EXECUTIVE",
+        "start": 3.8225,
+        "end": 4.2425
+      },
+      {
+        "word": "DIRECTOR",
+        "start": 4.2825,
+        "end": 4.6425
+      },
+      {
+        "word": "OF",
+        "start": 4.8425,
+        "end": 4.8825
+      },
+      {
+        "word": "UNIFORM",
+        "start": 5.0625,
+        "end": 5.4825
+      },
+      {
+        "word": "FINAL",
+        "start": 5.6425,
+        "end": 5.8825
+      },
+      {
+        "word": "EXAMINATION",
+        "start": 5.9425,
+        "end": 6.5225
+      },
+      {
+        "word": "COURSES",
+        "start": 6.5825,
+        "end": 6.9225
+      },
+      {
+        "word": "U",
+        "start": 7.4025,
+        "end": 7.4225
+      },
+      {
+        "word": "F",
+        "start": 7.6225,
+        "end": 7.6625
+      },
+      {
+        "word": "AT",
+        "start": 8.2825,
+        "end": 8.3225
+      },
+      {
+        "word": "TORONO'S",
+        "start": 8.3825,
+        "end": 8.7625
+      },
+      {
+        "word": "YORK",
+        "start": 8.8025,
+        "end": 8.9625
+      },
+      {
+        "word": "UNIVERSITY",
+        "start": 9.0625,
+        "end": 9.6025
+      }
+    ]
+  },
+  "mapping_basis": "reconstructed token-text-speech semantic anchor; original A/V feature extraction time is not independently verified",
+  "feature_row_source_time_verified": false,
+  "alignment_status": "unresolved",
+  "alignment_note": "raw_text与真实语音的基本一致性未确认或不匹配；语言与raw_text的可靠对应未确认",
+  "mapping_policy_version": "2.0",
+  "forced_alignment_run": false,
+  "audio_start": null,
+  "audio_end": null,
+  "evidence_audio_start": null,
+  "evidence_audio_end": null,
+  "video_frame_start": null,
+  "video_frame_mid": null,
+  "video_frame_end": null,
+  "frame_time_start": null,
+  "frame_time_mid": null,
+  "frame_time_end": null,
+  "frames": [],
+  "word_timestamps": [],
+  "word_alignment_candidates": []
+}

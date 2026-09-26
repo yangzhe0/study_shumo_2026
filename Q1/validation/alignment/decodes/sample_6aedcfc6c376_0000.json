@@ -1,0 +1,447 @@
+{
+  "signature": {
+    "sample_id": "-THoVjtIkeU$_$6",
+    "audio_sha256": "cc962225ef6beb8b7db86ca3373d6f1211e3a8d461401ebbf2921090395f5bfe",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_6aedcfc6c376",
+  "started_at": "2026-09-25T14:13:48.095806+00:00",
+  "input_samples": 127726,
+  "transformed_samples": 127726,
+  "transformed_pcm_sha256": "95c8e7f3ecefcf94adbcd31cee1f05a1e042d49c0e188149d54ab0051c6e4a4e",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " I",
+      "start": 0.0,
+      "end": 0.66,
+      "probability": 0.20355331897735596
+    },
+    {
+      "word": " think",
+      "start": 0.66,
+      "end": 1.02,
+      "probability": 0.9825932383537292
+    },
+    {
+      "word": " that",
+      "start": 1.02,
+      "end": 1.32,
+      "probability": 0.9454376101493835
+    },
+    {
+      "word": " listening",
+      "start": 1.32,
+      "end": 1.7,
+      "probability": 0.9832053780555725
+    },
+    {
+      "word": " to",
+      "start": 1.7,
+      "end": 2.0,
+      "probability": 0.9980003237724304
+    },
+    {
+      "word": " young",
+      "start": 2.0,
+      "end": 2.14,
+      "probability": 0.9944585561752319
+    },
+    {
+      "word": " people,",
+      "start": 2.14,
+      "end": 2.54,
+      "probability": 0.9989362359046936
+    },
+    {
+      "word": " taking",
+      "start": 2.72,
+      "end": 2.9,
+      "probability": 0.9874535799026489
+    },
+    {
+      "word": " in",
+      "start": 2.9,
+      "end": 3.12,
+      "probability": 0.9725560545921326
+    },
+    {
+      "word": " what",
+      "start": 3.12,
+      "end": 3.32,
+      "probability": 0.994296133518219
+    },
+    {
+      "word": " they",
+      "start": 3.32,
+      "end": 3.5,
+      "probability": 0.9973457455635071
+    },
+    {
+      "word": " have",
+      "start": 3.5,
+      "end": 3.66,
+      "probability": 0.9980506896972656
+    },
+    {
+      "word": " to",
+      "start": 3.66,
+      "end": 3.84,
+      "probability": 0.9981868863105774
+    },
+    {
+      "word": " say",
+      "start": 3.84,
+      "end": 4.12,
+      "probability": 0.998534083366394
+    },
+    {
+      "word": " because",
+      "start": 4.12,
+      "end": 4.4,
+      "probability": 0.4235425591468811
+    },
+    {
+      "word": " what",
+      "start": 4.4,
+      "end": 4.94,
+      "probability": 0.9245998859405518
+    },
+    {
+      "word": " we've",
+      "start": 4.94,
+      "end": 5.18,
+      "probability": 0.9605198800563812
+    },
+    {
+      "word": " seen",
+      "start": 5.18,
+      "end": 5.38,
+      "probability": 0.9862939715385437
+    },
+    {
+      "word": " all",
+      "start": 5.38,
+      "end": 5.64,
+      "probability": 0.9947593808174133
+    },
+    {
+      "word": " around",
+      "start": 5.64,
+      "end": 5.86,
+      "probability": 0.9937864542007446
+    },
+    {
+      "word": " the",
+      "start": 5.86,
+      "end": 6.02,
+      "probability": 0.997008740901947
+    },
+    {
+      "word": " world",
+      "start": 6.02,
+      "end": 6.3,
+      "probability": 0.9986180067062378
+    },
+    {
+      "word": " is",
+      "start": 6.3,
+      "end": 6.54,
+      "probability": 0.8728817105293274
+    },
+    {
+      "word": " the",
+      "start": 6.54,
+      "end": 6.66,
+      "probability": 0.9878441095352173
+    },
+    {
+      "word": " power",
+      "start": 6.66,
+      "end": 7.0,
+      "probability": 0.9823189377784729
+    },
+    {
+      "word": " of",
+      "start": 7.0,
+      "end": 7.2,
+      "probability": 0.9984390139579773
+    },
+    {
+      "word": " youth.",
+      "start": 7.2,
+      "end": 7.44,
+      "probability": 0.9978041052818298
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.18,
+      "text": " I think that listening to young people, taking in what they have to say because what we've",
+      "avg_logprob": -0.2625807046890259,
+      "compression_ratio": 1.275229357798165,
+      "no_speech_prob": 0.14871390163898468,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " I",
+          "start": 0.0,
+          "end": 0.66,
+          "probability": 0.20355331897735596
+        },
+        {
+          "word": " think",
+          "start": 0.66,
+          "end": 1.02,
+          "probability": 0.9825932383537292
+        },
+        {
+          "word": " that",
+          "start": 1.02,
+          "end": 1.32,
+          "probability": 0.9454376101493835
+        },
+        {
+          "word": " listening",
+          "start": 1.32,
+          "end": 1.7,
+          "probability": 0.9832053780555725
+        },
+        {
+          "word": " to",
+          "start": 1.7,
+          "end": 2.0,
+          "probability": 0.9980003237724304
+        },
+        {
+          "word": " young",
+          "start": 2.0,
+          "end": 2.14,
+          "probability": 0.9944585561752319
+        },
+        {
+          "word": " people,",
+          "start": 2.14,
+          "end": 2.54,
+          "probability": 0.9989362359046936
+        },
+        {
+          "word": " taking",
+          "start": 2.72,
+          "end": 2.9,
+          "probability": 0.9874535799026489
+        },
+        {
+          "word": " in",
+          "start": 2.9,
+          "end": 3.12,
+          "probability": 0.9725560545921326
+        },
+        {
+          "word": " what",
+          "start": 3.12,
+          "end": 3.32,
+          "probability": 0.994296133518219
+        },
+        {
+          "word": " they",
+          "start": 3.32,
+          "end": 3.5,
+          "probability": 0.9973457455635071
+        },
+        {
+          "word": " have",
+          "start": 3.5,
+          "end": 3.66,
+          "probability": 0.9980506896972656
+        },
+        {
+          "word": " to",
+          "start": 3.66,
+          "end": 3.84,
+          "probability": 0.9981868863105774
+        },
+        {
+          "word": " say",
+          "start": 3.84,
+          "end": 4.12,
+          "probability": 0.998534083366394
+        },
+        {
+          "word": " because",
+          "start": 4.12,
+          "end": 4.4,
+          "probability": 0.4235425591468811
+        },
+        {
+          "word": " what",
+          "start": 4.4,
+          "end": 4.94,
+          "probability": 0.9245998859405518
+        },
+        {
+          "word": " we've",
+          "start": 4.94,
+          "end": 5.18,
+          "probability": 0.9605198800563812
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.18,
+      "end": 7.44,
+      "text": " seen all around the world is the power of youth.",
+      "avg_logprob": -0.2625807046890259,
+      "compression_ratio": 1.275229357798165,
+      "no_speech_prob": 0.14871390163898468,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " seen",
+          "start": 5.18,
+          "end": 5.38,
+          "probability": 0.9862939715385437
+        },
+        {
+          "word": " all",
+          "start": 5.38,
+          "end": 5.64,
+          "probability": 0.9947593808174133
+        },
+        {
+          "word": " around",
+          "start": 5.64,
+          "end": 5.86,
+          "probability": 0.9937864542007446
+        },
+        {
+          "word": " the",
+          "start": 5.86,
+          "end": 6.02,
+          "probability": 0.997008740901947
+        },
+        {
+          "word": " world",
+          "start": 6.02,
+          "end": 6.3,
+          "probability": 0.9986180067062378
+        },
+        {
+          "word": " is",
+          "start": 6.3,
+          "end": 6.54,
+          "probability": 0.8728817105293274
+        },
+        {
+          "word": " the",
+          "start": 6.54,
+          "end": 6.66,
+          "probability": 0.9878441095352173
+        },
+        {
+          "word": " power",
+          "start": 6.66,
+          "end": 7.0,
+          "probability": 0.9823189377784729
+        },
+        {
+          "word": " of",
+          "start": 7.0,
+          "end": 7.2,
+          "probability": 0.9984390139579773
+        },
+        {
+          "word": " youth.",
+          "start": 7.2,
+          "end": 7.44,
+          "probability": 0.9978041052818298
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 27,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.275229357798165
+  },
+  "text": "I think that listening to young people, taking in what they have to say because what we've seen all around the world is the power of youth.",
+  "language_probability": 0.9887642860412598,
+  "vad_intervals": [
+    {
+      "start": 7712,
+      "end": 127726
+    }
+  ],
+  "speech_sec": 7.500875,
+  "elapsed_sec": 1.62875,
+  "completed_at": "2026-09-25T14:13:49.724163+00:00"
+}

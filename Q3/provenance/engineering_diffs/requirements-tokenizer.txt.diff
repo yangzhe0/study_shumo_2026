@@ -1,0 +1,7 @@
+--- Q3_作者原始材料/Q3_up/requirements-tokenizer.txt
++++ Q3/requirements-tokenizer.txt
+@@ -1,2 +1,2 @@
+-transformers==4.57.6
+-tokenizers==0.22.2
++# Tokenization uses the same MS interpreter and project-root lock.
++# No separate tokenizer environment is needed.

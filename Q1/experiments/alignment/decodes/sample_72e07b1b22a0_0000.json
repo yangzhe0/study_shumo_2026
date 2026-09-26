@@ -1,0 +1,315 @@
+{
+  "signature": {
+    "sample_id": "-RfYyzHpjk4$_$11",
+    "audio_sha256": "dd2cbccf1e09ad693f3aaed5ee8b04a80ca0a9b5c58f5954cff0763406566e74",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_72e07b1b22a0",
+  "started_at": "2026-09-25T14:18:46.507794+00:00",
+  "input_samples": 81184,
+  "transformed_samples": 81184,
+  "transformed_pcm_sha256": "af781be888d63474b04b78f2805c990ae27ae3ddf5c9c772c9477f38d9e4e444",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " So",
+      "start": 0.0,
+      "end": 0.7,
+      "probability": 0.6883538961410522
+    },
+    {
+      "word": " get",
+      "start": 0.7,
+      "end": 1.4,
+      "probability": 0.623320460319519
+    },
+    {
+      "word": " your",
+      "start": 1.4,
+      "end": 1.6,
+      "probability": 0.9968287348747253
+    },
+    {
+      "word": " friends",
+      "start": 1.6,
+      "end": 1.78,
+      "probability": 0.9809697866439819
+    },
+    {
+      "word": " lined",
+      "start": 1.78,
+      "end": 2.04,
+      "probability": 0.9756510853767395
+    },
+    {
+      "word": " up,",
+      "start": 2.04,
+      "end": 2.28,
+      "probability": 0.9957714676856995
+    },
+    {
+      "word": " get",
+      "start": 2.38,
+      "end": 2.48,
+      "probability": 0.9878712892532349
+    },
+    {
+      "word": " your",
+      "start": 2.48,
+      "end": 2.66,
+      "probability": 0.9614928960800171
+    },
+    {
+      "word": " business",
+      "start": 2.66,
+      "end": 2.86,
+      "probability": 0.9928845763206482
+    },
+    {
+      "word": " colleagues",
+      "start": 2.86,
+      "end": 3.12,
+      "probability": 0.9422881603240967
+    },
+    {
+      "word": " lined",
+      "start": 3.12,
+      "end": 3.46,
+      "probability": 0.9953268766403198
+    },
+    {
+      "word": " up",
+      "start": 3.46,
+      "end": 3.72,
+      "probability": 0.9982933402061462
+    },
+    {
+      "word": " and",
+      "start": 3.72,
+      "end": 3.84,
+      "probability": 0.5932329297065735
+    },
+    {
+      "word": " have",
+      "start": 3.84,
+      "end": 3.96,
+      "probability": 0.9973408579826355
+    },
+    {
+      "word": " a",
+      "start": 3.96,
+      "end": 4.08,
+      "probability": 0.9915264248847961
+    },
+    {
+      "word": " good",
+      "start": 4.08,
+      "end": 4.2,
+      "probability": 0.9973692893981934
+    },
+    {
+      "word": " time.",
+      "start": 4.2,
+      "end": 4.52,
+      "probability": 0.9960018992424011
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.52,
+      "text": " So get your friends lined up, get your business colleagues lined up and have a good time.",
+      "avg_logprob": -0.299758489836346,
+      "compression_ratio": 1.1710526315789473,
+      "no_speech_prob": 0.05904247984290123,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " So",
+          "start": 0.0,
+          "end": 0.7,
+          "probability": 0.6883538961410522
+        },
+        {
+          "word": " get",
+          "start": 0.7,
+          "end": 1.4,
+          "probability": 0.623320460319519
+        },
+        {
+          "word": " your",
+          "start": 1.4,
+          "end": 1.6,
+          "probability": 0.9968287348747253
+        },
+        {
+          "word": " friends",
+          "start": 1.6,
+          "end": 1.78,
+          "probability": 0.9809697866439819
+        },
+        {
+          "word": " lined",
+          "start": 1.78,
+          "end": 2.04,
+          "probability": 0.9756510853767395
+        },
+        {
+          "word": " up,",
+          "start": 2.04,
+          "end": 2.28,
+          "probability": 0.9957714676856995
+        },
+        {
+          "word": " get",
+          "start": 2.38,
+          "end": 2.48,
+          "probability": 0.9878712892532349
+        },
+        {
+          "word": " your",
+          "start": 2.48,
+          "end": 2.66,
+          "probability": 0.9614928960800171
+        },
+        {
+          "word": " business",
+          "start": 2.66,
+          "end": 2.86,
+          "probability": 0.9928845763206482
+        },
+        {
+          "word": " colleagues",
+          "start": 2.86,
+          "end": 3.12,
+          "probability": 0.9422881603240967
+        },
+        {
+          "word": " lined",
+          "start": 3.12,
+          "end": 3.46,
+          "probability": 0.9953268766403198
+        },
+        {
+          "word": " up",
+          "start": 3.46,
+          "end": 3.72,
+          "probability": 0.9982933402061462
+        },
+        {
+          "word": " and",
+          "start": 3.72,
+          "end": 3.84,
+          "probability": 0.5932329297065735
+        },
+        {
+          "word": " have",
+          "start": 3.84,
+          "end": 3.96,
+          "probability": 0.9973408579826355
+        },
+        {
+          "word": " a",
+          "start": 3.96,
+          "end": 4.08,
+          "probability": 0.9915264248847961
+        },
+        {
+          "word": " good",
+          "start": 4.08,
+          "end": 4.2,
+          "probability": 0.9973692893981934
+        },
+        {
+          "word": " time.",
+          "start": 4.2,
+          "end": 4.52,
+          "probability": 0.9960018992424011
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 17,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.1710526315789473
+  },
+  "text": "So get your friends lined up, get your business colleagues lined up and have a good time.",
+  "language_probability": 0.992133617401123,
+  "vad_intervals": [
+    {
+      "start": 9248,
+      "end": 81184
+    }
+  ],
+  "speech_sec": 4.496,
+  "elapsed_sec": 2.13355,
+  "completed_at": "2026-09-25T14:18:48.641870+00:00"
+}

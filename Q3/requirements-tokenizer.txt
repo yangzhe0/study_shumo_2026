@@ -1,0 +1,2 @@
+# Tokenization uses the same MS interpreter and project-root lock.
+# No separate tokenizer environment is needed.

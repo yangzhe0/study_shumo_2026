@@ -1,0 +1,435 @@
+{
+  "signature": {
+    "sample_id": "-HwX2H8Z4hY$_$9",
+    "audio_sha256": "d6e7190c3c13c73ac23dbd63bbf799ad3fd5f28d4004b5b5c805d44ff230944a",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_30dd7a1cfaa0",
+  "started_at": "2026-09-25T14:13:31.603136+00:00",
+  "input_samples": 122181,
+  "transformed_samples": 122181,
+  "transformed_pcm_sha256": "d94055cf19b4752e390adafc88a1ff413cd30bbe49d5153422f1cb78d82839b4",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " It",
+      "start": 0.0,
+      "end": 0.6,
+      "probability": 0.3711603283882141
+    },
+    {
+      "word": " is",
+      "start": 0.6,
+      "end": 0.74,
+      "probability": 0.956706702709198
+    },
+    {
+      "word": " a",
+      "start": 0.74,
+      "end": 0.86,
+      "probability": 0.9152499437332153
+    },
+    {
+      "word": " word",
+      "start": 0.86,
+      "end": 1.14,
+      "probability": 0.9635500311851501
+    },
+    {
+      "word": " with",
+      "start": 1.14,
+      "end": 1.36,
+      "probability": 0.806371808052063
+    },
+    {
+      "word": " which",
+      "start": 1.36,
+      "end": 1.58,
+      "probability": 0.9734391570091248
+    },
+    {
+      "word": " the",
+      "start": 1.58,
+      "end": 1.74,
+      "probability": 0.9384916424751282
+    },
+    {
+      "word": " administrator",
+      "start": 1.74,
+      "end": 2.24,
+      "probability": 0.8398418426513672
+    },
+    {
+      "word": " uses",
+      "start": 2.24,
+      "end": 4.14,
+      "probability": 0.16186578571796417
+    },
+    {
+      "word": " when",
+      "start": 4.14,
+      "end": 4.4,
+      "probability": 0.7142443656921387
+    },
+    {
+      "word": " he",
+      "start": 4.4,
+      "end": 4.5,
+      "probability": 0.8210492730140686
+    },
+    {
+      "word": " turns",
+      "start": 4.5,
+      "end": 4.72,
+      "probability": 0.9828253388404846
+    },
+    {
+      "word": " it",
+      "start": 4.72,
+      "end": 4.92,
+      "probability": 0.31019261479377747
+    },
+    {
+      "word": " on",
+      "start": 4.92,
+      "end": 5.06,
+      "probability": 0.7552003264427185
+    },
+    {
+      "word": " anything",
+      "start": 5.06,
+      "end": 5.4,
+      "probability": 0.7800197005271912
+    },
+    {
+      "word": " which",
+      "start": 5.4,
+      "end": 5.64,
+      "probability": 0.7931824326515198
+    },
+    {
+      "word": " he",
+      "start": 5.64,
+      "end": 5.76,
+      "probability": 0.973997950553894
+    },
+    {
+      "word": " doesn't",
+      "start": 5.76,
+      "end": 6.0,
+      "probability": 0.9933476150035858
+    },
+    {
+      "word": " like.",
+      "start": 6.0,
+      "end": 6.16,
+      "probability": 0.9920434355735779
+    },
+    {
+      "word": " The",
+      "start": 6.3,
+      "end": 6.36,
+      "probability": 0.8291807174682617
+    },
+    {
+      "word": " teacher",
+      "start": 6.36,
+      "end": 6.68,
+      "probability": 0.6588588356971741
+    },
+    {
+      "word": " is",
+      "start": 6.68,
+      "end": 6.88,
+      "probability": 0.949785590171814
+    },
+    {
+      "word": " doing,",
+      "start": 6.88,
+      "end": 7.06,
+      "probability": 0.7295180559158325
+    },
+    {
+      "word": " he",
+      "start": 7.06,
+      "end": 7.22,
+      "probability": 0.8197799324989319
+    },
+    {
+      "word": " says",
+      "start": 7.22,
+      "end": 7.36,
+      "probability": 0.9775886535644531
+    },
+    {
+      "word": " you",
+      "start": 7.36,
+      "end": 7.56,
+      "probability": 0.3449312150478363
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.4,
+      "text": " It is a word with which the administrator uses when he turns it on anything",
+      "avg_logprob": -0.5096038089079016,
+      "compression_ratio": 1.2571428571428571,
+      "no_speech_prob": 0.41536879539489746,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " It",
+          "start": 0.0,
+          "end": 0.6,
+          "probability": 0.3711603283882141
+        },
+        {
+          "word": " is",
+          "start": 0.6,
+          "end": 0.74,
+          "probability": 0.956706702709198
+        },
+        {
+          "word": " a",
+          "start": 0.74,
+          "end": 0.86,
+          "probability": 0.9152499437332153
+        },
+        {
+          "word": " word",
+          "start": 0.86,
+          "end": 1.14,
+          "probability": 0.9635500311851501
+        },
+        {
+          "word": " with",
+          "start": 1.14,
+          "end": 1.36,
+          "probability": 0.806371808052063
+        },
+        {
+          "word": " which",
+          "start": 1.36,
+          "end": 1.58,
+          "probability": 0.9734391570091248
+        },
+        {
+          "word": " the",
+          "start": 1.58,
+          "end": 1.74,
+          "probability": 0.9384916424751282
+        },
+        {
+          "word": " administrator",
+          "start": 1.74,
+          "end": 2.24,
+          "probability": 0.8398418426513672
+        },
+        {
+          "word": " uses",
+          "start": 2.24,
+          "end": 4.14,
+          "probability": 0.16186578571796417
+        },
+        {
+          "word": " when",
+          "start": 4.14,
+          "end": 4.4,
+          "probability": 0.7142443656921387
+        },
+        {
+          "word": " he",
+          "start": 4.4,
+          "end": 4.5,
+          "probability": 0.8210492730140686
+        },
+        {
+          "word": " turns",
+          "start": 4.5,
+          "end": 4.72,
+          "probability": 0.9828253388404846
+        },
+        {
+          "word": " it",
+          "start": 4.72,
+          "end": 4.92,
+          "probability": 0.31019261479377747
+        },
+        {
+          "word": " on",
+          "start": 4.92,
+          "end": 5.06,
+          "probability": 0.7552003264427185
+        },
+        {
+          "word": " anything",
+          "start": 5.06,
+          "end": 5.4,
+          "probability": 0.7800197005271912
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.4,
+      "end": 7.56,
+      "text": " which he doesn't like. The teacher is doing, he says you",
+      "avg_logprob": -0.5096038089079016,
+      "compression_ratio": 1.2571428571428571,
+      "no_speech_prob": 0.41536879539489746,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " which",
+          "start": 5.4,
+          "end": 5.64,
+          "probability": 0.7931824326515198
+        },
+        {
+          "word": " he",
+          "start": 5.64,
+          "end": 5.76,
+          "probability": 0.973997950553894
+        },
+        {
+          "word": " doesn't",
+          "start": 5.76,
+          "end": 6.0,
+          "probability": 0.9933476150035858
+        },
+        {
+          "word": " like.",
+          "start": 6.0,
+          "end": 6.16,
+          "probability": 0.9920434355735779
+        },
+        {
+          "word": " The",
+          "start": 6.3,
+          "end": 6.36,
+          "probability": 0.8291807174682617
+        },
+        {
+          "word": " teacher",
+          "start": 6.36,
+          "end": 6.68,
+          "probability": 0.6588588356971741
+        },
+        {
+          "word": " is",
+          "start": 6.68,
+          "end": 6.88,
+          "probability": 0.949785590171814
+        },
+        {
+          "word": " doing,",
+          "start": 6.88,
+          "end": 7.06,
+          "probability": 0.7295180559158325
+        },
+        {
+          "word": " he",
+          "start": 7.06,
+          "end": 7.22,
+          "probability": 0.8197799324989319
+        },
+        {
+          "word": " says",
+          "start": 7.22,
+          "end": 7.36,
+          "probability": 0.9775886535644531
+        },
+        {
+          "word": " you",
+          "start": 7.36,
+          "end": 7.56,
+          "probability": 0.3449312150478363
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 26,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.2571428571428571
+  },
+  "text": "It is a word with which the administrator uses when he turns it on anything which he doesn't like. The teacher is doing, he says you",
+  "language_probability": 0.9580349922180176,
+  "vad_intervals": [
+    {
+      "start": 7712,
+      "end": 122181
+    }
+  ],
+  "speech_sec": 7.1543125,
+  "elapsed_sec": 1.64743,
+  "completed_at": "2026-09-25T14:13:33.250582+00:00"
+}

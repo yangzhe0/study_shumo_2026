@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-09-25T14:02:54.541701+00:00",
+  "delivery_revision": "Q1-delivery-20260925-r1",
+  "project_reference_check": {
+    "status": "passed",
+    "layout": "project",
+    "delivery_revision": "Q1-delivery-20260925-r1",
+    "experiment_release": "Q1-current-ASR-20260924",
+    "sample_count": 100,
+    "sample_identity_and_order": "passed",
+    "feature_manifest_metadata_files": "passed_100",
+    "historical_full_hashes": "matched_metadata_100_not_rehashed_original_archives",
+    "source_files": "verified_100",
+    "native_files": "verified_100",
+    "asr_hash_and_sample_coverage": "passed"
+  },
+  "protected_project_files_unchanged": 606,
+  "sample_npz_unchanged": 100,
+  "native_npz_unchanged": 100,
+  "original_videos_unchanged": 100,
+  "sample_metadata_alignment_quality_unchanged": 300,
+  "asr_bytes_unchanged": true,
+  "model_parameters_unchanged": true,
+  "pdf_bytes_unchanged": 2,
+  "summary_and_sample_order_unchanged": true,
+  "historical_archive_and_sidecars_unchanged": true,
+  "new_archive": "Q1_delivery_20260925_r1.zip",
+  "new_archive_sha256": "8ffa2f7443f669afc21ae621854bc4a484520827b48967a0043f2e165cc23154",
+  "independent_extraction_and_verify": "passed",
+  "regression_faults_rejected": 7,
+  "source_manifest_rows_corrected": 100
+}

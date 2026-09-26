@@ -1,0 +1,535 @@
+[
+  {
+    "id": "05",
+    "main_modality": "Vision",
+    "aligned_50_key_window": "[1,6)",
+    "raw_text": "Hi, my name is Chloe, video marketer for Red Wagon Marketing.",
+    "text_tokens": [
+      {
+        "position": 1,
+        "token": "hi",
+        "token_id": 7632,
+        "word_id": 0,
+        "char_start": 0,
+        "char_end": 2,
+        "text": "Hi"
+      },
+      {
+        "position": 2,
+        "token": ",",
+        "token_id": 1010,
+        "word_id": 1,
+        "char_start": 2,
+        "char_end": 3,
+        "text": ","
+      },
+      {
+        "position": 3,
+        "token": "my",
+        "token_id": 2026,
+        "word_id": 2,
+        "char_start": 4,
+        "char_end": 6,
+        "text": "my"
+      },
+      {
+        "position": 4,
+        "token": "name",
+        "token_id": 2171,
+        "word_id": 3,
+        "char_start": 7,
+        "char_end": 11,
+        "text": "name"
+      },
+      {
+        "position": 5,
+        "token": "is",
+        "token_id": 2003,
+        "word_id": 4,
+        "char_start": 12,
+        "char_end": 14,
+        "text": "is"
+      }
+    ],
+    "text_fragment": "Hi, my name is",
+    "token_id_channels_match": true,
+    "effective_content_length": 15,
+    "sep_position": 16,
+    "padding_positions": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "text_truncated": false,
+    "feature_file": "/home/yz/数学建模比赛/题目/E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/05.pkl",
+    "video_file": "/home/yz/数学建模比赛/题目/E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/videos/05.mp4",
+    "feature_sha256": "c6948e101e25656832290edf03daaf400b9a566e912775193d5f3ecdf9388eec",
+    "video_sha256": "715d7c1dd52a78eac6c0a10cd78ba1c4f632dc778839c86fcf7a510ea4184420",
+    "pkl_keys": [
+      "raw_text",
+      "audio",
+      "vision",
+      "id",
+      "text",
+      "text_bert"
+    ],
+    "av_diagnostics": {
+      "audio": {
+        "shape": [
+          50,
+          74
+        ],
+        "dtype": "float64",
+        "cls_zero": true,
+        "sep_zero": true,
+        "padding_all_zero": true,
+        "nonzero_content_rows": 15,
+        "wordpiece_duplicate_diagnostic": [
+          {
+            "left": 9,
+            "right": 10,
+            "same_as_preceding_row": true,
+            "both_zero": false
+          }
+        ]
+      },
+      "vision": {
+        "shape": [
+          50,
+          35
+        ],
+        "dtype": "float64",
+        "cls_zero": true,
+        "sep_zero": true,
+        "padding_all_zero": true,
+        "nonzero_content_rows": 15,
+        "wordpiece_duplicate_diagnostic": [
+          {
+            "left": 9,
+            "right": 10,
+            "same_as_preceding_row": true,
+            "both_zero": false
+          }
+        ]
+      }
+    },
+    "feature_row_to_token": "not_confirmed",
+    "token_to_audio_time": "not_confirmed",
+    "audio_time_to_video_pts": "not_confirmed",
+    "video_pts_readable": true,
+    "pts_checks": {
+      "video_frames": 183,
+      "video_pts_strictly_increasing": true,
+      "video_time_base": "1/15360",
+      "video_first_pts_seconds": 0.0,
+      "audio_first_pts_seconds": 0.0,
+      "audio_pts_max_discontinuity": 9.546485264522175e-07,
+      "reported_avg_frame_rate": "30/1",
+      "fps_used_to_map": false
+    },
+    "existing_asr_diagnostic": {
+      "text": "HI MY NAME WAS CHLOEY VIDIO MARKETER FOR RED WEG IN MARKETING",
+      "wer": 0.45454545454545453,
+      "source": "existing attachment4 mapping_preflight.json; same video SHA256 rechecked",
+      "checks": {
+        "transcript_matches_speech": false,
+        "effective_human_speech": true,
+        "no_blocking_long_silence": false,
+        "language_correspondence_reliable": false,
+        "key_words_locatable": false,
+        "evidence_note": "Unprompted English ASR WER=0.454545; normalized key words=['HI', 'MY', 'NAME', 'IS']; exact occurrence count=0. No human review of this Attachment4 sample."
+      },
+      "human_review_done": false
+    },
+    "semantic_anchor_available": true,
+    "semantic_anchor_scope": "text token offsets only; not verified A/V feature semantics",
+    "media_time_anchor_available": false,
+    "forced_alignment_run_this_audit": false,
+    "audio_start": null,
+    "audio_end": null,
+    "representative_frame_path": null,
+    "final_status": "unresolved",
+    "status_reason": "No traceable original A/V extractor, word/token interval map, or generation manifest for supplied pkl. Existing transcript-match gate failed and no new listening confirmation exists. Readable media PTS alone cannot identify the critical source interval."
+  },
+  {
+    "id": "13",
+    "main_modality": "Audio",
+    "aligned_50_key_window": "[2,7)",
+    "raw_text": "For example, I could take a set of data and from that data, I can find a relationship between any two of the given factors or more.",
+    "text_tokens": [
+      {
+        "position": 2,
+        "token": "example",
+        "token_id": 2742,
+        "word_id": 1,
+        "char_start": 4,
+        "char_end": 11,
+        "text": "example"
+      },
+      {
+        "position": 3,
+        "token": ",",
+        "token_id": 1010,
+        "word_id": 2,
+        "char_start": 11,
+        "char_end": 12,
+        "text": ","
+      },
+      {
+        "position": 4,
+        "token": "i",
+        "token_id": 1045,
+        "word_id": 3,
+        "char_start": 13,
+        "char_end": 14,
+        "text": "I"
+      },
+      {
+        "position": 5,
+        "token": "could",
+        "token_id": 2071,
+        "word_id": 4,
+        "char_start": 15,
+        "char_end": 20,
+        "text": "could"
+      },
+      {
+        "position": 6,
+        "token": "take",
+        "token_id": 2202,
+        "word_id": 5,
+        "char_start": 21,
+        "char_end": 25,
+        "text": "take"
+      }
+    ],
+    "text_fragment": "example, I could take",
+    "token_id_channels_match": true,
+    "effective_content_length": 30,
+    "sep_position": 31,
+    "padding_positions": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "text_truncated": false,
+    "feature_file": "/home/yz/数学建模比赛/题目/E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/13.pkl",
+    "video_file": "/home/yz/数学建模比赛/题目/E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/videos/13.mp4",
+    "feature_sha256": "e2d3d3c55bc52e7178e6e7f9b28e677018f14c76966d9ec5ac486d8fbbfd8281",
+    "video_sha256": "8a64f1201e0299f79d915aa87b4a9be811e346525589d1f41060c2533599a7cb",
+    "pkl_keys": [
+      "raw_text",
+      "audio",
+      "vision",
+      "id",
+      "text",
+      "text_bert"
+    ],
+    "av_diagnostics": {
+      "audio": {
+        "shape": [
+          50,
+          74
+        ],
+        "dtype": "float64",
+        "cls_zero": true,
+        "sep_zero": true,
+        "padding_all_zero": true,
+        "nonzero_content_rows": 30,
+        "wordpiece_duplicate_diagnostic": []
+      },
+      "vision": {
+        "shape": [
+          50,
+          35
+        ],
+        "dtype": "float64",
+        "cls_zero": true,
+        "sep_zero": true,
+        "padding_all_zero": true,
+        "nonzero_content_rows": 0,
+        "wordpiece_duplicate_diagnostic": []
+      }
+    },
+    "feature_row_to_token": "not_confirmed",
+    "token_to_audio_time": "not_confirmed",
+    "audio_time_to_video_pts": "not_confirmed",
+    "video_pts_readable": true,
+    "pts_checks": {
+      "video_frames": 260,
+      "video_pts_strictly_increasing": true,
+      "video_time_base": "1/15360",
+      "video_first_pts_seconds": 0.0,
+      "audio_first_pts_seconds": 0.0,
+      "audio_pts_max_discontinuity": 9.546485264522175e-07,
+      "reported_avg_frame_rate": "30/1",
+      "fps_used_to_map": false
+    },
+    "existing_asr_diagnostic": {
+      "text": "FOR EXAMPLE I CAN TAKE A SETOTATA AND FROM FROM THAT DATA A CONFEDER RELATIONSHIP BETWEEN ANY TWO OF THE GIVEN BEARER RMO",
+      "wer": 0.4444444444444444,
+      "source": "existing attachment4 mapping_preflight.json; same video SHA256 rechecked",
+      "checks": {
+        "transcript_matches_speech": false,
+        "effective_human_speech": true,
+        "no_blocking_long_silence": false,
+        "language_correspondence_reliable": false,
+        "key_words_locatable": false,
+        "evidence_note": "Unprompted English ASR WER=0.444444; normalized key words=['EXAMPLE', 'I', 'COULD', 'TAKE']; exact occurrence count=0. No human review of this Attachment4 sample."
+      },
+      "human_review_done": false
+    },
+    "semantic_anchor_available": true,
+    "semantic_anchor_scope": "text token offsets only; not verified A/V feature semantics",
+    "media_time_anchor_available": false,
+    "forced_alignment_run_this_audit": false,
+    "audio_start": null,
+    "audio_end": null,
+    "representative_frame_path": null,
+    "final_status": "unresolved",
+    "status_reason": "No traceable original A/V extractor, word/token interval map, or generation manifest for supplied pkl. Existing transcript-match gate failed and no new listening confirmation exists. Readable media PTS alone cannot identify the critical source interval."
+  },
+  {
+    "id": "14",
+    "main_modality": "Vision",
+    "aligned_50_key_window": "[14,19)",
+    "raw_text": "He is the co-founder of Rossen and Vettese Limited and the former Executive Director of Uniform Final Examination (UFE) courses at Toronto's York University.",
+    "text_tokens": [
+      {
+        "position": 14,
+        "token": "limited",
+        "token_id": 3132,
+        "word_id": 10,
+        "char_start": 43,
+        "char_end": 50,
+        "text": "Limited"
+      },
+      {
+        "position": 15,
+        "token": "and",
+        "token_id": 1998,
+        "word_id": 11,
+        "char_start": 51,
+        "char_end": 54,
+        "text": "and"
+      },
+      {
+        "position": 16,
+        "token": "the",
+        "token_id": 1996,
+        "word_id": 12,
+        "char_start": 55,
+        "char_end": 58,
+        "text": "the"
+      },
+      {
+        "position": 17,
+        "token": "former",
+        "token_id": 2280,
+        "word_id": 13,
+        "char_start": 59,
+        "char_end": 65,
+        "text": "former"
+      },
+      {
+        "position": 18,
+        "token": "executive",
+        "token_id": 3237,
+        "word_id": 14,
+        "char_start": 66,
+        "char_end": 75,
+        "text": "Executive"
+      }
+    ],
+    "text_fragment": "Limited and the former Executive",
+    "token_id_channels_match": true,
+    "effective_content_length": 35,
+    "sep_position": 36,
+    "padding_positions": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "text_truncated": false,
+    "feature_file": "/home/yz/数学建模比赛/题目/E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/14.pkl",
+    "video_file": "/home/yz/数学建模比赛/题目/E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/videos/14.mp4",
+    "feature_sha256": "5a07719d0610e979be9cc58f4137c951259048fe6ab9918cafd9e27d62f0b5dd",
+    "video_sha256": "8f1c4cb4b1c97b31cd065317faef41465cfcda403ef12d1defce4a5d23b8e18e",
+    "pkl_keys": [
+      "raw_text",
+      "audio",
+      "vision",
+      "id",
+      "text",
+      "text_bert"
+    ],
+    "av_diagnostics": {
+      "audio": {
+        "shape": [
+          50,
+          74
+        ],
+        "dtype": "float64",
+        "cls_zero": true,
+        "sep_zero": true,
+        "padding_all_zero": true,
+        "nonzero_content_rows": 35,
+        "wordpiece_duplicate_diagnostic": [
+          {
+            "left": 8,
+            "right": 9,
+            "same_as_preceding_row": true,
+            "both_zero": false
+          },
+          {
+            "left": 11,
+            "right": 12,
+            "same_as_preceding_row": true,
+            "both_zero": false
+          },
+          {
+            "left": 12,
+            "right": 13,
+            "same_as_preceding_row": true,
+            "both_zero": false
+          },
+          {
+            "left": 25,
+            "right": 26,
+            "same_as_preceding_row": true,
+            "both_zero": false
+          }
+        ]
+      },
+      "vision": {
+        "shape": [
+          50,
+          35
+        ],
+        "dtype": "float64",
+        "cls_zero": true,
+        "sep_zero": true,
+        "padding_all_zero": true,
+        "nonzero_content_rows": 35,
+        "wordpiece_duplicate_diagnostic": [
+          {
+            "left": 8,
+            "right": 9,
+            "same_as_preceding_row": true,
+            "both_zero": false
+          },
+          {
+            "left": 11,
+            "right": 12,
+            "same_as_preceding_row": true,
+            "both_zero": false
+          },
+          {
+            "left": 12,
+            "right": 13,
+            "same_as_preceding_row": true,
+            "both_zero": false
+          },
+          {
+            "left": 25,
+            "right": 26,
+            "same_as_preceding_row": true,
+            "both_zero": false
+          }
+        ]
+      }
+    },
+    "feature_row_to_token": "not_confirmed",
+    "token_to_audio_time": "not_confirmed",
+    "audio_time_to_video_pts": "not_confirmed",
+    "video_pts_readable": true,
+    "pts_checks": {
+      "video_frames": 308,
+      "video_pts_strictly_increasing": true,
+      "video_time_base": "1/15360",
+      "video_first_pts_seconds": 0.0,
+      "audio_first_pts_seconds": 0.0,
+      "audio_pts_max_discontinuity": 9.54648527340396e-07,
+      "reported_avg_frame_rate": "30/1",
+      "fps_used_to_map": false
+    },
+    "existing_asr_diagnostic": {
+      "text": "HE'S A COFOUNDER OF RAWSEN AND VITESTE LIMITED AND THE FORMER EXECUTIVE DIRECTOR OF UNIFORM FINAL EXAMINATION COURSES U F AT TORONO'S YORK UNIVERSITY",
+      "wer": 0.44,
+      "source": "existing attachment4 mapping_preflight.json; same video SHA256 rechecked",
+      "checks": {
+        "transcript_matches_speech": false,
+        "effective_human_speech": true,
+        "no_blocking_long_silence": true,
+        "language_correspondence_reliable": false,
+        "key_words_locatable": true,
+        "evidence_note": "Unprompted English ASR WER=0.440000; normalized key words=['LIMITED', 'AND', 'THE', 'FORMER', 'EXECUTIVE']; exact occurrence count=1. No human review of this Attachment4 sample."
+      },
+      "human_review_done": false
+    },
+    "semantic_anchor_available": true,
+    "semantic_anchor_scope": "text token offsets only; not verified A/V feature semantics",
+    "media_time_anchor_available": false,
+    "forced_alignment_run_this_audit": false,
+    "audio_start": null,
+    "audio_end": null,
+    "representative_frame_path": null,
+    "final_status": "unresolved",
+    "status_reason": "No traceable original A/V extractor, word/token interval map, or generation manifest for supplied pkl. Existing transcript-match gate failed and no new listening confirmation exists. Readable media PTS alone cannot identify the critical source interval."
+  }
+]

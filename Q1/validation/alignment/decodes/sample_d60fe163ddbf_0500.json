@@ -1,0 +1,407 @@
+{
+  "signature": {
+    "sample_id": "-iRBcNs9oI8$_$8",
+    "audio_sha256": "f084607358d7a2d2a7afa73528bc38259cad4012ab618081d1e26a726a91d420",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_d60fe163ddbf",
+  "started_at": "2026-09-25T14:15:34.297274+00:00",
+  "input_samples": 128416,
+  "transformed_samples": 136416,
+  "transformed_pcm_sha256": "86d41470bb5b606b99e3ef9eea7a3080884f0e235dceb702cbbfb7017f0b78b8",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " ever",
+      "start": 0.0,
+      "end": 0.74,
+      "probability": 0.43196535110473633
+    },
+    {
+      "word": " decide",
+      "start": 0.74,
+      "end": 1.08,
+      "probability": 0.8628113269805908
+    },
+    {
+      "word": " to",
+      "start": 1.08,
+      "end": 1.54,
+      "probability": 0.9978744983673096
+    },
+    {
+      "word": " ask",
+      "start": 1.54,
+      "end": 1.86,
+      "probability": 0.9928989410400391
+    },
+    {
+      "word": " out",
+      "start": 1.86,
+      "end": 2.16,
+      "probability": 0.9814319610595703
+    },
+    {
+      "word": " that",
+      "start": 2.16,
+      "end": 2.5,
+      "probability": 0.9869760870933533
+    },
+    {
+      "word": " special",
+      "start": 2.5,
+      "end": 2.88,
+      "probability": 0.9842637181282043
+    },
+    {
+      "word": " someone.",
+      "start": 2.88,
+      "end": 3.28,
+      "probability": 0.9633381366729736
+    },
+    {
+      "word": " So",
+      "start": 4.14,
+      "end": 4.56,
+      "probability": 0.9649004340171814
+    },
+    {
+      "word": " what",
+      "start": 4.56,
+      "end": 4.7,
+      "probability": 0.8626105189323425
+    },
+    {
+      "word": " is",
+      "start": 4.7,
+      "end": 4.82,
+      "probability": 0.9944391250610352
+    },
+    {
+      "word": " the",
+      "start": 4.82,
+      "end": 4.94,
+      "probability": 0.735230565071106
+    },
+    {
+      "word": " secret",
+      "start": 4.94,
+      "end": 5.24,
+      "probability": 0.995307981967926
+    },
+    {
+      "word": " I'm",
+      "start": 5.24,
+      "end": 5.5,
+      "probability": 0.9818188548088074
+    },
+    {
+      "word": " telling",
+      "start": 5.5,
+      "end": 5.74,
+      "probability": 0.9963343143463135
+    },
+    {
+      "word": " you",
+      "start": 5.74,
+      "end": 5.98,
+      "probability": 0.9976502060890198
+    },
+    {
+      "word": " about?",
+      "start": 5.98,
+      "end": 6.26,
+      "probability": 0.9967761635780334
+    },
+    {
+      "word": " Well,",
+      "start": 6.96,
+      "end": 7.16,
+      "probability": 0.9696159362792969
+    },
+    {
+      "word": " it",
+      "start": 7.5,
+      "end": 7.74,
+      "probability": 0.9831479787826538
+    },
+    {
+      "word": " is",
+      "start": 7.74,
+      "end": 7.94,
+      "probability": 0.9920144081115723
+    },
+    {
+      "word": " the",
+      "start": 7.94,
+      "end": 8.1,
+      "probability": 0.9702860713005066
+    },
+    {
+      "word": " secret...",
+      "start": 8.1,
+      "end": 8.5,
+      "probability": 0.6316141486167908
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 3.28,
+      "text": " ever decide to ask out that special someone.",
+      "avg_logprob": -0.3101887922076618,
+      "compression_ratio": 1.2234042553191489,
+      "no_speech_prob": 0.040534261614084244,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " ever",
+          "start": 0.0,
+          "end": 0.74,
+          "probability": 0.43196535110473633
+        },
+        {
+          "word": " decide",
+          "start": 0.74,
+          "end": 1.08,
+          "probability": 0.8628113269805908
+        },
+        {
+          "word": " to",
+          "start": 1.08,
+          "end": 1.54,
+          "probability": 0.9978744983673096
+        },
+        {
+          "word": " ask",
+          "start": 1.54,
+          "end": 1.86,
+          "probability": 0.9928989410400391
+        },
+        {
+          "word": " out",
+          "start": 1.86,
+          "end": 2.16,
+          "probability": 0.9814319610595703
+        },
+        {
+          "word": " that",
+          "start": 2.16,
+          "end": 2.5,
+          "probability": 0.9869760870933533
+        },
+        {
+          "word": " special",
+          "start": 2.5,
+          "end": 2.88,
+          "probability": 0.9842637181282043
+        },
+        {
+          "word": " someone.",
+          "start": 2.88,
+          "end": 3.28,
+          "probability": 0.9633381366729736
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.14,
+      "end": 6.26,
+      "text": " So what is the secret I'm telling you about?",
+      "avg_logprob": -0.3101887922076618,
+      "compression_ratio": 1.2234042553191489,
+      "no_speech_prob": 0.040534261614084244,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " So",
+          "start": 4.14,
+          "end": 4.56,
+          "probability": 0.9649004340171814
+        },
+        {
+          "word": " what",
+          "start": 4.56,
+          "end": 4.7,
+          "probability": 0.8626105189323425
+        },
+        {
+          "word": " is",
+          "start": 4.7,
+          "end": 4.82,
+          "probability": 0.9944391250610352
+        },
+        {
+          "word": " the",
+          "start": 4.82,
+          "end": 4.94,
+          "probability": 0.735230565071106
+        },
+        {
+          "word": " secret",
+          "start": 4.94,
+          "end": 5.24,
+          "probability": 0.995307981967926
+        },
+        {
+          "word": " I'm",
+          "start": 5.24,
+          "end": 5.5,
+          "probability": 0.9818188548088074
+        },
+        {
+          "word": " telling",
+          "start": 5.5,
+          "end": 5.74,
+          "probability": 0.9963343143463135
+        },
+        {
+          "word": " you",
+          "start": 5.74,
+          "end": 5.98,
+          "probability": 0.9976502060890198
+        },
+        {
+          "word": " about?",
+          "start": 5.98,
+          "end": 6.26,
+          "probability": 0.9967761635780334
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 6.96,
+      "end": 8.5,
+      "text": " Well, it is the secret...",
+      "avg_logprob": -0.3101887922076618,
+      "compression_ratio": 1.2234042553191489,
+      "no_speech_prob": 0.040534261614084244,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Well,",
+          "start": 6.96,
+          "end": 7.16,
+          "probability": 0.9696159362792969
+        },
+        {
+          "word": " it",
+          "start": 7.5,
+          "end": 7.74,
+          "probability": 0.9831479787826538
+        },
+        {
+          "word": " is",
+          "start": 7.74,
+          "end": 7.94,
+          "probability": 0.9920144081115723
+        },
+        {
+          "word": " the",
+          "start": 7.94,
+          "end": 8.1,
+          "probability": 0.9702860713005066
+        },
+        {
+          "word": " secret...",
+          "start": 8.1,
+          "end": 8.5,
+          "probability": 0.6316141486167908
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 22,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.2234042553191489
+  },
+  "text": "ever decide to ask out that special someone. So what is the secret I'm telling you about? Well, it is the secret...",
+  "language_probability": 0.9990437626838684,
+  "vad_intervals": [
+    {
+      "start": 7712,
+      "end": 54752
+    },
+    {
+      "start": 71712,
+      "end": 106976
+    },
+    {
+      "start": 111648,
+      "end": 136416
+    }
+  ],
+  "speech_sec": 6.692,
+  "elapsed_sec": 2.40908,
+  "completed_at": "2026-09-25T14:15:36.706301+00:00"
+}

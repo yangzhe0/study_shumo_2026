@@ -1,0 +1,115 @@
+{
+  "comparison": {
+    "full": {
+      "T_accuracy": 0.5946784615516663,
+      "TAV_accuracy": 0.5948819518089294,
+      "T_minus_TAV_accuracy_pp": -0.020350007980596274,
+      "T_minus_TAV_accuracy_bootstrap_95_pp": [
+        -0.70716324262321,
+        0.6919006817042828
+      ],
+      "T_macro_f1": 0.5597217146810832,
+      "TAV_macro_f1": 0.550230924714651,
+      "T_minus_TAV_macro_f1": 0.009490789966432267,
+      "T_mae": 0.6303409337997437,
+      "TAV_mae": 0.6333962678909302,
+      "T_minus_TAV_mae": -0.003055270528420806,
+      "T_minus_TAV_mae_bootstrap_95": [
+        -0.007053281785920263,
+        0.0008132865652441976
+      ]
+    },
+    "no_cross": {
+      "T_accuracy": 0.598901093006134,
+      "TAV_accuracy": 0.5950345993041992,
+      "T_minus_TAV_accuracy_pp": 0.3866503480821848,
+      "T_minus_TAV_accuracy_bootstrap_95_pp": [
+        -0.19853991921991104,
+        1.012413485441357
+      ],
+      "T_macro_f1": 0.5502421008723365,
+      "TAV_macro_f1": 0.5381353341986451,
+      "T_minus_TAV_macro_f1": 0.012106766673691371,
+      "T_mae": 0.6273149251937866,
+      "TAV_mae": 0.6302079558372498,
+      "T_minus_TAV_mae": -0.0028930767439305782,
+      "T_minus_TAV_mae_bootstrap_95": [
+        -0.006643133773468435,
+        0.0010009925579652188
+      ]
+    },
+    "text_only": {
+      "T_accuracy": 0.5882173180580139,
+      "TAV_accuracy": 0.5882173180580139,
+      "T_minus_TAV_accuracy_pp": 0.0,
+      "T_minus_TAV_accuracy_bootstrap_95_pp": [
+        0.0,
+        0.0
+      ],
+      "T_macro_f1": 0.5420175319795585,
+      "TAV_macro_f1": 0.5420175319795585,
+      "T_minus_TAV_macro_f1": 0.0,
+      "T_mae": 0.6381086111068726,
+      "TAV_mae": 0.6381086111068726,
+      "T_minus_TAV_mae": 0.0,
+      "T_minus_TAV_mae_bootstrap_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "missing_only_cross": {
+      "T_accuracy": 0.5980870723724365,
+      "TAV_accuracy": 0.5941188335418701,
+      "T_minus_TAV_accuracy_pp": 0.39682537317276,
+      "T_minus_TAV_accuracy_bootstrap_95_pp": [
+        -0.1017501114984043,
+        0.9361009113490582
+      ],
+      "T_macro_f1": 0.5481472684693388,
+      "TAV_macro_f1": 0.5368740863524802,
+      "T_minus_TAV_macro_f1": 0.011273182116858571,
+      "T_mae": 0.6269448399543762,
+      "TAV_mae": 0.6319748759269714,
+      "T_minus_TAV_mae": -0.005030113738030195,
+      "T_minus_TAV_mae_bootstrap_95": [
+        -0.008331030770204962,
+        -0.0017667676089331533
+      ]
+    }
+  },
+  "cross_interaction_increment": {
+    "accuracy_difference_in_differences_pp": -0.40700044482946396,
+    "accuracy_bootstrap_95_pp": [
+      -0.8597883419133723,
+      0.040700042445678264
+    ],
+    "mae_difference_in_differences": -0.0001621939882170409,
+    "mae_bootstrap_95": [
+      -0.003624073648825288,
+      0.003316529694711788
+    ]
+  },
+  "missing_only_cross_increment": {
+    "accuracy_difference_in_differences_pp": 0.010175003990298137,
+    "accuracy_bootstrap_95_pp": [
+      -0.48331297002732754,
+      0.47313799150288105
+    ],
+    "mae_difference_in_differences": -0.0021370367612689734,
+    "mae_bootstrap_95": [
+      -0.006965108029544353,
+      0.002633327350486062
+    ]
+  },
+  "scope": "Attachment 2 valid; same text gap, A/V observed in T and masked in TAV",
+  "same_9_positions_and_fractions": true,
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "n_independent_valid_samples": 728,
+  "bootstrap_unit": "sample; seeds and scenarios paired",
+  "test_used": false,
+  "attachment3_used": false
+}

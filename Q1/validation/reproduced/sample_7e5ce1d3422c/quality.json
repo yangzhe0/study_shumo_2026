@@ -1,0 +1,33 @@
+{
+  "sample_id": "-HeZS2-Prhc$_$2",
+  "key": "sample_7e5ce1d3422c",
+  "quality_flag": "Q0",
+  "quality_flags": [
+    "Q0"
+  ],
+  "reasons": [
+    "automatically_consistent_candidate"
+  ],
+  "metrics": {
+    "official_match_ratio": 1.0,
+    "official_normalized_units": 16,
+    "asr_normalized_units": 18,
+    "ordered_matched_units": 16,
+    "extra_asr_units": 2,
+    "mean_asr_word_probability": 0.8520265337493684,
+    "mean_segment_logprob": -0.3382092351498811,
+    "max_compression_ratio": 1.0875,
+    "language": "en",
+    "language_probability": 0.7915773987770081,
+    "vad_speech_sec": 7.794874999999999,
+    "vad_speech_ratio": 0.9563237075774074,
+    "audio_rms": 0.04154397758937909,
+    "audio_peak": 0.3076171875,
+    "clipped_fraction": 0.0,
+    "invalid_asr_word_timestamps": 0,
+    "confident_nonenglish_windows": 0
+  },
+  "manual_status": "pending",
+  "evidence_status": "model_only",
+  "visual_flags": []
+}

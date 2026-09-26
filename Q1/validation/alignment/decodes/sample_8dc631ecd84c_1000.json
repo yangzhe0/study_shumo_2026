@@ -1,0 +1,357 @@
+{
+  "signature": {
+    "sample_id": "-3g5yACwYnA$_$13",
+    "audio_sha256": "64cb6003737d6b272fa34d52f7faf6b050459dcf84d92a4fba8fa9f277bab2c5",
+    "shift_sec": 1.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_8dc631ecd84c",
+  "started_at": "2026-09-25T14:08:40.518105+00:00",
+  "input_samples": 86384,
+  "transformed_samples": 102384,
+  "transformed_pcm_sha256": "860b33c3534461aa85bd2b8b166e2725021d8225d47a40b1e2c265fb2d21e61b",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " As",
+      "start": 0.5800000000000005,
+      "end": 1.1,
+      "probability": 0.2431783378124237
+    },
+    {
+      "word": " that",
+      "start": 1.1,
+      "end": 1.2,
+      "probability": 0.8338249921798706
+    },
+    {
+      "word": " we",
+      "start": 1.2,
+      "end": 1.38,
+      "probability": 0.8944829702377319
+    },
+    {
+      "word": " do,",
+      "start": 1.38,
+      "end": 1.58,
+      "probability": 0.9943601489067078
+    },
+    {
+      "word": " they've",
+      "start": 2.18,
+      "end": 2.6,
+      "probability": 0.9332100749015808
+    },
+    {
+      "word": " been",
+      "start": 2.6,
+      "end": 2.68,
+      "probability": 0.9882825016975403
+    },
+    {
+      "word": " able",
+      "start": 2.68,
+      "end": 2.86,
+      "probability": 0.9986802935600281
+    },
+    {
+      "word": " to",
+      "start": 2.86,
+      "end": 3.02,
+      "probability": 0.9974005222320557
+    },
+    {
+      "word": " find",
+      "start": 3.02,
+      "end": 3.32,
+      "probability": 0.9962213039398193
+    },
+    {
+      "word": " solutions",
+      "start": 3.32,
+      "end": 3.8,
+      "probability": 0.9952327609062195
+    },
+    {
+      "word": " or",
+      "start": 3.8,
+      "end": 4.1,
+      "probability": 0.2843555212020874
+    },
+    {
+      "word": " at",
+      "start": 4.1,
+      "end": 4.26,
+      "probability": 0.9538760185241699
+    },
+    {
+      "word": " least",
+      "start": 4.26,
+      "end": 4.34,
+      "probability": 0.9946038126945496
+    },
+    {
+      "word": " bring",
+      "start": 4.34,
+      "end": 4.62,
+      "probability": 0.9960301518440247
+    },
+    {
+      "word": " some",
+      "start": 4.62,
+      "end": 4.94,
+      "probability": 0.9921626448631287
+    },
+    {
+      "word": " answers",
+      "start": 4.94,
+      "end": 5.2,
+      "probability": 0.8822067975997925
+    },
+    {
+      "word": " or",
+      "start": 5.2,
+      "end": 5.34,
+      "probability": 0.09901838004589081
+    },
+    {
+      "word": " so",
+      "start": 5.34,
+      "end": 5.46,
+      "probability": 0.42147213220596313
+    },
+    {
+      "word": " table.",
+      "start": 5.46,
+      "end": 5.8,
+      "probability": 0.47480279207229614
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.5800000000000005,
+      "end": 5.2,
+      "text": " As that we do, they've been able to find solutions or at least bring some answers",
+      "avg_logprob": -0.33362214267253876,
+      "compression_ratio": 1.0384615384615385,
+      "no_speech_prob": 0.06150436028838158,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " As",
+          "start": 0.5800000000000005,
+          "end": 1.1,
+          "probability": 0.2431783378124237
+        },
+        {
+          "word": " that",
+          "start": 1.1,
+          "end": 1.2,
+          "probability": 0.8338249921798706
+        },
+        {
+          "word": " we",
+          "start": 1.2,
+          "end": 1.38,
+          "probability": 0.8944829702377319
+        },
+        {
+          "word": " do,",
+          "start": 1.38,
+          "end": 1.58,
+          "probability": 0.9943601489067078
+        },
+        {
+          "word": " they've",
+          "start": 2.18,
+          "end": 2.6,
+          "probability": 0.9332100749015808
+        },
+        {
+          "word": " been",
+          "start": 2.6,
+          "end": 2.68,
+          "probability": 0.9882825016975403
+        },
+        {
+          "word": " able",
+          "start": 2.68,
+          "end": 2.86,
+          "probability": 0.9986802935600281
+        },
+        {
+          "word": " to",
+          "start": 2.86,
+          "end": 3.02,
+          "probability": 0.9974005222320557
+        },
+        {
+          "word": " find",
+          "start": 3.02,
+          "end": 3.32,
+          "probability": 0.9962213039398193
+        },
+        {
+          "word": " solutions",
+          "start": 3.32,
+          "end": 3.8,
+          "probability": 0.9952327609062195
+        },
+        {
+          "word": " or",
+          "start": 3.8,
+          "end": 4.1,
+          "probability": 0.2843555212020874
+        },
+        {
+          "word": " at",
+          "start": 4.1,
+          "end": 4.26,
+          "probability": 0.9538760185241699
+        },
+        {
+          "word": " least",
+          "start": 4.26,
+          "end": 4.34,
+          "probability": 0.9946038126945496
+        },
+        {
+          "word": " bring",
+          "start": 4.34,
+          "end": 4.62,
+          "probability": 0.9960301518440247
+        },
+        {
+          "word": " some",
+          "start": 4.62,
+          "end": 4.94,
+          "probability": 0.9921626448631287
+        },
+        {
+          "word": " answers",
+          "start": 4.94,
+          "end": 5.2,
+          "probability": 0.8822067975997925
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.2,
+      "end": 5.8,
+      "text": " or so table.",
+      "avg_logprob": -1.0922643797738212,
+      "compression_ratio": 0.6,
+      "no_speech_prob": 0.11281924694776535,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " or",
+          "start": 5.2,
+          "end": 5.34,
+          "probability": 0.09901838004589081
+        },
+        {
+          "word": " so",
+          "start": 5.34,
+          "end": 5.46,
+          "probability": 0.42147213220596313
+        },
+        {
+          "word": " table.",
+          "start": 5.46,
+          "end": 5.8,
+          "probability": 0.47480279207229614
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": false,
+  "quality": {
+    "accepted": false,
+    "reasons": [
+      "low_segment_log_probability"
+    ],
+    "repetition": null,
+    "word_count": 19,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.0384615384615385
+  },
+  "text": "As that we do, they've been able to find solutions or at least bring some answers or so table.",
+  "language_probability": 0.9908090829849243,
+  "vad_intervals": [
+    {
+      "start": 15392,
+      "end": 30176
+    },
+    {
+      "start": 33824,
+      "end": 97248
+    }
+  ],
+  "speech_sec": 4.888,
+  "elapsed_sec": 1.76806,
+  "completed_at": "2026-09-25T14:08:42.286281+00:00"
+}

@@ -1,0 +1,39 @@
+% Two presentation variants share one scientific manuscript.
+\geometry{a4paper,top=30mm,bottom=25mm,left=22.5mm,right=22.5mm,footskip=7.5mm}
+\ifSubmissionLayout
+  \def\BodyBaseline{14.4bp}
+\else
+  \def\BodyBaseline{19.87bp}
+\fi
+\makeatletter
+\renewcommand\normalsize{\@setfontsize\normalsize{12bp}{\BodyBaseline}%
+  \abovedisplayskip 9bp plus 2bp minus 2bp
+  \belowdisplayskip 9bp plus 2bp minus 2bp
+  \abovedisplayshortskip 3bp plus 2bp
+  \belowdisplayshortskip 6bp plus 2bp minus 2bp}
+\renewcommand\section{\@startsection{section}{1}{\z@}%
+  {18bp plus 3bp minus 2bp}{10bp plus 2bp}%
+  {\normalfont\heiti\bfseries\fontsize{14bp}{20bp}\selectfont\centering}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
+  {12bp plus 2bp minus 1bp}{6bp plus 1bp}%
+  {\normalfont\songti\normalsize\bfseries}}
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{\z@}%
+  {9bp plus 2bp minus 1bp}{4bp plus 1bp}%
+  {\normalfont\songti\normalsize\bfseries}}
+\ifSubmissionLayout
+\renewcommand{\maketitle}{\clearpage\setcounter{page}{1}\thispagestyle{plain}%
+  \pdfbookmark[1]{题目与摘要}{title}%
+  \begin{center}{\heiti\bfseries\fontsize{16bp}{22bp}\selectfont\@title\par}\end{center}\vspace{8bp}}
+\hypersetup{pdfauthor={}}
+\fi
+\makeatother
+\AtBeginDocument{\normalsize\setlength{\parindent}{24bp}\setlength{\parskip}{3.6bp}\raggedbottom}
+\renewenvironment{abstract}{\begin{center}\songti\normalsize\bfseries 摘\quad 要\end{center}\par}{\par}
+\renewcommand{\keywords}[1]{\par\vspace{6bp}\noindent{\songti\normalsize\bfseries 关键词：}#1\par}
+\counterwithin{figure}{section}
+\counterwithin{table}{section}
+\numberwithin{equation}{section}
+\captionsetup{font=normalsize,labelfont=normalfont,skip=6bp}
+\renewcommand{\cftsecfont}{\songti\normalsize\bfseries}
+\renewcommand{\cftsubsecfont}{\songti\normalsize}
+\renewcommand{\cftsubsubsecfont}{\songti\normalsize}

@@ -1,0 +1,163 @@
+{
+  "signature": {
+    "sample_id": "-ri04Z7vwnc$_$2",
+    "audio_sha256": "e6f3259bb37bde9d07d74cb1b4ca23497e39ddb9e2aa514c17e28010ed81f0a2",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_f588d0bb7f99",
+  "started_at": "2026-09-25T14:19:14.699079+00:00",
+  "input_samples": 94614,
+  "transformed_samples": 98614,
+  "transformed_pcm_sha256": "97a16e8da66042ba63bd29a7ac170e64c0639e8669feaba9080aec315aafa9a7",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " Hi,",
+      "start": 3.8999999999999995,
+      "end": 4.62,
+      "probability": 0.5373478531837463
+    },
+    {
+      "word": " I",
+      "start": 5.06,
+      "end": 5.16,
+      "probability": 0.7761377096176147
+    },
+    {
+      "word": " am",
+      "start": 5.16,
+      "end": 5.26,
+      "probability": 0.6337759494781494
+    },
+    {
+      "word": " Ajanta",
+      "start": 5.26,
+      "end": 5.62,
+      "probability": 0.695793867111206
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 3.8999999999999995,
+      "end": 5.62,
+      "text": " Hi, I am Ajanta",
+      "avg_logprob": -0.7065841886732314,
+      "compression_ratio": 0.6521739130434783,
+      "no_speech_prob": 0.13487586379051208,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Hi,",
+          "start": 3.8999999999999995,
+          "end": 4.62,
+          "probability": 0.5373478531837463
+        },
+        {
+          "word": " I",
+          "start": 5.06,
+          "end": 5.16,
+          "probability": 0.7761377096176147
+        },
+        {
+          "word": " am",
+          "start": 5.16,
+          "end": 5.26,
+          "probability": 0.6337759494781494
+        },
+        {
+          "word": " Ajanta",
+          "start": 5.26,
+          "end": 5.62,
+          "probability": 0.695793867111206
+        }
+      ]
+    }
+  ],
+  "language": "hi",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 4,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 0.6521739130434783
+  },
+  "text": "Hi, I am Ajanta",
+  "language_probability": 0.4818382263183594,
+  "vad_intervals": [
+    {
+      "start": 72224,
+      "end": 77280
+    },
+    {
+      "start": 80928,
+      "end": 93664
+    }
+  ],
+  "speech_sec": 1.112,
+  "elapsed_sec": 1.9008,
+  "completed_at": "2026-09-25T14:19:16.600057+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": "q1-source-manifest/2.0",
+  "path_base": "Artifact root: the directory containing config/delivery_revision.json",
+  "source_path_policy": "source_path is a preserved historical locator; it is not required to exist in the current artifact",
+  "empty_path_policy": "Only explicitly external media/native inputs have empty current paths; feature_path must always exist",
+  "fields": {
+    "sample_id": "Official video_id and clip_id identity; unique, ordered as summary_100.csv",
+    "key": "Unique sample directory key",
+    "source_path": "Historical original source location, retained verbatim for provenance",
+    "source_sha256": "SHA-256 of original video bytes",
+    "feature_sha256": "SHA-256 of the currently delivered compact features.npz bytes",
+    "native_feature_sha256": "SHA-256 of native extraction features.npz bytes",
+    "original_full_feature_sha256": "Historical full NPZ hash before compact text storage; compared to metadata, not reconstructed ZIP bytes",
+    "source_availability": "bundled for project; external_official_input for submission",
+    "current_source_path": "Current root-relative video path when bundled; empty when external",
+    "feature_path": "Current root-relative final NPZ path, required in both layouts",
+    "native_feature_availability": "bundled for project; external_native_cache for submission",
+    "native_feature_path": "Current root-relative native NPZ path when bundled; empty when external"
+  }
+}

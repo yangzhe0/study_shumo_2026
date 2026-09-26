@@ -1,0 +1,235 @@
+{
+  "signature": {
+    "sample_id": "-s9qJ7ATP7w$_$1",
+    "audio_sha256": "4df5192baaf778031e6220053c7834c63b75c9fd676322b488b2cfac7bbf27c7",
+    "shift_sec": 1.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_8ae9d60691c2",
+  "started_at": "2026-09-25T14:19:26.770122+00:00",
+  "input_samples": 74301,
+  "transformed_samples": 90301,
+  "transformed_pcm_sha256": "e9b8a5a8c4659588c11510e98ab683b67cb2a51fb764f6219ada6a3694edd4d3",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " The",
+      "start": 1.680000000000001,
+      "end": 2.1600000000000006,
+      "probability": 0.79133540391922
+    },
+    {
+      "word": " hardest",
+      "start": 2.1600000000000006,
+      "end": 2.64,
+      "probability": 0.9265725612640381
+    },
+    {
+      "word": " thing",
+      "start": 2.64,
+      "end": 2.88,
+      "probability": 0.9979799389839172
+    },
+    {
+      "word": " in",
+      "start": 2.88,
+      "end": 2.98,
+      "probability": 0.8167862296104431
+    },
+    {
+      "word": " life",
+      "start": 2.98,
+      "end": 3.1,
+      "probability": 0.995979905128479
+    },
+    {
+      "word": " to",
+      "start": 3.1,
+      "end": 3.26,
+      "probability": 0.9887418150901794
+    },
+    {
+      "word": " learn",
+      "start": 3.26,
+      "end": 3.5,
+      "probability": 0.996541440486908
+    },
+    {
+      "word": " is",
+      "start": 3.5,
+      "end": 4.16,
+      "probability": 0.8941864371299744
+    },
+    {
+      "word": " to",
+      "start": 4.16,
+      "end": 4.32,
+      "probability": 0.9976403713226318
+    },
+    {
+      "word": " lose.",
+      "start": 4.32,
+      "end": 4.56,
+      "probability": 0.9822710752487183
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.680000000000001,
+      "end": 4.56,
+      "text": " The hardest thing in life to learn is to lose.",
+      "avg_logprob": -0.3568401698555265,
+      "compression_ratio": 0.92,
+      "no_speech_prob": 0.13492393493652344,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " The",
+          "start": 1.680000000000001,
+          "end": 2.1600000000000006,
+          "probability": 0.79133540391922
+        },
+        {
+          "word": " hardest",
+          "start": 2.1600000000000006,
+          "end": 2.64,
+          "probability": 0.9265725612640381
+        },
+        {
+          "word": " thing",
+          "start": 2.64,
+          "end": 2.88,
+          "probability": 0.9979799389839172
+        },
+        {
+          "word": " in",
+          "start": 2.88,
+          "end": 2.98,
+          "probability": 0.8167862296104431
+        },
+        {
+          "word": " life",
+          "start": 2.98,
+          "end": 3.1,
+          "probability": 0.995979905128479
+        },
+        {
+          "word": " to",
+          "start": 3.1,
+          "end": 3.26,
+          "probability": 0.9887418150901794
+        },
+        {
+          "word": " learn",
+          "start": 3.26,
+          "end": 3.5,
+          "probability": 0.996541440486908
+        },
+        {
+          "word": " is",
+          "start": 3.5,
+          "end": 4.16,
+          "probability": 0.8941864371299744
+        },
+        {
+          "word": " to",
+          "start": 4.16,
+          "end": 4.32,
+          "probability": 0.9976403713226318
+        },
+        {
+          "word": " lose.",
+          "start": 4.32,
+          "end": 4.56,
+          "probability": 0.9822710752487183
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 10,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 0.92
+  },
+  "text": "The hardest thing in life to learn is to lose.",
+  "language_probability": 0.9753293991088867,
+  "vad_intervals": [
+    {
+      "start": 24096,
+      "end": 59872
+    },
+    {
+      "start": 65056,
+      "end": 90301
+    }
+  ],
+  "speech_sec": 3.8138125,
+  "elapsed_sec": 1.85315,
+  "completed_at": "2026-09-25T14:19:28.623365+00:00"
+}

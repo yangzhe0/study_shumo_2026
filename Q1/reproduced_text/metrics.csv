@@ -1,0 +1,4 @@
+﻿variant,samples,changed_samples,changed_percent,total_tokens,removed_tokens,mapped_tokens,common_tokens,mapping_percent,affected_mean_cosine,affected_mean_relative_l2
+A,100,0,0,2517,0,2051,2051,100.0,,
+B,100,1,1,2511,6,2051,2051,100.0,0.8344412649709725,0.5684988444188187
+C,100,4,4,2507,10,2051,2051,100.0,0.9161579839488438,0.40400334818991684

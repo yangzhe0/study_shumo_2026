@@ -1,0 +1,607 @@
+{
+  "signature": {
+    "sample_id": "-THoVjtIkeU$_$12",
+    "audio_sha256": "9198354474f9aa2991e18b6e7325577af6b82ae382cd09082d02ece007f230b8",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_6f2c9db49ae0",
+  "started_at": "2026-09-25T14:13:38.626519+00:00",
+  "input_samples": 236880,
+  "transformed_samples": 236880,
+  "transformed_pcm_sha256": "4619fa4691041ba1ef6861d679dea60bf0f43616397a051ffcb2510c3e3a156c",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " whatever",
+      "start": 1.2800000000000005,
+      "end": 1.8,
+      "probability": 0.3160286545753479
+    },
+    {
+      "word": " we",
+      "start": 1.8,
+      "end": 2.08,
+      "probability": 0.9815969467163086
+    },
+    {
+      "word": " turn",
+      "start": 2.08,
+      "end": 2.24,
+      "probability": 0.982401430606842
+    },
+    {
+      "word": " our",
+      "start": 2.24,
+      "end": 2.42,
+      "probability": 0.9888255000114441
+    },
+    {
+      "word": " attention",
+      "start": 2.42,
+      "end": 2.66,
+      "probability": 0.9990885257720947
+    },
+    {
+      "word": " to",
+      "start": 2.66,
+      "end": 3.06,
+      "probability": 0.9948546886444092
+    },
+    {
+      "word": " is",
+      "start": 3.06,
+      "end": 3.3,
+      "probability": 0.9655159115791321
+    },
+    {
+      "word": " what",
+      "start": 3.3,
+      "end": 3.44,
+      "probability": 0.9961470365524292
+    },
+    {
+      "word": " grows.",
+      "start": 3.44,
+      "end": 3.7,
+      "probability": 0.994964599609375
+    },
+    {
+      "word": " And",
+      "start": 4.38,
+      "end": 4.44,
+      "probability": 0.8933643102645874
+    },
+    {
+      "word": " so",
+      "start": 4.44,
+      "end": 4.64,
+      "probability": 0.9923350214958191
+    },
+    {
+      "word": " if",
+      "start": 4.64,
+      "end": 4.8,
+      "probability": 0.8844419121742249
+    },
+    {
+      "word": " we",
+      "start": 4.8,
+      "end": 4.96,
+      "probability": 0.9985162615776062
+    },
+    {
+      "word": " believe",
+      "start": 4.96,
+      "end": 5.32,
+      "probability": 0.9971108436584473
+    },
+    {
+      "word": " that",
+      "start": 5.32,
+      "end": 5.72,
+      "probability": 0.9885371923446655
+    },
+    {
+      "word": " anything",
+      "start": 5.72,
+      "end": 6.02,
+      "probability": 0.9976711869239807
+    },
+    {
+      "word": " is",
+      "start": 6.02,
+      "end": 6.22,
+      "probability": 0.9909040331840515
+    },
+    {
+      "word": " possible,",
+      "start": 6.22,
+      "end": 6.66,
+      "probability": 0.9993184804916382
+    },
+    {
+      "word": " if",
+      "start": 6.66,
+      "end": 6.84,
+      "probability": 0.986367404460907
+    },
+    {
+      "word": " we",
+      "start": 6.84,
+      "end": 7.06,
+      "probability": 0.9983135461807251
+    },
+    {
+      "word": " believe",
+      "start": 7.06,
+      "end": 7.9,
+      "probability": 0.9963476061820984
+    },
+    {
+      "word": " that",
+      "start": 7.9,
+      "end": 8.7,
+      "probability": 0.9884020686149597
+    },
+    {
+      "word": " social",
+      "start": 8.7,
+      "end": 9.6,
+      "probability": 0.9519694447517395
+    },
+    {
+      "word": " justice",
+      "start": 9.6,
+      "end": 10.02,
+      "probability": 0.9996187686920166
+    },
+    {
+      "word": " can",
+      "start": 10.02,
+      "end": 10.28,
+      "probability": 0.9953268766403198
+    },
+    {
+      "word": " be",
+      "start": 10.28,
+      "end": 10.5,
+      "probability": 0.9978589415550232
+    },
+    {
+      "word": " achieved",
+      "start": 10.5,
+      "end": 10.9,
+      "probability": 0.999383807182312
+    },
+    {
+      "word": " and",
+      "start": 10.9,
+      "end": 11.04,
+      "probability": 0.4429108500480652
+    },
+    {
+      "word": " if",
+      "start": 11.04,
+      "end": 11.16,
+      "probability": 0.9963155388832092
+    },
+    {
+      "word": " we",
+      "start": 11.16,
+      "end": 11.26,
+      "probability": 0.9985204339027405
+    },
+    {
+      "word": " believe",
+      "start": 11.26,
+      "end": 11.62,
+      "probability": 0.9964523315429688
+    },
+    {
+      "word": " in",
+      "start": 11.62,
+      "end": 11.98,
+      "probability": 0.9967764019966125
+    },
+    {
+      "word": " youth",
+      "start": 11.98,
+      "end": 12.4,
+      "probability": 0.9928268790245056
+    },
+    {
+      "word": " they",
+      "start": 12.4,
+      "end": 13.2,
+      "probability": 0.346561461687088
+    },
+    {
+      "word": " will",
+      "start": 13.2,
+      "end": 13.3,
+      "probability": 0.9844030141830444
+    },
+    {
+      "word": " believe",
+      "start": 13.3,
+      "end": 13.52,
+      "probability": 0.9914815425872803
+    },
+    {
+      "word": " in",
+      "start": 13.52,
+      "end": 13.66,
+      "probability": 0.997177004814148
+    },
+    {
+      "word": " themselves",
+      "start": 13.66,
+      "end": 13.96,
+      "probability": 0.9986125230789185
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.2800000000000005,
+      "end": 3.7,
+      "text": " whatever we turn our attention to is what grows.",
+      "avg_logprob": -0.22973028980955787,
+      "compression_ratio": 1.6141732283464567,
+      "no_speech_prob": 0.061413269490003586,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " whatever",
+          "start": 1.2800000000000005,
+          "end": 1.8,
+          "probability": 0.3160286545753479
+        },
+        {
+          "word": " we",
+          "start": 1.8,
+          "end": 2.08,
+          "probability": 0.9815969467163086
+        },
+        {
+          "word": " turn",
+          "start": 2.08,
+          "end": 2.24,
+          "probability": 0.982401430606842
+        },
+        {
+          "word": " our",
+          "start": 2.24,
+          "end": 2.42,
+          "probability": 0.9888255000114441
+        },
+        {
+          "word": " attention",
+          "start": 2.42,
+          "end": 2.66,
+          "probability": 0.9990885257720947
+        },
+        {
+          "word": " to",
+          "start": 2.66,
+          "end": 3.06,
+          "probability": 0.9948546886444092
+        },
+        {
+          "word": " is",
+          "start": 3.06,
+          "end": 3.3,
+          "probability": 0.9655159115791321
+        },
+        {
+          "word": " what",
+          "start": 3.3,
+          "end": 3.44,
+          "probability": 0.9961470365524292
+        },
+        {
+          "word": " grows.",
+          "start": 3.44,
+          "end": 3.7,
+          "probability": 0.994964599609375
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.38,
+      "end": 6.66,
+      "text": " And so if we believe that anything is possible,",
+      "avg_logprob": -0.22973028980955787,
+      "compression_ratio": 1.6141732283464567,
+      "no_speech_prob": 0.061413269490003586,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " And",
+          "start": 4.38,
+          "end": 4.44,
+          "probability": 0.8933643102645874
+        },
+        {
+          "word": " so",
+          "start": 4.44,
+          "end": 4.64,
+          "probability": 0.9923350214958191
+        },
+        {
+          "word": " if",
+          "start": 4.64,
+          "end": 4.8,
+          "probability": 0.8844419121742249
+        },
+        {
+          "word": " we",
+          "start": 4.8,
+          "end": 4.96,
+          "probability": 0.9985162615776062
+        },
+        {
+          "word": " believe",
+          "start": 4.96,
+          "end": 5.32,
+          "probability": 0.9971108436584473
+        },
+        {
+          "word": " that",
+          "start": 5.32,
+          "end": 5.72,
+          "probability": 0.9885371923446655
+        },
+        {
+          "word": " anything",
+          "start": 5.72,
+          "end": 6.02,
+          "probability": 0.9976711869239807
+        },
+        {
+          "word": " is",
+          "start": 6.02,
+          "end": 6.22,
+          "probability": 0.9909040331840515
+        },
+        {
+          "word": " possible,",
+          "start": 6.22,
+          "end": 6.66,
+          "probability": 0.9993184804916382
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 6.66,
+      "end": 10.9,
+      "text": " if we believe that social justice can be achieved",
+      "avg_logprob": -0.22973028980955787,
+      "compression_ratio": 1.6141732283464567,
+      "no_speech_prob": 0.061413269490003586,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " if",
+          "start": 6.66,
+          "end": 6.84,
+          "probability": 0.986367404460907
+        },
+        {
+          "word": " we",
+          "start": 6.84,
+          "end": 7.06,
+          "probability": 0.9983135461807251
+        },
+        {
+          "word": " believe",
+          "start": 7.06,
+          "end": 7.9,
+          "probability": 0.9963476061820984
+        },
+        {
+          "word": " that",
+          "start": 7.9,
+          "end": 8.7,
+          "probability": 0.9884020686149597
+        },
+        {
+          "word": " social",
+          "start": 8.7,
+          "end": 9.6,
+          "probability": 0.9519694447517395
+        },
+        {
+          "word": " justice",
+          "start": 9.6,
+          "end": 10.02,
+          "probability": 0.9996187686920166
+        },
+        {
+          "word": " can",
+          "start": 10.02,
+          "end": 10.28,
+          "probability": 0.9953268766403198
+        },
+        {
+          "word": " be",
+          "start": 10.28,
+          "end": 10.5,
+          "probability": 0.9978589415550232
+        },
+        {
+          "word": " achieved",
+          "start": 10.5,
+          "end": 10.9,
+          "probability": 0.999383807182312
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 10.9,
+      "end": 13.96,
+      "text": " and if we believe in youth they will believe in themselves",
+      "avg_logprob": -0.22973028980955787,
+      "compression_ratio": 1.6141732283464567,
+      "no_speech_prob": 0.061413269490003586,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " and",
+          "start": 10.9,
+          "end": 11.04,
+          "probability": 0.4429108500480652
+        },
+        {
+          "word": " if",
+          "start": 11.04,
+          "end": 11.16,
+          "probability": 0.9963155388832092
+        },
+        {
+          "word": " we",
+          "start": 11.16,
+          "end": 11.26,
+          "probability": 0.9985204339027405
+        },
+        {
+          "word": " believe",
+          "start": 11.26,
+          "end": 11.62,
+          "probability": 0.9964523315429688
+        },
+        {
+          "word": " in",
+          "start": 11.62,
+          "end": 11.98,
+          "probability": 0.9967764019966125
+        },
+        {
+          "word": " youth",
+          "start": 11.98,
+          "end": 12.4,
+          "probability": 0.9928268790245056
+        },
+        {
+          "word": " they",
+          "start": 12.4,
+          "end": 13.2,
+          "probability": 0.346561461687088
+        },
+        {
+          "word": " will",
+          "start": 13.2,
+          "end": 13.3,
+          "probability": 0.9844030141830444
+        },
+        {
+          "word": " believe",
+          "start": 13.3,
+          "end": 13.52,
+          "probability": 0.9914815425872803
+        },
+        {
+          "word": " in",
+          "start": 13.52,
+          "end": 13.66,
+          "probability": 0.997177004814148
+        },
+        {
+          "word": " themselves",
+          "start": 13.66,
+          "end": 13.96,
+          "probability": 0.9986125230789185
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 38,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.6141732283464567
+  },
+  "text": "whatever we turn our attention to is what grows. And so if we believe that anything is possible, if we believe that social justice can be achieved and if we believe in youth they will believe in themselves",
+  "language_probability": 0.9901843070983887,
+  "vad_intervals": [
+    {
+      "start": 0,
+      "end": 16864
+    },
+    {
+      "start": 25120,
+      "end": 229856
+    }
+  ],
+  "speech_sec": 13.85,
+  "elapsed_sec": 1.79808,
+  "completed_at": "2026-09-25T14:13:40.424511+00:00"
+}

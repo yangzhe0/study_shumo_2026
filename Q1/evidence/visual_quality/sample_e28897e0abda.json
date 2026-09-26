@@ -1,0 +1,24 @@
+{
+  "sample_id": "-yRb-Jum7EQ$_$5",
+  "key": "sample_e28897e0abda",
+  "signature": {
+    "source_sha256": "6d6145293cf84d1fc8324dfa8d39465e2d7fc07affb67ff68deeabf6e3c410d9",
+    "config": {
+      "sampling": "all_native_decoded_frames_with_original_PTS",
+      "feature": "468_landmarks_centered_and_scaled_per_frame",
+      "blur_laplacian_variance_min": 4.0,
+      "brightness_min": 8.0,
+      "brightness_max": 247.0,
+      "quality_proxy_resolution": [
+        160,
+        90
+      ],
+      "threshold_status": "global_frame_proxies_not_calibrated_face_occlusion_detection"
+    },
+    "code_sha256": "055fe2cf7ef1365c59a044f222cf13cbf69f0669894659f020fa3c0b0a40e961"
+  },
+  "native_frame_count": 394,
+  "quality_pass_count": 394,
+  "npz_sha256": "cde66479fabf19898ab1616dd052135b062bd1f58ce88708f3df5eadb21b4de9",
+  "note": "global-frame proxy; not face confidence, identity or occlusion truth"
+}

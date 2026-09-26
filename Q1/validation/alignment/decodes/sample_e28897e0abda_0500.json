@@ -1,0 +1,423 @@
+{
+  "signature": {
+    "sample_id": "-yRb-Jum7EQ$_$5",
+    "audio_sha256": "9f766a81f9f0da084e09e41ee561565cf135dc401ddf74f0bfcb992df86cb33f",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_e28897e0abda",
+  "started_at": "2026-09-25T14:21:21.234563+00:00",
+  "input_samples": 208704,
+  "transformed_samples": 216704,
+  "transformed_pcm_sha256": "5563f1a956ff46f524ffd64f65eeb1699bfdfc85a68eba5f3b8432e45c2f366a",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " תמול",
+      "start": 0.0,
+      "end": 0.76,
+      "probability": 0.5346832325061163
+    },
+    {
+      "word": " אליהיו",
+      "start": 0.76,
+      "end": 1.46,
+      "probability": 0.5014310876528422
+    },
+    {
+      "word": " גודמן",
+      "start": 1.46,
+      "end": 1.88,
+      "probability": 0.8186238606770834
+    },
+    {
+      "word": " זכרונל",
+      "start": 1.88,
+      "end": 3.64,
+      "probability": 0.6002419173717499
+    },
+    {
+      "word": " ורחה,",
+      "start": 3.64,
+      "end": 4.1,
+      "probability": 0.6516181901097298
+    },
+    {
+      "word": " עיבד",
+      "start": 4.22,
+      "end": 4.4,
+      "probability": 0.6923615746200085
+    },
+    {
+      "word": " את",
+      "start": 4.4,
+      "end": 4.56,
+      "probability": 0.7928582429885864
+    },
+    {
+      "word": " חייו",
+      "start": 4.56,
+      "end": 5.02,
+      "probability": 0.6752263605594635
+    },
+    {
+      "word": " במעלך",
+      "start": 5.02,
+      "end": 6.0,
+      "probability": 0.72172412276268
+    },
+    {
+      "word": " של",
+      "start": 6.0,
+      "end": 6.2,
+      "probability": 0.9408622980117798
+    },
+    {
+      "word": " התקפה",
+      "start": 6.2,
+      "end": 6.72,
+      "probability": 0.7051011621952057
+    },
+    {
+      "word": " נוספת",
+      "start": 6.72,
+      "end": 7.36,
+      "probability": 0.8378057032823563
+    },
+    {
+      "word": " והפעם",
+      "start": 7.36,
+      "end": 8.36,
+      "probability": 0.7829524775346121
+    },
+    {
+      "word": " לא",
+      "start": 8.36,
+      "end": 8.54,
+      "probability": 0.9297069311141968
+    },
+    {
+      "word": " של",
+      "start": 8.54,
+      "end": 8.76,
+      "probability": 0.8899524211883545
+    },
+    {
+      "word": " תלמידי",
+      "start": 8.76,
+      "end": 9.42,
+      "probability": 0.9164062738418579
+    },
+    {
+      "word": " הטרור,",
+      "start": 9.42,
+      "end": 9.82,
+      "probability": 0.6582561507821083
+    },
+    {
+      "word": " אלא",
+      "start": 9.94,
+      "end": 10.04,
+      "probability": 0.41956351697444916
+    },
+    {
+      "word": " של",
+      "start": 10.04,
+      "end": 10.24,
+      "probability": 0.989191472530365
+    },
+    {
+      "word": " מחנחי",
+      "start": 10.24,
+      "end": 10.82,
+      "probability": 0.7449241355061531
+    },
+    {
+      "word": " הטרור",
+      "start": 10.82,
+      "end": 11.18,
+      "probability": 0.9816440492868423
+    },
+    {
+      "word": " של",
+      "start": 11.18,
+      "end": 11.38,
+      "probability": 0.8997376561164856
+    },
+    {
+      "word": " מורף",
+      "start": 11.38,
+      "end": 11.74,
+      "probability": 0.7970892985661825
+    },
+    {
+      "word": " הלסטים",
+      "start": 11.74,
+      "end": 12.18,
+      "probability": 0.7290793120861053
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 7.36,
+      "text": " תמול אליהיו גודמן זכרונל ורחה, עיבד את חייו במעלך של התקפה נוספת",
+      "avg_logprob": -0.4549999676644802,
+      "compression_ratio": 1.651851851851852,
+      "no_speech_prob": 0.05225704237818718,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " תמול",
+          "start": 0.0,
+          "end": 0.76,
+          "probability": 0.5346832325061163
+        },
+        {
+          "word": " אליהיו",
+          "start": 0.76,
+          "end": 1.46,
+          "probability": 0.5014310876528422
+        },
+        {
+          "word": " גודמן",
+          "start": 1.46,
+          "end": 1.88,
+          "probability": 0.8186238606770834
+        },
+        {
+          "word": " זכרונל",
+          "start": 1.88,
+          "end": 3.64,
+          "probability": 0.6002419173717499
+        },
+        {
+          "word": " ורחה,",
+          "start": 3.64,
+          "end": 4.1,
+          "probability": 0.6516181901097298
+        },
+        {
+          "word": " עיבד",
+          "start": 4.22,
+          "end": 4.4,
+          "probability": 0.6923615746200085
+        },
+        {
+          "word": " את",
+          "start": 4.4,
+          "end": 4.56,
+          "probability": 0.7928582429885864
+        },
+        {
+          "word": " חייו",
+          "start": 4.56,
+          "end": 5.02,
+          "probability": 0.6752263605594635
+        },
+        {
+          "word": " במעלך",
+          "start": 5.02,
+          "end": 6.0,
+          "probability": 0.72172412276268
+        },
+        {
+          "word": " של",
+          "start": 6.0,
+          "end": 6.2,
+          "probability": 0.9408622980117798
+        },
+        {
+          "word": " התקפה",
+          "start": 6.2,
+          "end": 6.72,
+          "probability": 0.7051011621952057
+        },
+        {
+          "word": " נוספת",
+          "start": 6.72,
+          "end": 7.36,
+          "probability": 0.8378057032823563
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7.36,
+      "end": 12.18,
+      "text": " והפעם לא של תלמידי הטרור, אלא של מחנחי הטרור של מורף הלסטים",
+      "avg_logprob": -0.4549999676644802,
+      "compression_ratio": 1.651851851851852,
+      "no_speech_prob": 0.05225704237818718,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " והפעם",
+          "start": 7.36,
+          "end": 8.36,
+          "probability": 0.7829524775346121
+        },
+        {
+          "word": " לא",
+          "start": 8.36,
+          "end": 8.54,
+          "probability": 0.9297069311141968
+        },
+        {
+          "word": " של",
+          "start": 8.54,
+          "end": 8.76,
+          "probability": 0.8899524211883545
+        },
+        {
+          "word": " תלמידי",
+          "start": 8.76,
+          "end": 9.42,
+          "probability": 0.9164062738418579
+        },
+        {
+          "word": " הטרור,",
+          "start": 9.42,
+          "end": 9.82,
+          "probability": 0.6582561507821083
+        },
+        {
+          "word": " אלא",
+          "start": 9.94,
+          "end": 10.04,
+          "probability": 0.41956351697444916
+        },
+        {
+          "word": " של",
+          "start": 10.04,
+          "end": 10.24,
+          "probability": 0.989191472530365
+        },
+        {
+          "word": " מחנחי",
+          "start": 10.24,
+          "end": 10.82,
+          "probability": 0.7449241355061531
+        },
+        {
+          "word": " הטרור",
+          "start": 10.82,
+          "end": 11.18,
+          "probability": 0.9816440492868423
+        },
+        {
+          "word": " של",
+          "start": 11.18,
+          "end": 11.38,
+          "probability": 0.8997376561164856
+        },
+        {
+          "word": " מורף",
+          "start": 11.38,
+          "end": 11.74,
+          "probability": 0.7970892985661825
+        },
+        {
+          "word": " הלסטים",
+          "start": 11.74,
+          "end": 12.18,
+          "probability": 0.7290793120861053
+        }
+      ]
+    }
+  ],
+  "language": "he",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 24,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.651851851851852
+  },
+  "text": "תמול אליהיו גודמן זכרונל ורחה, עיבד את חייו במעלך של התקפה נוספת והפעם לא של תלמידי הטרור, אלא של מחנחי הטרור של מורף הלסטים",
+  "language_probability": 0.9701712727546692,
+  "vad_intervals": [
+    {
+      "start": 9760,
+      "end": 37856
+    },
+    {
+      "start": 52256,
+      "end": 118752
+    },
+    {
+      "start": 126496,
+      "end": 197088
+    },
+    {
+      "start": 206880,
+      "end": 216704
+    }
+  ],
+  "speech_sec": 10.938,
+  "elapsed_sec": 2.01514,
+  "completed_at": "2026-09-25T14:21:23.249966+00:00"
+}

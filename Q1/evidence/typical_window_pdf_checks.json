@@ -1,0 +1,24 @@
+{
+  "问题1官方提交版.pdf": {
+    "pages": 30,
+    "sha256": "d256068a1345a4301be9d0e5fecbfe0676e8668cca17eae94c413a5b72d6caeb",
+    "inspected_pages": [
+      20,
+      30
+    ],
+    "no_replacement_characters": true,
+    "author": ""
+  },
+  "问题1正式章节.pdf": {
+    "pages": 37,
+    "sha256": "c491deb128845bc46c9d0199cf8210cbfa03a5c647c4ce31eff0748a6ba804ae",
+    "inspected_pages": [
+      4,
+      26,
+      27,
+      37
+    ],
+    "no_replacement_characters": true,
+    "author": ""
+  }
+}

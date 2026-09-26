@@ -1,0 +1,199 @@
+{
+  "schema_version": "q1-run-manifest/2.1",
+  "software": {
+    "numpy": "1.26.4",
+    "torch": "2.6.0+cpu",
+    "torchaudio": "2.6.0+cpu",
+    "transformers": "4.48.3",
+    "opensmile": "2.6.0",
+    "mediapipe": "0.10.21",
+    "faster-whisper": "1.1.1",
+    "ctranslate2": "4.6.0",
+    "onnxruntime": "1.20.1",
+    "opencv-contrib-python": "4.11.0.86",
+    "matplotlib": "3.10.1"
+  },
+  "code_sha256": {
+    "asr_audit.py": "09c35d1c9e0b061acf4c7695c96eafbdcfbd7506dea5c4bc2e769a16f87ed726",
+    "build_features.py": "6156399e452541bbf449d393d4d8e647493b1a06ee0e7408a7ecaf4ee4a82f3b",
+    "human_validation.py": "1bedae66b569be52e785075454561a0cf32a1d71b83678d2640dfde23d4e8f0b",
+    "media_audit.py": "e98a554cfd7aaba5b72d6c2062cf0f76a0d3b48ebfe6ff37fa581a72c8f63f97",
+    "package_results.py": "bdcd7ebbefb1fb2b1d0df12a09e231a96a274f7300621003941f11688efe921b",
+    "report.py": "8842bf6f2f57e14360a4adca595c66c0e55fcd962ebd812f4e07ec636ad07b2f",
+    "run_pipeline.py": "12ba20c4e470e1587a608a25a1f0f5f399da372aefef8d8e40fff44f4e17dab5",
+    "test_asr_quality.py": "bb4814da0fbdfc53040bdb6b7bec44f382f93217f9105fed9c7e2401bc5a1893",
+    "test_core.py": "e3fa353a364a115210983ac5532eb027ac3c73821ab2f6949374fd15fe69f5e1",
+    "verify.py": "0c80b3bbcde5f0ded607cd93b0473a2f7ff984282ec6b076bce42861a8515232",
+    "visual_quality.py": "055fe2cf7ef1365c59a044f222cf13cbf69f0669894659f020fa3c0b0a40e961"
+  },
+  "config_sha256": "18749eca447bdc30f6f4926bfa949cc3a2f657f05cf357c93c445ad8c84ce5c3",
+  "pretrained_v1": {
+    "bert": {
+      "name": "bert",
+      "repository": "google-bert/bert-base-uncased",
+      "revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+      "sha256": {
+        "config.json": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+        "tokenizer.json": "ce64fce797c24f68df90b40a3f74f579b336a493db14bd583fd520ea0d8c9a98",
+        "tokenizer_config.json": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+        "model.safetensors": "68d45e234eb4a928074dfd868cead0219ab85354cc53d20e772753c6bb9169d3"
+      }
+    },
+    "wav2vec2": {
+      "name": "wav2vec2",
+      "repository": "facebook/wav2vec2-base-960h",
+      "revision": "22aad52d435eb6dbaf354bdad9b0da84ce7d6156",
+      "sha256": {
+        "config.json": "d3ec255c063d9f95057b553b19c20135b259875834a4fe9deb218a6be25b4cf3",
+        "preprocessor_config.json": "b225d617c025463b9e157e06afea8b90dc7078fc70b013c533328423e0486b4a",
+        "tokenizer_config.json": "dc790594f5bc351a4311c6624f40acd95850d4aaf2a5cb3c656c9b610720b608",
+        "special_tokens_map.json": "bb7068de1150661a10b55f9e4b12a0e77af8bf91f5e45e1b58afaf1d0e17f675",
+        "vocab.json": "19727f8944fe6459fc3f240ae2c198395b740f6a029bd23e06656266b83bcf64",
+        "model.safetensors": "8aa76ab2243c81747a1f832954586bc566090c83a0ac167df6f31f0fa917d74a"
+      }
+    }
+  },
+  "pretrained_asr": {
+    "repo": "Systran/faster-whisper-base",
+    "revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+    "download_source": "https://huggingface.co/Systran/faster-whisper-base/tree/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+    "model_files_sha256": {
+      "config.json": "56a6d8110d311f19c8f0471e562832c7527f146b567275bfca59fcf7c184da9a",
+      "model.bin": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913"
+    },
+    "vad_files_sha256": {
+      "silero_decoder_v5.onnx": "8c20344f509846a07ccd85827e8857017fae67fabd58689bec1af79e1d488307",
+      "silero_encoder_v5.onnx": "0e9fc8f56407693d283f99045fb95c2b90fdca3433ce5f83e2c121fb4e615075"
+    },
+    "vad_implementation": "faster-whisper 1.1.1 packaged Silero VAD ONNX"
+  },
+  "ffmpeg": {
+    "python": "3.11.15 (main, Mar 10 2026, 18:12:25) [MSC v.1944 64 bit (AMD64)]",
+    "ffprobe": "ffprobe version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers"
+  },
+  "official_data_unchanged": {
+    "status": "passed_with_documented_historical_xlsx_byte_difference",
+    "original_video_files_hash_unchanged": 100,
+    "original_feature_files_unchanged": 100,
+    "excel_original_fields_exactly_equal_to_v1_inventory": true,
+    "excel_verified_rows": 100,
+    "historical_file_hash_differences": [
+      {
+        "path": "题目/E题/E题数据/附件1-数据集原始多模态样本/MOSEI数据集部分原始视频-100条/label-100.xlsx",
+        "historical_sha256": "827334f782b1f242c84ad944a657bc7f7c63643f71ae9c977811a3eecdd3ab33",
+        "current_sha256": "2b93d7423fd3fc9b509b50637bf19aef67b86907ac9d7a8063b9a34f76471ae9",
+        "reason": "container_bytes_differ; cause_not_inferred"
+      }
+    ],
+    "sample_count": 100,
+    "padded_per_sample_equality": true,
+    "ids_and_labels_preserved": true,
+    "masks_and_time_boundaries": true,
+    "total_per_sample_feature_bytes": 24692995,
+    "packed_feature_bytes": 10697011,
+    "manual_accuracy_validation": "pending; these are software/integrity checks only"
+  },
+  "manual_validation": "pending",
+  "asr_parameter_scope": "Top-level parameters describe original batch; decoding_policy/runtime on rerun records override them. Other records were not rerun.",
+  "asr_targeted_reruns": [
+    {
+      "sample_ids": [
+        "-3g5yACwYnA$_$3"
+      ],
+      "completed_at": "2026-09-24T09:03:35.982810+00:00",
+      "baseline_sha256": "954dc3c7625ba587475d6f5b653674e7ccad051180f3a49c001c2d112dcb0d16",
+      "parameters": {
+        "asr": {
+          "language": null,
+          "task": "transcribe",
+          "beam_size": 5,
+          "best_of": 3,
+          "temperature": [
+            0.0,
+            0.2,
+            0.4,
+            0.6,
+            0.8,
+            1.0
+          ],
+          "condition_on_previous_text": false,
+          "initial_prompt": null,
+          "hotwords": null,
+          "word_timestamps": true,
+          "vad_filter": false,
+          "multilingual": true,
+          "no_speech_threshold": 0.6,
+          "log_prob_threshold": -1.0,
+          "compression_ratio_threshold": 2.4,
+          "repetition_penalty": 1.05,
+          "no_repeat_ngram_size": 0
+        },
+        "retry_asr": {
+          "language": null,
+          "task": "transcribe",
+          "beam_size": 5,
+          "best_of": 3,
+          "temperature": [
+            0.0,
+            0.2,
+            0.4,
+            0.6,
+            0.8,
+            1.0
+          ],
+          "condition_on_previous_text": false,
+          "initial_prompt": null,
+          "hotwords": null,
+          "word_timestamps": true,
+          "vad_filter": true,
+          "multilingual": true,
+          "no_speech_threshold": 0.6,
+          "log_prob_threshold": -1.0,
+          "compression_ratio_threshold": 2.4,
+          "repetition_penalty": 1.15,
+          "no_repeat_ngram_size": 6,
+          "vad_parameters": {
+            "threshold": 0.5,
+            "neg_threshold": 0.35,
+            "min_speech_duration_ms": 100,
+            "min_silence_duration_ms": 200,
+            "speech_pad_ms": 30
+          }
+        },
+        "quality_guard": {
+          "max_compression_ratio": 2.4,
+          "min_segment_logprob": -1.0,
+          "max_invalid_word_fraction": 0.1,
+          "invalid_word_tolerance": 2,
+          "consecutive_phrase_repetitions": 3,
+          "phrase_min_words": 3,
+          "phrase_max_words": 12,
+          "min_speech_sec_for_nonempty_text": 0.3
+        },
+        "vad": {
+          "threshold": 0.5,
+          "neg_threshold": 0.35,
+          "min_speech_duration_ms": 100,
+          "min_silence_duration_ms": 200,
+          "speech_pad_ms": 30
+        },
+        "device": "cpu",
+        "compute_type": "int8",
+        "cpu_threads": 4,
+        "language_local_window_sec": 6,
+        "language_local_min_speech_sec": 1
+      },
+      "code_sha256": "09c35d1c9e0b061acf4c7695c96eafbdcfbd7506dea5c4bc2e769a16f87ed726"
+    }
+  ],
+  "artifact_sha256": {
+    "asr_audit.json": "c6a157916ac83b4792a790561b6864e545324a4322502458de323c4509f6515c",
+    "quality.json": "38562f16bd7fc56bae8c090f7daecaea201b5b9514518cc65fabf2d09a74fd1b",
+    "alignment.json": "6348d0086cf2c55c99aa7808d6af1d4efb1cdbea6b02512d59c9a4dc17f88b1c",
+    "features_100_padded.npz": "279eb8ee3c902e5e3f61eb5d88aa299a34f497e29e9f9af3ce67426f9e4dfb9c"
+  },
+  "human_text_comparison_completed": 25
+}

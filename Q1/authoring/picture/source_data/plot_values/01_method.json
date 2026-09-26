@@ -1,0 +1,16 @@
+{
+  "figure": "01_method",
+  "sources": [
+    "results/statistics.json",
+    "results/sample_181201990630/alignment.json"
+  ],
+  "note": "Mechanism diagram of the implemented Q1 feature and alignment pipeline; no predictive fusion or attention added.",
+  "values": {
+    "dimensions": {
+      "text": 768,
+      "audio": 25,
+      "vision": 1404
+    },
+    "window_sec": 0.5
+  }
+}

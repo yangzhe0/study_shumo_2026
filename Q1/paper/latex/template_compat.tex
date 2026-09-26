@@ -1,0 +1,7 @@
+% Minimal wrapper fixes; the copied gmcmthesis.cls remains byte-identical.
+\makeatletter
+% The workspace class opens its preface conditional but omits the closing fi.
+\patchcmd{\ge@maketitle}{\makenametitle}{\fi\makenametitle}{}{\PackageError{q1}{Template preface patch failed}{Check the workspace class.}}
+\makeatother
+% Explicit page breaks in main.tex avoid the template's trailing newpage/null.
+\renewcommand{\endabstract}{\endquotation\par}

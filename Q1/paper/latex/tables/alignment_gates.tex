@@ -1,0 +1,30 @@
+\Needspace{13\baselineskip}
+\begingroup
+\fontsize{12bp}{14.4bp}\selectfont
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}lrrrr@{}}
+\caption{邻近门槛对照（其余参数固定；两个时间指标均为保留集合内的均值）}\label{tab:q1:alignment_gates}\\
+\toprule
+\textbf{变化参数} & \textbf{保留词} & \textbf{联合覆盖/\%} & \textbf{跨模型/ms} & \textbf{平移残差/ms} \\
+\midrule
+\endfirsthead
+\multicolumn{5}{c}{表\thetable\quad 续表}\\
+\toprule
+\textbf{变化参数} & \textbf{保留词} & \textbf{联合覆盖/\%} & \textbf{跨模型/ms} & \textbf{平移残差/ms} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{续下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+基线 & 1395 & 60.06 & 177.39 & 33.85 \\
+匹配0.75 & 1454 & 63.81 & 177.65 & 33.65 \\
+匹配0.85 & 1262 & 53.90 & 176.50 & 34.00 \\
+词分数0.4 & 1411 & 60.57 & 178.88 & 34.30 \\
+词分数0.6 & 1365 & 59.37 & 172.95 & 31.26 \\
+VAD 0.05 & 1395 & 60.06 & 177.39 & 33.85 \\
+VAD 0.2 & 1381 & 59.81 & 172.86 & 31.58 \\
+\end{longtable}
+\endgroup

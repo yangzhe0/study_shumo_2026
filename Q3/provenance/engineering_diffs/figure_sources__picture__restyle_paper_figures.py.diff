@@ -1,0 +1,42 @@
+--- Q3_作者原始材料/Q3_up/figure_sources/picture/restyle_paper_figures.py
++++ Q3/figure_sources/picture/restyle_paper_figures.py
+@@ -1,16 +1,15 @@
+ from pathlib import Path
++import os
++OUTPUT=Path(os.environ['Q3_FIGURE_OUTPUT'])
+ import json,hashlib,shutil,re
+ import numpy as np
+ import pandas as pd
+ from q3_plot_style import apply_style,COLORS
+ import matplotlib.pyplot as plt
+ ROOT=Path(__file__).resolve().parents[2]
+-FINAL=ROOT/'picture/final';FINAL.mkdir(exist_ok=True)
+-SRC=ROOT/'picture/source_data/restyle';SRC.mkdir(parents=True,exist_ok=True)
+-PAPER=ROOT/'paper_final_unified'
+-backup=ROOT/'picture/before_restyle';backup.mkdir(exist_ok=True)
+-for f in (PAPER/'figures').iterdir():
+- if f.is_file() and not (backup/f.name).exists():shutil.copy2(f,backup/f.name)
++FINAL=OUTPUT/'figures';FINAL.mkdir(parents=True,exist_ok=True)
++SRC=OUTPUT/'source_data/restyle';SRC.mkdir(parents=True,exist_ok=True)
++PAPER=ROOT/'paper'
+ protected=[ROOT/'outputs_q3_final/m3_weighted_alpha075_seed42_final.pt',* (PAPER/'data').glob('*'),PAPER/'sections/q3.tex']
+ hashes={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in protected if p.is_file()}
+ fonts=apply_style()
+@@ -20,7 +19,7 @@
+  return json.loads(p.read_text()) if p.suffix=='.json' else pd.read_csv(p,dtype={'id':str})
+ valid=read('outputs_q3_final/modality_ablation_valid.csv')
+ diag=read('outputs_alpha_search/diagnostics.json')
+-site=read('outputs_q3_final/attachment4_final/site_assets/data.json')
++site=read('figure_sources/data/site_data.json')
+ counts={m:int((valid.main_modality==m).sum()) for m in names}
+ assert counts==dict(Text=588,Audio=42,Vision=98)
+ cm=np.zeros((3,3),dtype=int)
+@@ -40,7 +39,7 @@
+  fig.set_facecolor('white');fig.tight_layout(pad=1.1,h_pad=1.5,w_pad=1.4)
+  for ext in ['png','pdf']:
+   fig.savefig(FINAL/(name+'.'+ext),dpi=600,facecolor='white')
+-  shutil.copy2(FINAL/(name+'.'+ext),PAPER/'figures'/(name+'.'+ext))
++
+  fig.savefig(FINAL/(name+'_preview.png'),dpi=150,facecolor='white')
+  manifest.append({'figure':name,'width_cm':fig.get_figwidth()*2.54,'height_cm':fig.get_figheight()*2.54})
+  plt.close(fig)

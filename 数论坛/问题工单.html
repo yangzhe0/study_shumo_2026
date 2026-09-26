@@ -1,0 +1,329 @@
+<!DOCTYPE html><html lang='zh-CN'><head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>问题工单（35个）</title>
+<style>
+:root{
+  --bg:#f6f7f9; --card:#ffffff; --ink:#1f2430; --muted:#7a8194;
+  --line:#e6e8ee; --brand:#2563eb; --brand-bg:#eef4ff;
+  --expert-bg:#eefaf0; --expert-line:#b9e4c0; --expert-ink:#1c7c2f;
+  --q-bg:#f4f6fb; --tag:#ffffff;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0f1117; --card:#171a21; --ink:#e6e9f0; --muted:#9aa1b3;
+    --line:#262b36; --brand:#6ea8ff; --brand-bg:#15223a;
+    --expert-bg:#12251a; --expert-line:#2c5438; --expert-ink:#7fd69a;
+    --q-bg:#181c26; --tag:#0f1117;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:15px/1.7 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;}
+.wrap{max-width:920px;margin:0 auto;padding:32px 16px 80px}
+h1{font-size:24px;margin:0 0 4px}
+.meta{color:var(--muted);font-size:13px;margin:0 0 24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:20px 22px;margin:18px 0}
+.card h2{font-size:18px;margin:0 0 14px;line-height:1.4}
+.thread-no{display:inline-block;min-width:26px;text-align:center;
+  background:var(--brand-bg);color:var(--brand);border-radius:6px;
+  font-size:13px;padding:1px 7px;margin-right:8px;font-weight:600}
+.role-tag{display:inline-block;font-size:11px;font-weight:600;border-radius:6px;
+  padding:1px 7px;margin-left:6px;vertical-align:1px}
+.role-tag.student{background:var(--brand-bg);color:var(--brand)}
+.role-tag.admin{background:#fef3e2;color:#b45309}
+.post{padding:10px 0;border-top:1px dashed var(--line)}
+.post:first-of-type{border-top:none}
+.post-head{font-size:13px;margin-bottom:4px}
+.post .who{font-weight:700}
+.post .when{color:var(--muted);font-size:12px}
+.post .act{color:var(--brand);font-weight:700;margin-right:4px}
+.post.expert{background:var(--expert-bg);border:1px solid var(--expert-line);
+  border-radius:10px;padding:12px 14px;margin:10px 0}
+.post.expert .who{color:var(--expert-ink)}
+.post.expert .act{color:var(--expert-ink)}
+.star{display:inline-block;background:var(--expert-ink);color:var(--tag);
+  font-size:11px;font-weight:700;border-radius:6px;padding:1px 7px;margin-left:6px}
+.body{white-space:pre-wrap;word-break:break-word}
+</style></head><body><div class='wrap'>
+<h1>问题工单（35个）</h1>
+<p class='meta'>数据来源：数模论坛 E题讨论区（fid=147） ｜ 更新时间：2026-09-24 12:30 ｜ 含置顶帖</p>
+<div class='card'><h2><span class='thread-no'>1</span>注意事项<span class='role-tag admin'>官方 · amao</span></h2>
+<div class='post'><div class='post-head'><span class='act'>发布</span><span class='who'>amao</span><span class='role-tag admin'>官方</span><span class='when'> · 2013-09-19 01:35</span></div><div class='body'>1、不要在本区讨论与E题无关的内容；
+
+2、提问前请先检索一下之前的问题，不要重复提问，同一问题不要另开新贴；
+
+3、如果是有针对性的回复，请在回复之前，引用相关贴子；
+
+4、新的问题请开新贴；
+
+5、答疑专家不可能24小时在线，回复会有一定的延时，请理解并耐心等待。
+
+6、E题专家的ID为“E题专家”、“E题专家2”，所属用户组为“2026年研究生数模竞赛专家组”。其他形似ID均为假冒，请注意识别。
+
+7、任何冒充专家发言的ID将不能访问本论坛。</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家</span><span class='star'>⭐ E题专家</span><span class='when'> · 2025-09-21 09:37</span></div><div class='body'>A,B题均为华为命题。</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>2</span>关于问题3的输出<span class='role-tag student'>学生 · viper3</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>viper3</span><span class='when'> · 2026-09-24 20:11</span></div><div class='body'>老师你好，问题三要求：“模型需同时输出情感极性、情感强度预测结果，以及主要参考模态、模态作用程度、关键证据定位等可解释性分析结果” 这里可以是一个分类模型一个回归模型吗？还是需要一个模型共享权重，准备一个分类头一个回归头？</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 20:28</span></div><div class='body'>请结合题面描述理解与想输出的内容自行设计</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>3</span>问题三模型选择<span class='role-tag student'>学生 · hanhhh</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>hanhhh</span><span class='when'> · 2026-09-24 19:42</span></div><div class='body'>专家您好，问题3选用的模型必须是问题2优化后的模型吗？是否可以选用基础模型去做可解释性建模？</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 20:27</span></div><div class='body'>你好，可通过两种模型侧重点自行理解题意进行设计</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>4</span>问题二的模型能选择预训练权重进行Lora微调吗?<span class='role-tag student'>学生 · shuran</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>shuran</span><span class='when'> · 2026-09-24 18:14</span></div><div class='body'>问题二的模型能选择预训练权重进行Lora微调吗?</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 18:26</span></div><div class='body'>可以，但只能使用附件2训练集进行微调，不得引入其他情感数据集</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>shuran</span><span class='when'> · 2026-09-24 18:33</span></div><div class='body'>好的，十分感谢！</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>5</span>关于问题二的模型使用问题<span class='role-tag student'>学生 · Is14w</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>Is14w</span><span class='when'> · 2026-09-23 13:17</span></div><div class='body'>问题一中明确说明了允许使用开源工具或预训练模型完成特征提取基础处理，但是问题二中并没有明确说明构建的多模态模型是否可以在预训练模型的基础上进行训练。请问专家是否可以使用预训练权重，还是必须random init。
+
+提前感谢您的答疑解惑。</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>team2026E</span><span class='when'> · 2026-09-24 12:27</span></div><div class='body'>专家您好，问题二的模型能选择预训练模型进行微调吗</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-23 15:11</span></div><div class='body'>你好，问题二的模型中特征提取层这部分可沿用预训练权重（与问题一规则衔接一致），但核心融合模块与预测输出层必须随机初始化自主训练，不允许直接使用端到端预训练的多模态情感识别完整模型权重。</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>yqs</span><span class='when'> · 2026-09-23 18:09</span></div><div class='body'>专家好！问题一中明确说明了允许使用开源工具或预训练模型完成特征提取基础处理，但是问题二中并没有明确说明构建的多模态模型是否可以在预训练模型的基础上进行训练。
+
+请问专家是否可以不用预训练权重？全部权重完全初始化。</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-23 19:02</span></div><div class='body'>你好，可以使用全部权重完全初始化的方式</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>zfhk</span><span class='when'> · 2026-09-23 19:34</span></div><div class='body'>专家老师您好，请问这个特征提取层结构该如何界定，第二问已经提供了各个模态的特征。正常来说应该就直接接入融合模块了，您的意思是我们可以用自己训练/外部预训练的模型，重新完成特征提取吗？（如重新根据附件2中的label.xlsx文本提取文本模态信息，之后进入随机初始化的特征融合模块）</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-23 20:39</span></div><div class='body'>你好，附件2中的 text、text_bert、audio、vision 是题目统一给定的模型输入，特征提取层不要求参赛队重新提取一套新特征</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>shuran</span><span class='when'> · 2026-09-24 16:09</span></div><div class='body'>专家你好，第二问训练模型可以用Lora进行预训练权重进行微调吗？</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>haiban</span><span class='when'> · 2026-09-24 17:30</span></div><div class='body'>专家，您好，这个附件3中对齐版本文本信息仅有text_bert，我们是否可以使用开源的Bert模型对text_bert信息提取特征后形成与附件2和附件4中类似的文本特征后进行训练？如果可以，我们使用的这个开源模型是否要在附件中上传</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 17:52</span></div><div class='body'>可以</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>6</span>关于附件三与附件二接口不一致问题<span class='role-tag student'>学生 · sss-v</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>sss-v</span><span class='when'> · 2026-09-24 17:19</span></div><div class='body'>你好专家，想问一下附件二给出了text和text特征提取后的信息，但是附件三中只有text文本，自己去提取text特征是否也是解题的一部分。可以使用其他方法提取附件二中的text用来训练吗？还是只能够使用官方给的数据文档？</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 17:49</span></div><div class='body'>你好，可以将附件3文本的特征提取作为解题预处理的一部分</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>7</span>第一题和第二题之间的关系<span class='role-tag student'>学生 · eee13</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>eee13</span><span class='when'> · 2026-09-24 15:04</span></div><div class='body'>老师请问第一题用的是附件1的数据，第二题用的是附件2和3的数据，这两个之间有联系吗</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 15:25</span></div><div class='body'>你好，没有联系，附件1重点只考察特征提取与对齐的步骤与描述</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>随便wenwen</span><span class='when'> · 2026-09-24 16:13</span></div><div class='body'>老师您好，请问第一题和第三题之间有联系吗</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 17:47</span></div><div class='body'>没有</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>8</span>论文排版疑惑<span class='role-tag student'>学生 · julie_osborn</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>julie_osborn</span><span class='when'> · 2026-09-24 16:05</span></div><div class='body'>问题一全部100条样本的特征提取结果汇总表格是放在论文的附录吗</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家11</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 16:30</span></div><div class='body'>题目中已对提交材料进行要求，请自行阅读，总附件大小须符合竞赛统一要求，所有提交材料中严禁出现参赛单位、队员姓名、队伍编号等身份信息，违者按竞赛违规处理。</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>9</span>使用AI工具是否需要单独上传使用说明附件<span class='role-tag student'>学生 · debate1233</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>debate1233</span><span class='when'> · 2026-09-24 13:21</span></div><div class='body'>AI 使用情况是否只需要在论文正文相应位置标注、并在参考文献（例：[编号] 工具名称，版本/型号，开发机构/公司，发布日期）中列出所用工具即可，是否还需要单独上传一份 "AI 使用范畴说明" 附件？</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 15:36</span></div><div class='body'>正文相应位置标注即可</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>10</span>关于问题二和问题三的权重文件过大<span class='role-tag student'>学生 · 超威蓝猫</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>超威蓝猫</span><span class='when'> · 2026-09-24 13:24</span></div><div class='body'>请问专家，提交的文件要求不大于50MB，这个需要包含问题二和问题三的模型权重文件吗？
+
+如果权重文件过大的话，我能不能通过网盘的方式提交呢？</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 15:35</span></div><div class='body'>可以</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>11</span>关于问题二unaligned_data和aligned_data数据问题<span class='role-tag student'>学生 · mahjong</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>mahjong</span><span class='when'> · 2026-09-24 14:20</span></div><div class='body'>专家你好，请问，问题二中的unaligned_data和aligned_data是否来源于相同的样本？对齐数据aligned_data是对非对齐数据unaligned_data的处理结果吗？</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 15:35</span></div><div class='body'>你好，是来自相同的样本，两者的组成结构有所不同，请详细阅读题面信息后自行理解</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>12</span>关于附件一的数据疑问<span class='role-tag student'>学生 · March_V</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>March_V</span><span class='when'> · 2026-09-24 11:20</span></div><div class='body'>各位专家、组委会老师好，关于问题一的内容，有一点问题想请教：
+
+对于附件一中出现明显的视频文本和label-100.xlsx的text不一致的情况下，是否可以使用从附件一的视频中提取的text，校正label-100中的text后进行文本特征的提取，不改动label和annotation呢</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>March_V</span><span class='when'> · 2026-09-24 13:38</span></div><div class='body'>老师可以拜托回复一下吗，谢谢老师</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>13</span>关于附件3的使用问题<span class='role-tag student'>学生 · 早起打数模</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>早起打数模</span><span class='when'> · 2026-09-24 12:48</span></div><div class='body'>专家你好，我能否参照附件3的随机模态缺失去模仿设计一个人工模态缺失来训练问题2的模型嗯？</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 13:00</span></div><div class='body'>你好，可以参照，但不能将附件3样本用于训练、微调或超参数选择等行为</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>早起打数模</span><span class='when'> · 2026-09-24 13:05</span></div><div class='body'>谢谢您[图片]</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>14</span>问题2相关内容（4）中的问题<span class='role-tag student'>学生 · 华为杯bbbbb</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>华为杯bbbbb</span><span class='when'> · 2026-09-24 11:18</span></div><div class='body'>3.问题2相关内容(1)鲁棒性模型的建模原理、网络结构、目标函数、训练方案与关键参数；(2)缺失模态类型、缺失率对预测性能影响的规律分析与消融实验结果；(3)附件3测试集的全量预测结果汇总与结果展示；(4)验证集上的基础性能评价、可视化分析与错误归因结论。
+
+专家您好！对于以上（4）是在附件2的验证集上进行对模型的指标计算与性能评价吗？如果是使用验证集，那附件2中测试集的作用是什么？还是说（4）中的意思是在附件2的验证集上进行额外实验吗？</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 12:07</span></div><div class='body'>你好，问题2的（4）明确要求在附件2的验证集上进行基础性能评价、可视化分析等实验。其余可自行理解题面意思处理。</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>华为杯bbbbb</span><span class='when'> · 2026-09-24 13:04</span></div><div class='body'>专家您好！    
+
+3.问题2相关内容
+
+(4)验证集上的基础性能评价、可视化分析与错误归因结论。
+
+4.问题3相关内容
+
+(5)验证集上的基础性能评价、可视化分析与错误归因结论。
+
+以上两个问题中的验证集只的都是附件二中的验证集吗</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>15</span>标题：关于通过百度网盘提交较大附件的具体要求<span class='role-tag student'>学生 · alex000</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>alex000</span><span class='when'> · 2026-09-24 12:32</span></div><div class='body'>专家老师您好：
+
+若模型参数等复现材料体积较大，是否可以将这些文件保存至百度网盘，在不超过50MB的直接提交附件中提供链接、提取码及文件说明，同时保留核心代码和预测结果？
+
+请问网盘链接的有效期、访问权限，以及链接在论文或附件中的放置位置，是否有统一要求？
+
+感谢老师解答。</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 13:04</span></div><div class='body'>可以，附件按照题面要求提供核心组成并保持要求的大小。</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>16</span>问题二_非对齐版数据问题·<span class='role-tag student'>学生 · xug</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>xug</span><span class='when'> · 2026-09-24 12:42</span></div><div class='body'>非对齐版数据问题部分样本</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 13:03</span></div><div class='body'>请根据自身需求与体面意思进行后续处理步骤</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>17</span>标题：关于问题二文本编码器的使用范围<span class='role-tag student'>学生 · alex000</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>alex000</span><span class='when'> · 2026-09-24 12:30</span></div><div class='body'>专家老师您好：
+
+题目注明 text_bert“需经BERT编码后使用”。请问这里是否限定必须使用BERT，还是允许在不增加题给文本信息、不补回缺失内容、保持训练与测试处理一致的前提下，更换为其他通用预训练文本编码器，并进行必要的分词适配？
+
+感谢老师解答。</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 12:57</span></div><div class='body'>请结合题面详细描述自行理解</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>18</span>关于附件一的数据问题<span class='role-tag student'>学生 · 2223980067</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>2223980067</span><span class='when'> · 2026-09-24 11:25</span></div><div class='body'>专家，你好，
+
+当文本描述在音频中并没有出现，文本只进行场景描述，但是实际的音频中并没有出现对应的词句进行对应，我是否可以只对文本进行长度上的对齐，是否需要进行质量标记，因为质量标记需要进行人工进行审核，时间上有点紧，(文本是英文，视频是其他语言也是类似的问题，实际操作中做的是特征对齐，而题目中要求是时间对齐，是否需要将特征对齐的做法在论文中写出来)，
+
+请您解答：1、这类特殊数据的正常处理对齐形式与题目要求的时间对齐(主要是文本与音频上的对齐)处理形式不一样，是否需要将这类特殊数据的处理方式在论文里说明，然后按照长度对齐进行处理，而音频与视频则按照时间序列上的对齐</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 12:52</span></div><div class='body'>可以，给出说明</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>19</span>关于问题二<span class='role-tag student'>学生 · eee13</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>eee13</span><span class='when'> · 2026-09-23 23:52</span></div><div class='body'>请问老师问题二是用aligned_data和unaligned_data其中一个数据即可，还是两个数据都要使用</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 08:22</span></div><div class='body'>你好，使用一个即可</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>克雷多斯</span><span class='when'> · 2026-09-24 10:26</span></div><div class='body'>请问老师是否可以问题二用unaligned_data，问题三用aligned_data？</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 10:33</span></div><div class='body'>可以，依据自行设计选择即可</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>cccww</span><span class='when'> · 2026-09-24 10:38</span></div><div class='body'>问题二可以两个都用吗</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 11:54</span></div><div class='body'>可以</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>20</span>附件1数据使用问题<span class='role-tag student'>学生 · cccww</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>cccww</span><span class='when'> · 2026-09-24 08:39</span></div><div class='body'>“基于附件1提供的原始视频，建立文本、语音、视觉三模态情感特征提取与时序对齐的数学模型”这句话的意思是模型仅输入原始视频 → 提取语音、转化文本 → 三模态特征提取与对齐吗？</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>exusiai</span><span class='when'> · 2026-09-24 08:47</span></div><div class='body'>我也想问，使用表格里的文本是否算违反“基于附件1提供的原始视频”</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 11:54</span></div><div class='body'>你好，请结合题面意思自行理解</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>21</span>问题一输出要求<span class='role-tag student'>学生 · zzzjw</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>zzzjw</span><span class='when'> · 2026-09-24 10:39</span></div><div class='body'>请问评委组，E题第一问中，输出的特征纬度是否要和第二问附件B给的，对齐版本的特征纬度一致</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家11</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 10:49</span></div><div class='body'>题目中已对相关要求进行说明，可根据运行结果自行考量，题目中三问属连续过程，需注意回答的连贯性。</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>22</span>附件一数据对不上<span class='role-tag student'>学生 · 叶湘伦</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>叶湘伦</span><span class='when'> · 2026-09-23 15:57</span></div><div class='body'>附件一的视频 -mJ2ud6oKI8实际说的话和label-100的text对不上啊，还是按照label-100来提取吗</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-23 20:47</span></div><div class='body'>你好，这类问题可按 “对应关系异常” 处理。附件1中的英文转写文本均来自 CMU-MOSEI 官方数据集的标签和元数据表，并非赛题组重新转写或刻意制造的错配。对不上的情况可能源于 MOSEI 原始数据集作者在视频切分、转写、片段索引或对齐过程中产生的样本映射噪声。赛题组不对该类样本做统一修正、替换或重新标注。</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>xijtu参赛</span><span class='when'> · 2026-09-23 16:28</span></div><div class='body'>就是就是，完全对不上啊，以label-100为准根本对不齐啊</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-23 16:57</span></div><div class='body'>你好，该样本属于MOSEI原始视频存在的真实采集场景中的正常非理想情况，并非数据标注错误；不对该类样本做统一修正或替换，参赛队需按规范自行完成数据处理与对齐，处理逻辑在论文中明确说明即可。</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>lyn123</span><span class='when'> · 2026-09-23 18:09</span></div><div class='body'>老师，您的侧重点在于“无人声片段”的数据处理，而我们遇到的情况是“视频转写文字与text完全对不上”，而不是“没有声音”。我们已经检查过“不是数据索引匹配错误”。
+
+我们应该如何处理“匹配错误”的问题。</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>xijtu参赛</span><span class='when'> · 2026-09-23 18:17</span></div><div class='body'>而且就算是无人声片段，也有很多画面完全和声音无关的</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>23</span>模型特征位置到原视频证据的核验方法<span class='role-tag student'>学生 · sanyi</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>sanyi</span><span class='when'> · 2026-09-23 23:46</span></div><div class='body'>尊敬的专家团队您好：
+
+1. 附件 3 的文本字段。 我们检查附件 3 对齐版样本时发现有 `text_bert` 词元输入，但未见附件 2 字段说明中的预计算 `text(50×768)`。请问这是附件 3 的预期字段配置吗？是否另有官方勘误、补充文件或字段说明？
+
+2.附件 4 的模型位置与原视频。附件 4 的 PKL 和 MP4 可按编号对应，但我们未在 PKL 中找到 50 个序列位置对应原 MP4 秒数、语音区间或视频帧 PTS 的字段。请问官方四个附件中是否有相应映射规则或生成记录？若参赛队自行在所附原 MP4 上听看并记录时段或帧 PTS，还需要怎样核验这些原视频片段与**模型实际使用的特征位置**对应，才符合“可量化、可复核”的关键证据定位？
+
+3. 文本位置的对应关系。题目将 `text(50×768)` 定义为预计算的 BERT 类表示，将 `text_bert(3×50)` 定义为词元编号、注意力掩码和分段编号，并说明两者二选一。请问预计算 `text` 的第 `t` 行是否明确对应 `text_bert` 的第 `t` 个词元？若有官方可公开的编码器版本、截断或填充规则，能否告知获取位置？这关系到把模型使用的文本特征位置回溯至原文片段。
+
+4. 解释范围与 CSV 格式。问题 3 要报告三模态的作用差异和主要参考模态，关键证据可对应“原始文本片段、语音时段或视觉关键帧”。请问每条样本至少提供一种可回溯的关键证据，同时量化三模态作用，是否满足该项要求；还是需要为每个模态分别提供局部证据？附件 3 预测 CSV、附件 4 预测与解释 CSV 是否有指定列名、列顺序、示例文件或提交平台模板？</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 08:36</span></div><div class='body'>你好，前三问需自行理解数据文件结构进行设计，第四问中附件的提交规则在题面中有详细描述，请自行查看</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>24</span>linux系统数据问题<span class='role-tag student'>学生 · eee13</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>eee13</span><span class='when'> · 2026-09-24 01:12</span></div><div class='body'>问题一的视频数据在linux上的时长和Windows上不一样如何解决呢</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 08:22</span></div><div class='body'>你好，时长不一致通常是因为不同系统或播放器对容器时长等其他内容的处理不同，可依据自身理解进行后续处理</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>25</span>问题三模型同时输出问题<span class='role-tag student'>学生 · wtjwtj204</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>wtjwtj204</span><span class='when'> · 2026-09-23 22:08</span></div><div class='body'>老师您好，我们在阅读和理解题目的过程中，发现问题三要求：“模型需同时输出情感极性、情感强度预测结果，以及主要参考模态、模态作用程度、关键证据定位等可解释性分析结果”，请问老师这里的模型同时输出是强制要求模型针对输入，一次性地输出情感极性、情感强度、以及关键证据等等信息吗？还是说可以通过对模型参数进行间接分析得出一些关键证据的可解释定位结果？或者是否可以通过不同的模型依次得到上述结果呢？</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 08:19</span></div><div class='body'>你好，同时输出不强制在同一次前向计算中生成；解释可以基于同一模型的内部参数或中间结果间接获得，且由作出该预测的同一模型或统一框架产生</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>26</span>【E-Q2-02】附件2对齐版音视频的有效位置与零值掩码<span class='role-tag student'>学生 · gdfhhhhh</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>gdfhhhhh</span><span class='when'> · 2026-09-23 20:56</span></div><div class='body'>附件2 aligned 的 audio、vision 均为50个位置，但未提供长度或逐位置掩码。应如何区分填充、原始缺失和正常零值？是否允许保留全部原位置及零值作为给定输入，不自行截断，仅对训练时人工遮挡另存掩码？</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-24 08:17</span></div><div class='body'>你好，可自行理解选择合适策略进行处理</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>27</span>附件一的视频截断问题<span class='role-tag student'>学生 · ntu</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>ntu</span><span class='when'> · 2026-09-23 20:19</span></div><div class='body'>在人工看视频的时候发现，附件1中的部分 MP4 文件包含 edit list（elst），正常播放器仅呈现媒体文件中的一个子区间，那视频长度应该按照原来的写，还是说按照截断后的呢</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>叶湘伦</span><span class='when'> · 2026-09-23 20:20</span></div><div class='body'>你和我想发的一样，我刚还在写帖子，Windows和Linux系统播放的不一样，视频被编辑过了</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-23 20:29</span></div><div class='body'>你好，可以依照题面自行理解并处理</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>28</span>附件一数据问题<span class='role-tag student'>学生 · lisiyan</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>lisiyan</span><span class='when'> · 2026-09-23 20:05</span></div><div class='body'>老师您好，我们在核对 E 题第一问提供的100条原始视频时，发现部分视频与给定英文文本似乎不对应；另有视频只有音乐或环境声、完全无声、说的不是英语，或画面中没有清晰的真人面部。我们已按“文件夹名＋视频文件名”整理了具体清单，附在本消息后，烦请帮忙确认：
+
+这些情况是否属于赛题数据的正常组成部分？对于语音与给定英文不一致的视频，应以原始视频内容还是给定英文文本为准？对于无说话声、非英语或缺少真人面部的视频，第一问是否允许标记为相应模态缺失，并说明处理方式？是否能够把不存在的语音或不对应的英文强行对齐？-NFrJFQijFE 的 1.mp4 只有音乐或环境声，2.mp4 的语音与给定英文明显不一致、也没有真人面部；-iRBcNs9oI8 的 3.mp4、7.mp4、6.mp4、9.mp4、8.mp4，语音均与给定英文明显不一致；-mJ2ud6oKI8 的 1.mp4、2.mp4 完全无声，6.mp4、9.mp4、8.mp4 有说话但听不清，且被标注为与给定英文明显不一致；-hnBHBN8p5A 的 7.mp4、6.mp4 与给定英文明显不一致；-ri04Z7vwnc 的 0.mp4 只有音乐或环境声，2.mp4 前面大部分是音乐且语音与给定英文明显不一致，5.mp4 语音与给定英文明显不一致；-yRb-Jum7EQ 的 1.mp4、5.mp4、6.mp4 说的不是英语，与给定英文明显不一致。</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-23 20:27</span></div><div class='body'>你好，附件1中label-100.xlsx的text列英文转写文本均直接来自 CMU-MOSEI 官方数据集的标签及元数据表。问题更可能源于 CMU-MOSEI 原始数据集作者在视频切分、片段索引、文本转写或跨模态对齐过程中产生的样本映射和标注噪声，而不是赛题组有意设置的异常。
+
+1.这些情况是否属于赛题数据的正常组成部分
+
+这些现象属于原始 CMU-MOSEI 数据集中客观存在的数据质量问题，也是附件1实际数据的一部分，但不是赛题组刻意构造的异常样本。
+
+2.语音与给定英文不一致时，以哪一方为准
+
+语音模态以原始视频中的实际音轨为准，从真实音频信号中提取。文本模态以官方标签表中的 text列为准。
+
+3.是否允许标记为相应模态缺失
+
+允许，建议区分不同情况处理，保留原始样本并说明规则。
+
+4.能否把不存在的语音或不对应的英文强行对齐
+
+对无法确认对应关系的序列可自行选择策略进行处理。</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>29</span>附件一视频与表格文本数据不一致<span class='role-tag student'>学生 · Mono2355</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>Mono2355</span><span class='when'> · 2026-09-23 18:54</span></div><div class='body'>经人工听审发现，附件1中部分 video_id + clip_id 对应的MP4语音与 label-100.xlsx 的text不一致。例如 -ri04Z7vwnc_0 主要为背景音乐，-ri04Z7vwnc_2 实际语音为自我介绍，-ri04Z7vwnc_5 实际语句与官方text不一致；部分片段的实际语音疑似对应同一video_id下其他clip_id的text。请问这是否为题目预设的数据异常，参赛队是否应保持原编号与标签不变，并将不一致模态进行mask处理？</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-23 19:07</span></div><div class='body'>你好，这种现象是CMU-MOSEI 原始数据集本身的固有标注特性，文本转写全部来自 MOSEI 官方发布的原始标签表格，赛题组没有改变过信息；问题1重点需要关注的是严格保持原样本编号、原始文本标注与标签不变，允许自行处理，但不可自行修正标注或剔除样本。</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>lyyyyyyyyy</span><span class='when'> · 2026-09-23 18:57</span></div><div class='body'>专家下班了</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>30</span>附件一数据的问题追问<span class='role-tag student'>学生 · xijtu参赛</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>xijtu参赛</span><span class='when'> · 2026-09-23 17:45</span></div><div class='body'>“参赛队需按规范自行完成数据处理与对齐，处理逻辑在论文中明确说明即可。”（老师刚才回复其他帖子的）
+
+但是有一些就没办法对齐（画面或音频无关，甚至都无关，有的是片段标序混乱），还有说的不删减的意思是不允许自己做数据清洗吗，但是这个不清洗的话就没办法对齐</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>xijtu参赛</span><span class='when'> · 2026-09-23 17:55</span></div><div class='body'>老师的意思应该是想让先提取特征，再不管原媒体文件是不是齐的，直接看采样点数等是不是一致直接硬对齐吧，但是这样的数据明显没有什么意义</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>31</span>附件1的-mJ2ud6oKI8 的片段 1、2无音频<span class='role-tag student'>学生 · __momo</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>__momo</span><span class='when'> · 2026-09-23 16:32</span></div><div class='body'>附件1的-mJ2ud6oKI8 的片段 1和2都没有人声，excel文档里却有文本，怎么办</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-23 16:56</span></div><div class='body'>你好，该样本属于MOSEI原始视频存在的真实采集场景中的正常非理想情况，并非数据标注错误；不对该类样本做统一修正或替换，参赛队需按规范自行完成数据处理与对齐，处理逻辑在论文中明确说明即可。</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>32</span>附件视频标注对应表描述与视频数据不一致，是重提还是正常使用<span class='role-tag student'>学生 · ntu</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>ntu</span><span class='when'> · 2026-09-23 15:31</span></div><div class='body'>label-100.xlsx文件中部分视频对应的英文转写文本与相应的视频中听到的文本明显不一致，如果重新提取文本，这是否算对样本1abel-100.xlsx进行了修改，是否违规？或者说一切以1abel-100.xlsx的英文转写文本为准</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-23 15:44</span></div><div class='body'>你好，按照附件中的英文转写为准即可</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>33</span>关于最终上传附件体积，以及特征提取结构有两点疑惑<span class='role-tag student'>学生 · zfhk</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>zfhk</span><span class='when'> · 2026-09-23 10:05</span></div><div class='body'>各位专家老师您好，关于E题第一问，有两点疑惑：
+
+① 权重提交与体积限制。 部分公开预训练特征提取模型的权重本身已超过50MB，若随附件上传，将无法满足总附件不超过50MB的要求。请问此类公开权重是否必须提交，还是可以提供固定版本、权重下载链接及复现脚本？若必须提交，是否意味着特征提取模型的体积控制也是本题要求的一部分？
+
+② 自行训练特征提取器的边界。 是否允许先自行设计特征提取结构，在外部数据集上训练，再冻结所得权重，仅用于第一问中赛题数据的特征提取？还是这一流程也属于题面禁止的“引入外部数据参与模型训练”？如果外部数据集属于通用视觉／语音数据集或情感数据集，规定是否有所区别？
+
+希望明确上述边界，以便按要求开展建模并组织提交材料。感谢老师解答！</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>239</span><span class='when'> · 2026-09-23 11:30</span></div><div class='body'>各位专家老师您好！关于 E 题第一问，我们在建模过程中有两点关于规则边界的疑问，想请教老师：
+
+① 关于模型权重提交及附件大小限制
+
+部分公开的预训练特征提取模型，其官方权重文件本身已超过 50MB。若将完整权重随附件提交，将无法满足“总附件不超过 50MB”的要求。请问对于此类公开预训练模型，是否可以仅提供明确的模型版本、官方权重下载链接及完整的复现/加载脚本，而不提交权重文件本身？
+
+如果必须提交完整权重，那么是否可以理解为：特征提取模型的存储体积也属于本题需要考虑和控制的限制条件？
+
+② 关于自行训练特征提取器的规则边界
+
+如果自行设计特征提取网络，并使用赛题数据之外的公开数据集进行预训练，随后冻结训练好的权重，仅将其作为第一问中特征提取模块使用，这种流程是否属于题面所禁止的“引入外部数据参与模型训练”？
+
+另外，如果所使用的外部数据集属于通用视觉、语音等数据集，与使用情感相关领域的数据集相比，在规则判定上是否存在区别？
+
+以上问题主要是为了明确建模方案的合规边界，以便后续按照赛题要求开展建模，并合理组织最终提交材料。感谢老师的解答！</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-23 15:07</span></div><div class='body'>问题1解答：
+
+你好，目前公开通用的预训练特征提取权重不属于必须提交范畴，无需随附件上传，只需选择提供固定版本、权重下载链接或可复现脚本，特征提取模型的体积控制并非本题考察目标。只需按要求控制附件大小即可。
+
+问题2解答：
+
+你好，第一问中允许自行设计特征提取结构，使用外部数据集预训练特征提取器，冻结权重后用于赛题数据的特征提取，不属于禁止的“引入外部数据参与模型训练”范畴。</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>超绝肌肉线条</span><span class='when'> · 2026-09-23 12:45</span></div><div class='body'>同问，训练模型需要随同附件一同提交吗？</div></div>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>xijtu参赛</span><span class='when'> · 2026-09-23 15:34</span></div><div class='body'>老师，附件最后太大的话，能放百度网盘链接等方式上传吗</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-23 15:43</span></div><div class='body'>可以</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>34</span>关于规则 “ aligned_data 与 unaligned_data 需保持同一版本” 的操作合规性咨询<span class='role-tag student'>学生 · Leiv</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>Leiv</span><span class='when'> · 2026-09-23 12:50</span></div><div class='body'>各位专家、组委会老师好，题目说明中提到“训练、验证和专项测试中对于对齐和非对齐的数据需要保持同一版本”，对于这条规则的具体边界，我存在一些理解上的疑问想咨询专家，具体如下：
+
+若使用 aligned_data 学习对齐规则或训练一个对齐器，然后将该对齐器应用于 unaligned_data 的训练集，得到对齐后的非对齐训练数据，再在变换后的 unaligned_data 训练集上进行再训练，并保持测试集与训练集使用同一套模型和处理流程，在对应的验证和专项测试集上评估。
+
+请问这种使用 aligned_data 学习对齐规则，并应用于 unaligned_data 训练集的方式是否合规呢；
+
+我理解规则设置可能是为了防止数据泄漏或分布不一致，因此想明确一下边界，避免在提交方案时出现违规，非常感谢！</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-23 15:18</span></div><div class='body'>你好，你的处理对齐的方法不属于违规方法，“训练、验证和专项测试中对齐和非对齐的数据需要保持同一版本”这条规则，约束的是处理流程的一致性，不是禁止同时使用两种粒度的数据，核心目的是防范用测试集的特征 / 标签来反哺对齐规则、调整模型参数的这种数据泄漏的风险。
+
+如果打算将对齐器应用于unaligned训练集再训练模型，流程统一，唯一需要注意unaligned的train/valid/test全部使用同一套对齐器、完全相同的处理流程，训练集怎么对齐，验证集、专项测试集就怎么对齐，不做差异化处理。</div></div>
+</div>
+<div class='card'><h2><span class='thread-no'>35</span>附件数据描述与实际数据不一致，是剔除还是正常使用？<span class='role-tag student'>学生 · microlite</span></h2>
+<div class='post'><div class='post-head'><span class='act'>问</span><span class='who'>microlite</span><span class='when'> · 2026-09-23 13:08</span></div><div class='body'>请问老师附件1描述中"所有视频时长介于2.648秒和34.567秒之间"这一条仅仅属于数据特征描述，而不是筛选标准对吧？我在检查数据时发现“附件1 的 -mJ2ud6oKI8/6.mp4”时长为2.257秒，不在这一范围内，我们是正常使用即可还是需要进行剔除？</div></div>
+<div class='post expert'><div class='post-head'><span class='act'>回复</span><span class='who'>E题专家2</span><span class='star'>⭐ E题专家</span><span class='when'> · 2026-09-23 14:53</span></div><div class='body'>你好，不需要剔除，正常使用即可</div></div>
+</div>
+</div></body></html>

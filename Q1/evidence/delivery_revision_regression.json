@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "archive_sha256": "8ffa2f7443f669afc21ae621854bc4a484520827b48967a0043f2e165cc23154",
+  "isolated_fresh_extraction": true,
+  "baseline_verify": "passed",
+  "restored_copy_verify": "passed",
+  "fault_cases": [
+    {
+      "case": "stale_feature_hash",
+      "outer_file_hashes_passed": true,
+      "rejected_by_reference_check": true,
+      "exit_code": 1
+    },
+    {
+      "case": "duplicate_sample_id",
+      "outer_file_hashes_passed": true,
+      "rejected_by_reference_check": true,
+      "exit_code": 1
+    },
+    {
+      "case": "broken_feature_path",
+      "outer_file_hashes_passed": true,
+      "rejected_by_reference_check": true,
+      "exit_code": 1
+    },
+    {
+      "case": "missing_sample",
+      "outer_file_hashes_passed": true,
+      "rejected_by_reference_check": true,
+      "exit_code": 1
+    },
+    {
+      "case": "reordered_samples",
+      "outer_file_hashes_passed": true,
+      "rejected_by_reference_check": true,
+      "exit_code": 1
+    },
+    {
+      "case": "false_bundled_media",
+      "outer_file_hashes_passed": true,
+      "rejected_by_reference_check": true,
+      "exit_code": 1
+    },
+    {
+      "case": "wrong_native_reference_hash",
+      "outer_file_hashes_passed": true,
+      "rejected_by_reference_check": true,
+      "exit_code": 1
+    }
+  ],
+  "tested_faults": 7,
+  "baseline_verifier_output": "{\"manifest\": \"passed\", \"files_checked\": 651}\n{\n  \"status\": \"passed\",\n  \"layout\": \"submission\",\n  \"delivery_revision\": \"Q1-delivery-20260925-r1\",\n  \"experiment_release\": \"Q1-current-ASR-20260924\",\n  \"sample_count\": 100,\n  \"sample_identity_and_order\": \"passed\",\n  \"feature_manifest_metadata_files\": \"passed_100\",\n  \"historical_full_hashes\": \"matched_metadata_100_not_rehashed_original_archives\",\n  \"source_files\": \"external_not_byte_verified\",\n  \"native_files\": \"external_not_byte_verified\",\n  \"asr_hash_and_sample_coverage\": \"passed\"\n}\n{\"sample_count\": 100, \"all_original_arrays_exact\": true, \"reconstructed_text_windows_exact\": true, \"omitted_fields\": [\"official_word_feature\", \"text_global_feature\"], \"models_called\": false}\n"
+}

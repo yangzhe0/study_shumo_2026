@@ -1,0 +1,495 @@
+{
+  "signature": {
+    "sample_id": "-wny0OAz3g8$_$7",
+    "audio_sha256": "68cce28fd7df6f9d4b4214c882724976d4bdbaf39b39d87026b6f990412f1981",
+    "shift_sec": 1.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_ea37a9960912",
+  "started_at": "2026-09-25T14:17:19.130665+00:00",
+  "input_samples": 126568,
+  "transformed_samples": 142568,
+  "transformed_pcm_sha256": "1754a92902b808a0af857bc2c68ae621ff7674e0bdce07a5c793eb7e1ce4b1b2",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " forces.",
+      "start": 1.0000000000000013,
+      "end": 1.4,
+      "probability": 0.21007484197616577
+    },
+    {
+      "word": " Omi",
+      "start": 1.54,
+      "end": 1.7,
+      "probability": 0.37696490436792374
+    },
+    {
+      "word": " and",
+      "start": 1.7,
+      "end": 1.82,
+      "probability": 0.9115881323814392
+    },
+    {
+      "word": " Winn",
+      "start": 1.82,
+      "end": 1.88,
+      "probability": 0.3939371407032013
+    },
+    {
+      "word": " had",
+      "start": 1.88,
+      "end": 2.04,
+      "probability": 0.18606936931610107
+    },
+    {
+      "word": " argued",
+      "start": 2.04,
+      "end": 2.28,
+      "probability": 0.970118522644043
+    },
+    {
+      "word": " that",
+      "start": 2.28,
+      "end": 2.44,
+      "probability": 0.9663709402084351
+    },
+    {
+      "word": " the",
+      "start": 2.44,
+      "end": 2.52,
+      "probability": 0.9904400110244751
+    },
+    {
+      "word": " concept",
+      "start": 2.52,
+      "end": 2.82,
+      "probability": 0.9964390397071838
+    },
+    {
+      "word": " of",
+      "start": 2.82,
+      "end": 3.0,
+      "probability": 0.9969496130943298
+    },
+    {
+      "word": " race",
+      "start": 3.0,
+      "end": 3.14,
+      "probability": 0.9902650117874146
+    },
+    {
+      "word": " came",
+      "start": 3.14,
+      "end": 3.42,
+      "probability": 0.9879756569862366
+    },
+    {
+      "word": " about",
+      "start": 3.42,
+      "end": 3.62,
+      "probability": 0.9952861666679382
+    },
+    {
+      "word": " as",
+      "start": 3.62,
+      "end": 3.78,
+      "probability": 0.9922738671302795
+    },
+    {
+      "word": " a",
+      "start": 3.78,
+      "end": 3.86,
+      "probability": 0.9876996278762817
+    },
+    {
+      "word": " tool",
+      "start": 3.86,
+      "end": 4.1,
+      "probability": 0.9974978566169739
+    },
+    {
+      "word": " to",
+      "start": 4.1,
+      "end": 4.26,
+      "probability": 0.9943686127662659
+    },
+    {
+      "word": " justify",
+      "start": 4.26,
+      "end": 4.68,
+      "probability": 0.9954907298088074
+    },
+    {
+      "word": " and",
+      "start": 4.68,
+      "end": 4.92,
+      "probability": 0.977787971496582
+    },
+    {
+      "word": " maintain",
+      "start": 4.92,
+      "end": 5.28,
+      "probability": 0.9963257908821106
+    },
+    {
+      "word": " the",
+      "start": 5.28,
+      "end": 5.6,
+      "probability": 0.951522707939148
+    },
+    {
+      "word": " economic",
+      "start": 5.6,
+      "end": 5.98,
+      "probability": 0.9973487854003906
+    },
+    {
+      "word": " and",
+      "start": 5.98,
+      "end": 6.18,
+      "probability": 0.9944618344306946
+    },
+    {
+      "word": " political",
+      "start": 6.18,
+      "end": 6.48,
+      "probability": 0.9993646740913391
+    },
+    {
+      "word": " power",
+      "start": 6.48,
+      "end": 6.9,
+      "probability": 0.9992619156837463
+    },
+    {
+      "word": " held",
+      "start": 6.9,
+      "end": 7.18,
+      "probability": 0.9807596802711487
+    },
+    {
+      "word": " by",
+      "start": 7.18,
+      "end": 7.34,
+      "probability": 0.9992314577102661
+    },
+    {
+      "word": " those",
+      "start": 7.34,
+      "end": 7.52,
+      "probability": 0.9849745035171509
+    },
+    {
+      "word": " of",
+      "start": 7.52,
+      "end": 7.66,
+      "probability": 0.9783452153205872
+    },
+    {
+      "word": " European",
+      "start": 7.66,
+      "end": 7.98,
+      "probability": 0.9581953287124634
+    },
+    {
+      "word": " descent.",
+      "start": 7.98,
+      "end": 8.36,
+      "probability": 0.888921320438385
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.0000000000000013,
+      "end": 4.68,
+      "text": " forces. Omi and Winn had argued that the concept of race came about as a tool to justify",
+      "avg_logprob": -0.40440546423196794,
+      "compression_ratio": 1.330708661417323,
+      "no_speech_prob": 0.32979103922843933,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " forces.",
+          "start": 1.0000000000000013,
+          "end": 1.4,
+          "probability": 0.21007484197616577
+        },
+        {
+          "word": " Omi",
+          "start": 1.54,
+          "end": 1.7,
+          "probability": 0.37696490436792374
+        },
+        {
+          "word": " and",
+          "start": 1.7,
+          "end": 1.82,
+          "probability": 0.9115881323814392
+        },
+        {
+          "word": " Winn",
+          "start": 1.82,
+          "end": 1.88,
+          "probability": 0.3939371407032013
+        },
+        {
+          "word": " had",
+          "start": 1.88,
+          "end": 2.04,
+          "probability": 0.18606936931610107
+        },
+        {
+          "word": " argued",
+          "start": 2.04,
+          "end": 2.28,
+          "probability": 0.970118522644043
+        },
+        {
+          "word": " that",
+          "start": 2.28,
+          "end": 2.44,
+          "probability": 0.9663709402084351
+        },
+        {
+          "word": " the",
+          "start": 2.44,
+          "end": 2.52,
+          "probability": 0.9904400110244751
+        },
+        {
+          "word": " concept",
+          "start": 2.52,
+          "end": 2.82,
+          "probability": 0.9964390397071838
+        },
+        {
+          "word": " of",
+          "start": 2.82,
+          "end": 3.0,
+          "probability": 0.9969496130943298
+        },
+        {
+          "word": " race",
+          "start": 3.0,
+          "end": 3.14,
+          "probability": 0.9902650117874146
+        },
+        {
+          "word": " came",
+          "start": 3.14,
+          "end": 3.42,
+          "probability": 0.9879756569862366
+        },
+        {
+          "word": " about",
+          "start": 3.42,
+          "end": 3.62,
+          "probability": 0.9952861666679382
+        },
+        {
+          "word": " as",
+          "start": 3.62,
+          "end": 3.78,
+          "probability": 0.9922738671302795
+        },
+        {
+          "word": " a",
+          "start": 3.78,
+          "end": 3.86,
+          "probability": 0.9876996278762817
+        },
+        {
+          "word": " tool",
+          "start": 3.86,
+          "end": 4.1,
+          "probability": 0.9974978566169739
+        },
+        {
+          "word": " to",
+          "start": 4.1,
+          "end": 4.26,
+          "probability": 0.9943686127662659
+        },
+        {
+          "word": " justify",
+          "start": 4.26,
+          "end": 4.68,
+          "probability": 0.9954907298088074
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.68,
+      "end": 8.36,
+      "text": " and maintain the economic and political power held by those of European descent.",
+      "avg_logprob": -0.40440546423196794,
+      "compression_ratio": 1.330708661417323,
+      "no_speech_prob": 0.32979103922843933,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " and",
+          "start": 4.68,
+          "end": 4.92,
+          "probability": 0.977787971496582
+        },
+        {
+          "word": " maintain",
+          "start": 4.92,
+          "end": 5.28,
+          "probability": 0.9963257908821106
+        },
+        {
+          "word": " the",
+          "start": 5.28,
+          "end": 5.6,
+          "probability": 0.951522707939148
+        },
+        {
+          "word": " economic",
+          "start": 5.6,
+          "end": 5.98,
+          "probability": 0.9973487854003906
+        },
+        {
+          "word": " and",
+          "start": 5.98,
+          "end": 6.18,
+          "probability": 0.9944618344306946
+        },
+        {
+          "word": " political",
+          "start": 6.18,
+          "end": 6.48,
+          "probability": 0.9993646740913391
+        },
+        {
+          "word": " power",
+          "start": 6.48,
+          "end": 6.9,
+          "probability": 0.9992619156837463
+        },
+        {
+          "word": " held",
+          "start": 6.9,
+          "end": 7.18,
+          "probability": 0.9807596802711487
+        },
+        {
+          "word": " by",
+          "start": 7.18,
+          "end": 7.34,
+          "probability": 0.9992314577102661
+        },
+        {
+          "word": " those",
+          "start": 7.34,
+          "end": 7.52,
+          "probability": 0.9849745035171509
+        },
+        {
+          "word": " of",
+          "start": 7.52,
+          "end": 7.66,
+          "probability": 0.9783452153205872
+        },
+        {
+          "word": " European",
+          "start": 7.66,
+          "end": 7.98,
+          "probability": 0.9581953287124634
+        },
+        {
+          "word": " descent.",
+          "start": 7.98,
+          "end": 8.36,
+          "probability": 0.888921320438385
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 31,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.330708661417323
+  },
+  "text": "forces. Omi and Winn had argued that the concept of race came about as a tool to justify and maintain the economic and political power held by those of European descent.",
+  "language_probability": 0.9854361414909363,
+  "vad_intervals": [
+    {
+      "start": 17440,
+      "end": 142568
+    }
+  ],
+  "speech_sec": 7.8205,
+  "elapsed_sec": 2.4638,
+  "completed_at": "2026-09-25T14:17:21.593597+00:00"
+}

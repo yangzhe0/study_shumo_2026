@@ -1,0 +1,22 @@
+{
+  "python": "3.11.16 (main, Sep  2 2026, 23:39:52) [GCC 15.3.0]",
+  "executable": "/home/yz/.conda/envs/MS/bin/python",
+  "platform": "Linux-5.15.0-179-generic-x86_64-with-glibc2.35",
+  "packages": {
+    "torch": "2.7.1+cu128",
+    "torchaudio": "2.7.1+cu128",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.14.1",
+    "transformers": "4.48.3",
+    "tokenizers": "0.21.4",
+    "matplotlib": "3.10.1",
+    "Pillow": "12.3.0"
+  },
+  "cuda_available": true,
+  "cuda_runtime": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "environment_modified_by_this_task": false,
+  "root_lock_sha256": "4b64379c3e1aa88128965957fecb48b5dbe69cbfd68b207551ad630e147e8294"
+}

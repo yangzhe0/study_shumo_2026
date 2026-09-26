@@ -1,0 +1,13 @@
+{
+  "model": "M3",
+  "seed": 42,
+  "best_epoch": 5,
+  "accuracy": 0.6346153846153846,
+  "macro_f1": 0.616090392303848,
+  "mae": 0.6025254726409912,
+  "pearson": 0.6362708933232398,
+  "valid_loss": 1.141420107621413,
+  "parameter_count": 374199,
+  "training_time": 23.478098142892122,
+  "epochs_run": 13
+}

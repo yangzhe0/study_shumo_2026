@@ -1,0 +1,368 @@
+{
+  "sources": {
+    "abstract_source.md": {
+      "checks": {
+        "numbers": true,
+        "math": true,
+        "inline_code": true,
+        "code_blocks": true,
+        "headings": true,
+        "citations": true,
+        "placeholders": true,
+        "table_rows": true,
+        "images": true,
+        "captions": true,
+        "urls": true,
+        "references": true,
+        "assumptions": true
+      },
+      "changed_lines": 4,
+      "counts": {
+        "numbers": 43,
+        "math": 0,
+        "inline_code": 0,
+        "code_blocks": 0,
+        "headings": 0,
+        "citations": 0,
+        "placeholders": 0,
+        "table_rows": 0,
+        "images": 0,
+        "captions": 0,
+        "urls": 0
+      },
+      "before_characters": 869,
+      "after_characters": 850,
+      "不是": {
+        "before": 0,
+        "after": 0
+      },
+      "并非": {
+        "before": 0,
+        "after": 0
+      },
+      "而是": {
+        "before": 0,
+        "after": 0
+      }
+    },
+    "appendix_source.md": {
+      "checks": {
+        "numbers": true,
+        "math": true,
+        "inline_code": true,
+        "code_blocks": true,
+        "headings": true,
+        "citations": true,
+        "placeholders": true,
+        "table_rows": true,
+        "images": true,
+        "captions": true,
+        "urls": true,
+        "references": true,
+        "assumptions": true
+      },
+      "changed_lines": 5,
+      "counts": {
+        "numbers": 22,
+        "math": 0,
+        "inline_code": 37,
+        "code_blocks": 1,
+        "headings": 6,
+        "citations": 0,
+        "placeholders": 0,
+        "table_rows": 0,
+        "images": 0,
+        "captions": 0,
+        "urls": 0
+      },
+      "before_characters": 2100,
+      "after_characters": 2203,
+      "不是": {
+        "before": 0,
+        "after": 0
+      },
+      "并非": {
+        "before": 0,
+        "after": 0
+      },
+      "而是": {
+        "before": 0,
+        "after": 0
+      }
+    },
+    "paper_source.md": {
+      "checks": {
+        "numbers": true,
+        "math": true,
+        "inline_code": true,
+        "code_blocks": true,
+        "headings": true,
+        "citations": true,
+        "placeholders": true,
+        "table_rows": true,
+        "images": true,
+        "captions": true,
+        "urls": true,
+        "references": true,
+        "assumptions": true
+      },
+      "changed_lines": 50,
+      "counts": {
+        "numbers": 722,
+        "math": 160,
+        "inline_code": 27,
+        "code_blocks": 0,
+        "headings": 50,
+        "citations": 22,
+        "placeholders": 35,
+        "table_rows": 0,
+        "images": 0,
+        "captions": 0,
+        "urls": 10
+      },
+      "before_characters": 24161,
+      "after_characters": 24090,
+      "不是": {
+        "before": 6,
+        "after": 5
+      },
+      "并非": {
+        "before": 1,
+        "after": 1
+      },
+      "而是": {
+        "before": 0,
+        "after": 0
+      }
+    },
+    "text_sensitivity_supplement.md": {
+      "checks": {
+        "numbers": true,
+        "math": true,
+        "inline_code": true,
+        "code_blocks": true,
+        "headings": true,
+        "citations": true,
+        "placeholders": true,
+        "table_rows": true,
+        "images": true,
+        "captions": true,
+        "urls": true,
+        "references": true,
+        "assumptions": true
+      },
+      "changed_lines": 6,
+      "counts": {
+        "numbers": 83,
+        "math": 8,
+        "inline_code": 4,
+        "code_blocks": 0,
+        "headings": 5,
+        "citations": 0,
+        "placeholders": 0,
+        "table_rows": 5,
+        "images": 2,
+        "captions": 3,
+        "urls": 0
+      },
+      "before_characters": 2657,
+      "after_characters": 2664,
+      "不是": {
+        "before": 3,
+        "after": 3
+      },
+      "并非": {
+        "before": 0,
+        "after": 0
+      },
+      "而是": {
+        "before": 0,
+        "after": 0
+      }
+    }
+  },
+  "generated_markdown": {
+    "问题1正文.md": {
+      "numbers": true,
+      "math": true,
+      "inline_code": true,
+      "code_blocks": true,
+      "headings": true,
+      "citations": true,
+      "placeholders": true,
+      "table_rows": true,
+      "images": true,
+      "captions": true,
+      "urls": true,
+      "references": true,
+      "assumptions": true
+    },
+    "问题1独立章节.md": {
+      "numbers": true,
+      "math": true,
+      "inline_code": true,
+      "code_blocks": true,
+      "headings": true,
+      "citations": true,
+      "placeholders": true,
+      "table_rows": true,
+      "images": true,
+      "captions": true,
+      "urls": true,
+      "references": true,
+      "assumptions": true
+    },
+    "问题1排版全文.md": {
+      "numbers": true,
+      "math": true,
+      "inline_code": true,
+      "code_blocks": true,
+      "headings": true,
+      "citations": true,
+      "placeholders": true,
+      "table_rows": true,
+      "images": true,
+      "captions": true,
+      "urls": true,
+      "references": true,
+      "assumptions": true
+    }
+  },
+  "protected_files": {
+    "baseline_count": 1739,
+    "merged_paper_changed": [
+      "paper/figures/01_method.png",
+      "paper/figures/02_coverage_quality.png",
+      "paper/figures/03_automatic_diagnostics.png",
+      "paper/figures/04_normal_correspondence.png",
+      "paper/figures/05_mismatch_case.png",
+      "paper/figures/06_text_preprocessing_features.png",
+      "paper/figures/07_text_preprocessing_sensitivity.png",
+      "paper/figures/08_typical_window_features.png",
+      "paper/figures/09_alignment_shift.png",
+      "paper/figures/10_alignment_window_tradeoff.png",
+      "paper/figures/11_alignment_native_curves.png",
+      "paper/latex/sections/abstract.tex",
+      "paper/latex/sections/appendix.tex",
+      "paper/latex/sections/evaluation_references.tex",
+      "paper/latex/sections/preliminaries.tex",
+      "paper/latex/sections/q1.tex",
+      "paper/source/abstract_source.md",
+      "paper/source/appendix_source.md",
+      "paper/source/paper_source.md",
+      "paper/source/text_sensitivity_supplement.md",
+      "paper/问题1官方提交版.pdf",
+      "paper/问题1排版全文.md",
+      "paper/问题1正式章节.pdf",
+      "paper/问题1正文.md",
+      "paper/问题1独立章节.md"
+    ],
+    "merged_build_code_changed": [
+      "run.py",
+      "src/build_documents.py"
+    ],
+    "obsolete_figure_pdfs_removed_by_plotting_task": [
+      "paper/figures/01_method.pdf",
+      "paper/figures/02_coverage_quality.pdf",
+      "paper/figures/03_automatic_diagnostics.pdf",
+      "paper/figures/04_normal_correspondence.pdf",
+      "paper/figures/05_mismatch_case.pdf",
+      "paper/figures/06_text_preprocessing_features.pdf",
+      "paper/figures/07_text_preprocessing_sensitivity.pdf",
+      "paper/figures/08_typical_window_features.pdf",
+      "paper/figures/09_alignment_shift.pdf",
+      "paper/figures/10_alignment_window_tradeoff.pdf",
+      "paper/figures/11_alignment_native_curves.pdf"
+    ],
+    "unchanged_nonpaper_count": 1671,
+    "all_data_models_results_experiments_configs_unchanged": true,
+    "figure_file_count": 30,
+    "table_file_count": 12,
+    "all_tables_unchanged": true
+  },
+  "pdf": {
+    "问题1官方提交版.pdf": {
+      "pages": 32,
+      "sha256": "653d0b63fad787b89f2c5c351ea57829b298a148e21cc9e70513ad3c2419317e",
+      "latex_checks": {
+        "overfull_boxes": 0,
+        "missing_glyphs": 0,
+        "undefined_references": 0
+      },
+      "no_replacement_characters_or_unresolved_placeholders": true,
+      "all_pages_have_text": true,
+      "a4_page_size": true,
+      "rendered_pages": 32,
+      "contact_sheets": [
+        "C:\\Users\\52400\\Desktop\\MathmaticalModeling20260923\\output\\q1_polish_20260925\\render_merged\\submission_contact_1.jpg",
+        "C:\\Users\\52400\\Desktop\\MathmaticalModeling20260923\\output\\q1_polish_20260925\\render_merged\\submission_contact_2.jpg",
+        "C:\\Users\\52400\\Desktop\\MathmaticalModeling20260923\\output\\q1_polish_20260925\\render_merged\\submission_contact_3.jpg"
+      ],
+      "embedded_figures_pixel_identical_to_school_outputs": {
+        "01_method": 5,
+        "02_coverage_quality": 13,
+        "03_automatic_diagnostics": 17,
+        "04_normal_correspondence": 19,
+        "08_typical_window_features": 21,
+        "05_mismatch_case": 23,
+        "09_alignment_shift": 25,
+        "10_alignment_window_tradeoff": 27,
+        "11_alignment_native_curves": 28
+      },
+      "visual_review_status": "passed",
+      "all_pages_reviewed_in_contact_sheets": true,
+      "no_visible_clipping_or_overlap": true,
+      "detail_pages_reviewed": [
+        1,
+        20,
+        25,
+        28
+      ]
+    },
+    "问题1正式章节.pdf": {
+      "pages": 39,
+      "sha256": "40d4af3a6536975f62ca60078cb1458f425a3c51f2f4d28ed7741be6ed3b3c0d",
+      "latex_checks": {
+        "overfull_boxes": 0,
+        "missing_glyphs": 0,
+        "undefined_references": 0
+      },
+      "no_replacement_characters_or_unresolved_placeholders": true,
+      "all_pages_have_text": true,
+      "a4_page_size": true,
+      "rendered_pages": 39,
+      "contact_sheets": [
+        "C:\\Users\\52400\\Desktop\\MathmaticalModeling20260923\\output\\q1_polish_20260925\\render_merged\\main_contact_1.jpg",
+        "C:\\Users\\52400\\Desktop\\MathmaticalModeling20260923\\output\\q1_polish_20260925\\render_merged\\main_contact_2.jpg",
+        "C:\\Users\\52400\\Desktop\\MathmaticalModeling20260923\\output\\q1_polish_20260925\\render_merged\\main_contact_3.jpg",
+        "C:\\Users\\52400\\Desktop\\MathmaticalModeling20260923\\output\\q1_polish_20260925\\render_merged\\main_contact_4.jpg"
+      ],
+      "embedded_figures_pixel_identical_to_school_outputs": {
+        "01_method": 9,
+        "02_coverage_quality": 18,
+        "03_automatic_diagnostics": 23,
+        "04_normal_correspondence": 25,
+        "08_typical_window_features": 27,
+        "05_mismatch_case": 29,
+        "09_alignment_shift": 31,
+        "10_alignment_window_tradeoff": 34,
+        "11_alignment_native_curves": 35
+      },
+      "visual_review_status": "passed",
+      "all_pages_reviewed_in_contact_sheets": true,
+      "no_visible_clipping_or_overlap": true
+    }
+  },
+  "authorized_merged_changes": {
+    "figure_count": 11,
+    "caption_change": "输入平移残差与解码内容变化。A以全部有效时间对为分母，展示包含长尾的完整残差分布；横轴0至0.02秒为线性刻度，其后为对数刻度。B显示丢失和新增的规范化词，未赋予零残差。",
+    "appendix_reproduction_change": "执行`python run.py figures`使用工作区`picture/`中的绘图源码与数据快照，通过学校服务器生成并校验600 dpi PNG；服务器环境、字体和复现入口见`docs/FIGURE_REVISION.md`。",
+    "figure_hashes_verified": 11,
+    "unchanged_plot_inputs_verified": 32
+  },
+  "status": "passed_with_separately_listed_source_fact_questions",
+  "pending_fact_items": [
+    "original versus extracted audio sample-rate terminology",
+    "cause of historical Excel binary-hash difference"
+  ]
+}

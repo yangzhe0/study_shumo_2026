@@ -1,0 +1,35 @@
+{
+  "train_n": 3395,
+  "valid_n": 728,
+  "modalities": {
+    "text": {
+      "fit_rows_train_only": 76882,
+      "train_zero_content_rows": 0,
+      "valid_zero_content_rows": 0
+    },
+    "audio": {
+      "fit_rows_train_only": 76817,
+      "train_zero_content_rows": 65,
+      "valid_zero_content_rows": 46
+    },
+    "vision": {
+      "fit_rows_train_only": 72633,
+      "train_zero_content_rows": 4249,
+      "valid_zero_content_rows": 980
+    }
+  },
+  "mask": "text_bert attention mask; remove boundary 101/102 tokens",
+  "zero_rows": "preserved as zero, unknown origin, retained in content sequence",
+  "test": "not accessed for preprocessing, training, selection, or evaluation",
+  "original_position": "processed index + 1 (zero-based)",
+  "train_class_counts": [
+    967,
+    758,
+    1670
+  ],
+  "valid_class_counts": [
+    206,
+    184,
+    338
+  ]
+}

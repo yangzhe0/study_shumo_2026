@@ -1,0 +1,207 @@
+{
+  "signature": {
+    "sample_id": "-mJ2ud6oKI8$_$6",
+    "audio_sha256": "9cc453da7594ea911d6446849dbadbce718e6ec16212f626bbb91a46ae6ce479",
+    "shift_sec": 1.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_5863088e5fe5",
+  "started_at": "2026-09-25T14:15:51.753177+00:00",
+  "input_samples": 35650,
+  "transformed_samples": 51650,
+  "transformed_pcm_sha256": "4a7c633efa3b536ef7c2bbe539d777eb98eeb5253139e4751448dace5627672c",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " that",
+      "start": 0.6199999999999999,
+      "end": 1.14,
+      "probability": 0.4738411009311676
+    },
+    {
+      "word": " we",
+      "start": 1.14,
+      "end": 1.4,
+      "probability": 0.989663302898407
+    },
+    {
+      "word": " all",
+      "start": 1.4,
+      "end": 1.66,
+      "probability": 0.9973660111427307
+    },
+    {
+      "word": " want",
+      "start": 1.66,
+      "end": 1.92,
+      "probability": 0.8960379958152771
+    },
+    {
+      "word": " to",
+      "start": 1.92,
+      "end": 2.04,
+      "probability": 0.965022623538971
+    },
+    {
+      "word": " approach",
+      "start": 2.04,
+      "end": 2.42,
+      "probability": 0.9970911741256714
+    },
+    {
+      "word": " really",
+      "start": 2.42,
+      "end": 2.94,
+      "probability": 0.6347177028656006
+    },
+    {
+      "word": " any",
+      "start": 2.94,
+      "end": 3.16,
+      "probability": 0.8005314469337463
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.6199999999999999,
+      "end": 3.16,
+      "text": " that we all want to approach really any",
+      "avg_logprob": -0.4618693481792103,
+      "compression_ratio": 0.8478260869565217,
+      "no_speech_prob": 0.4159733057022095,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " that",
+          "start": 0.6199999999999999,
+          "end": 1.14,
+          "probability": 0.4738411009311676
+        },
+        {
+          "word": " we",
+          "start": 1.14,
+          "end": 1.4,
+          "probability": 0.989663302898407
+        },
+        {
+          "word": " all",
+          "start": 1.4,
+          "end": 1.66,
+          "probability": 0.9973660111427307
+        },
+        {
+          "word": " want",
+          "start": 1.66,
+          "end": 1.92,
+          "probability": 0.8960379958152771
+        },
+        {
+          "word": " to",
+          "start": 1.92,
+          "end": 2.04,
+          "probability": 0.965022623538971
+        },
+        {
+          "word": " approach",
+          "start": 2.04,
+          "end": 2.42,
+          "probability": 0.9970911741256714
+        },
+        {
+          "word": " really",
+          "start": 2.42,
+          "end": 2.94,
+          "probability": 0.6347177028656006
+        },
+        {
+          "word": " any",
+          "start": 2.94,
+          "end": 3.16,
+          "probability": 0.8005314469337463
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 8,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 0.8478260869565217
+  },
+  "text": "that we all want to approach really any",
+  "language_probability": 0.9648998975753784,
+  "vad_intervals": [
+    {
+      "start": 15904,
+      "end": 51650
+    }
+  ],
+  "speech_sec": 2.234125,
+  "elapsed_sec": 1.96873,
+  "completed_at": "2026-09-25T14:15:53.721419+00:00"
+}

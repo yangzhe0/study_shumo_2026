@@ -1,0 +1,89 @@
+{
+  "shared_config": {
+    "data": "/home/yz/数学建模比赛/题目/E题数据/附件2-数据集特征文件/aligned_50.pkl",
+    "output": "outputs",
+    "seeds": [
+      42,
+      2026,
+      3407
+    ],
+    "models": [
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "batch_size": 32,
+    "epochs": 50,
+    "patience": 8,
+    "lr": 0.0001,
+    "weight_decay": 0.01,
+    "lambda_reg": 1.0,
+    "gradient_clip": 1.0,
+    "projection_dim": 128,
+    "gru_hidden_per_direction": 64,
+    "dropout": 0.2,
+    "router_hidden": 64,
+    "m2_shared_bottleneck": 48,
+    "m3_expert_bottleneck": 16,
+    "threads": 4
+  },
+  "seed": 42,
+  "alphas": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "class_order": [
+    "Negative",
+    "Neutral",
+    "Positive"
+  ],
+  "train_counts": [
+    967,
+    758,
+    1670
+  ],
+  "formula": "(N_train/(3*N_train_class))**alpha",
+  "weights": {
+    "0.0": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "0.25": [
+      1.0400950091866668,
+      1.1053818505903257,
+      0.9072991691721839
+    ],
+    "0.5": [
+      1.0817976281350123,
+      1.2218690356144932,
+      0.8231917823805351
+    ],
+    "0.75": [
+      1.1251723139732,
+      1.350631855766565,
+      0.7468812202232288
+    ],
+    "1.0": [
+      1.1702861082385385,
+      1.4929639401934915,
+      0.6776447105788423
+    ]
+  },
+  "reused_endpoints": [
+    0,
+    1
+  ],
+  "early_stopping": "same current-arm validation total loss; patience 8; min_delta 0",
+  "source_hashes": {
+    "run_comparison.py": "170192759ace604368a41d1bb8edda563173113dceae024ab5cd0a39a2315056",
+    "run_weighted_ce.py": "83b18df41209e78f96a1edc8aee8754f7fbaf6cd0c01bc0289890cfc0fd68c9f",
+    "run_alpha_search.py": "451c84718f49a7d7a8c40faf04ed980a98966144ef92afcb18fb7b3492e4c023"
+  },
+  "data_sha256": "66e867aa74bc70a844e806e5571e371c9abb4a35f9e2887ce9b4d97ff2cb8fcd",
+  "test_evaluated": false,
+  "attachment4_accessed": false
+}

@@ -1,0 +1,259 @@
+{
+  "signature": {
+    "sample_id": "-t217m2on-s$_$2",
+    "audio_sha256": "77ff44f4b87bd8bca48bf1a00171892968faeac0ce6e0178b978d4b3171a915f",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_d89e5dbd993e",
+  "started_at": "2026-09-25T14:16:05.335831+00:00",
+  "input_samples": 90080,
+  "transformed_samples": 98080,
+  "transformed_pcm_sha256": "8e831b08de2b72b513a1ed4cef1853ceca40b3c4148709e8a4bc6975913fa568",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " But",
+      "start": 0.0,
+      "end": 1.18,
+      "probability": 0.38102829456329346
+    },
+    {
+      "word": " a",
+      "start": 1.18,
+      "end": 1.88,
+      "probability": 0.8074448704719543
+    },
+    {
+      "word": " good",
+      "start": 1.88,
+      "end": 2.04,
+      "probability": 0.9898281097412109
+    },
+    {
+      "word": " thing",
+      "start": 2.04,
+      "end": 2.22,
+      "probability": 0.9954091906547546
+    },
+    {
+      "word": " to",
+      "start": 2.22,
+      "end": 2.32,
+      "probability": 0.752611517906189
+    },
+    {
+      "word": " do",
+      "start": 2.32,
+      "end": 2.42,
+      "probability": 0.996316134929657
+    },
+    {
+      "word": " is",
+      "start": 2.42,
+      "end": 2.6,
+      "probability": 0.9685406684875488
+    },
+    {
+      "word": " yawning,",
+      "start": 2.6,
+      "end": 3.02,
+      "probability": 0.8196327984333038
+    },
+    {
+      "word": " chewing",
+      "start": 3.66,
+      "end": 4.32,
+      "probability": 0.976265013217926
+    },
+    {
+      "word": " gum",
+      "start": 4.32,
+      "end": 4.66,
+      "probability": 0.9845655560493469
+    },
+    {
+      "word": " is",
+      "start": 4.66,
+      "end": 4.9,
+      "probability": 0.9717568159103394
+    },
+    {
+      "word": " effective.",
+      "start": 4.9,
+      "end": 5.38,
+      "probability": 0.9930933713912964
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.38,
+      "text": " But a good thing to do is yawning, chewing gum is effective.",
+      "avg_logprob": -0.4018857727448146,
+      "compression_ratio": 0.967741935483871,
+      "no_speech_prob": 0.07129891216754913,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " But",
+          "start": 0.0,
+          "end": 1.18,
+          "probability": 0.38102829456329346
+        },
+        {
+          "word": " a",
+          "start": 1.18,
+          "end": 1.88,
+          "probability": 0.8074448704719543
+        },
+        {
+          "word": " good",
+          "start": 1.88,
+          "end": 2.04,
+          "probability": 0.9898281097412109
+        },
+        {
+          "word": " thing",
+          "start": 2.04,
+          "end": 2.22,
+          "probability": 0.9954091906547546
+        },
+        {
+          "word": " to",
+          "start": 2.22,
+          "end": 2.32,
+          "probability": 0.752611517906189
+        },
+        {
+          "word": " do",
+          "start": 2.32,
+          "end": 2.42,
+          "probability": 0.996316134929657
+        },
+        {
+          "word": " is",
+          "start": 2.42,
+          "end": 2.6,
+          "probability": 0.9685406684875488
+        },
+        {
+          "word": " yawning,",
+          "start": 2.6,
+          "end": 3.02,
+          "probability": 0.8196327984333038
+        },
+        {
+          "word": " chewing",
+          "start": 3.66,
+          "end": 4.32,
+          "probability": 0.976265013217926
+        },
+        {
+          "word": " gum",
+          "start": 4.32,
+          "end": 4.66,
+          "probability": 0.9845655560493469
+        },
+        {
+          "word": " is",
+          "start": 4.66,
+          "end": 4.9,
+          "probability": 0.9717568159103394
+        },
+        {
+          "word": " effective.",
+          "start": 4.9,
+          "end": 5.38,
+          "probability": 0.9930933713912964
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 12,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 0.967741935483871
+  },
+  "text": "But a good thing to do is yawning, chewing gum is effective.",
+  "language_probability": 0.9741058349609375,
+  "vad_intervals": [
+    {
+      "start": 15904,
+      "end": 51168
+    },
+    {
+      "start": 57376,
+      "end": 90592
+    }
+  ],
+  "speech_sec": 4.28,
+  "elapsed_sec": 1.97719,
+  "completed_at": "2026-09-25T14:16:07.313390+00:00"
+}

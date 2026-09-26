@@ -1,0 +1,20 @@
+{
+  "full_manuscript": [
+    "zadeh2018mosei",
+    "devlin2019bert",
+    "eyben2016gemaps",
+    "mediapipe_face",
+    "tsai2019mult",
+    "mcauliffe2017mfa",
+    "mao2022msena",
+    "ffmpeg_formats",
+    "opensmile_doc",
+    "radford2023whisper"
+  ],
+  "chapter_only": [
+    "devlin2019bert",
+    "opensmile_doc",
+    "mediapipe_face",
+    "radford2023whisper"
+  ]
+}

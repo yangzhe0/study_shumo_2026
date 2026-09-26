@@ -1,0 +1,255 @@
+{
+  "signature": {
+    "sample_id": "-egA8-b7-3M$_$6",
+    "audio_sha256": "86998387bc31bae46149559b9be39dd7d05bbf1894b07109c846d7bd5f4c4fe0",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_2cc54fd68cff",
+  "started_at": "2026-09-25T14:14:55.491109+00:00",
+  "input_samples": 98928,
+  "transformed_samples": 98928,
+  "transformed_pcm_sha256": "4a0e9f37d82e432e58b54a798b38f4a6668a3a3790726ba1a3e48c1019d1d187",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " First,",
+      "start": 0.0,
+      "end": 0.74,
+      "probability": 0.9070717096328735
+    },
+    {
+      "word": " exhibiting",
+      "start": 0.98,
+      "end": 1.5,
+      "probability": 0.9736741483211517
+    },
+    {
+      "word": " is",
+      "start": 1.5,
+      "end": 1.7,
+      "probability": 0.9839292764663696
+    },
+    {
+      "word": " a",
+      "start": 1.7,
+      "end": 1.82,
+      "probability": 0.9969170093536377
+    },
+    {
+      "word": " wonderful",
+      "start": 1.82,
+      "end": 2.24,
+      "probability": 0.9976166486740112
+    },
+    {
+      "word": " opportunity",
+      "start": 2.24,
+      "end": 3.04,
+      "probability": 0.9988621473312378
+    },
+    {
+      "word": " to",
+      "start": 3.04,
+      "end": 3.38,
+      "probability": 0.9928661584854126
+    },
+    {
+      "word": " network",
+      "start": 3.38,
+      "end": 3.78,
+      "probability": 0.9962403774261475
+    },
+    {
+      "word": " with",
+      "start": 3.78,
+      "end": 4.1,
+      "probability": 0.9984194040298462
+    },
+    {
+      "word": " other",
+      "start": 4.1,
+      "end": 4.42,
+      "probability": 0.9894271492958069
+    },
+    {
+      "word": " legal",
+      "start": 4.42,
+      "end": 4.82,
+      "probability": 0.9928833246231079
+    },
+    {
+      "word": " vendors.",
+      "start": 4.82,
+      "end": 5.26,
+      "probability": 0.9629182815551758
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.26,
+      "text": " First, exhibiting is a wonderful opportunity to network with other legal vendors.",
+      "avg_logprob": -0.24712117513020834,
+      "compression_ratio": 1.0657894736842106,
+      "no_speech_prob": 0.019541146233677864,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " First,",
+          "start": 0.0,
+          "end": 0.74,
+          "probability": 0.9070717096328735
+        },
+        {
+          "word": " exhibiting",
+          "start": 0.98,
+          "end": 1.5,
+          "probability": 0.9736741483211517
+        },
+        {
+          "word": " is",
+          "start": 1.5,
+          "end": 1.7,
+          "probability": 0.9839292764663696
+        },
+        {
+          "word": " a",
+          "start": 1.7,
+          "end": 1.82,
+          "probability": 0.9969170093536377
+        },
+        {
+          "word": " wonderful",
+          "start": 1.82,
+          "end": 2.24,
+          "probability": 0.9976166486740112
+        },
+        {
+          "word": " opportunity",
+          "start": 2.24,
+          "end": 3.04,
+          "probability": 0.9988621473312378
+        },
+        {
+          "word": " to",
+          "start": 3.04,
+          "end": 3.38,
+          "probability": 0.9928661584854126
+        },
+        {
+          "word": " network",
+          "start": 3.38,
+          "end": 3.78,
+          "probability": 0.9962403774261475
+        },
+        {
+          "word": " with",
+          "start": 3.78,
+          "end": 4.1,
+          "probability": 0.9984194040298462
+        },
+        {
+          "word": " other",
+          "start": 4.1,
+          "end": 4.42,
+          "probability": 0.9894271492958069
+        },
+        {
+          "word": " legal",
+          "start": 4.42,
+          "end": 4.82,
+          "probability": 0.9928833246231079
+        },
+        {
+          "word": " vendors.",
+          "start": 4.82,
+          "end": 5.26,
+          "probability": 0.9629182815551758
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 12,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.0657894736842106
+  },
+  "text": "First, exhibiting is a wonderful opportunity to network with other legal vendors.",
+  "language_probability": 0.9716430902481079,
+  "vad_intervals": [
+    {
+      "start": 8736,
+      "end": 91616
+    }
+  ],
+  "speech_sec": 5.18,
+  "elapsed_sec": 2.45582,
+  "completed_at": "2026-09-25T14:14:57.946848+00:00"
+}

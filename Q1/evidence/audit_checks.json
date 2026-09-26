@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "checks": {
+    "verified_samples": 100
+  },
+  "source_video_hashes": 100,
+  "native_feature_hashes": 100,
+  "padded_vs_per_sample": 100,
+  "wordpiece_word_means": true,
+  "text_overlap_means": true,
+  "audio_means": true,
+  "vision_source_indices": true,
+  "source_identity_review": 25,
+  "random_selection_reproduced": true,
+  "review_statistics_recomputed": true,
+  "original_annotations_modified": false,
+  "code_drift": []
+}

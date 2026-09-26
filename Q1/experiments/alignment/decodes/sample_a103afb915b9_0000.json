@@ -1,0 +1,347 @@
+{
+  "signature": {
+    "sample_id": "-aqamKhZ1Ec$_$0",
+    "audio_sha256": "3e1a4e4e6912384188fcc28d2f6cc38341910485d6e5144e51fb269a82e47aad",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_a103afb915b9",
+  "started_at": "2026-09-25T14:14:11.148222+00:00",
+  "input_samples": 174240,
+  "transformed_samples": 174240,
+  "transformed_pcm_sha256": "3629b23db96d846560f3e534b9a4543a459c14603d1d2983ed23d917f085ce58",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " In",
+      "start": 0.0,
+      "end": 0.2,
+      "probability": 0.7787598967552185
+    },
+    {
+      "word": " 2008",
+      "start": 0.2,
+      "end": 1.78,
+      "probability": 0.9573913216590881
+    },
+    {
+      "word": " there",
+      "start": 1.78,
+      "end": 2.96,
+      "probability": 0.5657509565353394
+    },
+    {
+      "word": " were",
+      "start": 2.96,
+      "end": 3.1,
+      "probability": 0.9347758293151855
+    },
+    {
+      "word": " very",
+      "start": 3.1,
+      "end": 3.48,
+      "probability": 0.958595871925354
+    },
+    {
+      "word": " serious",
+      "start": 3.48,
+      "end": 4.02,
+      "probability": 0.9970670342445374
+    },
+    {
+      "word": " tribal",
+      "start": 4.02,
+      "end": 4.54,
+      "probability": 0.9858657121658325
+    },
+    {
+      "word": " warfare",
+      "start": 4.54,
+      "end": 5.1,
+      "probability": 0.996948778629303
+    },
+    {
+      "word": " in",
+      "start": 5.1,
+      "end": 5.56,
+      "probability": 0.8641629815101624
+    },
+    {
+      "word": " Kenya,",
+      "start": 5.56,
+      "end": 6.22,
+      "probability": 0.9915955662727356
+    },
+    {
+      "word": " and",
+      "start": 6.98,
+      "end": 7.14,
+      "probability": 0.9382918477058411
+    },
+    {
+      "word": " even",
+      "start": 7.14,
+      "end": 7.84,
+      "probability": 0.9540978074073792
+    },
+    {
+      "word": " as",
+      "start": 7.84,
+      "end": 8.1,
+      "probability": 0.8571661710739136
+    },
+    {
+      "word": " the",
+      "start": 8.1,
+      "end": 8.22,
+      "probability": 0.9059906005859375
+    },
+    {
+      "word": " F",
+      "start": 8.22,
+      "end": 8.58,
+      "probability": 0.07285048812627792
+    },
+    {
+      "word": " following",
+      "start": 8.58,
+      "end": 9.28,
+      "probability": 0.735468864440918
+    },
+    {
+      "word": " a",
+      "start": 9.28,
+      "end": 9.44,
+      "probability": 0.9023159146308899
+    },
+    {
+      "word": " disputed",
+      "start": 9.44,
+      "end": 9.92,
+      "probability": 0.9854847192764282
+    },
+    {
+      "word": " election.",
+      "start": 9.92,
+      "end": 10.36,
+      "probability": 0.8584821820259094
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 10.36,
+      "text": " In 2008 there were very serious tribal warfare in Kenya, and even as the F following a disputed election.",
+      "avg_logprob": -0.43856148719787597,
+      "compression_ratio": 1.105263157894737,
+      "no_speech_prob": 0.13341626524925232,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " In",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.7787598967552185
+        },
+        {
+          "word": " 2008",
+          "start": 0.2,
+          "end": 1.78,
+          "probability": 0.9573913216590881
+        },
+        {
+          "word": " there",
+          "start": 1.78,
+          "end": 2.96,
+          "probability": 0.5657509565353394
+        },
+        {
+          "word": " were",
+          "start": 2.96,
+          "end": 3.1,
+          "probability": 0.9347758293151855
+        },
+        {
+          "word": " very",
+          "start": 3.1,
+          "end": 3.48,
+          "probability": 0.958595871925354
+        },
+        {
+          "word": " serious",
+          "start": 3.48,
+          "end": 4.02,
+          "probability": 0.9970670342445374
+        },
+        {
+          "word": " tribal",
+          "start": 4.02,
+          "end": 4.54,
+          "probability": 0.9858657121658325
+        },
+        {
+          "word": " warfare",
+          "start": 4.54,
+          "end": 5.1,
+          "probability": 0.996948778629303
+        },
+        {
+          "word": " in",
+          "start": 5.1,
+          "end": 5.56,
+          "probability": 0.8641629815101624
+        },
+        {
+          "word": " Kenya,",
+          "start": 5.56,
+          "end": 6.22,
+          "probability": 0.9915955662727356
+        },
+        {
+          "word": " and",
+          "start": 6.98,
+          "end": 7.14,
+          "probability": 0.9382918477058411
+        },
+        {
+          "word": " even",
+          "start": 7.14,
+          "end": 7.84,
+          "probability": 0.9540978074073792
+        },
+        {
+          "word": " as",
+          "start": 7.84,
+          "end": 8.1,
+          "probability": 0.8571661710739136
+        },
+        {
+          "word": " the",
+          "start": 8.1,
+          "end": 8.22,
+          "probability": 0.9059906005859375
+        },
+        {
+          "word": " F",
+          "start": 8.22,
+          "end": 8.58,
+          "probability": 0.07285048812627792
+        },
+        {
+          "word": " following",
+          "start": 8.58,
+          "end": 9.28,
+          "probability": 0.735468864440918
+        },
+        {
+          "word": " a",
+          "start": 9.28,
+          "end": 9.44,
+          "probability": 0.9023159146308899
+        },
+        {
+          "word": " disputed",
+          "start": 9.44,
+          "end": 9.92,
+          "probability": 0.9854847192764282
+        },
+        {
+          "word": " election.",
+          "start": 9.92,
+          "end": 10.36,
+          "probability": 0.8584821820259094
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 19,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.105263157894737
+  },
+  "text": "In 2008 there were very serious tribal warfare in Kenya, and even as the F following a disputed election.",
+  "language_probability": 0.9439847469329834,
+  "vad_intervals": [
+    {
+      "start": 6176,
+      "end": 28640
+    },
+    {
+      "start": 40480,
+      "end": 91616
+    },
+    {
+      "start": 95776,
+      "end": 174240
+    }
+  ],
+  "speech_sec": 9.504,
+  "elapsed_sec": 1.44876,
+  "completed_at": "2026-09-25T14:14:12.596946+00:00"
+}

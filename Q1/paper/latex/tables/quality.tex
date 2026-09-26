@@ -1,0 +1,29 @@
+\begingroup
+\fontsize{12bp}{14.4bp}\selectfont
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}p{1.4cm}p{12.9cm}r@{}}
+\caption{当前100条样本的自动主质量候选（分母100；Q0/Q1开放词级时间检查）}\label{tab:q1:quality}\\
+\toprule
+\textbf{主类别} & \textbf{自动判定含义及主要条件} & \textbf{条数} \\
+\midrule
+\endfirsthead
+\multicolumn{3}{c}{表\thetable\quad 续表}\\
+\toprule
+\textbf{主类别} & \textbf{自动判定含义及主要条件} & \textbf{条数} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{续下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Q0 & 识别与英语证据可用；词序匹配比例≥0.8，额外词未达Q1门槛 & 52 \\
+Q1 & 满足Q0的匹配比例；ASR额外规范化词≥2且比例≥15\% & 23 \\
+Q2 & 识别较可靠的英语片段，官方词序匹配比例<0.5 & 12 \\
+Q3 & 精确全零音频，或VAD语音<0.12秒且识别不可用 & 4 \\
+Q4 & 整体或足够长局部窗口存在概率≥0.8的非英语证据 & 3 \\
+Q5 & 严重削波、低可靠识别或大量无效时间戳等质量问题 & 0 \\
+Q6 & 辅助失败、VAD/ASR冲突、0.5≤匹配比例<0.8或其他证据不足 & 6 \\
+\end{longtable}
+\endgroup

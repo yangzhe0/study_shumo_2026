@@ -1,0 +1,547 @@
+{
+  "signature": {
+    "sample_id": "-dxfTGcXJoc$_$2",
+    "audio_sha256": "aa064add4395e29321f3d89483a962c871c6d1f9e5805c731bc973ebed9ccfd6",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_8ad780a2236e",
+  "started_at": "2026-09-25T14:14:21.379964+00:00",
+  "input_samples": 266128,
+  "transformed_samples": 266128,
+  "transformed_pcm_sha256": "725bd319256738e38ca70646075ac5e37601e892b75de0700798b0a43c54cd8b",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " An",
+      "start": 0.0,
+      "end": 0.62,
+      "probability": 0.9007943868637085
+    },
+    {
+      "word": " estimated",
+      "start": 0.62,
+      "end": 1.1,
+      "probability": 0.998319685459137
+    },
+    {
+      "word": " 20",
+      "start": 1.1,
+      "end": 1.7,
+      "probability": 0.8597720265388489
+    },
+    {
+      "word": ",000",
+      "start": 1.7,
+      "end": 2.2,
+      "probability": 0.9799020290374756
+    },
+    {
+      "word": " biotech",
+      "start": 2.2,
+      "end": 2.94,
+      "probability": 0.932317058245341
+    },
+    {
+      "word": " scientists,",
+      "start": 2.94,
+      "end": 3.46,
+      "probability": 0.6237255334854126
+    },
+    {
+      "word": " executives",
+      "start": 4.06,
+      "end": 4.34,
+      "probability": 0.9105374813079834
+    },
+    {
+      "word": " and",
+      "start": 4.34,
+      "end": 4.84,
+      "probability": 0.5084021091461182
+    },
+    {
+      "word": " industry",
+      "start": 4.84,
+      "end": 5.38,
+      "probability": 0.9984605312347412
+    },
+    {
+      "word": " experts",
+      "start": 5.38,
+      "end": 5.96,
+      "probability": 0.9989996552467346
+    },
+    {
+      "word": " for",
+      "start": 5.96,
+      "end": 6.48,
+      "probability": 0.3121214807033539
+    },
+    {
+      "word": " more",
+      "start": 6.48,
+      "end": 6.72,
+      "probability": 0.9966565370559692
+    },
+    {
+      "word": " than",
+      "start": 6.72,
+      "end": 6.88,
+      "probability": 0.9988395571708679
+    },
+    {
+      "word": " 50",
+      "start": 6.88,
+      "end": 7.2,
+      "probability": 0.8413054943084717
+    },
+    {
+      "word": " nations",
+      "start": 7.2,
+      "end": 7.74,
+      "probability": 0.9918708801269531
+    },
+    {
+      "word": " were",
+      "start": 7.74,
+      "end": 8.16,
+      "probability": 0.9523162245750427
+    },
+    {
+      "word": " at",
+      "start": 8.16,
+      "end": 8.42,
+      "probability": 0.998150646686554
+    },
+    {
+      "word": " the",
+      "start": 8.42,
+      "end": 8.62,
+      "probability": 0.9961782693862915
+    },
+    {
+      "word": " Bioconference",
+      "start": 8.62,
+      "end": 9.42,
+      "probability": 0.5075481136639913
+    },
+    {
+      "word": " to",
+      "start": 9.42,
+      "end": 9.68,
+      "probability": 0.9873917698860168
+    },
+    {
+      "word": " learn",
+      "start": 9.68,
+      "end": 10.0,
+      "probability": 0.9972244501113892
+    },
+    {
+      "word": " about",
+      "start": 10.0,
+      "end": 10.34,
+      "probability": 0.9977566599845886
+    },
+    {
+      "word": " the",
+      "start": 10.34,
+      "end": 10.52,
+      "probability": 0.9959720969200134
+    },
+    {
+      "word": " latest",
+      "start": 10.52,
+      "end": 10.82,
+      "probability": 0.9989774227142334
+    },
+    {
+      "word": " scientific",
+      "start": 10.82,
+      "end": 11.36,
+      "probability": 0.9957291483879089
+    },
+    {
+      "word": " advances",
+      "start": 11.36,
+      "end": 12.0,
+      "probability": 0.9974236488342285
+    },
+    {
+      "word": " and",
+      "start": 12.0,
+      "end": 12.62,
+      "probability": 0.6419636607170105
+    },
+    {
+      "word": " to",
+      "start": 12.62,
+      "end": 12.74,
+      "probability": 0.9842067956924438
+    },
+    {
+      "word": " exchange",
+      "start": 12.74,
+      "end": 13.18,
+      "probability": 0.9976568222045898
+    },
+    {
+      "word": " ideas",
+      "start": 13.18,
+      "end": 13.8,
+      "probability": 0.9978796243667603
+    },
+    {
+      "word": " and",
+      "start": 13.8,
+      "end": 14.24,
+      "probability": 0.9806814789772034
+    },
+    {
+      "word": " establish",
+      "start": 14.24,
+      "end": 14.68,
+      "probability": 0.987006425857544
+    },
+    {
+      "word": " business",
+      "start": 14.68,
+      "end": 15.1,
+      "probability": 0.9991090893745422
+    },
+    {
+      "word": " relationships.",
+      "start": 15.1,
+      "end": 15.78,
+      "probability": 0.9930071830749512
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 7.74,
+      "text": " An estimated 20,000 biotech scientists, executives and industry experts for more than 50 nations",
+      "avg_logprob": -0.2785034116945769,
+      "compression_ratio": 1.3228346456692914,
+      "no_speech_prob": 0.00958523340523243,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " An",
+          "start": 0.0,
+          "end": 0.62,
+          "probability": 0.9007943868637085
+        },
+        {
+          "word": " estimated",
+          "start": 0.62,
+          "end": 1.1,
+          "probability": 0.998319685459137
+        },
+        {
+          "word": " 20",
+          "start": 1.1,
+          "end": 1.7,
+          "probability": 0.8597720265388489
+        },
+        {
+          "word": ",000",
+          "start": 1.7,
+          "end": 2.2,
+          "probability": 0.9799020290374756
+        },
+        {
+          "word": " biotech",
+          "start": 2.2,
+          "end": 2.94,
+          "probability": 0.932317058245341
+        },
+        {
+          "word": " scientists,",
+          "start": 2.94,
+          "end": 3.46,
+          "probability": 0.6237255334854126
+        },
+        {
+          "word": " executives",
+          "start": 4.06,
+          "end": 4.34,
+          "probability": 0.9105374813079834
+        },
+        {
+          "word": " and",
+          "start": 4.34,
+          "end": 4.84,
+          "probability": 0.5084021091461182
+        },
+        {
+          "word": " industry",
+          "start": 4.84,
+          "end": 5.38,
+          "probability": 0.9984605312347412
+        },
+        {
+          "word": " experts",
+          "start": 5.38,
+          "end": 5.96,
+          "probability": 0.9989996552467346
+        },
+        {
+          "word": " for",
+          "start": 5.96,
+          "end": 6.48,
+          "probability": 0.3121214807033539
+        },
+        {
+          "word": " more",
+          "start": 6.48,
+          "end": 6.72,
+          "probability": 0.9966565370559692
+        },
+        {
+          "word": " than",
+          "start": 6.72,
+          "end": 6.88,
+          "probability": 0.9988395571708679
+        },
+        {
+          "word": " 50",
+          "start": 6.88,
+          "end": 7.2,
+          "probability": 0.8413054943084717
+        },
+        {
+          "word": " nations",
+          "start": 7.2,
+          "end": 7.74,
+          "probability": 0.9918708801269531
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7.74,
+      "end": 12.0,
+      "text": " were at the Bioconference to learn about the latest scientific advances",
+      "avg_logprob": -0.2785034116945769,
+      "compression_ratio": 1.3228346456692914,
+      "no_speech_prob": 0.00958523340523243,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " were",
+          "start": 7.74,
+          "end": 8.16,
+          "probability": 0.9523162245750427
+        },
+        {
+          "word": " at",
+          "start": 8.16,
+          "end": 8.42,
+          "probability": 0.998150646686554
+        },
+        {
+          "word": " the",
+          "start": 8.42,
+          "end": 8.62,
+          "probability": 0.9961782693862915
+        },
+        {
+          "word": " Bioconference",
+          "start": 8.62,
+          "end": 9.42,
+          "probability": 0.5075481136639913
+        },
+        {
+          "word": " to",
+          "start": 9.42,
+          "end": 9.68,
+          "probability": 0.9873917698860168
+        },
+        {
+          "word": " learn",
+          "start": 9.68,
+          "end": 10.0,
+          "probability": 0.9972244501113892
+        },
+        {
+          "word": " about",
+          "start": 10.0,
+          "end": 10.34,
+          "probability": 0.9977566599845886
+        },
+        {
+          "word": " the",
+          "start": 10.34,
+          "end": 10.52,
+          "probability": 0.9959720969200134
+        },
+        {
+          "word": " latest",
+          "start": 10.52,
+          "end": 10.82,
+          "probability": 0.9989774227142334
+        },
+        {
+          "word": " scientific",
+          "start": 10.82,
+          "end": 11.36,
+          "probability": 0.9957291483879089
+        },
+        {
+          "word": " advances",
+          "start": 11.36,
+          "end": 12.0,
+          "probability": 0.9974236488342285
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 12.0,
+      "end": 15.78,
+      "text": " and to exchange ideas and establish business relationships.",
+      "avg_logprob": -0.34165412932634354,
+      "compression_ratio": 0.9672131147540983,
+      "no_speech_prob": 0.039322007447481155,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " and",
+          "start": 12.0,
+          "end": 12.62,
+          "probability": 0.6419636607170105
+        },
+        {
+          "word": " to",
+          "start": 12.62,
+          "end": 12.74,
+          "probability": 0.9842067956924438
+        },
+        {
+          "word": " exchange",
+          "start": 12.74,
+          "end": 13.18,
+          "probability": 0.9976568222045898
+        },
+        {
+          "word": " ideas",
+          "start": 13.18,
+          "end": 13.8,
+          "probability": 0.9978796243667603
+        },
+        {
+          "word": " and",
+          "start": 13.8,
+          "end": 14.24,
+          "probability": 0.9806814789772034
+        },
+        {
+          "word": " establish",
+          "start": 14.24,
+          "end": 14.68,
+          "probability": 0.987006425857544
+        },
+        {
+          "word": " business",
+          "start": 14.68,
+          "end": 15.1,
+          "probability": 0.9991090893745422
+        },
+        {
+          "word": " relationships.",
+          "start": 15.1,
+          "end": 15.78,
+          "probability": 0.9930071830749512
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 34,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.3228346456692914
+  },
+  "text": "An estimated 20,000 biotech scientists, executives and industry experts for more than 50 nations were at the Bioconference to learn about the latest scientific advances and to exchange ideas and establish business relationships.",
+  "language_probability": 0.999144434928894,
+  "vad_intervals": [
+    {
+      "start": 7712,
+      "end": 196576
+    },
+    {
+      "start": 199712,
+      "end": 259040
+    }
+  ],
+  "speech_sec": 15.512,
+  "elapsed_sec": 2.44766,
+  "completed_at": "2026-09-25T14:14:23.826849+00:00"
+}

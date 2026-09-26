@@ -1,0 +1,219 @@
+{
+  "signature": {
+    "sample_id": "-HwX2H8Z4hY$_$5",
+    "audio_sha256": "e4afd42d59ea92cb606c6c738133570d958374df6cda7bcfa3914def9f6c0b33",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_2cb3964c1452",
+  "started_at": "2026-09-25T14:13:27.459745+00:00",
+  "input_samples": 88704,
+  "transformed_samples": 92704,
+  "transformed_pcm_sha256": "4fde9308b4fedece60d460c77293d4f4e6beffbb60a70357169b68b35f1695be",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " President",
+      "start": 0.0,
+      "end": 1.36,
+      "probability": 0.9205161929130554
+    },
+    {
+      "word": " Ronald",
+      "start": 1.36,
+      "end": 1.8,
+      "probability": 0.9893576502799988
+    },
+    {
+      "word": " Reagan",
+      "start": 1.8,
+      "end": 2.22,
+      "probability": 0.9814710021018982
+    },
+    {
+      "word": " blamed",
+      "start": 2.22,
+      "end": 2.64,
+      "probability": 0.9445000290870667
+    },
+    {
+      "word": " the",
+      "start": 2.64,
+      "end": 2.96,
+      "probability": 0.9895486831665039
+    },
+    {
+      "word": " professional",
+      "start": 2.96,
+      "end": 3.56,
+      "probability": 0.9751681685447693
+    },
+    {
+      "word": " bureaucracy",
+      "start": 3.56,
+      "end": 4.1,
+      "probability": 0.9963250756263733
+    },
+    {
+      "word": " of",
+      "start": 4.1,
+      "end": 4.62,
+      "probability": 0.9952913522720337
+    },
+    {
+      "word": " education.",
+      "start": 4.62,
+      "end": 5.18,
+      "probability": 0.9941074848175049
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.18,
+      "text": " President Ronald Reagan blamed the professional bureaucracy of education.",
+      "avg_logprob": -0.3605847633801974,
+      "compression_ratio": 1.0138888888888888,
+      "no_speech_prob": 0.1674993336200714,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " President",
+          "start": 0.0,
+          "end": 1.36,
+          "probability": 0.9205161929130554
+        },
+        {
+          "word": " Ronald",
+          "start": 1.36,
+          "end": 1.8,
+          "probability": 0.9893576502799988
+        },
+        {
+          "word": " Reagan",
+          "start": 1.8,
+          "end": 2.22,
+          "probability": 0.9814710021018982
+        },
+        {
+          "word": " blamed",
+          "start": 2.22,
+          "end": 2.64,
+          "probability": 0.9445000290870667
+        },
+        {
+          "word": " the",
+          "start": 2.64,
+          "end": 2.96,
+          "probability": 0.9895486831665039
+        },
+        {
+          "word": " professional",
+          "start": 2.96,
+          "end": 3.56,
+          "probability": 0.9751681685447693
+        },
+        {
+          "word": " bureaucracy",
+          "start": 3.56,
+          "end": 4.1,
+          "probability": 0.9963250756263733
+        },
+        {
+          "word": " of",
+          "start": 4.1,
+          "end": 4.62,
+          "probability": 0.9952913522720337
+        },
+        {
+          "word": " education.",
+          "start": 4.62,
+          "end": 5.18,
+          "probability": 0.9941074848175049
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 9,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.0138888888888888
+  },
+  "text": "President Ronald Reagan blamed the professional bureaucracy of education.",
+  "language_probability": 0.9897885918617249,
+  "vad_intervals": [
+    {
+      "start": 16416,
+      "end": 92704
+    }
+  ],
+  "speech_sec": 4.768,
+  "elapsed_sec": 1.3243,
+  "completed_at": "2026-09-25T14:13:28.783857+00:00"
+}

@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "scope": "full input and diagnostics",
+  "protected_files_unchanged": 504,
+  "decode_records": 400,
+  "pcm_transform_hashes_verified": 400,
+  "statuses": {
+    "completed": 392,
+    "skipped_zero_audio": 8
+  },
+  "shift_sample_pairs": 300,
+  "matched_timestamp_pairs": 5558,
+  "parameter_configs": 9,
+  "parameter_sample_rows": 900,
+  "cross_model_positions": 1932,
+  "retained_cross_model_positions": 1395,
+  "independently_recomputed": [
+    "known-shift residuals",
+    "lexical coverage and lost/added counts",
+    "time-weighted modality coverage",
+    "sample-equal mean of stored per-sample normalized losses",
+    "CTC/ASR endpoint differences"
+  ],
+  "exact_shift_fixture_passed": true,
+  "corrupted_residual_rejected": true,
+  "verified_artifact_sha256": {
+    "cross_model_groups.csv": "9a60efaa47ed4586d91225fb2a8ee5407a216a300208dbe48b6c8884a5d71ef4",
+    "cross_model_words.csv": "a2ab645c212c3602576702aabce00501182158033ec9b5f41a888552ea664410",
+    "inserted_silence_anomalies.csv": "da52928e0202f545f624bb66fd030a7006427127ef9760236a96b424635211df",
+    "parameter_samples.csv": "12f3a8dc8a3bf382f88bba09f97ec27719fde70643ecbbb800994cbc7ef4a967",
+    "parameter_summary.csv": "4c33a0a2924d3eef9ab7c4390e426846fdfb1f9c090ea03f9061815ed3419cf5",
+    "parameter_windows.csv": "1005fb6f906fdcd9e6da30373f7dfbf28dbf64301e6fe6ab2a1dd25899c284d9",
+    "parameter_words.csv": "190fc5e8e3284cbbfe71b797ee319823d3b202a73985535db56d8ee9d3d4051b",
+    "shift_official_words.csv": "bcdb60692af386e795cb9f6761f21778873344dbec2e84aa78a236b08ac16b32",
+    "shift_samples.csv": "1aae8022b6f699f635975cfa263b8a0c560a2b13e767704ad56e97324b8b9f0a",
+    "shift_summary.csv": "47c0c91f1dcbbbbb108c4fa8eab8e4276358e9be922d041fce7af2e79b8a3605",
+    "shift_words.csv": "8060d4221cb9da3d5af803729a8e398e9b7ea73bd1f664dbfa094b9a7d4f08e1",
+    "typical_curves.csv": "99c06813f26d2395d2a0eba9da003619fa36374672cd7394efa82ba3b3b7f32e",
+    "typical_window.csv": "cf65292de0c34fdffe7495a0ee804261c237e2a093d33aaeb956ef331a83dc49"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "signature": {
+    "sample_id": "-THoVjtIkeU$_$2",
+    "audio_sha256": "fb928edd5975bf7d512ee261efcbd6282e076f7e3d990af0dce89d020c96a197",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_87f25ab86406",
+  "started_at": "2026-09-25T14:13:46.468842+00:00",
+  "input_samples": 67680,
+  "transformed_samples": 75680,
+  "transformed_pcm_sha256": "c5ca5f4da30dba711dd118d8bb33a0629256296ba138691de2932e1434a72218",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " I",
+      "start": 0.0,
+      "end": 0.6,
+      "probability": 0.7261008620262146
+    },
+    {
+      "word": " think",
+      "start": 0.6,
+      "end": 0.86,
+      "probability": 0.9970593452453613
+    },
+    {
+      "word": " social",
+      "start": 0.86,
+      "end": 1.82,
+      "probability": 0.8805650472640991
+    },
+    {
+      "word": " justice",
+      "start": 1.82,
+      "end": 2.18,
+      "probability": 0.9981840252876282
+    },
+    {
+      "word": " is",
+      "start": 2.18,
+      "end": 2.38,
+      "probability": 0.9981390237808228
+    },
+    {
+      "word": " extremely",
+      "start": 2.38,
+      "end": 2.74,
+      "probability": 0.99681156873703
+    },
+    {
+      "word": " important",
+      "start": 2.74,
+      "end": 3.22,
+      "probability": 0.9992668032646179
+    },
+    {
+      "word": " for",
+      "start": 3.22,
+      "end": 3.46,
+      "probability": 0.9902111887931824
+    },
+    {
+      "word": " young",
+      "start": 3.46,
+      "end": 3.68,
+      "probability": 0.9985300302505493
+    },
+    {
+      "word": " people.",
+      "start": 3.68,
+      "end": 4.08,
+      "probability": 0.9994750618934631
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.08,
+      "text": " I think social justice is extremely important for young people.",
+      "avg_logprob": -0.33720044791698456,
+      "compression_ratio": 0.9545454545454546,
+      "no_speech_prob": 0.06348484754562378,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " I",
+          "start": 0.0,
+          "end": 0.6,
+          "probability": 0.7261008620262146
+        },
+        {
+          "word": " think",
+          "start": 0.6,
+          "end": 0.86,
+          "probability": 0.9970593452453613
+        },
+        {
+          "word": " social",
+          "start": 0.86,
+          "end": 1.82,
+          "probability": 0.8805650472640991
+        },
+        {
+          "word": " justice",
+          "start": 1.82,
+          "end": 2.18,
+          "probability": 0.9981840252876282
+        },
+        {
+          "word": " is",
+          "start": 2.18,
+          "end": 2.38,
+          "probability": 0.9981390237808228
+        },
+        {
+          "word": " extremely",
+          "start": 2.38,
+          "end": 2.74,
+          "probability": 0.99681156873703
+        },
+        {
+          "word": " important",
+          "start": 2.74,
+          "end": 3.22,
+          "probability": 0.9992668032646179
+        },
+        {
+          "word": " for",
+          "start": 3.22,
+          "end": 3.46,
+          "probability": 0.9902111887931824
+        },
+        {
+          "word": " young",
+          "start": 3.46,
+          "end": 3.68,
+          "probability": 0.9985300302505493
+        },
+        {
+          "word": " people.",
+          "start": 3.68,
+          "end": 4.08,
+          "probability": 0.9994750618934631
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 10,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 0.9545454545454546
+  },
+  "text": "I think social justice is extremely important for young people.",
+  "language_probability": 0.980496346950531,
+  "vad_intervals": [
+    {
+      "start": 7712,
+      "end": 75680
+    }
+  ],
+  "speech_sec": 4.248,
+  "elapsed_sec": 1.27294,
+  "completed_at": "2026-09-25T14:13:47.741517+00:00"
+}

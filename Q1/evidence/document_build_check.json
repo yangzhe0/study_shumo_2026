@@ -1,0 +1,18 @@
+{
+  "问题1正式章节.pdf": {
+    "pages": 35,
+    "contains_new_entrypoint": true,
+    "contains_current_results": true,
+    "contains_sample_id": true,
+    "bytes": 1518893,
+    "appendix_visual_check": "passed: rendered submission page 28, no clipping or overlaps"
+  },
+  "问题1官方提交版.pdf": {
+    "pages": 28,
+    "contains_new_entrypoint": true,
+    "contains_current_results": true,
+    "contains_sample_id": true,
+    "bytes": 1277993,
+    "appendix_visual_check": "passed: rendered submission page 28, no clipping or overlaps"
+  }
+}

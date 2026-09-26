@@ -1,0 +1,14 @@
+--- Q3_作者原始材料/Q3_up/requirements.txt
++++ Q3/requirements.txt
+@@ -1,7 +1,4 @@
+-torch==2.7.0+cu128
+-numpy==2.5.3
+-pandas==3.0.6
+-scikit-learn==1.9.1
+-scipy==1.18.1
+-matplotlib==3.11.2
+-Pillow==12.3.0
++# Use the shared MS environment. From the project root:
++# source activate_MS.sh
++# python -m pip install -r requirements-MS.lock.txt
++# Do not install author historical version pins into MS.

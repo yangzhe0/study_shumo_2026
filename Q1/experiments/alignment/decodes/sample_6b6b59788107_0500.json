@@ -1,0 +1,283 @@
+{
+  "signature": {
+    "sample_id": "-UacrmKiTn4$_$4",
+    "audio_sha256": "3b1b0829ab6e6287ebe016b5ac6d8ab2c4b263d5b872d234deb40f8bb9baa2bb",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_6b6b59788107",
+  "started_at": "2026-09-25T14:17:51.062472+00:00",
+  "input_samples": 74896,
+  "transformed_samples": 82896,
+  "transformed_pcm_sha256": "eedda84efe30e5d79af2ba65aced926ce8f00b9dfef735b06ab35d3130d06fd0",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " Just",
+      "start": 0.7,
+      "end": 1.12,
+      "probability": 0.44473153352737427
+    },
+    {
+      "word": " given",
+      "start": 1.12,
+      "end": 1.4,
+      "probability": 0.7560254335403442
+    },
+    {
+      "word": " to",
+      "start": 1.4,
+      "end": 1.58,
+      "probability": 0.9810937643051147
+    },
+    {
+      "word": " their",
+      "start": 1.58,
+      "end": 1.74,
+      "probability": 0.9939991235733032
+    },
+    {
+      "word": " own",
+      "start": 1.74,
+      "end": 1.96,
+      "probability": 0.9779394268989563
+    },
+    {
+      "word": " devices,",
+      "start": 1.96,
+      "end": 2.48,
+      "probability": 0.9905561804771423
+    },
+    {
+      "word": " they",
+      "start": 2.5,
+      "end": 2.78,
+      "probability": 0.9845262765884399
+    },
+    {
+      "word": " are",
+      "start": 2.78,
+      "end": 2.92,
+      "probability": 0.9409485459327698
+    },
+    {
+      "word": " not",
+      "start": 2.92,
+      "end": 3.12,
+      "probability": 0.9821881651878357
+    },
+    {
+      "word": " going",
+      "start": 3.12,
+      "end": 3.44,
+      "probability": 0.9906172156333923
+    },
+    {
+      "word": " to",
+      "start": 3.44,
+      "end": 3.64,
+      "probability": 0.9970550537109375
+    },
+    {
+      "word": " read",
+      "start": 3.64,
+      "end": 3.82,
+      "probability": 0.9940652847290039
+    },
+    {
+      "word": " the",
+      "start": 3.82,
+      "end": 4.0,
+      "probability": 0.9871234893798828
+    },
+    {
+      "word": " textbook.",
+      "start": 4.0,
+      "end": 4.44,
+      "probability": 0.8748725652694702
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.7,
+      "end": 4.44,
+      "text": " Just given to their own devices, they are not going to read the textbook.",
+      "avg_logprob": -0.30250337249354314,
+      "compression_ratio": 1.028169014084507,
+      "no_speech_prob": 0.12791813910007477,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Just",
+          "start": 0.7,
+          "end": 1.12,
+          "probability": 0.44473153352737427
+        },
+        {
+          "word": " given",
+          "start": 1.12,
+          "end": 1.4,
+          "probability": 0.7560254335403442
+        },
+        {
+          "word": " to",
+          "start": 1.4,
+          "end": 1.58,
+          "probability": 0.9810937643051147
+        },
+        {
+          "word": " their",
+          "start": 1.58,
+          "end": 1.74,
+          "probability": 0.9939991235733032
+        },
+        {
+          "word": " own",
+          "start": 1.74,
+          "end": 1.96,
+          "probability": 0.9779394268989563
+        },
+        {
+          "word": " devices,",
+          "start": 1.96,
+          "end": 2.48,
+          "probability": 0.9905561804771423
+        },
+        {
+          "word": " they",
+          "start": 2.5,
+          "end": 2.78,
+          "probability": 0.9845262765884399
+        },
+        {
+          "word": " are",
+          "start": 2.78,
+          "end": 2.92,
+          "probability": 0.9409485459327698
+        },
+        {
+          "word": " not",
+          "start": 2.92,
+          "end": 3.12,
+          "probability": 0.9821881651878357
+        },
+        {
+          "word": " going",
+          "start": 3.12,
+          "end": 3.44,
+          "probability": 0.9906172156333923
+        },
+        {
+          "word": " to",
+          "start": 3.44,
+          "end": 3.64,
+          "probability": 0.9970550537109375
+        },
+        {
+          "word": " read",
+          "start": 3.64,
+          "end": 3.82,
+          "probability": 0.9940652847290039
+        },
+        {
+          "word": " the",
+          "start": 3.82,
+          "end": 4.0,
+          "probability": 0.9871234893798828
+        },
+        {
+          "word": " textbook.",
+          "start": 4.0,
+          "end": 4.44,
+          "probability": 0.8748725652694702
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 14,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.028169014084507
+  },
+  "text": "Just given to their own devices, they are not going to read the textbook.",
+  "language_probability": 0.9922847747802734,
+  "vad_intervals": [
+    {
+      "start": 8736,
+      "end": 12768
+    },
+    {
+      "start": 16416,
+      "end": 82896
+    }
+  ],
+  "speech_sec": 4.407,
+  "elapsed_sec": 2.27508,
+  "completed_at": "2026-09-25T14:17:53.337068+00:00"
+}

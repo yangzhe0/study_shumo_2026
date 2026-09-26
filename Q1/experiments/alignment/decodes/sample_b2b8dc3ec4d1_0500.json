@@ -1,0 +1,287 @@
+{
+  "signature": {
+    "sample_id": "-mqbVkbCndg$_$0",
+    "audio_sha256": "0cf14840a735408fee9b7eba6eb8c82e5d53b2d3f98cddadd3d8899ab6c76c7c",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_b2b8dc3ec4d1",
+  "started_at": "2026-09-25T14:16:04.915699+00:00",
+  "input_samples": 102160,
+  "transformed_samples": 110160,
+  "transformed_pcm_sha256": "4994fe5d3fd69f74cc693e3082ee20c16a5147dcabb5664bec5018caf213654c",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " How",
+      "start": 0.0,
+      "end": 0.82,
+      "probability": 0.6785507798194885
+    },
+    {
+      "word": " at",
+      "start": 0.82,
+      "end": 1.44,
+      "probability": 0.505303680896759
+    },
+    {
+      "word": " a",
+      "start": 1.44,
+      "end": 1.52,
+      "probability": 0.9968194961547852
+    },
+    {
+      "word": " particular",
+      "start": 1.52,
+      "end": 1.96,
+      "probability": 0.9963222742080688
+    },
+    {
+      "word": " moment",
+      "start": 1.96,
+      "end": 2.4,
+      "probability": 0.9990909099578857
+    },
+    {
+      "word": " in",
+      "start": 2.4,
+      "end": 2.64,
+      "probability": 0.9919508695602417
+    },
+    {
+      "word": " time,",
+      "start": 2.64,
+      "end": 2.94,
+      "probability": 0.9980031847953796
+    },
+    {
+      "word": " our",
+      "start": 3.2,
+      "end": 3.36,
+      "probability": 0.4573647975921631
+    },
+    {
+      "word": " moments",
+      "start": 3.36,
+      "end": 3.8,
+      "probability": 0.1575765311717987
+    },
+    {
+      "word": " in",
+      "start": 3.8,
+      "end": 4.06,
+      "probability": 0.9881284832954407
+    },
+    {
+      "word": " time",
+      "start": 4.06,
+      "end": 4.5,
+      "probability": 0.9990373849868774
+    },
+    {
+      "word": " are",
+      "start": 4.5,
+      "end": 5.08,
+      "probability": 0.31059250235557556
+    },
+    {
+      "word": " they",
+      "start": 5.08,
+      "end": 5.36,
+      "probability": 0.9928194880485535
+    },
+    {
+      "word": " limited?",
+      "start": 5.36,
+      "end": 6.2,
+      "probability": 0.9877771735191345
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 6.2,
+      "text": " How at a particular moment in time, our moments in time are they limited?",
+      "avg_logprob": -0.4305204090319182,
+      "compression_ratio": 1.0735294117647058,
+      "no_speech_prob": 0.06549153476953506,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " How",
+          "start": 0.0,
+          "end": 0.82,
+          "probability": 0.6785507798194885
+        },
+        {
+          "word": " at",
+          "start": 0.82,
+          "end": 1.44,
+          "probability": 0.505303680896759
+        },
+        {
+          "word": " a",
+          "start": 1.44,
+          "end": 1.52,
+          "probability": 0.9968194961547852
+        },
+        {
+          "word": " particular",
+          "start": 1.52,
+          "end": 1.96,
+          "probability": 0.9963222742080688
+        },
+        {
+          "word": " moment",
+          "start": 1.96,
+          "end": 2.4,
+          "probability": 0.9990909099578857
+        },
+        {
+          "word": " in",
+          "start": 2.4,
+          "end": 2.64,
+          "probability": 0.9919508695602417
+        },
+        {
+          "word": " time,",
+          "start": 2.64,
+          "end": 2.94,
+          "probability": 0.9980031847953796
+        },
+        {
+          "word": " our",
+          "start": 3.2,
+          "end": 3.36,
+          "probability": 0.4573647975921631
+        },
+        {
+          "word": " moments",
+          "start": 3.36,
+          "end": 3.8,
+          "probability": 0.1575765311717987
+        },
+        {
+          "word": " in",
+          "start": 3.8,
+          "end": 4.06,
+          "probability": 0.9881284832954407
+        },
+        {
+          "word": " time",
+          "start": 4.06,
+          "end": 4.5,
+          "probability": 0.9990373849868774
+        },
+        {
+          "word": " are",
+          "start": 4.5,
+          "end": 5.08,
+          "probability": 0.31059250235557556
+        },
+        {
+          "word": " they",
+          "start": 5.08,
+          "end": 5.36,
+          "probability": 0.9928194880485535
+        },
+        {
+          "word": " limited?",
+          "start": 5.36,
+          "end": 6.2,
+          "probability": 0.9877771735191345
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 14,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.0735294117647058
+  },
+  "text": "How at a particular moment in time, our moments in time are they limited?",
+  "language_probability": 0.8362775444984436,
+  "vad_intervals": [
+    {
+      "start": 10784,
+      "end": 73696
+    },
+    {
+      "start": 79392,
+      "end": 89568
+    },
+    {
+      "start": 92704,
+      "end": 103904
+    }
+  ],
+  "speech_sec": 5.268,
+  "elapsed_sec": 1.90313,
+  "completed_at": "2026-09-25T14:16:06.818079+00:00"
+}

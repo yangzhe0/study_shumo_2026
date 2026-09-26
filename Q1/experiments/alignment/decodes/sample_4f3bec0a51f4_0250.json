@@ -1,0 +1,263 @@
+{
+  "signature": {
+    "sample_id": "-hnBHBN8p5A$_$6",
+    "audio_sha256": "dea89c0eb5ce941b2a5062ec3967952f358ee0c9808882ed2822c3a85edbe72a",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_4f3bec0a51f4",
+  "started_at": "2026-09-25T14:17:57.346437+00:00",
+  "input_samples": 101325,
+  "transformed_samples": 105325,
+  "transformed_pcm_sha256": "3845d6b1f63e1d67eeb51d00f0b934a1a1c9255b979a0578ba396e4def8600c8",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " to",
+      "start": 0.0,
+      "end": 0.86,
+      "probability": 0.3296704590320587
+    },
+    {
+      "word": " follow",
+      "start": 0.86,
+      "end": 1.16,
+      "probability": 0.9837381839752197
+    },
+    {
+      "word": " just",
+      "start": 1.16,
+      "end": 1.44,
+      "probability": 0.9773640632629395
+    },
+    {
+      "word": " one",
+      "start": 1.44,
+      "end": 1.92,
+      "probability": 0.9834279417991638
+    },
+    {
+      "word": " vision.",
+      "start": 1.92,
+      "end": 2.38,
+      "probability": 0.40399256348609924
+    },
+    {
+      "word": " I've",
+      "start": 3.44,
+      "end": 4.2,
+      "probability": 0.7988510727882385
+    },
+    {
+      "word": " never",
+      "start": 4.2,
+      "end": 4.34,
+      "probability": 0.8858669400215149
+    },
+    {
+      "word": " wondered",
+      "start": 4.34,
+      "end": 4.76,
+      "probability": 0.9976111650466919
+    },
+    {
+      "word": " how",
+      "start": 4.76,
+      "end": 5.08,
+      "probability": 0.9922316074371338
+    },
+    {
+      "word": " a",
+      "start": 5.08,
+      "end": 6.0,
+      "probability": 0.862263560295105
+    },
+    {
+      "word": " single",
+      "start": 6.0,
+      "end": 6.36,
+      "probability": 0.9473457336425781
+    },
+    {
+      "word": " person...",
+      "start": 6.36,
+      "end": 6.56,
+      "probability": 0.24744227528572083
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 6.56,
+      "text": " to follow just one vision. I've never wondered how a single person...",
+      "avg_logprob": -0.5837374561362796,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.281057208776474,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " to",
+          "start": 0.0,
+          "end": 0.86,
+          "probability": 0.3296704590320587
+        },
+        {
+          "word": " follow",
+          "start": 0.86,
+          "end": 1.16,
+          "probability": 0.9837381839752197
+        },
+        {
+          "word": " just",
+          "start": 1.16,
+          "end": 1.44,
+          "probability": 0.9773640632629395
+        },
+        {
+          "word": " one",
+          "start": 1.44,
+          "end": 1.92,
+          "probability": 0.9834279417991638
+        },
+        {
+          "word": " vision.",
+          "start": 1.92,
+          "end": 2.38,
+          "probability": 0.40399256348609924
+        },
+        {
+          "word": " I've",
+          "start": 3.44,
+          "end": 4.2,
+          "probability": 0.7988510727882385
+        },
+        {
+          "word": " never",
+          "start": 4.2,
+          "end": 4.34,
+          "probability": 0.8858669400215149
+        },
+        {
+          "word": " wondered",
+          "start": 4.34,
+          "end": 4.76,
+          "probability": 0.9976111650466919
+        },
+        {
+          "word": " how",
+          "start": 4.76,
+          "end": 5.08,
+          "probability": 0.9922316074371338
+        },
+        {
+          "word": " a",
+          "start": 5.08,
+          "end": 6.0,
+          "probability": 0.862263560295105
+        },
+        {
+          "word": " single",
+          "start": 6.0,
+          "end": 6.36,
+          "probability": 0.9473457336425781
+        },
+        {
+          "word": " person...",
+          "start": 6.36,
+          "end": 6.56,
+          "probability": 0.24744227528572083
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 12,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.0
+  },
+  "text": "to follow just one vision. I've never wondered how a single person...",
+  "language_probability": 0.9697750210762024,
+  "vad_intervals": [
+    {
+      "start": 11808,
+      "end": 41952
+    },
+    {
+      "start": 67104,
+      "end": 87520
+    },
+    {
+      "start": 94752,
+      "end": 105325
+    }
+  ],
+  "speech_sec": 3.8208125,
+  "elapsed_sec": 1.80967,
+  "completed_at": "2026-09-25T14:17:59.155729+00:00"
+}

@@ -1,0 +1,471 @@
+{
+  "signature": {
+    "sample_id": "-dxfTGcXJoc$_$6",
+    "audio_sha256": "6a35a4c8cc346dbd5ec4651f27605d1072e36c29af8ce8dd3d0f7f884f3d69cc",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_11cbccbedf45",
+  "started_at": "2026-09-25T14:14:25.988957+00:00",
+  "input_samples": 202048,
+  "transformed_samples": 202048,
+  "transformed_pcm_sha256": "46377348ce3dd0ec0c3776acada81aa65530420c3649c126d2cfce4e8a25ff07",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " Kentucky's",
+      "start": 0.0,
+      "end": 0.94,
+      "probability": 0.9409435987472534
+    },
+    {
+      "word": " participation",
+      "start": 0.94,
+      "end": 1.7,
+      "probability": 0.9837825894355774
+    },
+    {
+      "word": " at",
+      "start": 1.7,
+      "end": 1.94,
+      "probability": 0.9737357497215271
+    },
+    {
+      "word": " the",
+      "start": 1.94,
+      "end": 2.12,
+      "probability": 0.9726477265357971
+    },
+    {
+      "word": " annual",
+      "start": 2.12,
+      "end": 2.56,
+      "probability": 0.6115700602531433
+    },
+    {
+      "word": " bio",
+      "start": 2.56,
+      "end": 2.92,
+      "probability": 0.23094873130321503
+    },
+    {
+      "word": "-international",
+      "start": 2.92,
+      "end": 3.68,
+      "probability": 0.853346973657608
+    },
+    {
+      "word": " convention",
+      "start": 3.68,
+      "end": 4.24,
+      "probability": 0.9731622338294983
+    },
+    {
+      "word": " is",
+      "start": 4.24,
+      "end": 4.86,
+      "probability": 0.9666538834571838
+    },
+    {
+      "word": " the",
+      "start": 4.86,
+      "end": 5.1,
+      "probability": 0.9968374967575073
+    },
+    {
+      "word": " primary",
+      "start": 5.1,
+      "end": 5.52,
+      "probability": 0.9987990856170654
+    },
+    {
+      "word": " means",
+      "start": 5.52,
+      "end": 6.14,
+      "probability": 0.9981695413589478
+    },
+    {
+      "word": " by",
+      "start": 6.14,
+      "end": 6.36,
+      "probability": 0.9961280226707458
+    },
+    {
+      "word": " which",
+      "start": 6.36,
+      "end": 6.6,
+      "probability": 0.9990789890289307
+    },
+    {
+      "word": " our",
+      "start": 6.6,
+      "end": 7.08,
+      "probability": 0.9915769100189209
+    },
+    {
+      "word": " high",
+      "start": 7.08,
+      "end": 7.36,
+      "probability": 0.8312016129493713
+    },
+    {
+      "word": " tech",
+      "start": 7.36,
+      "end": 7.6,
+      "probability": 0.6062091588973999
+    },
+    {
+      "word": " companies",
+      "start": 7.6,
+      "end": 8.08,
+      "probability": 0.9908617734909058
+    },
+    {
+      "word": " and",
+      "start": 8.08,
+      "end": 8.34,
+      "probability": 0.9949572682380676
+    },
+    {
+      "word": " institutions",
+      "start": 8.34,
+      "end": 8.96,
+      "probability": 0.997525155544281
+    },
+    {
+      "word": " can",
+      "start": 8.96,
+      "end": 9.5,
+      "probability": 0.9967921376228333
+    },
+    {
+      "word": " reach",
+      "start": 9.5,
+      "end": 9.74,
+      "probability": 0.9990623593330383
+    },
+    {
+      "word": " out",
+      "start": 9.74,
+      "end": 10.1,
+      "probability": 0.9985777139663696
+    },
+    {
+      "word": " to",
+      "start": 10.1,
+      "end": 10.36,
+      "probability": 0.9982353448867798
+    },
+    {
+      "word": " the",
+      "start": 10.36,
+      "end": 10.48,
+      "probability": 0.9954132437705994
+    },
+    {
+      "word": " global",
+      "start": 10.48,
+      "end": 10.84,
+      "probability": 0.8380849957466125
+    },
+    {
+      "word": " scientific",
+      "start": 10.84,
+      "end": 11.28,
+      "probability": 0.9857100248336792
+    },
+    {
+      "word": " community.",
+      "start": 11.28,
+      "end": 12.02,
+      "probability": 0.9981811046600342
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.86,
+      "text": " Kentucky's participation at the annual bio-international convention is",
+      "avg_logprob": -0.3605396881699562,
+      "compression_ratio": 1.413533834586466,
+      "no_speech_prob": 0.006548317614942789,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Kentucky's",
+          "start": 0.0,
+          "end": 0.94,
+          "probability": 0.9409435987472534
+        },
+        {
+          "word": " participation",
+          "start": 0.94,
+          "end": 1.7,
+          "probability": 0.9837825894355774
+        },
+        {
+          "word": " at",
+          "start": 1.7,
+          "end": 1.94,
+          "probability": 0.9737357497215271
+        },
+        {
+          "word": " the",
+          "start": 1.94,
+          "end": 2.12,
+          "probability": 0.9726477265357971
+        },
+        {
+          "word": " annual",
+          "start": 2.12,
+          "end": 2.56,
+          "probability": 0.6115700602531433
+        },
+        {
+          "word": " bio",
+          "start": 2.56,
+          "end": 2.92,
+          "probability": 0.23094873130321503
+        },
+        {
+          "word": "-international",
+          "start": 2.92,
+          "end": 3.68,
+          "probability": 0.853346973657608
+        },
+        {
+          "word": " convention",
+          "start": 3.68,
+          "end": 4.24,
+          "probability": 0.9731622338294983
+        },
+        {
+          "word": " is",
+          "start": 4.24,
+          "end": 4.86,
+          "probability": 0.9666538834571838
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.86,
+      "end": 9.74,
+      "text": " the primary means by which our high tech companies and institutions can reach",
+      "avg_logprob": -0.3605396881699562,
+      "compression_ratio": 1.413533834586466,
+      "no_speech_prob": 0.006548317614942789,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " the",
+          "start": 4.86,
+          "end": 5.1,
+          "probability": 0.9968374967575073
+        },
+        {
+          "word": " primary",
+          "start": 5.1,
+          "end": 5.52,
+          "probability": 0.9987990856170654
+        },
+        {
+          "word": " means",
+          "start": 5.52,
+          "end": 6.14,
+          "probability": 0.9981695413589478
+        },
+        {
+          "word": " by",
+          "start": 6.14,
+          "end": 6.36,
+          "probability": 0.9961280226707458
+        },
+        {
+          "word": " which",
+          "start": 6.36,
+          "end": 6.6,
+          "probability": 0.9990789890289307
+        },
+        {
+          "word": " our",
+          "start": 6.6,
+          "end": 7.08,
+          "probability": 0.9915769100189209
+        },
+        {
+          "word": " high",
+          "start": 7.08,
+          "end": 7.36,
+          "probability": 0.8312016129493713
+        },
+        {
+          "word": " tech",
+          "start": 7.36,
+          "end": 7.6,
+          "probability": 0.6062091588973999
+        },
+        {
+          "word": " companies",
+          "start": 7.6,
+          "end": 8.08,
+          "probability": 0.9908617734909058
+        },
+        {
+          "word": " and",
+          "start": 8.08,
+          "end": 8.34,
+          "probability": 0.9949572682380676
+        },
+        {
+          "word": " institutions",
+          "start": 8.34,
+          "end": 8.96,
+          "probability": 0.997525155544281
+        },
+        {
+          "word": " can",
+          "start": 8.96,
+          "end": 9.5,
+          "probability": 0.9967921376228333
+        },
+        {
+          "word": " reach",
+          "start": 9.5,
+          "end": 9.74,
+          "probability": 0.9990623593330383
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 9.74,
+      "end": 12.02,
+      "text": " out to the global scientific community.",
+      "avg_logprob": -0.3605396881699562,
+      "compression_ratio": 1.413533834586466,
+      "no_speech_prob": 0.006548317614942789,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " out",
+          "start": 9.74,
+          "end": 10.1,
+          "probability": 0.9985777139663696
+        },
+        {
+          "word": " to",
+          "start": 10.1,
+          "end": 10.36,
+          "probability": 0.9982353448867798
+        },
+        {
+          "word": " the",
+          "start": 10.36,
+          "end": 10.48,
+          "probability": 0.9954132437705994
+        },
+        {
+          "word": " global",
+          "start": 10.48,
+          "end": 10.84,
+          "probability": 0.8380849957466125
+        },
+        {
+          "word": " scientific",
+          "start": 10.84,
+          "end": 11.28,
+          "probability": 0.9857100248336792
+        },
+        {
+          "word": " community.",
+          "start": 11.28,
+          "end": 12.02,
+          "probability": 0.9981811046600342
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 28,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.413533834586466
+  },
+  "text": "Kentucky's participation at the annual bio-international convention is the primary means by which our high tech companies and institutions can reach out to the global scientific community.",
+  "language_probability": 0.9991260170936584,
+  "vad_intervals": [
+    {
+      "start": 6688,
+      "end": 194528
+    }
+  ],
+  "speech_sec": 11.74,
+  "elapsed_sec": 1.67502,
+  "completed_at": "2026-09-25T14:14:27.663927+00:00"
+}

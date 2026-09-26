@@ -1,0 +1,14 @@
+{
+  "checkpoint": "outputs_q3_final/m3_weighted_alpha075_seed42_final.pt",
+  "normalization": "outputs_q3_final/preprocessing.npz",
+  "attachment4": "data/attachment4/aligned_50",
+  "tokenizer": "tokenizer",
+  "label_map": "config/label_map.json",
+  "paper": "paper/问题三_最终定稿_一致性修订版.pdf",
+  "submission_csv": "submission/attachment4_predictions_explanations.csv",
+  "unresolved_ids": [
+    "05",
+    "13",
+    "14"
+  ]
+}

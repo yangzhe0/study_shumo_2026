@@ -1,0 +1,363 @@
+{
+  "signature": {
+    "sample_id": "-tANM6ETl_M$_$3",
+    "audio_sha256": "c779ccfb3436542525c182099f48f667b4eada167fa2c42436c63af00129408e",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_0c21774b7e7f",
+  "started_at": "2026-09-25T14:16:13.215316+00:00",
+  "input_samples": 105658,
+  "transformed_samples": 113658,
+  "transformed_pcm_sha256": "bbe213f3b04040a95280aa6ddbd09913d5e574f3b6604879e456a23ed84b3c2d",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " The",
+      "start": 0.56,
+      "end": 1.1,
+      "probability": 0.8576776385307312
+    },
+    {
+      "word": " first",
+      "start": 1.1,
+      "end": 1.36,
+      "probability": 0.9955646991729736
+    },
+    {
+      "word": " place",
+      "start": 1.36,
+      "end": 1.68,
+      "probability": 0.970061719417572
+    },
+    {
+      "word": " is",
+      "start": 1.68,
+      "end": 1.94,
+      "probability": 0.9641329050064087
+    },
+    {
+      "word": " either",
+      "start": 1.94,
+      "end": 2.2,
+      "probability": 0.9861258864402771
+    },
+    {
+      "word": " you",
+      "start": 2.2,
+      "end": 2.44,
+      "probability": 0.9838491678237915
+    },
+    {
+      "word": " have",
+      "start": 2.44,
+      "end": 2.64,
+      "probability": 0.996475875377655
+    },
+    {
+      "word": " a",
+      "start": 2.64,
+      "end": 2.8,
+      "probability": 0.9961382746696472
+    },
+    {
+      "word": " prospector,",
+      "start": 2.8,
+      "end": 3.5,
+      "probability": 0.8898274600505829
+    },
+    {
+      "word": " a",
+      "start": 3.54,
+      "end": 3.6,
+      "probability": 0.8940621614456177
+    },
+    {
+      "word": " customer",
+      "start": 3.6,
+      "end": 3.94,
+      "probability": 0.9767153859138489
+    },
+    {
+      "word": " who's",
+      "start": 3.94,
+      "end": 4.22,
+      "probability": 0.8287875652313232
+    },
+    {
+      "word": " never",
+      "start": 4.22,
+      "end": 4.6,
+      "probability": 0.9957591891288757
+    },
+    {
+      "word": " done",
+      "start": 4.6,
+      "end": 4.9,
+      "probability": 0.994357168674469
+    },
+    {
+      "word": " it",
+      "start": 4.9,
+      "end": 5.08,
+      "probability": 0.9932641983032227
+    },
+    {
+      "word": " before",
+      "start": 5.08,
+      "end": 5.48,
+      "probability": 0.9961435794830322
+    },
+    {
+      "word": " they've",
+      "start": 5.48,
+      "end": 5.84,
+      "probability": 0.5960661694407463
+    },
+    {
+      "word": " never",
+      "start": 5.84,
+      "end": 6.1,
+      "probability": 0.9960525035858154
+    },
+    {
+      "word": " tried",
+      "start": 6.1,
+      "end": 6.44,
+      "probability": 0.9970083832740784
+    },
+    {
+      "word": " it.",
+      "start": 6.44,
+      "end": 6.62,
+      "probability": 0.9919082522392273
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.56,
+      "end": 5.08,
+      "text": " The first place is either you have a prospector, a customer who's never done it",
+      "avg_logprob": -0.352297439177831,
+      "compression_ratio": 1.1827956989247312,
+      "no_speech_prob": 0.05004207044839859,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " The",
+          "start": 0.56,
+          "end": 1.1,
+          "probability": 0.8576776385307312
+        },
+        {
+          "word": " first",
+          "start": 1.1,
+          "end": 1.36,
+          "probability": 0.9955646991729736
+        },
+        {
+          "word": " place",
+          "start": 1.36,
+          "end": 1.68,
+          "probability": 0.970061719417572
+        },
+        {
+          "word": " is",
+          "start": 1.68,
+          "end": 1.94,
+          "probability": 0.9641329050064087
+        },
+        {
+          "word": " either",
+          "start": 1.94,
+          "end": 2.2,
+          "probability": 0.9861258864402771
+        },
+        {
+          "word": " you",
+          "start": 2.2,
+          "end": 2.44,
+          "probability": 0.9838491678237915
+        },
+        {
+          "word": " have",
+          "start": 2.44,
+          "end": 2.64,
+          "probability": 0.996475875377655
+        },
+        {
+          "word": " a",
+          "start": 2.64,
+          "end": 2.8,
+          "probability": 0.9961382746696472
+        },
+        {
+          "word": " prospector,",
+          "start": 2.8,
+          "end": 3.5,
+          "probability": 0.8898274600505829
+        },
+        {
+          "word": " a",
+          "start": 3.54,
+          "end": 3.6,
+          "probability": 0.8940621614456177
+        },
+        {
+          "word": " customer",
+          "start": 3.6,
+          "end": 3.94,
+          "probability": 0.9767153859138489
+        },
+        {
+          "word": " who's",
+          "start": 3.94,
+          "end": 4.22,
+          "probability": 0.8287875652313232
+        },
+        {
+          "word": " never",
+          "start": 4.22,
+          "end": 4.6,
+          "probability": 0.9957591891288757
+        },
+        {
+          "word": " done",
+          "start": 4.6,
+          "end": 4.9,
+          "probability": 0.994357168674469
+        },
+        {
+          "word": " it",
+          "start": 4.9,
+          "end": 5.08,
+          "probability": 0.9932641983032227
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.08,
+      "end": 6.62,
+      "text": " before they've never tried it.",
+      "avg_logprob": -0.352297439177831,
+      "compression_ratio": 1.1827956989247312,
+      "no_speech_prob": 0.05004207044839859,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " before",
+          "start": 5.08,
+          "end": 5.48,
+          "probability": 0.9961435794830322
+        },
+        {
+          "word": " they've",
+          "start": 5.48,
+          "end": 5.84,
+          "probability": 0.5960661694407463
+        },
+        {
+          "word": " never",
+          "start": 5.84,
+          "end": 6.1,
+          "probability": 0.9960525035858154
+        },
+        {
+          "word": " tried",
+          "start": 6.1,
+          "end": 6.44,
+          "probability": 0.9970083832740784
+        },
+        {
+          "word": " it.",
+          "start": 6.44,
+          "end": 6.62,
+          "probability": 0.9919082522392273
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 20,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.1827956989247312
+  },
+  "text": "The first place is either you have a prospector, a customer who's never done it before they've never tried it.",
+  "language_probability": 0.9941658973693848,
+  "vad_intervals": [
+    {
+      "start": 15904,
+      "end": 105952
+    }
+  ],
+  "speech_sec": 5.628,
+  "elapsed_sec": 2.08278,
+  "completed_at": "2026-09-25T14:16:15.297776+00:00"
+}

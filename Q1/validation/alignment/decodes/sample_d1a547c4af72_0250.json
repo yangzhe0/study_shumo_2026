@@ -1,0 +1,571 @@
+{
+  "signature": {
+    "sample_id": "-6rXp3zJ3kc$_$8",
+    "audio_sha256": "e1c7993a254bc04414e9fba5303ce011f6d8a2a478d166f881c16158d22f119a",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_d1a547c4af72",
+  "started_at": "2026-09-25T14:18:07.580647+00:00",
+  "input_samples": 203808,
+  "transformed_samples": 207808,
+  "transformed_pcm_sha256": "26bbce0991d1bf36c57ce3b570c513ec27b963339f17b981651794520661dd2b",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " They're",
+      "start": 0.0,
+      "end": 0.3,
+      "probability": 0.29510387033224106
+    },
+    {
+      "word": " aware",
+      "start": 0.3,
+      "end": 0.52,
+      "probability": 0.9887358546257019
+    },
+    {
+      "word": " of",
+      "start": 0.52,
+      "end": 0.7,
+      "probability": 0.9798027873039246
+    },
+    {
+      "word": " many",
+      "start": 0.7,
+      "end": 0.88,
+      "probability": 0.8311254382133484
+    },
+    {
+      "word": " people",
+      "start": 0.88,
+      "end": 1.22,
+      "probability": 0.9878073334693909
+    },
+    {
+      "word": " are",
+      "start": 1.22,
+      "end": 1.38,
+      "probability": 0.9141520857810974
+    },
+    {
+      "word": " not",
+      "start": 1.38,
+      "end": 1.62,
+      "probability": 0.9962660670280457
+    },
+    {
+      "word": " until",
+      "start": 1.62,
+      "end": 2.06,
+      "probability": 0.9644050002098083
+    },
+    {
+      "word": " they",
+      "start": 2.06,
+      "end": 2.2,
+      "probability": 0.9550031423568726
+    },
+    {
+      "word": " get",
+      "start": 2.2,
+      "end": 2.38,
+      "probability": 0.9975894689559937
+    },
+    {
+      "word": " to",
+      "start": 2.38,
+      "end": 2.6,
+      "probability": 0.993884265422821
+    },
+    {
+      "word": " be",
+      "start": 2.6,
+      "end": 2.76,
+      "probability": 0.9818397164344788
+    },
+    {
+      "word": " an",
+      "start": 2.76,
+      "end": 2.98,
+      "probability": 0.3470548093318939
+    },
+    {
+      "word": " older",
+      "start": 2.98,
+      "end": 3.74,
+      "probability": 0.9913091659545898
+    },
+    {
+      "word": " age",
+      "start": 3.74,
+      "end": 4.16,
+      "probability": 0.9903767704963684
+    },
+    {
+      "word": " and",
+      "start": 4.16,
+      "end": 4.32,
+      "probability": 0.50457364320755
+    },
+    {
+      "word": " they",
+      "start": 4.32,
+      "end": 4.46,
+      "probability": 0.9776290059089661
+    },
+    {
+      "word": " realize",
+      "start": 4.46,
+      "end": 4.86,
+      "probability": 0.9398351907730103
+    },
+    {
+      "word": " that",
+      "start": 4.86,
+      "end": 5.2,
+      "probability": 0.9656898975372314
+    },
+    {
+      "word": " gosh",
+      "start": 5.2,
+      "end": 5.5,
+      "probability": 0.7630631327629089
+    },
+    {
+      "word": " They've",
+      "start": 5.5,
+      "end": 6.22,
+      "probability": 0.4939543716609478
+    },
+    {
+      "word": " wasted",
+      "start": 6.22,
+      "end": 6.46,
+      "probability": 0.7616949081420898
+    },
+    {
+      "word": " a",
+      "start": 6.46,
+      "end": 6.64,
+      "probability": 0.99727863073349
+    },
+    {
+      "word": " lot",
+      "start": 6.64,
+      "end": 6.78,
+      "probability": 0.9996579885482788
+    },
+    {
+      "word": " of",
+      "start": 6.78,
+      "end": 6.9,
+      "probability": 0.9985640645027161
+    },
+    {
+      "word": " time",
+      "start": 6.9,
+      "end": 7.24,
+      "probability": 0.9977618455886841
+    },
+    {
+      "word": " and",
+      "start": 7.24,
+      "end": 7.44,
+      "probability": 0.9606031179428101
+    },
+    {
+      "word": " money",
+      "start": 7.44,
+      "end": 7.96,
+      "probability": 0.9992955923080444
+    },
+    {
+      "word": " in",
+      "start": 7.96,
+      "end": 8.86,
+      "probability": 0.5821380019187927
+    },
+    {
+      "word": " placing",
+      "start": 8.86,
+      "end": 9.72,
+      "probability": 0.6338403224945068
+    },
+    {
+      "word": " vets",
+      "start": 9.72,
+      "end": 10.16,
+      "probability": 0.7653720080852509
+    },
+    {
+      "word": " on",
+      "start": 10.16,
+      "end": 10.32,
+      "probability": 0.9979344606399536
+    },
+    {
+      "word": " stock.",
+      "start": 10.32,
+      "end": 10.62,
+      "probability": 0.9807655215263367
+    },
+    {
+      "word": " That's",
+      "start": 10.62,
+      "end": 11.0,
+      "probability": 0.9748656451702118
+    },
+    {
+      "word": " ultimately",
+      "start": 11.0,
+      "end": 11.5,
+      "probability": 0.9954995512962341
+    },
+    {
+      "word": " lost",
+      "start": 11.5,
+      "end": 11.9,
+      "probability": 0.9940546154975891
+    },
+    {
+      "word": " value",
+      "start": 11.9,
+      "end": 12.42,
+      "probability": 0.9942445158958435
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.5,
+      "text": " They're aware of many people are not until they get to be an older age and they realize that gosh",
+      "avg_logprob": -0.3092755599224821,
+      "compression_ratio": 1.4044117647058822,
+      "no_speech_prob": 0.015115801244974136,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " They're",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.29510387033224106
+        },
+        {
+          "word": " aware",
+          "start": 0.3,
+          "end": 0.52,
+          "probability": 0.9887358546257019
+        },
+        {
+          "word": " of",
+          "start": 0.52,
+          "end": 0.7,
+          "probability": 0.9798027873039246
+        },
+        {
+          "word": " many",
+          "start": 0.7,
+          "end": 0.88,
+          "probability": 0.8311254382133484
+        },
+        {
+          "word": " people",
+          "start": 0.88,
+          "end": 1.22,
+          "probability": 0.9878073334693909
+        },
+        {
+          "word": " are",
+          "start": 1.22,
+          "end": 1.38,
+          "probability": 0.9141520857810974
+        },
+        {
+          "word": " not",
+          "start": 1.38,
+          "end": 1.62,
+          "probability": 0.9962660670280457
+        },
+        {
+          "word": " until",
+          "start": 1.62,
+          "end": 2.06,
+          "probability": 0.9644050002098083
+        },
+        {
+          "word": " they",
+          "start": 2.06,
+          "end": 2.2,
+          "probability": 0.9550031423568726
+        },
+        {
+          "word": " get",
+          "start": 2.2,
+          "end": 2.38,
+          "probability": 0.9975894689559937
+        },
+        {
+          "word": " to",
+          "start": 2.38,
+          "end": 2.6,
+          "probability": 0.993884265422821
+        },
+        {
+          "word": " be",
+          "start": 2.6,
+          "end": 2.76,
+          "probability": 0.9818397164344788
+        },
+        {
+          "word": " an",
+          "start": 2.76,
+          "end": 2.98,
+          "probability": 0.3470548093318939
+        },
+        {
+          "word": " older",
+          "start": 2.98,
+          "end": 3.74,
+          "probability": 0.9913091659545898
+        },
+        {
+          "word": " age",
+          "start": 3.74,
+          "end": 4.16,
+          "probability": 0.9903767704963684
+        },
+        {
+          "word": " and",
+          "start": 4.16,
+          "end": 4.32,
+          "probability": 0.50457364320755
+        },
+        {
+          "word": " they",
+          "start": 4.32,
+          "end": 4.46,
+          "probability": 0.9776290059089661
+        },
+        {
+          "word": " realize",
+          "start": 4.46,
+          "end": 4.86,
+          "probability": 0.9398351907730103
+        },
+        {
+          "word": " that",
+          "start": 4.86,
+          "end": 5.2,
+          "probability": 0.9656898975372314
+        },
+        {
+          "word": " gosh",
+          "start": 5.2,
+          "end": 5.5,
+          "probability": 0.7630631327629089
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.5,
+      "end": 12.42,
+      "text": " They've wasted a lot of time and money in placing vets on stock. That's ultimately lost value",
+      "avg_logprob": -0.3092755599224821,
+      "compression_ratio": 1.4044117647058822,
+      "no_speech_prob": 0.015115801244974136,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " They've",
+          "start": 5.5,
+          "end": 6.22,
+          "probability": 0.4939543716609478
+        },
+        {
+          "word": " wasted",
+          "start": 6.22,
+          "end": 6.46,
+          "probability": 0.7616949081420898
+        },
+        {
+          "word": " a",
+          "start": 6.46,
+          "end": 6.64,
+          "probability": 0.99727863073349
+        },
+        {
+          "word": " lot",
+          "start": 6.64,
+          "end": 6.78,
+          "probability": 0.9996579885482788
+        },
+        {
+          "word": " of",
+          "start": 6.78,
+          "end": 6.9,
+          "probability": 0.9985640645027161
+        },
+        {
+          "word": " time",
+          "start": 6.9,
+          "end": 7.24,
+          "probability": 0.9977618455886841
+        },
+        {
+          "word": " and",
+          "start": 7.24,
+          "end": 7.44,
+          "probability": 0.9606031179428101
+        },
+        {
+          "word": " money",
+          "start": 7.44,
+          "end": 7.96,
+          "probability": 0.9992955923080444
+        },
+        {
+          "word": " in",
+          "start": 7.96,
+          "end": 8.86,
+          "probability": 0.5821380019187927
+        },
+        {
+          "word": " placing",
+          "start": 8.86,
+          "end": 9.72,
+          "probability": 0.6338403224945068
+        },
+        {
+          "word": " vets",
+          "start": 9.72,
+          "end": 10.16,
+          "probability": 0.7653720080852509
+        },
+        {
+          "word": " on",
+          "start": 10.16,
+          "end": 10.32,
+          "probability": 0.9979344606399536
+        },
+        {
+          "word": " stock.",
+          "start": 10.32,
+          "end": 10.62,
+          "probability": 0.9807655215263367
+        },
+        {
+          "word": " That's",
+          "start": 10.62,
+          "end": 11.0,
+          "probability": 0.9748656451702118
+        },
+        {
+          "word": " ultimately",
+          "start": 11.0,
+          "end": 11.5,
+          "probability": 0.9954995512962341
+        },
+        {
+          "word": " lost",
+          "start": 11.5,
+          "end": 11.9,
+          "probability": 0.9940546154975891
+        },
+        {
+          "word": " value",
+          "start": 11.9,
+          "end": 12.42,
+          "probability": 0.9942445158958435
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 37,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.4044117647058822
+  },
+  "text": "They're aware of many people are not until they get to be an older age and they realize that gosh They've wasted a lot of time and money in placing vets on stock. That's ultimately lost value",
+  "language_probability": 0.9983750581741333,
+  "vad_intervals": [
+    {
+      "start": 4128,
+      "end": 128480
+    },
+    {
+      "start": 134688,
+      "end": 202208
+    }
+  ],
+  "speech_sec": 11.992,
+  "elapsed_sec": 2.34663,
+  "completed_at": "2026-09-25T14:18:09.927561+00:00"
+}

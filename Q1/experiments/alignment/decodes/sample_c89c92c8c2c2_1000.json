@@ -1,0 +1,395 @@
+{
+  "signature": {
+    "sample_id": "-egA8-b7-3M$_$18",
+    "audio_sha256": "5bcc3a7761dfe69618cd41a30de92665d746fa01ea8ec51d6ec7ecdc09e1fe29",
+    "shift_sec": 1.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_c89c92c8c2c2",
+  "started_at": "2026-09-25T14:14:42.814158+00:00",
+  "input_samples": 132251,
+  "transformed_samples": 148251,
+  "transformed_pcm_sha256": "e6339f7117d5c13a36b082fad563242e32ce2dd73aac739016d667b5c154b738",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " It",
+      "start": 1.0200000000000005,
+      "end": 1.62,
+      "probability": 0.8050464987754822
+    },
+    {
+      "word": " becomes",
+      "start": 1.62,
+      "end": 1.96,
+      "probability": 0.9851915836334229
+    },
+    {
+      "word": " easier",
+      "start": 1.96,
+      "end": 2.74,
+      "probability": 0.9879280924797058
+    },
+    {
+      "word": " at",
+      "start": 2.74,
+      "end": 3.04,
+      "probability": 0.9731634855270386
+    },
+    {
+      "word": " each",
+      "start": 3.04,
+      "end": 3.3,
+      "probability": 0.9967367053031921
+    },
+    {
+      "word": " one",
+      "start": 3.3,
+      "end": 3.54,
+      "probability": 0.9772147536277771
+    },
+    {
+      "word": " of",
+      "start": 3.54,
+      "end": 3.68,
+      "probability": 0.9954408407211304
+    },
+    {
+      "word": " these",
+      "start": 3.68,
+      "end": 3.86,
+      "probability": 0.9915252327919006
+    },
+    {
+      "word": " conferences",
+      "start": 3.86,
+      "end": 4.44,
+      "probability": 0.9976569414138794
+    },
+    {
+      "word": " to",
+      "start": 4.44,
+      "end": 5.18,
+      "probability": 0.7540488243103027
+    },
+    {
+      "word": " connect",
+      "start": 5.18,
+      "end": 5.5,
+      "probability": 0.9968727231025696
+    },
+    {
+      "word": " with",
+      "start": 5.5,
+      "end": 5.76,
+      "probability": 0.991866409778595
+    },
+    {
+      "word": " people",
+      "start": 5.76,
+      "end": 6.12,
+      "probability": 0.9988777041435242
+    },
+    {
+      "word": " that",
+      "start": 6.12,
+      "end": 6.32,
+      "probability": 0.9348267316818237
+    },
+    {
+      "word": " you've",
+      "start": 6.32,
+      "end": 6.62,
+      "probability": 0.976622074842453
+    },
+    {
+      "word": " met",
+      "start": 6.62,
+      "end": 6.82,
+      "probability": 0.9994737505912781
+    },
+    {
+      "word": " or",
+      "start": 6.82,
+      "end": 7.48,
+      "probability": 0.6860148906707764
+    },
+    {
+      "word": " that",
+      "start": 7.48,
+      "end": 7.66,
+      "probability": 0.5347520112991333
+    },
+    {
+      "word": " you're",
+      "start": 7.66,
+      "end": 7.84,
+      "probability": 0.8705319166183472
+    },
+    {
+      "word": " doing",
+      "start": 7.84,
+      "end": 8.06,
+      "probability": 0.9960201382637024
+    },
+    {
+      "word": " business",
+      "start": 8.06,
+      "end": 8.38,
+      "probability": 0.9768480062484741
+    },
+    {
+      "word": " quick.",
+      "start": 8.38,
+      "end": 8.76,
+      "probability": 0.14229655265808105
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.0200000000000005,
+      "end": 7.48,
+      "text": " It becomes easier at each one of these conferences to connect with people that you've met or",
+      "avg_logprob": -0.24479761719703674,
+      "compression_ratio": 1.15,
+      "no_speech_prob": 0.08641941845417023,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " It",
+          "start": 1.0200000000000005,
+          "end": 1.62,
+          "probability": 0.8050464987754822
+        },
+        {
+          "word": " becomes",
+          "start": 1.62,
+          "end": 1.96,
+          "probability": 0.9851915836334229
+        },
+        {
+          "word": " easier",
+          "start": 1.96,
+          "end": 2.74,
+          "probability": 0.9879280924797058
+        },
+        {
+          "word": " at",
+          "start": 2.74,
+          "end": 3.04,
+          "probability": 0.9731634855270386
+        },
+        {
+          "word": " each",
+          "start": 3.04,
+          "end": 3.3,
+          "probability": 0.9967367053031921
+        },
+        {
+          "word": " one",
+          "start": 3.3,
+          "end": 3.54,
+          "probability": 0.9772147536277771
+        },
+        {
+          "word": " of",
+          "start": 3.54,
+          "end": 3.68,
+          "probability": 0.9954408407211304
+        },
+        {
+          "word": " these",
+          "start": 3.68,
+          "end": 3.86,
+          "probability": 0.9915252327919006
+        },
+        {
+          "word": " conferences",
+          "start": 3.86,
+          "end": 4.44,
+          "probability": 0.9976569414138794
+        },
+        {
+          "word": " to",
+          "start": 4.44,
+          "end": 5.18,
+          "probability": 0.7540488243103027
+        },
+        {
+          "word": " connect",
+          "start": 5.18,
+          "end": 5.5,
+          "probability": 0.9968727231025696
+        },
+        {
+          "word": " with",
+          "start": 5.5,
+          "end": 5.76,
+          "probability": 0.991866409778595
+        },
+        {
+          "word": " people",
+          "start": 5.76,
+          "end": 6.12,
+          "probability": 0.9988777041435242
+        },
+        {
+          "word": " that",
+          "start": 6.12,
+          "end": 6.32,
+          "probability": 0.9348267316818237
+        },
+        {
+          "word": " you've",
+          "start": 6.32,
+          "end": 6.62,
+          "probability": 0.976622074842453
+        },
+        {
+          "word": " met",
+          "start": 6.62,
+          "end": 6.82,
+          "probability": 0.9994737505912781
+        },
+        {
+          "word": " or",
+          "start": 6.82,
+          "end": 7.48,
+          "probability": 0.6860148906707764
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7.48,
+      "end": 8.76,
+      "text": " that you're doing business quick.",
+      "avg_logprob": -0.7038678109645844,
+      "compression_ratio": 0.8048780487804879,
+      "no_speech_prob": 0.08145255595445633,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " that",
+          "start": 7.48,
+          "end": 7.66,
+          "probability": 0.5347520112991333
+        },
+        {
+          "word": " you're",
+          "start": 7.66,
+          "end": 7.84,
+          "probability": 0.8705319166183472
+        },
+        {
+          "word": " doing",
+          "start": 7.84,
+          "end": 8.06,
+          "probability": 0.9960201382637024
+        },
+        {
+          "word": " business",
+          "start": 8.06,
+          "end": 8.38,
+          "probability": 0.9768480062484741
+        },
+        {
+          "word": " quick.",
+          "start": 8.38,
+          "end": 8.76,
+          "probability": 0.14229655265808105
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 22,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.15
+  },
+  "text": "It becomes easier at each one of these conferences to connect with people that you've met or that you're doing business quick.",
+  "language_probability": 0.9815365672111511,
+  "vad_intervals": [
+    {
+      "start": 24096,
+      "end": 77792
+    },
+    {
+      "start": 81440,
+      "end": 113120
+    },
+    {
+      "start": 117792,
+      "end": 142816
+    }
+  ],
+  "speech_sec": 6.9,
+  "elapsed_sec": 3.65698,
+  "completed_at": "2026-09-25T14:14:46.471078+00:00"
+}

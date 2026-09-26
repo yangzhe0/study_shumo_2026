@@ -1,0 +1,331 @@
+{
+  "signature": {
+    "sample_id": "-3g5yACwYnA$_$13",
+    "audio_sha256": "64cb6003737d6b272fa34d52f7faf6b050459dcf84d92a4fba8fa9f277bab2c5",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_8dc631ecd84c",
+  "started_at": "2026-09-25T14:08:36.222911+00:00",
+  "input_samples": 86384,
+  "transformed_samples": 86384,
+  "transformed_pcm_sha256": "12bc071dcddab2352aba89417278f62dd90fe0e7f06fdcedd25e2a795935b6c7",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " that",
+      "start": 0.0,
+      "end": 0.2,
+      "probability": 0.772150993347168
+    },
+    {
+      "word": " we",
+      "start": 0.2,
+      "end": 0.38,
+      "probability": 0.9889707565307617
+    },
+    {
+      "word": " do,",
+      "start": 0.38,
+      "end": 0.6,
+      "probability": 0.9843973517417908
+    },
+    {
+      "word": " they've",
+      "start": 1.08,
+      "end": 1.6,
+      "probability": 0.908281147480011
+    },
+    {
+      "word": " been",
+      "start": 1.6,
+      "end": 1.68,
+      "probability": 0.9891862273216248
+    },
+    {
+      "word": " able",
+      "start": 1.68,
+      "end": 1.88,
+      "probability": 0.9985685348510742
+    },
+    {
+      "word": " to",
+      "start": 1.88,
+      "end": 2.04,
+      "probability": 0.9967551827430725
+    },
+    {
+      "word": " find",
+      "start": 2.04,
+      "end": 2.32,
+      "probability": 0.9950003027915955
+    },
+    {
+      "word": " solutions",
+      "start": 2.32,
+      "end": 2.8,
+      "probability": 0.9950248599052429
+    },
+    {
+      "word": " or",
+      "start": 2.8,
+      "end": 3.1,
+      "probability": 0.3404543399810791
+    },
+    {
+      "word": " at",
+      "start": 3.1,
+      "end": 3.34,
+      "probability": 0.9383270144462585
+    },
+    {
+      "word": " least",
+      "start": 3.34,
+      "end": 3.34,
+      "probability": 0.9961889386177063
+    },
+    {
+      "word": " bring",
+      "start": 3.34,
+      "end": 3.62,
+      "probability": 0.9960581064224243
+    },
+    {
+      "word": " some",
+      "start": 3.62,
+      "end": 3.96,
+      "probability": 0.9920065999031067
+    },
+    {
+      "word": " answers",
+      "start": 3.96,
+      "end": 4.2,
+      "probability": 0.7083070278167725
+    },
+    {
+      "word": " to",
+      "start": 4.2,
+      "end": 4.44,
+      "probability": 0.9928078651428223
+    },
+    {
+      "word": " the",
+      "start": 4.44,
+      "end": 4.54,
+      "probability": 0.9952888488769531
+    },
+    {
+      "word": " table.",
+      "start": 4.54,
+      "end": 4.82,
+      "probability": 0.9972820281982422
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.82,
+      "text": " that we do, they've been able to find solutions or at least bring some answers to the table.",
+      "avg_logprob": -0.3136681380371253,
+      "compression_ratio": 1.1358024691358024,
+      "no_speech_prob": 0.017965301871299744,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " that",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.772150993347168
+        },
+        {
+          "word": " we",
+          "start": 0.2,
+          "end": 0.38,
+          "probability": 0.9889707565307617
+        },
+        {
+          "word": " do,",
+          "start": 0.38,
+          "end": 0.6,
+          "probability": 0.9843973517417908
+        },
+        {
+          "word": " they've",
+          "start": 1.08,
+          "end": 1.6,
+          "probability": 0.908281147480011
+        },
+        {
+          "word": " been",
+          "start": 1.6,
+          "end": 1.68,
+          "probability": 0.9891862273216248
+        },
+        {
+          "word": " able",
+          "start": 1.68,
+          "end": 1.88,
+          "probability": 0.9985685348510742
+        },
+        {
+          "word": " to",
+          "start": 1.88,
+          "end": 2.04,
+          "probability": 0.9967551827430725
+        },
+        {
+          "word": " find",
+          "start": 2.04,
+          "end": 2.32,
+          "probability": 0.9950003027915955
+        },
+        {
+          "word": " solutions",
+          "start": 2.32,
+          "end": 2.8,
+          "probability": 0.9950248599052429
+        },
+        {
+          "word": " or",
+          "start": 2.8,
+          "end": 3.1,
+          "probability": 0.3404543399810791
+        },
+        {
+          "word": " at",
+          "start": 3.1,
+          "end": 3.34,
+          "probability": 0.9383270144462585
+        },
+        {
+          "word": " least",
+          "start": 3.34,
+          "end": 3.34,
+          "probability": 0.9961889386177063
+        },
+        {
+          "word": " bring",
+          "start": 3.34,
+          "end": 3.62,
+          "probability": 0.9960581064224243
+        },
+        {
+          "word": " some",
+          "start": 3.62,
+          "end": 3.96,
+          "probability": 0.9920065999031067
+        },
+        {
+          "word": " answers",
+          "start": 3.96,
+          "end": 4.2,
+          "probability": 0.7083070278167725
+        },
+        {
+          "word": " to",
+          "start": 4.2,
+          "end": 4.44,
+          "probability": 0.9928078651428223
+        },
+        {
+          "word": " the",
+          "start": 4.44,
+          "end": 4.54,
+          "probability": 0.9952888488769531
+        },
+        {
+          "word": " table.",
+          "start": 4.54,
+          "end": 4.82,
+          "probability": 0.9972820281982422
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 18,
+    "invalid_word_timestamps": 1,
+    "max_compression_ratio": 1.1358024691358024
+  },
+  "text": "that we do, they've been able to find solutions or at least bring some answers to the table.",
+  "language_probability": 0.9949125051498413,
+  "vad_intervals": [
+    {
+      "start": 0,
+      "end": 13792
+    },
+    {
+      "start": 17952,
+      "end": 81376
+    }
+  ],
+  "speech_sec": 4.826,
+  "elapsed_sec": 1.39432,
+  "completed_at": "2026-09-25T14:08:37.617152+00:00"
+}

@@ -1,0 +1,315 @@
+{
+  "signature": {
+    "sample_id": "-tPCytz4rww$_$11",
+    "audio_sha256": "62b1d6b2db1dfc861e3c11890a98eb171423cd953b42ae3b26b17f4e53d956e1",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_045f94fc41b9",
+  "started_at": "2026-09-25T14:16:23.190324+00:00",
+  "input_samples": 86048,
+  "transformed_samples": 94048,
+  "transformed_pcm_sha256": "d948e5efabd76a093538c94f667bb566d915a0da687167b80a7d93edad2a4771",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " So",
+      "start": 0.0,
+      "end": 0.64,
+      "probability": 0.7170079946517944
+    },
+    {
+      "word": " make",
+      "start": 0.64,
+      "end": 1.1,
+      "probability": 0.5894333720207214
+    },
+    {
+      "word": " sure",
+      "start": 1.1,
+      "end": 1.32,
+      "probability": 0.9984686970710754
+    },
+    {
+      "word": " that",
+      "start": 1.32,
+      "end": 1.48,
+      "probability": 0.9667156934738159
+    },
+    {
+      "word": " you're",
+      "start": 1.48,
+      "end": 1.66,
+      "probability": 0.9663729965686798
+    },
+    {
+      "word": " using",
+      "start": 1.66,
+      "end": 1.92,
+      "probability": 0.9986560344696045
+    },
+    {
+      "word": " comps",
+      "start": 1.92,
+      "end": 2.42,
+      "probability": 0.8768077492713928
+    },
+    {
+      "word": " that",
+      "start": 2.42,
+      "end": 2.52,
+      "probability": 0.990043044090271
+    },
+    {
+      "word": " are",
+      "start": 2.52,
+      "end": 2.62,
+      "probability": 0.9707923531532288
+    },
+    {
+      "word": " no",
+      "start": 2.62,
+      "end": 2.78,
+      "probability": 0.9923757910728455
+    },
+    {
+      "word": " larger",
+      "start": 2.78,
+      "end": 3.22,
+      "probability": 0.9906892776489258
+    },
+    {
+      "word": " than",
+      "start": 3.22,
+      "end": 4.32,
+      "probability": 0.5764386057853699
+    },
+    {
+      "word": " 1200",
+      "start": 4.32,
+      "end": 4.78,
+      "probability": 0.7907305955886841
+    },
+    {
+      "word": " square",
+      "start": 4.78,
+      "end": 5.06,
+      "probability": 0.9508033394813538
+    },
+    {
+      "word": " feet,",
+      "start": 5.06,
+      "end": 5.3,
+      "probability": 0.998146653175354
+    },
+    {
+      "word": " no",
+      "start": 5.38,
+      "end": 5.5,
+      "probability": 0.9787054657936096
+    },
+    {
+      "word": " less.",
+      "start": 5.5,
+      "end": 5.7,
+      "probability": 0.995459258556366
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.7,
+      "text": " So make sure that you're using comps that are no larger than 1200 square feet, no less.",
+      "avg_logprob": -0.31660861894488335,
+      "compression_ratio": 1.0740740740740742,
+      "no_speech_prob": 0.07296451926231384,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " So",
+          "start": 0.0,
+          "end": 0.64,
+          "probability": 0.7170079946517944
+        },
+        {
+          "word": " make",
+          "start": 0.64,
+          "end": 1.1,
+          "probability": 0.5894333720207214
+        },
+        {
+          "word": " sure",
+          "start": 1.1,
+          "end": 1.32,
+          "probability": 0.9984686970710754
+        },
+        {
+          "word": " that",
+          "start": 1.32,
+          "end": 1.48,
+          "probability": 0.9667156934738159
+        },
+        {
+          "word": " you're",
+          "start": 1.48,
+          "end": 1.66,
+          "probability": 0.9663729965686798
+        },
+        {
+          "word": " using",
+          "start": 1.66,
+          "end": 1.92,
+          "probability": 0.9986560344696045
+        },
+        {
+          "word": " comps",
+          "start": 1.92,
+          "end": 2.42,
+          "probability": 0.8768077492713928
+        },
+        {
+          "word": " that",
+          "start": 2.42,
+          "end": 2.52,
+          "probability": 0.990043044090271
+        },
+        {
+          "word": " are",
+          "start": 2.52,
+          "end": 2.62,
+          "probability": 0.9707923531532288
+        },
+        {
+          "word": " no",
+          "start": 2.62,
+          "end": 2.78,
+          "probability": 0.9923757910728455
+        },
+        {
+          "word": " larger",
+          "start": 2.78,
+          "end": 3.22,
+          "probability": 0.9906892776489258
+        },
+        {
+          "word": " than",
+          "start": 3.22,
+          "end": 4.32,
+          "probability": 0.5764386057853699
+        },
+        {
+          "word": " 1200",
+          "start": 4.32,
+          "end": 4.78,
+          "probability": 0.7907305955886841
+        },
+        {
+          "word": " square",
+          "start": 4.78,
+          "end": 5.06,
+          "probability": 0.9508033394813538
+        },
+        {
+          "word": " feet,",
+          "start": 5.06,
+          "end": 5.3,
+          "probability": 0.998146653175354
+        },
+        {
+          "word": " no",
+          "start": 5.38,
+          "end": 5.5,
+          "probability": 0.9787054657936096
+        },
+        {
+          "word": " less.",
+          "start": 5.5,
+          "end": 5.7,
+          "probability": 0.995459258556366
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 17,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.0740740740740742
+  },
+  "text": "So make sure that you're using comps that are no larger than 1200 square feet, no less.",
+  "language_probability": 0.9939583539962769,
+  "vad_intervals": [
+    {
+      "start": 7712,
+      "end": 94048
+    }
+  ],
+  "speech_sec": 5.396,
+  "elapsed_sec": 1.98168,
+  "completed_at": "2026-09-25T14:16:25.171738+00:00"
+}

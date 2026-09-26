@@ -1,0 +1,472 @@
+% 问题二：LocalFusion 冻结模型。
+% 数值来源：Q2/model/outputs/ensemble_valid/20260925T140356568988Z/
+%          Q2/model/outputs/final_delivery/20260925T143008492352Z/
+\providecommand{\QTwoFigRoot}{figures/Q2}
+\section{问题二：局部模态缺失下的情感预测}
+
+\subsection{输入状态与建模任务}
+
+问题二要求在文本、语音或视觉的部分连续时段不可用时，同时预测情感极性与强度。模型处理的对象是\emph{一条样本中的局部位置}：同一位置可能有两路观测和一路缺口，不能把这种情况简化为整路模态完全消失。实验文件采用附件2的对齐版，三路序列共用长度为50的索引；附件3正式推理也使用对齐版。50是\emph{位置上限}，不是50秒。若把非对齐版的500行声画特征与对齐版50行文本放进同一模型，索引$t$不再表示相同的输入单元，本节的同位置交互公式也就不成立。
+
+\subsubsection{特征接口与样本组成}
+
+对齐版的\texttt{text\_bert}张量为$3\times50$，三行依次为token ID、attention mask和token type。token ID经冻结BERT生成$50\times768$的文本隐藏表示；语音和视觉分别为$50\times74$与$50\times35$。附件2另含预计算的\texttt{text}特征，但附件3对齐文件没有这一字段。正式训练和推理均从\texttt{text\_bert}走相同的本地BERT编码路径，避免出现训练时读取\texttt{text}、推理时没有该字段的接口差异。语音和视觉的均值、标准差只在附件2 train正文位置拟合，valid、test与附件3只调用冻结参数。
+
+\begin{table}[htbp]
+\centering\small
+\caption{问题二使用的对齐版输入接口与数据角色}
+\label{tab:q2lf-data}
+\begin{tabularx}{\textwidth}{l c c X}
+\toprule
+数据 & 样本数 & 极性计数（负/中/正） & 本节中的用途\\
+\midrule
+附件2 train & 3395 & 967/758/1670 & 拟合标准化与预测器参数；模拟连续缺口\\
+附件2 valid & 728 & 206/184/338 & 固定场景选轮、方案比较、误差分析\\
+附件2 test & 727 & 207/158/362 & 冻结后的一次独立核对，不回写方案\\
+附件3 & 30 & 无标签 & 使用冻结模型输出极性、强度与概率\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+附件2 train与valid的正文位置数中位数分别为20和21.5，范围均为1至48；四分位数分别为14/30与15/31。这里的正文由attention mask去掉\texttt{[CLS]}和\texttt{[SEP]}确定。短样本上的30\%遮挡可能只覆盖一个位置，极短样本甚至会被完全覆盖。图\ref{fig:q2lf-data}同时呈现类别数量与valid强度分布。正向样本数量最多，负向与中性较少；回归强度虽然在$[-3,3]$内连续取值，零值附近仍聚集了大量中性样本。类别编号与强度数值在下文分别处理，不以回归强度的符号重写极性标签。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.34\textheight,keepaspectratio]{\QTwoFigRoot/01_data_portrait.png}
+\caption{附件2 train/valid的类别数量与valid原始强度分布。右侧按照真实类别分层，灰色集中在强度零附近；图中强度零与分类编号零含义不同。}
+\label{fig:q2lf-data}
+\end{figure}
+
+先把三种容易混淆的状态分开。设$c_t$表示位置$t$是否为正文，$d_{mt}$表示模态$m\in\{T,A,V\}$在该位置是否为\emph{已知缺口}，$u_{mt}$表示原始输入呈现\texttt{[UNK]}或整行零值的\emph{来源不明状态}。模型实际可观测指示为
+\begin{equation}
+o_{mt}=c_t(1-d_{mt}),\qquad m\in\{T,A,V\}.
+\label{eq:q2lf-mask}
+\end{equation}
+Padding和特殊词元不属于正文，不能参与局部卷积后的汇总与注意力池化。已知缺口指人工遮挡的位置，训练时遮挡方案明确给出；原生unknown则只说明该行本来就是\texttt{[UNK]}或全零，它仍可能作为可观测输入。附件2 train的语音、视觉正文全零位置分别为65和4249，涉及4条、421条样本；valid分别为46和980，涉及1条、85条样本。它们没有官方逐位置成因标注，不能把全部零值计入人为模拟缺失。图\ref{fig:q2lf-maskexample}用一条valid样本把正文、尾部padding和文本中段30\%的人工缺口放在同一位置轴上，红色部分对应$d_{Tt}=1$，而尾部浅灰区域对应$c_t=0$，两者在模型中走不同的掩码路径。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.34\textheight,keepaspectratio]{\QTwoFigRoot/02_mask_semantics.png}
+\caption{一条valid样本的原始状态与文本中段连续遮挡。遮挡只在正文内生成；尾部padding和特殊词元保持其原有语义。横轴是对齐位置，不是物理时间。}
+\label{fig:q2lf-maskexample}
+\end{figure}
+
+附件3没有逐位置缺失真值。推理入口只在正文位置\texttt{[UNK]}与语音、视觉整行零值\emph{同位}时采用共同哨兵规则。30条中27条存在共同哨兵，共131个位置；24条至少出现两个分离的哨兵段，最多的一条有9段。另有4个视觉零值位置未与其他模态同位，保留为unknown。图\ref{fig:q2lf-a3mask}给出30条样本的逐位置状态。这个规则记录了输入中可重复识别的形态，不是对赛题未给出的真实缺失标签作推断；附件3的语音和视觉虽然大多同位为零，也不能把每个单模态零值都算作缺口。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.94\textwidth,height=0.62\textheight,keepaspectratio]{\QTwoFigRoot/03_a3_mask_atlas.png}
+\caption{附件3对齐输入的逐位置状态。红色为三模态共同哨兵，绿色为未与其他模态重合的视觉零值；灰色区域不属于正文。横轴为对齐位置。}
+\label{fig:q2lf-a3mask}
+\end{figure}
+
+\subsection{从局部缺口到双任务输出}
+
+整段池化与局部交互的计算对象不同。整段池化先把每一路$50\times d_m$矩阵压成一个向量，融合层只见到三路全局摘要；LocalFusion保留位置轴直到跨模态交互完成，之后才计算三路摘要。图\ref{fig:q2lf-model}列出正式实现中各阶段的顺序。三路输入共用64维隐空间，但三套投影和三套局部卷积的参数分别学习；模态嵌入与状态嵌入使同一数值空间中的三路信号仍可区分。网络的可训练参数共86\,572个，冻结BERT的参数不计入该数。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.40\textheight,keepaspectratio]{\QTwoFigRoot/04_model_flow.png}
+\caption{LocalFusion的输入、局部编码、同位置交互、池化、门控与双任务输出。图中每一路的卷积参数独立，跨模态交互共享一组query/key/value投影。}
+\label{fig:q2lf-model}
+\end{figure}
+
+\subsubsection{缺口表示与模态内编码}
+
+三路输入先投影到64维；已知缺口的原始特征不进入投影，而由可学习缺口向量表示。令$\phi_m$为\texttt{LayerNorm--Linear--GELU}投影，$b_m$为缺口向量，$a_m$为模态嵌入，$p_t$为位置嵌入，$\tilde b_m$为unknown状态嵌入，则局部编码可写为
+\begin{equation}
+e_{mt}=c_t\{o_{mt}\phi_m(x_{mt})+(1-o_{mt})b_m+a_m+p_t+u_{mt}\tilde b_m\},\qquad
+h_{mt}=c_t\{e_{mt}+\operatorname{DWConv}_{3,m}(e_m)_t\}.
+\label{eq:q2lf-local}
+\end{equation}
+其中$\operatorname{DWConv}_{3,m}$是模态内宽度为3的depthwise一维卷积。卷积的三个输入来自当前位置及相邻两个对齐位置，覆盖范围是\emph{索引邻域}，不是以秒计的固定时长。已知缺口处虽然没有原始特征，仍有缺口向量及邻域上下文；它能进入后续交互，却不是一个被重构出的观测值。实现中用\texttt{torch.where}在投影前屏蔽缺口和padding的原值。把已知缺口处的原始浮点数改成任何其他值，预测不应随之变化；这一不变性已列入模型自检。
+
+音视频先按train正文统计量做逐维变换$\tilde x_{mtd}=\operatorname{clip}((x_{mtd}-\mu_{md})/\sigma_{md},-8,8)$，不足$10^{-6}$的标准差按1处理。已知缺口在标准化后置零，再由缺口向量进入模型。文本的$\phi_T$接收冻结BERT输出：对人工遮挡的token位置先替换为\texttt{[UNK]}，BERT仍能编码其余可见token；该缺口位置的768维隐藏值随后清零。这个次序保证被遮挡位置的原始token ID不直接送进文本表示，同时保留邻域文本的上下文编码。
+
+\subsubsection{同位置可观测key交互}
+
+同一对齐位置上，以每个模态的$h_{mt}$作query，只有$o_{nt}=1$的模态$n$可以作key和value。设$D=64$，$Q(h)=W_qh+b_q$、$K(h)=W_kh+b_k$、$V(h)=W_vh+b_v$和$O(h)=W_oh+b_o$分别为代码中带偏置的线性层，该位置的交互权重为
+\begin{equation}
+\begin{aligned}
+\alpha_{tmn}&=\frac{o_{nt}\exp\!\left(Q(h_{mt})^\top K(h_{nt})/\sqrt D\right)}
+{\sum_{j\in\{T,A,V\}}o_{jt}\exp\!\left(Q(h_{mt})^\top K(h_{jt})/\sqrt D\right)+\varepsilon},\\
+\bar h_{mt}&=c_t\operatorname{LN}\!\left(h_{mt}+O\!\left(\sum_n\alpha_{tmn}V(h_{nt})\right)\right).
+\end{aligned}
+\label{eq:q2lf-cross}
+\end{equation}
+在公式\eqref{eq:q2lf-cross}中，$o_{nt}$乘在key一侧。文本在$t$缺失时，文本query仍可向同位可观测的语音和视觉取值；已缺失的文本不能同时作为其他模态的key。只缺失语音或视觉时，规则按同一形式交换角色。若同位三路均缺失，所有交互权重置零，加权value之和为零；输出线性层仍保留偏置$b_o$，随后执行残差连接与LayerNorm，结合缺口状态和邻域表示给出有限输出。这个操作限定在相同的对齐索引，不搜索跨位置的最近邻，也不证明三个模态具有精确的物理时间同步。
+
+图\ref{fig:q2lf-transfer}画出文本在$t$缺失、语音和视觉仍可观测时的允许路径。箭头仅表示源码中的连接关系，粗细不代表实测attention权重；图中没有从预测结果回写缺失片段的重建分支。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.43\textheight,keepaspectratio]{\QTwoFigRoot/15_information_transfer.png}
+\caption{单个文本缺口位置的结构性信息传递。局部卷积保留邻域上下文，同位置跨模态交互只接收可观测模态的key；之后才进行内容位置池化与样本级门控。}
+\label{fig:q2lf-transfer}
+\end{figure}
+
+\subsubsection{内容位置池化与样本级门控}
+
+交互后，对每一路的\emph{正文位置}计算attention pooling。这里的池化掩码是$c_t$而非$o_{mt}$：缺口位置的上下文表示可以参与汇总，但padding不能参与。令$w_e$为可学习评分向量，有
+\begin{equation}
+\beta_{mt}=\frac{c_t\exp(w_e^\top\bar h_{mt})}{\sum_j c_j\exp(w_e^\top\bar h_{mj})+\varepsilon},\qquad
+z_m=\sum_t\beta_{mt}\bar h_{mt}.
+\label{eq:q2lf-pool}
+\end{equation}
+模态覆盖率$q_m$和原生unknown率$r_m$定义为
+\begin{equation}
+q_m=\frac{\sum_t o_{mt}}{\max(1,\sum_t c_t)},\qquad
+r_m=\frac{\sum_t u_{mt}o_{mt}}{\max(1,\sum_t c_t)}.
+\label{eq:q2lf-rates}
+\end{equation}
+评分网络为\texttt{Linear(66,32)--GELU--Linear(32,1)}，三路分数经softmax得到\emph{样本级}门控$g_m$：
+\begin{equation}
+g_m=\frac{\exp\{f_g([z_m,q_m,r_m])\}}{\sum_{n\in\{T,A,V\}}\exp\{f_g([z_n,q_n,r_n])\}},\qquad
+z=\sum_mg_mz_m.
+\label{eq:q2lf-gate}
+\end{equation}
+覆盖率、unknown率进入评分网络，同时也随融合向量进入共享层。共享层的输入维度是$64+3+3=70$，结构为\texttt{LayerNorm(70)--Linear(70,64)--GELU--Dropout(0.3)}；其后两个线性头分别输出三类logit和一个回归值，强度以$3\tanh(\cdot)$限制在$[-3,3]$。覆盖率是可学习评分的输入，不是人为规定的权重；网络没有单调约束，不能预设“覆盖率下降时该路权重必然下降”。门控也不随位置$t$逐帧变化。各张量的形状和参数规模列于表\ref{tab:q2lf-shapes}。
+
+\begin{table}[htbp]
+\centering\small
+\caption{LocalFusion计算路径与可训练参数量；$B$为batch大小}
+\label{tab:q2lf-shapes}
+\begin{tabularx}{\textwidth}{p{0.29\textwidth}p{0.34\textwidth}rX}
+\toprule
+阶段 & 输出形状或作用 & 参数量 & 备注\\
+\midrule
+三路投影 & $B\times50\times64$（每路） & 58\,074 & 768/74/35分别投影\\
+缺口/模态/unknown/位置嵌入 & $B\times50\times3\times64$中的状态项 & 3\,776 & 位置嵌入为$50\times64$\\
+三路局部卷积 & $B\times50\times3\times64$ & 768 & 宽度3、depthwise\\
+同位置交互 & $B\times50\times3\times64$ & 16\,768 & query/key/value及残差归一化\\
+内容位置评分与池化 & $B\times3\times64$ & 65 & 仅正文位置进入归一化\\
+样本级门控 & $B\times3$ & 2\,177 & 输入每路64维表示及2个比率\\
+共享层与双任务头 & $B\times3$和$B\times1$ & 4\,944 & 强度头带$3\tanh$约束\\
+\midrule
+合计 & 冻结BERT之外 & 86\,572 & 全部参数仅在train上学习\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{目标函数、缺失模拟与冻结规则}
+
+分类编号0、1、2依次对应Negative、Neutral、Positive；分类编号0不等同于原始情感强度0。训练使用未加类别权重的Cross-Entropy和$\beta=1$的SmoothL1回归损失：
+\begin{equation}
+\mathcal L=-\frac1N\sum_{i=1}^N\log p_{i,y_i}
++\frac{1}{3N}\sum_{i=1}^N\operatorname{SmoothL1}(\hat s_i-s_i).
+\label{eq:q2lf-loss}
+\end{equation}
+SmoothL1在误差绝对值小于1时等于$e^2/2$，其余区间为$|e|-1/2$。式\eqref{eq:q2lf-loss}中回归项系数固定为$1/3$；分类交叉熵没有类别频数权重。当前训练代码没有完整/缺失表示一致性、重建或伪标签损失。模型参数与语音、视觉标准化参数只从附件2 train拟合。分类Accuracy、macro-F1、回归MAE和Pearson留给验证与结果报告，不作为训练批次的反向传播目标。
+
+对极性，令$C_{ab}$为真实类$a$被判为$b$的样本数，三类macro-F1按每类Precision与Recall分别计算后取算术平均；Accuracy为混淆矩阵对角和除以样本数。回归MAE为$N^{-1}\sum_i|\hat s_i-s_i|$，Pearson为预测强度与真实强度的线性相关系数。四个数各自回答不同问题：Accuracy容易受正向样本较多的分布影响，macro-F1平衡三类，MAE给出强度误差的原量纲，Pearson反映总体线性变化而不等价于绝对误差。下文所有“缺失平均”先在每个固定场景的728条valid样本上算指标，再对63个场景取平均；不是把$728\times63$行当成独立样本来估计不确定性。
+
+\subsubsection{遮挡位置与长度的计算}
+
+每次训练抽样以$0.5$概率保留完整输入，否则从$7\times3\times3=63$种连续遮挡条件中均匀取一种：被遮挡模态为T、A、V、TA、TV、AV或TAV；位置为前、中、后段；名义比例为正文长度的10\%、30\%或50\%。具体做法是在正文位置集合$\mathcal C_i=\{t:c_{it}=1\}$中取连续子段。若$L_i=|\mathcal C_i|$，比例$\rho\in\{0.1,0.3,0.5\}$，则
+\begin{equation}
+\ell_i(\rho)=\max\{1,\lceil\rho L_i\rceil\},\qquad
+s_i=\begin{cases}
+0,&\text{前段},\\
+\lfloor(L_i-\ell_i)/2\rfloor,&\text{中段},\\
+L_i-\ell_i,&\text{后段}.
+\end{cases}
+\label{eq:q2lf-span}
+\end{equation}
+这里$s_i$是\emph{正文内部}的起始偏移，而不是数组第$s_i$行或实际时间戳。多模态条件用同一个$\mathcal C_i[s_i:s_i+\ell_i]$，因而TAV条件表示三路的同段缺失，而不是三段各自随机移动的缺口。表\ref{tab:q2lf-span}记录valid上名义比例与实际遮挡量的差别：向上取整使10\%条件的平均有效遮挡比例达到12.97\%。四条只有一个正文位置的valid样本在任意比例下都会被遮住全部正文。短样本对高比例扰动更敏感，分析比例曲线时保留了这些样本，没有事后删除。
+
+\begin{table}[htbp]
+\centering\small
+\caption{附件2 valid上保存的单段遮挡长度；三种起点的长度相同}
+\label{tab:q2lf-span}
+\begin{tabular}{c r r r r}
+\toprule
+名义比例 & 缺口位置数中位数 & 缺口位置数均值 & 实际遮挡比例均值 & 全正文遮挡样本数\\
+\midrule
+10\% & 3 & 2.79 & 12.97\% & 4\\
+30\% & 7 & 7.52 & 32.84\% & 4\\
+50\% & 11 & 12.02 & 51.64\% & 4\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+文本缺口先替换为\texttt{[UNK]}，经冻结BERT编码后将相应隐藏向量清零；声画缺口在训练集标准化后置零。原始unknown状态在人工遮挡处清除，避免同一个位置同时被当作“来源不明零值”和“已知人工缺口”。valid的63种掩码在模型比较前固定，每个变体看到相同样本、相同位置与相同比例。附件3观测到的多段哨兵与这一训练网格不完全同形；额外的多段验证单独列于后文，不与正式选轮混用。
+
+\subsubsection{优化、选轮与推理冻结}
+
+三个种子2026、2027、2028各训练25轮，AdamW学习率$3\times10^{-4}$、weight decay $0.01$、batch 64、梯度范数上限1。每个种子的样本顺序和场景调度在训练前保存，变体之间使用相同调度。训练不会在最佳轮次提前停止；每轮在valid上计算完整输入联合损失$L_{\mathrm{clean}}^{(e)}$及63种固定遮挡的平均联合损失$\bar L_{\mathrm{miss}}^{(e)}$，选轮准则为
+\begin{equation}
+e^*=\underset{1\le e\le25}{\operatorname{argmin}}
+\left\{\tfrac12L_{\mathrm{clean}}^{(e)}+
+\tfrac{1}{126}\sum_{j=1}^{63}L_{j}^{(e)}\right\}.
+\label{eq:q2lf-select}
+\end{equation}
+同值取最早轮，三个正式模型分别选到第5、6、4轮。最终概率与强度的集成规则分别是$\bar p_i=\tfrac13\sum_{k=1}^{3}\operatorname{softmax}(\ell_i^{(k)})$、$\bar s_i=\tfrac13\sum_{k=1}^{3}\hat s_i^{(k)}$；预测极性取$\bar p_i$最大分量。先平均logit与先平均概率并不相同，这里采用后者。图\ref{fig:q2lf-training}保留了逐轮训练目标与valid选轮目标：三条valid曲线均在早期达到最低点，后续训练目标继续下降，所选轮次却没有随之向后移动。
+
+最终三份检查点、输入文件、BERT权重和标准化参数的哈希记录在冻结清单中。valid既用于选轮也用于比较变体；附件2 test只在方案冻结后作一次评价，不把其结果反馈到参数或变体选择。由于团队此前已见过旧方案的test表现，这次test不能宣称完全盲测。附件3无标签，推理入口仅对30个原始ID和输入哈希做一致性核验，不存在用附件3“调到更准”的目标值。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.33\textheight,keepaspectratio]{\QTwoFigRoot/05_training_curves.png}
+\caption{三个种子的逐轮训练目标与valid选轮目标。实心点为实际冻结轮次；25轮均已训练，选轮后没有再用附件2 test或无标签附件3重选模型。}
+\label{fig:q2lf-training}
+\end{figure}
+
+\subsection{验证设计与缺失规律}
+
+\subsubsection{评价口径与整段池化参照}
+
+在附件2 valid的728条样本上，先保存完整输入输出，再对每条样本施加同一套63种固定模拟缺失。对照中的整段池化基线同样读取冻结BERT文本与train拟合的声画标准化结果；其各模态先只在可见位置做均值池化，再拼接覆盖率和unknown率进入双任务预测层。LocalFusion则在池化前保留局部卷积与同位置交互，且增加样本级门控。两者共用这一套valid场景，但结构不只差一个模块，因而表\ref{tab:q2lf-main}是\emph{方案级参照}，不是任一局部模块的因果消融。
+
+表\ref{tab:q2lf-main}采用\emph{三种子先集成、再计算指标}的口径。完整输入下，LocalFusion的Accuracy为64.97\%、macro-F1为0.6182、强度MAE为0.5637；63种遮挡平均为62.46\%、0.5890和0.5930。整段池化基线在相同两种口径下的指标均较低。完整输入到缺失输入的Accuracy变化分别为$-2.51$与$-1.81$个百分点：新模型的\emph{绝对指标}较高，但自身的相对降幅并不更小。这两个观察须同时报告。
+
+\begin{table}[htbp]
+\centering\small
+\caption{附件2 valid 上的集成模型性能；缺失列为63条件算术平均}
+\label{tab:q2lf-main}
+\begin{tabular}{lrrrrrr}
+\toprule
+方法 & 完整Acc. & 完整F1 & 完整MAE & 缺失Acc. & 缺失F1 & 缺失MAE\\
+\midrule
+整段池化基线 & 62.91\% & 0.5963 & 0.5992 & 61.10\% & 0.5768 & 0.6209\\
+LocalFusion & 64.97\% & 0.6182 & 0.5637 & 62.46\% & 0.5890 & 0.5930\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+另按相同种子逐一比较两模型、并以728条valid样本为bootstrap重抽单位时，LocalFusion对基线的63场景平均Accuracy差为$+0.779$个百分点，95\%百分位区间$[-0.260,1.839]$；MAE差为$-0.0261$，区间$[-0.0392,-0.0133]$。此处重抽时保留同一样本在三个种子和全部场景下的配对关系。Accuracy区间跨零，不能把分类增益写成已确定的总体规律。这里的$+0.779$是\emph{先按种子求配对差、再平均}，与表\ref{tab:q2lf-main}“先集成预测、再算Accuracy”的点估计不同；二者不是同一统计量，不能混写成一次实验的两个增益。
+
+\subsubsection{结构变体的实际差异}
+
+表\ref{tab:q2lf-ablation}把正式模型与三个结构变体、仅文本变体放在相同valid评价口径下。去门控版将$g_m$固定为$1/3$，缺失Accuracy为62.02\%、MAE为0.5983；正式模型分别为62.46\%、0.5930。两者输出不同，但当前验证集没有逐位置可靠性真值，不能据此评价门控权重是否校准。仅文本版的缺失Accuracy与MAE分别为61.25\%、0.6033。正式模型在三模态缺口处仍保留状态向量及其局部上下文，并非简单切换到仅文本模型。
+
+\begin{table}[htbp]
+\centering\small
+\caption{相同valid场景上的结构变体；缺失列为63条件平均}
+\label{tab:q2lf-ablation}
+\begin{tabular}{l r r r r r}
+\toprule
+变体 & 完整Acc. & 完整macro-F1 & 缺失Acc. & 缺失macro-F1 & 缺失MAE\\
+\midrule
+整段池化基线 & 62.91\% & 0.5963 & 61.10\% & 0.5768 & 0.6209\\
+仅文本 & 64.15\% & 0.6092 & 61.25\% & 0.5706 & 0.6033\\
+去同位置交互 & 64.56\% & 0.6042 & 62.18\% & 0.5736 & 0.5916\\
+固定等权门控 & 64.29\% & 0.6129 & 62.02\% & 0.5833 & 0.5983\\
+LocalFusion & 64.97\% & 0.6182 & 62.46\% & 0.5890 & 0.5930\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+去同位置交互版的缺失Accuracy为62.18\%、MAE为0.5916，后者比正式模型低0.0014。这个变体同时绕开了交互分支的残差LayerNorm，不能把差异独立归因于attention。三个种子逐一配对后，正式模型相对去交互版的缺失Accuracy差为$-0.185$个百分点，95\%区间$[-0.900,0.513]$；MAE差为$+0.00246$，区间$[-0.00344,0.00855]$。两项区间均跨零。冻结清单记录的最终版本是完整结构；交互分支的\emph{独立净收益}在这组对照中仍未确定。图\ref{fig:q2lf-ablation}并列展示完整输入macro-F1与缺失MAE。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.34\textheight,keepaspectratio]{\QTwoFigRoot/09_ablation.png}
+\caption{结构变体的valid对照。No cross同时移除对应的残差归一化，因此只能作为整条结构分支的消融。}
+\label{fig:q2lf-ablation}
+\end{figure}
+
+\subsubsection{缺失类型、位置和长度}
+
+每个因素的边际指标都来自同一个$7\times3\times3$网格：报告模态类型时，对三个起点和三个比例平均；报告位置时，对七种模态组合和三个比例平均；报告比例时，对七种组合和三个起点平均。表\ref{tab:q2lf-factors}列出正式模型完整网格的边际结果，图\ref{fig:q2lf-factors}保留模态与比例的交叉值，避免把单一平均数误读为所有组合的表现。
+
+\begin{table}[htbp]
+\centering\small
+\caption{LocalFusion在valid上按单一因素归并的63场景指标}
+\label{tab:q2lf-factors}
+\begin{tabular}{llrrr}
+\toprule
+因素 & 条件 & Accuracy & macro-F1 & 强度MAE\\
+\midrule
+模态 & T & 60.47\% & 0.5698 & 0.6136\\
+ & A & 65.32\% & 0.6220 & 0.5624\\
+ & V & 65.08\% & 0.6192 & 0.5650\\
+ & TA & 60.84\% & 0.5734 & 0.6131\\
+ & TV & 59.97\% & 0.5599 & 0.6162\\
+ & AV & 65.34\% & 0.6233 & 0.5643\\
+ & TAV & 60.18\% & 0.5555 & 0.6164\\
+\midrule
+起点 & 前段 & 62.70\% & 0.5913 & 0.5940\\
+ & 中段 & 62.64\% & 0.5925 & 0.5931\\
+ & 后段 & 62.03\% & 0.5833 & 0.5920\\
+\midrule
+比例 & 10\% & 64.21\% & 0.6080 & 0.5714\\
+ & 30\% & 62.34\% & 0.5884 & 0.5934\\
+ & 50\% & 60.82\% & 0.5706 & 0.6142\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+文本单模态遮挡下Accuracy为60.47\%，语音和视觉单独遮挡时分别为65.32\%和65.08\%；TAV同时遮挡为60.18\%。在所设遮挡网格中，包含文本缺口的组合通常低于仅缺语音或视觉的组合。语音单独缺失的平均Accuracy略高于完整输入64.97\%，差值较小，不能据此断言语音特征整体有害。图\ref{fig:q2lf-factors}保留了各模态组合与比例的交叉值，其中T/TA/TV/TAV的50\%条件较低。
+
+遮挡比例从10\%增至50\%时，Accuracy由64.21\%降至60.82\%，MAE由0.5714增至0.6142；这个方向在本次三个比例点上单调，但并不外推到未测试的比例。前、中、后段Accuracy依次为62.70\%、62.64\%、62.03\%，末段相对前段低0.67个百分点；MAE在三个起点分别为0.5940、0.5931、0.5920，并未随末段缺失而同步变差。分类与强度的趋势在位置因素上不同，不能用“末段最重要”一句话概括。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.34\textheight,keepaspectratio]{\QTwoFigRoot/06_missing_fraction.png}
+\includegraphics[width=\textwidth,height=0.36\textheight,keepaspectratio]{\QTwoFigRoot/07_modality_fraction.png}
+\caption{valid连续缺失的比例与模态组合。上图比较LocalFusion与整段池化基线的比例曲线；下图每格对三个缺失位置取平均，左、右分别为Accuracy与强度MAE。}
+\label{fig:q2lf-factors}
+\end{figure}
+
+\subsubsection{等量单段与多段的额外对照}
+
+附件3的共同哨兵多为不连续区间，而前述63场景按正文连续切片生成。额外对照固定同一批valid样本、同一缺失模态及总遮挡位置数，只把中段单段拆成多段。表\ref{tab:q2lf-multispan}记录正式模型在8个条件下的成对结果；这一对照只作压力测试，不参与训练或选轮。
+
+\begin{table}[htbp]
+\centering\small
+\caption{相同总遮挡量下，单段中部与多段分散遮挡的valid对照}
+\label{tab:q2lf-multispan}
+\begin{tabular}{lrrrr}
+\toprule
+条件 & 单段Accuracy & 多段Accuracy & 单段MAE & 多段MAE\\
+\midrule
+T，30\% & 62.09\% & 59.20\% & 0.6137 & 0.6382\\
+A，30\% & 64.97\% & 65.11\% & 0.5625 & 0.5618\\
+V，30\% & 65.11\% & 64.97\% & 0.5642 & 0.5641\\
+TAV，30\% & 61.13\% & 60.58\% & 0.6139 & 0.6384\\
+T，50\% & 56.87\% & 55.91\% & 0.6514 & 0.6736\\
+A，50\% & 65.52\% & 64.97\% & 0.5618 & 0.5612\\
+V，50\% & 65.11\% & 65.11\% & 0.5653 & 0.5654\\
+TAV，50\% & 57.83\% & 54.81\% & 0.6526 & 0.6773\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+八个条件平均后，多段相对单段的Accuracy差为$-1.00$个百分点，按valid样本配对重抽的95\%区间为$[-2.51,0.50]$个百分点；MAE差为$+0.0118$，区间$[0.0001,0.0235]$。分类区间跨零。表中T与TAV在30\%、50\%条件下的MAE增加较明显，A与V单独遮挡时变化很小。图\ref{fig:q2lf-multispan}用连接线呈现每一个条件的成对移动，不把八个条件伪装成八组独立训练。附件3仍无标签，此实验不能转换为其真实Accuracy。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.36\textheight,keepaspectratio]{\QTwoFigRoot/10_multispan.png}
+\caption{八个等量遮挡条件下，单段与多段Accuracy的成对变化。连接线两端为同一个模态与比例条件，非新的训练重复。}
+\label{fig:q2lf-multispan}
+\end{figure}
+
+\subsection{完整输入的验证误差}
+
+\subsubsection{极性错误集中在哪些样本}
+
+完整输入valid的混淆矩阵见图\ref{fig:q2lf-errors}。728条中预测正确473条、错误255条；负向、中性、正向召回分别为67.48\%、41.30\%、76.33\%。中性184条中错108条，其中74条判为正向、34条判为负向。负向206条中有36条判为正向、31条判为中性；正向338条中44条判为中性、36条判为负向。中性错误不是所有误差的唯一来源，但它的召回明显低于另外两类。
+
+定义“弱非中性”为真实类别不是Neutral且原始强度绝对值不超过0.5。这个阈值只用于\emph{错误归组}，没有参与训练或修改标签。147条弱非中性中错71条，错误率48.30\%；真实中性184条错108条，错误率58.70\%；其余397条非中性样本错76条，错误率19.14\%。三组按真实标签和强度互斥，前两组合计179条，占255个错误的70.20\%。这给出了错误集的分布事实，却不能把每条误判的原因直接认定为文本、语音与视觉冲突。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.36\textheight,keepaspectratio]{\QTwoFigRoot/11_valid_errors.png}
+\caption{附件2 valid完整输入的混淆矩阵及255个错误的互斥分组。分类与回归分别评价，不以回归值的正负事后更改极性预测。}
+\label{fig:q2lf-errors}
+\end{figure}
+
+还可按正文位置数检查短序列。表\ref{tab:q2lf-lengtherr}将728条valid分为四个不交叠长度段，较短两段的错误率约39\%，31至48位置一段为29.57\%。这些组的类别组成与强度分布未做因果匹配，因此只报告相关的描述，不把“较短”解释成已证实的错误机制。此处的长度也是对齐正文\emph{位置数}，没有原始秒数。
+
+\begin{table}[htbp]
+\centering\small
+\caption{valid完整输入分类错误与正文位置数的描述性关系}
+\label{tab:q2lf-lengtherr}
+\begin{tabular}{c r r r}
+\toprule
+正文位置数 & 样本数 & 错误数 & 错误率\\
+\midrule
+1--10 & 83 & 33 & 39.76\%\\
+11--20 & 257 & 101 & 39.30\%\\
+21--30 & 202 & 66 & 32.67\%\\
+31--48 & 186 & 55 & 29.57\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{强度误差与两个输出头的关系}
+
+完整输入valid的强度MAE为0.5637，Pearson为0.6848。回归输出落在约$[-1.93,1.64]$，而真实强度覆盖$[-3,3]$。负向样本的平均残差$\hat s-s$为$+0.609$，正向为$-0.488$；两侧预测都更靠近零。表\ref{tab:q2lf-regerr}同时列出分类准确率、回归MAE和残差均值，显示两个任务在同一类样本上的表现并不必然同向：中性类别的回归MAE最低，但中性极性召回最低。
+
+\begin{table}[htbp]
+\centering\small
+\caption{valid完整输入按真实极性分组的双任务结果}
+\label{tab:q2lf-regerr}
+\begin{tabular}{l r r r r}
+\toprule
+真实类别 & 样本数 & 分类正确率 & 强度MAE & 平均残差$\hat s-s$\\
+\midrule
+Negative & 206 & 67.48\% & 0.7303 & $+0.6085$\\
+Neutral & 184 & 41.30\% & 0.3301 & $+0.1333$\\
+Positive & 338 & 76.33\% & 0.5893 & $-0.4875$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+图\ref{fig:q2lf-regression}左侧是全部728条真实与预测强度的密度，虚线为相等线；右侧按真实强度分箱，分别显示平均残差和平均绝对误差，只绘制样本数至少为5的分箱。两端强度处的偏移更明显。该图没有画未经计算的置信带，也没有把回归符号转换成分类决定规则。三分类头与回归头共享前面的表示，却分别训练和输出；极性以概率最大类提交，强度提交连续值。
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.36\textheight,keepaspectratio]{\QTwoFigRoot/12_valid_regression.png}
+\caption{valid完整输入的强度预测及残差。右图按真实强度分箱，分箱均值描述误差方向，不是模型校准曲线。}
+\label{fig:q2lf-regression}
+\end{figure}
+
+图册另保留一条预先定义选取规则的valid样本遮挡图：正文至少20位置、完整输入正确而TAV中段30\%遮挡后错误的41条中，选择真实类别概率下降最接近其中位数的样本。它可以用于展示输入与输出如何对应，不能代表41条的平均行为。本文的总体判断仍依据表\ref{tab:q2lf-factors}、表\ref{tab:q2lf-multispan}及完整错误计数。
+
+\clearpage
+\subsection{附件3全量推理结果}
+
+\begin{center}
+\includegraphics[width=0.85\textwidth,height=0.53\textheight,keepaspectratio]{\QTwoFigRoot/13_a3_predictions.png}
+\captionof{figure}{附件3的30条无标签推理结果。左侧为三类概率，右侧为连续强度；颜色表示极性类别，不表示模态。}
+\label{fig:q2lf-a3pred}
+\end{center}
+
+\subsubsection{输入复用与结果字段}
+
+附件3的30条样本没有极性或强度标签。正式推理先按原文件名核对30个ID和各文件SHA256，再读取对齐版的\texttt{text\_bert}、语音、视觉。文本经同一本地冻结BERT编码，声画使用train拟合的均值与标准差。共同哨兵置入已知缺口掩码，未同位的额外视觉零值保持unknown。三份冻结检查点各输出一个三类概率向量和一个连续强度，再按公式中的种子均值合成；整个过程不调用附件3标签，也不估计其Accuracy。
+
+交付CSV包含\texttt{id}、\texttt{pred\_polarity}、\texttt{pred\_intensity}、\texttt{prob\_negative}、\texttt{prob\_neutral}和\texttt{prob\_positive}六列。每行的三类概率和为1，极性字段取最大概率对应类别。概率是在三个种子的softmax之后求均值，不是将回归强度切阈值所得。预测结果按附件3原编号排序；列名与类别拼写保持输出文件原样，便于与提交CSV直接核对。
+
+\subsubsection{30条预测的分布}
+
+预测为Negative 6条、Neutral 4条、Positive 20条；预测强度平均0.2686，范围约$[-0.9045,1.2755]$。这些是\emph{模型输出的分布}，不等同于附件3的真实类别比例。图\ref{fig:q2lf-a3pred}以同一行呈现三类概率和强度；表\ref{tab:q2lf-a3}逐条给出提交CSV中的数值（显示保留三位小数，实际文件保留完整精度）。第08条的分类为Positive，回归强度为$-0.015$，两头输出并无符号强制一致约束，故保留原预测，不按强度符号改成Negative。
+
+\begingroup\fontsize{10.5}{12.5}\selectfont
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{l l r r r r}
+\caption{附件3全部30条预测结果}\label{tab:q2lf-a3}\\
+\toprule
+编号 & 预测极性 & 预测强度 & $P(\mathrm{Neg})$ & $P(\mathrm{Neu})$ & $P(\mathrm{Pos})$\\
+\midrule\endfirsthead
+\toprule 编号 & 预测极性 & 预测强度 & $P(\mathrm{Neg})$ & $P(\mathrm{Neu})$ & $P(\mathrm{Pos})$\\
+\midrule\endhead
+\bottomrule\endfoot
+% 数值逐行取自冻结CSV，显示四舍五入至三位。
+01 & Negative & -0.524 & 0.527 & 0.242 & 0.231\\
+02 & Neutral & +0.002 & 0.221 & 0.544 & 0.234\\
+03 & Neutral & +0.205 & 0.200 & 0.417 & 0.383\\
+04 & Positive & +0.422 & 0.104 & 0.281 & 0.615\\
+05 & Negative & -0.904 & 0.715 & 0.174 & 0.111\\
+06 & Positive & +0.744 & 0.039 & 0.187 & 0.774\\
+07 & Positive & +0.213 & 0.200 & 0.366 & 0.434\\
+08 & Positive & -0.015 & 0.244 & 0.339 & 0.417\\
+09 & Positive & +1.261 & 0.025 & 0.076 & 0.899\\
+10 & Neutral & +0.093 & 0.202 & 0.595 & 0.203\\
+11 & Positive & +0.363 & 0.140 & 0.307 & 0.553\\
+12 & Positive & +0.439 & 0.127 & 0.220 & 0.654\\
+13 & Positive & +0.255 & 0.191 & 0.318 & 0.490\\
+14 & Negative & -0.327 & 0.605 & 0.224 & 0.171\\
+15 & Positive & +0.726 & 0.033 & 0.156 & 0.811\\
+16 & Positive & +1.275 & 0.034 & 0.062 & 0.905\\
+17 & Negative & -0.115 & 0.532 & 0.281 & 0.187\\
+18 & Positive & +0.413 & 0.149 & 0.326 & 0.525\\
+19 & Negative & -0.260 & 0.578 & 0.255 & 0.167\\
+20 & Neutral & +0.108 & 0.261 & 0.436 & 0.303\\
+21 & Positive & +0.556 & 0.097 & 0.313 & 0.590\\
+22 & Positive & +0.382 & 0.205 & 0.306 & 0.489\\
+23 & Positive & +0.352 & 0.117 & 0.432 & 0.451\\
+24 & Negative & -0.455 & 0.537 & 0.177 & 0.287\\
+25 & Positive & +0.393 & 0.101 & 0.436 & 0.463\\
+26 & Positive & +0.675 & 0.084 & 0.151 & 0.766\\
+27 & Positive & +0.673 & 0.067 & 0.214 & 0.719\\
+28 & Positive & +0.346 & 0.090 & 0.362 & 0.548\\
+29 & Positive & +0.557 & 0.138 & 0.200 & 0.662\\
+30 & Positive & +0.202 & 0.249 & 0.368 & 0.383\\
+\end{longtable}
+\endgroup
+
+\subsection{模型适用范围}
+
+完整输入valid Accuracy为64.97\%，63种模拟缺失平均62.46\%，中性召回为41.30\%。模型适用的范围是附件2、3共同提供的对齐索引及已定义的掩码状态：文本共50个token位置，其中正文至多48个WordPiece，索引不等于物理秒数，附件3共同哨兵也没有逐位置真值。三种子配对的分类增益区间跨零，去交互消融未隔离attention独立作用；单段训练与附件3多段形态之间仍有差距。冻结后一次核对的附件2 test Accuracy为66.85\%、macro-F1为0.6104、MAE为0.6036，但团队此前见过旧方案的test表现，故不把它称为完全盲测。附件3提交的是30行无标签预测；代码、掩码、检查点、逐样本输出及哈希随问题二包保存。

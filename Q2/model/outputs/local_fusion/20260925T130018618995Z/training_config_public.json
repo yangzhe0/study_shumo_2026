@@ -1,0 +1,46 @@
+{
+  "paths_config": "configs/paths.example.json",
+  "bert_path": "../yz/.cache/bert-base-uncased",
+  "seeds": [
+    2027
+  ],
+  "variants": [
+    "full"
+  ],
+  "epochs": 25,
+  "batch": 64,
+  "bert_batch": 128,
+  "lr": 0.0003,
+  "weight_decay": 0.01,
+  "threads": 8,
+  "regression_weight": 0.3333333333333333,
+  "lengths": [
+    0.1,
+    0.3,
+    0.5
+  ],
+  "positions": [
+    "start",
+    "middle",
+    "end"
+  ],
+  "modality_sets": [
+    "T",
+    "A",
+    "V",
+    "TA",
+    "TV",
+    "AV",
+    "TAV"
+  ],
+  "clean_probability": 0.5,
+  "selection": "min 0.5 clean joint loss + 0.5 mean 63 scenario joint loss; earliest tie",
+  "device": "cuda",
+  "text_mask_token": 100,
+  "test_used": false,
+  "attachment3_used": false,
+  "eval_batch": 256,
+  "model": "local_temporal_cross_modal_before_pooling",
+  "use_cross": true,
+  "use_gate": true
+}

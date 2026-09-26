@@ -1,0 +1,279 @@
+{
+  "signature": {
+    "sample_id": "-tPCytz4rww$_$10",
+    "audio_sha256": "eefe278c2a9324e8818366dcfd7c7cde0ae90a950ac71be30f50657c6f6f1584",
+    "shift_sec": 1.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_2e80fc2043ee",
+  "started_at": "2026-09-25T14:16:27.434210+00:00",
+  "input_samples": 74848,
+  "transformed_samples": 90848,
+  "transformed_pcm_sha256": "6598edef95851ed3e56c4884ed3441ee8b597a5efda6b7b96224d9cc4377a9ba",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " Footage,",
+      "start": 0.7600000000000005,
+      "end": 1.36,
+      "probability": 0.7106244564056396
+    },
+    {
+      "word": " say",
+      "start": 1.48,
+      "end": 1.68,
+      "probability": 0.9847304821014404
+    },
+    {
+      "word": " 20%.",
+      "start": 1.68,
+      "end": 2.32,
+      "probability": 0.7104150354862213
+    },
+    {
+      "word": " So",
+      "start": 2.32,
+      "end": 2.7,
+      "probability": 0.9462321400642395
+    },
+    {
+      "word": " if",
+      "start": 2.7,
+      "end": 3.02,
+      "probability": 0.7929406762123108
+    },
+    {
+      "word": " you've",
+      "start": 3.02,
+      "end": 3.22,
+      "probability": 0.9715569913387299
+    },
+    {
+      "word": " got",
+      "start": 3.22,
+      "end": 3.3,
+      "probability": 0.9942692518234253
+    },
+    {
+      "word": " a",
+      "start": 3.3,
+      "end": 3.38,
+      "probability": 0.6078450679779053
+    },
+    {
+      "word": " thousand",
+      "start": 3.38,
+      "end": 3.7,
+      "probability": 0.7198541760444641
+    },
+    {
+      "word": " square",
+      "start": 3.7,
+      "end": 3.96,
+      "probability": 0.9764591455459595
+    },
+    {
+      "word": " foot",
+      "start": 3.96,
+      "end": 4.26,
+      "probability": 0.9766531586647034
+    },
+    {
+      "word": " condo",
+      "start": 4.26,
+      "end": 5.08,
+      "probability": 0.8420272171497345
+    },
+    {
+      "word": " make",
+      "start": 5.08,
+      "end": 5.5,
+      "probability": 0.15626192092895508
+    },
+    {
+      "word": " sure",
+      "start": 5.5,
+      "end": 5.64,
+      "probability": 0.9130229353904724
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.7600000000000005,
+      "end": 5.64,
+      "text": " Footage, say 20%. So if you've got a thousand square foot condo make sure",
+      "avg_logprob": -0.394495351748033,
+      "compression_ratio": 0.9358974358974359,
+      "no_speech_prob": 0.14660659432411194,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Footage,",
+          "start": 0.7600000000000005,
+          "end": 1.36,
+          "probability": 0.7106244564056396
+        },
+        {
+          "word": " say",
+          "start": 1.48,
+          "end": 1.68,
+          "probability": 0.9847304821014404
+        },
+        {
+          "word": " 20%.",
+          "start": 1.68,
+          "end": 2.32,
+          "probability": 0.7104150354862213
+        },
+        {
+          "word": " So",
+          "start": 2.32,
+          "end": 2.7,
+          "probability": 0.9462321400642395
+        },
+        {
+          "word": " if",
+          "start": 2.7,
+          "end": 3.02,
+          "probability": 0.7929406762123108
+        },
+        {
+          "word": " you've",
+          "start": 3.02,
+          "end": 3.22,
+          "probability": 0.9715569913387299
+        },
+        {
+          "word": " got",
+          "start": 3.22,
+          "end": 3.3,
+          "probability": 0.9942692518234253
+        },
+        {
+          "word": " a",
+          "start": 3.3,
+          "end": 3.38,
+          "probability": 0.6078450679779053
+        },
+        {
+          "word": " thousand",
+          "start": 3.38,
+          "end": 3.7,
+          "probability": 0.7198541760444641
+        },
+        {
+          "word": " square",
+          "start": 3.7,
+          "end": 3.96,
+          "probability": 0.9764591455459595
+        },
+        {
+          "word": " foot",
+          "start": 3.96,
+          "end": 4.26,
+          "probability": 0.9766531586647034
+        },
+        {
+          "word": " condo",
+          "start": 4.26,
+          "end": 5.08,
+          "probability": 0.8420272171497345
+        },
+        {
+          "word": " make",
+          "start": 5.08,
+          "end": 5.5,
+          "probability": 0.15626192092895508
+        },
+        {
+          "word": " sure",
+          "start": 5.5,
+          "end": 5.64,
+          "probability": 0.9130229353904724
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 14,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 0.9358974358974359
+  },
+  "text": "Footage, say 20%. So if you've got a thousand square foot condo make sure",
+  "language_probability": 0.9972254037857056,
+  "vad_intervals": [
+    {
+      "start": 15392,
+      "end": 90848
+    }
+  ],
+  "speech_sec": 4.716,
+  "elapsed_sec": 1.83857,
+  "completed_at": "2026-09-25T14:16:29.272823+00:00"
+}

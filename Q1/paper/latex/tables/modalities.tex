@@ -1,0 +1,25 @@
+\begingroup
+\fontsize{12bp}{14.4bp}\selectfont
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}p{1.3cm}p{6.2cm}p{3.8cm}p{3.6cm}@{}}
+\caption{三模态特征的异质性与时间粒度（当前第一问实现，统一窗口聚合前）}\label{tab:q1:modalities}\\
+\toprule
+\textbf{模态} & \textbf{采样率／特征输出频率} & \textbf{特征维度} & \textbf{时间粒度} \\
+\midrule
+\endfirsthead
+\multicolumn{4}{c}{表\thetable\quad 续表}\\
+\toprule
+\textbf{模态} & \textbf{采样率／特征输出频率} & \textbf{特征维度} & \textbf{时间粒度} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{续下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+文本 & 不固定，随语速与停顿变化 & 768 & 词级区间 \\
+语音 & 约100 Hz（特征步长10 ms） & 25 & 短时分析帧 \\
+视觉 & 随原视频帧率变化，按真实PTS定位 & 1404（468×3） & 原生视频帧 \\
+\end{longtable}
+\endgroup

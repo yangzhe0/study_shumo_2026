@@ -1,0 +1,4 @@
+﻿modality,window,start_sec,end_sec,dimension,mask,source_indices,first_value,second_value,third_value,result_file,array_name
+text,1,0.5,1.0,768,1,"[1, 2]",0.1598130762577057,0.38374093174934387,0.047636453062295914,results/sample_181201990630/features.npz,text_feature
+audio,1,0.5,1.0,25,1,"[49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98]",0.8703392148017883,-16.955848693847656,28.305055618286133,results/sample_181201990630/features.npz,audio_feature
+vision,1,0.5,1.0,1404,1,"[15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]",0.10189545154571533,0.56452876329422,-0.372700959444046,results/sample_181201990630/features.npz,vision_feature

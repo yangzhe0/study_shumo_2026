@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "samples": 100,
+  "pairs": 300,
+  "raw_decode_files": 400,
+  "lexical_pairing": "Unicode NFKC casefold punctuation removal; deterministic ordered LCS; repeated words may remain ambiguous",
+  "metrics": "residual of known input translation, not absolute word-boundary error",
+  "current_protected_files": 504,
+  "completed_at": "2026-09-25T14:21:49.708457+00:00"
+}

@@ -1,0 +1,14 @@
+{"manifest": "passed", "files_verified": 1698}
+{
+  "status": "passed",
+  "layout": "project",
+  "delivery_revision": "Q1-delivery-20260925-r3",
+  "experiment_release": "Q1-current-ASR-20260924",
+  "sample_count": 100,
+  "sample_identity_and_order": "passed",
+  "feature_manifest_metadata_files": "passed_100",
+  "historical_full_hashes": "matched_metadata_100_not_rehashed_original_archives",
+  "source_files": "verified_100",
+  "native_files": "verified_100",
+  "asr_hash_and_sample_coverage": "passed"
+}

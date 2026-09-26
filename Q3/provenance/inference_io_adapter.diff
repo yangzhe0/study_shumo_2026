@@ -1,0 +1,24 @@
+--- original/infer_attachment4_final.py
++++ runtime/infer_features.py
+@@ -8,10 +8,10 @@
+ import torch
+ import run_comparison as base
+ 
+-ROOT=Path('/home/yz/数学建模比赛/Q3')
++ROOT=Path(__file__).resolve().parents[1]
+ FINAL=ROOT/'outputs_q3_final'
+ OUT=FINAL/'attachment4_final'
+-DATA=Path('/home/yz/数学建模比赛/题目/E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本')
++DATA=ROOT/'data/attachment4/aligned_50'
+ NAMES=['Text','Audio','Vision']; CLASSES=['Negative','Neutral','Positive']
+ EXPECTED='4a89a9b28feedf73bb382eb2de8461761f5892ee011cf16c993feb4e45a6d24e'
+ 
+@@ -35,7 +35,7 @@
+     for path in files:
+         with path.open('rb') as f:s=pickle.load(f)
+         assert isinstance(s,dict) and str(s['id'])==path.stem
+-        assert (DATA/'videos'/(path.stem+'.mp4')).is_file()
++        # Raw videos are not inputs to feature-space inference or intervention.
+         records.append(s)
+     ids=[str(s['id']) for s in records]; n=len(ids)
+     assert len(set(ids))==n

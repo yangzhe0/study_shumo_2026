@@ -1,0 +1,367 @@
+{
+  "signature": {
+    "sample_id": "-MeTTeMJBNc$_$0",
+    "audio_sha256": "cab1e89e1e24c39e7f61a73794a48ceef4e305aa878dcec20391729f288db9f9",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_8e8704664f41",
+  "started_at": "2026-09-25T14:18:36.895172+00:00",
+  "input_samples": 147488,
+  "transformed_samples": 155488,
+  "transformed_pcm_sha256": "d94672fc99d7f9ec806e1ea18aad351afd4f6cc9f13b7fcff3dde0c31ae33f4c",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " Okay,",
+      "start": 0.9000000000000001,
+      "end": 1.66,
+      "probability": 0.60411137342453
+    },
+    {
+      "word": " what",
+      "start": 1.86,
+      "end": 1.98,
+      "probability": 0.9840145707130432
+    },
+    {
+      "word": " happens",
+      "start": 1.98,
+      "end": 2.46,
+      "probability": 0.9956769347190857
+    },
+    {
+      "word": " at",
+      "start": 2.46,
+      "end": 2.72,
+      "probability": 0.9907724857330322
+    },
+    {
+      "word": " this",
+      "start": 2.72,
+      "end": 3.02,
+      "probability": 0.9984910488128662
+    },
+    {
+      "word": " point",
+      "start": 3.02,
+      "end": 3.34,
+      "probability": 0.9973911046981812
+    },
+    {
+      "word": " after",
+      "start": 3.34,
+      "end": 3.88,
+      "probability": 0.8834812045097351
+    },
+    {
+      "word": " we've",
+      "start": 3.88,
+      "end": 4.18,
+      "probability": 0.9673037827014923
+    },
+    {
+      "word": " taken",
+      "start": 4.18,
+      "end": 4.44,
+      "probability": 0.9969658255577087
+    },
+    {
+      "word": " this",
+      "start": 4.44,
+      "end": 4.76,
+      "probability": 0.9934832453727722
+    },
+    {
+      "word": " brief",
+      "start": 4.76,
+      "end": 5.16,
+      "probability": 0.9916406869888306
+    },
+    {
+      "word": " walk",
+      "start": 5.16,
+      "end": 5.54,
+      "probability": 0.9874020218849182
+    },
+    {
+      "word": " down",
+      "start": 5.54,
+      "end": 5.92,
+      "probability": 0.6935831308364868
+    },
+    {
+      "word": " memory",
+      "start": 5.92,
+      "end": 6.32,
+      "probability": 0.9895851016044617
+    },
+    {
+      "word": " lane",
+      "start": 6.32,
+      "end": 6.74,
+      "probability": 0.964186429977417
+    },
+    {
+      "word": " is",
+      "start": 6.74,
+      "end": 7.38,
+      "probability": 0.9245829582214355
+    },
+    {
+      "word": " the",
+      "start": 7.38,
+      "end": 7.54,
+      "probability": 0.9979807734489441
+    },
+    {
+      "word": " presentation",
+      "start": 7.54,
+      "end": 8.08,
+      "probability": 0.9950777292251587
+    },
+    {
+      "word": " of",
+      "start": 8.08,
+      "end": 8.5,
+      "probability": 0.9979250431060791
+    },
+    {
+      "word": " the",
+      "start": 8.5,
+      "end": 8.68,
+      "probability": 0.9910469651222229
+    },
+    {
+      "word": " gift?",
+      "start": 8.68,
+      "end": 8.92,
+      "probability": 0.9922163486480713
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.9000000000000001,
+      "end": 8.92,
+      "text": " Okay, what happens at this point after we've taken this brief walk down memory lane is the presentation of the gift?",
+      "avg_logprob": -0.31212495432959664,
+      "compression_ratio": 1.183673469387755,
+      "no_speech_prob": 0.06987741589546204,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Okay,",
+          "start": 0.9000000000000001,
+          "end": 1.66,
+          "probability": 0.60411137342453
+        },
+        {
+          "word": " what",
+          "start": 1.86,
+          "end": 1.98,
+          "probability": 0.9840145707130432
+        },
+        {
+          "word": " happens",
+          "start": 1.98,
+          "end": 2.46,
+          "probability": 0.9956769347190857
+        },
+        {
+          "word": " at",
+          "start": 2.46,
+          "end": 2.72,
+          "probability": 0.9907724857330322
+        },
+        {
+          "word": " this",
+          "start": 2.72,
+          "end": 3.02,
+          "probability": 0.9984910488128662
+        },
+        {
+          "word": " point",
+          "start": 3.02,
+          "end": 3.34,
+          "probability": 0.9973911046981812
+        },
+        {
+          "word": " after",
+          "start": 3.34,
+          "end": 3.88,
+          "probability": 0.8834812045097351
+        },
+        {
+          "word": " we've",
+          "start": 3.88,
+          "end": 4.18,
+          "probability": 0.9673037827014923
+        },
+        {
+          "word": " taken",
+          "start": 4.18,
+          "end": 4.44,
+          "probability": 0.9969658255577087
+        },
+        {
+          "word": " this",
+          "start": 4.44,
+          "end": 4.76,
+          "probability": 0.9934832453727722
+        },
+        {
+          "word": " brief",
+          "start": 4.76,
+          "end": 5.16,
+          "probability": 0.9916406869888306
+        },
+        {
+          "word": " walk",
+          "start": 5.16,
+          "end": 5.54,
+          "probability": 0.9874020218849182
+        },
+        {
+          "word": " down",
+          "start": 5.54,
+          "end": 5.92,
+          "probability": 0.6935831308364868
+        },
+        {
+          "word": " memory",
+          "start": 5.92,
+          "end": 6.32,
+          "probability": 0.9895851016044617
+        },
+        {
+          "word": " lane",
+          "start": 6.32,
+          "end": 6.74,
+          "probability": 0.964186429977417
+        },
+        {
+          "word": " is",
+          "start": 6.74,
+          "end": 7.38,
+          "probability": 0.9245829582214355
+        },
+        {
+          "word": " the",
+          "start": 7.38,
+          "end": 7.54,
+          "probability": 0.9979807734489441
+        },
+        {
+          "word": " presentation",
+          "start": 7.54,
+          "end": 8.08,
+          "probability": 0.9950777292251587
+        },
+        {
+          "word": " of",
+          "start": 8.08,
+          "end": 8.5,
+          "probability": 0.9979250431060791
+        },
+        {
+          "word": " the",
+          "start": 8.5,
+          "end": 8.68,
+          "probability": 0.9910469651222229
+        },
+        {
+          "word": " gift?",
+          "start": 8.68,
+          "end": 8.92,
+          "probability": 0.9922163486480713
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 21,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.183673469387755
+  },
+  "text": "Okay, what happens at this point after we've taken this brief walk down memory lane is the presentation of the gift?",
+  "language_probability": 0.9964866638183594,
+  "vad_intervals": [
+    {
+      "start": 23072,
+      "end": 148960
+    },
+    {
+      "start": 152608,
+      "end": 155488
+    }
+  ],
+  "speech_sec": 8.048,
+  "elapsed_sec": 2.31796,
+  "completed_at": "2026-09-25T14:18:39.212095+00:00"
+}

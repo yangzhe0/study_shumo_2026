@@ -1,0 +1,57 @@
+--- Q3_作者原始材料/Q3_up/runtime/infer_features.py
++++ Q3/runtime/infer_features.py
+@@ -7,6 +7,8 @@
+ import pandas as pd
+ import torch
+ import run_comparison as base
++from runtime.compat import configure
++configure()
+ 
+ ROOT=Path(__file__).resolve().parents[1]
+ FINAL=ROOT/'outputs_q3_final'
+@@ -61,11 +63,11 @@
+             np.divide(x,norm[name+'_std'],out=x)
+             x[zero|~content]=0
+             assert np.isfinite(x).all()
+-    assert torch.cuda.is_available()
++    device=torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+     torch.set_num_threads(cfg['threads']);base.seed_all(42)
+-    model=base.Candidate('M3',cfg).cuda();model.load_state_dict(ck['state_dict'])
++    model=base.Candidate('M3',cfg).to(device);model.load_state_dict(ck['state_dict'])
+     model.requires_grad_(False);model.eval()
+-    tensors=[torch.from_numpy(x).cuda() for x in xs];ln=torch.from_numpy(lengths)
++    tensors=[torch.from_numpy(x).to(device) for x in xs];ln=torch.from_numpy(lengths)
+     def forward(batch,lens):
+         with torch.inference_mode():
+             logits,reg,_=model(batch,lens)
+@@ -73,7 +75,7 @@
+     passes={}
+     for m in [-1,0,1,2]:
+         batch=[t.clone() for t in tensors]
+-        if m>=0:batch[m][torch.from_numpy(content).cuda()]=0
++        if m>=0:batch[m][torch.from_numpy(content).to(device)]=0
+         passes[m]=forward(batch,ln)
+     full_y,full_p=passes[-1];pred=full_p.argmax(1);pstar=full_p[np.arange(n),pred]
+     reg_effect=np.stack([abs(full_y-passes[m][0]) for m in range(3)],axis=1)
+@@ -110,7 +112,7 @@
+             if len(effective):tasks.append((len(windows)-1,i,int(effective[0])-1,int(effective[-1])))
+             else:w.update(y_masked=float(full_y[i]),p_masked_c_star=float(pstar[i]),masked_pred_class=int(pred[i]),local_reg_effect=0.,local_cls_effect=0.)
+     for bstart in range(0,len(tasks),32):
+-        chunk=tasks[bstart:bstart+32];ix=torch.tensor([t[1] for t in chunk],device='cuda')
++        chunk=tasks[bstart:bstart+32];ix=torch.tensor([t[1] for t in chunk],device=device)
+         batch=[x.index_select(0,ix) for x in tensors]
+         for j,(_,i,lo,hi) in enumerate(chunk):
+             assert 0<=lo<hi<=lengths[i]
+@@ -154,10 +156,10 @@
+             for keep in [False,True]:
+                 for i in range(n):rows[i][prefix+('Suff_' if keep else 'Comp_')+task]=None
+                 for start in range(0,len(indices),32):
+-                    idx=indices[start:start+32];ix=torch.tensor(idx,device='cuda');batch=[x.index_select(0,ix) for x in tensors]
++                    idx=indices[start:start+32];ix=torch.tensor(idx,device=device);batch=[x.index_select(0,ix) for x in tensors]
+                     for j,i in enumerate(idx):
+                         key=plans[i]['randoms' if random else 'keys'][task]
+-                        positions=torch.tensor([p-1 for p in key],device='cuda');original=batch[primary[i]][j].clone()
++                        positions=torch.tensor([p-1 for p in key],device=device);original=batch[primary[i]][j].clone()
+                         if keep:
+                             batch[primary[i]][j,:int(lengths[i])]=0
+                             batch[primary[i]][j,positions]=original[positions]

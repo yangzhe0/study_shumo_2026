@@ -1,0 +1,703 @@
+{
+  "signature": {
+    "sample_id": "-dxfTGcXJoc$_$0",
+    "audio_sha256": "ddbae9e8b51aac513c126e48c1f7b7f4d09759165712349a5ede1e871a3d113e",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_b94bedbf0722",
+  "started_at": "2026-09-25T14:14:17.039125+00:00",
+  "input_samples": 326560,
+  "transformed_samples": 326560,
+  "transformed_pcm_sha256": "9ee85a181fc65e3670a7bca1998bab9a61a0d243b424e2f91fef679d49f02f5f",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " This",
+      "start": 0.0,
+      "end": 0.68,
+      "probability": 0.6843568682670593
+    },
+    {
+      "word": " is",
+      "start": 0.68,
+      "end": 0.82,
+      "probability": 0.9959718585014343
+    },
+    {
+      "word": " Governor",
+      "start": 0.82,
+      "end": 1.12,
+      "probability": 0.9133269190788269
+    },
+    {
+      "word": " Steve",
+      "start": 1.12,
+      "end": 1.52,
+      "probability": 0.9913670420646667
+    },
+    {
+      "word": " Beshear",
+      "start": 1.52,
+      "end": 2.04,
+      "probability": 0.8068949381510416
+    },
+    {
+      "word": " about",
+      "start": 2.04,
+      "end": 2.76,
+      "probability": 0.1955925077199936
+    },
+    {
+      "word": " Kentucky.",
+      "start": 2.76,
+      "end": 3.34,
+      "probability": 0.9874690771102905
+    },
+    {
+      "word": " Our",
+      "start": 3.98,
+      "end": 4.5,
+      "probability": 0.9923909306526184
+    },
+    {
+      "word": " state",
+      "start": 4.5,
+      "end": 4.8,
+      "probability": 0.9104369878768921
+    },
+    {
+      "word": " is",
+      "start": 4.8,
+      "end": 5.06,
+      "probability": 0.991747260093689
+    },
+    {
+      "word": " home",
+      "start": 5.06,
+      "end": 5.36,
+      "probability": 0.9909668564796448
+    },
+    {
+      "word": " to",
+      "start": 5.36,
+      "end": 5.6,
+      "probability": 0.9976623058319092
+    },
+    {
+      "word": " more",
+      "start": 5.6,
+      "end": 5.82,
+      "probability": 0.9976268410682678
+    },
+    {
+      "word": " than",
+      "start": 5.82,
+      "end": 6.04,
+      "probability": 0.9979985356330872
+    },
+    {
+      "word": " 1",
+      "start": 6.04,
+      "end": 6.28,
+      "probability": 0.41233396530151367
+    },
+    {
+      "word": ",500",
+      "start": 6.28,
+      "end": 7.08,
+      "probability": 0.9882033467292786
+    },
+    {
+      "word": " bioscience",
+      "start": 7.08,
+      "end": 7.94,
+      "probability": 0.7450656294822693
+    },
+    {
+      "word": " and",
+      "start": 7.94,
+      "end": 8.34,
+      "probability": 0.9805600643157959
+    },
+    {
+      "word": " life",
+      "start": 8.34,
+      "end": 8.6,
+      "probability": 0.8928741216659546
+    },
+    {
+      "word": " science",
+      "start": 8.6,
+      "end": 8.92,
+      "probability": 0.9166272878646851
+    },
+    {
+      "word": " companies",
+      "start": 8.92,
+      "end": 9.42,
+      "probability": 0.9961148500442505
+    },
+    {
+      "word": " and",
+      "start": 9.719999999999999,
+      "end": 10.12,
+      "probability": 0.7884950637817383
+    },
+    {
+      "word": " more",
+      "start": 10.12,
+      "end": 10.34,
+      "probability": 0.9892386198043823
+    },
+    {
+      "word": " than",
+      "start": 10.34,
+      "end": 10.5,
+      "probability": 0.9986155033111572
+    },
+    {
+      "word": " 100",
+      "start": 10.5,
+      "end": 10.92,
+      "probability": 0.6172007918357849
+    },
+    {
+      "word": ",000",
+      "start": 10.92,
+      "end": 11.46,
+      "probability": 0.9901412725448608
+    },
+    {
+      "word": " people",
+      "start": 11.46,
+      "end": 11.8,
+      "probability": 0.9919313788414001
+    },
+    {
+      "word": " who",
+      "start": 11.8,
+      "end": 12.16,
+      "probability": 0.9949970245361328
+    },
+    {
+      "word": " work",
+      "start": 12.16,
+      "end": 12.38,
+      "probability": 0.9448056221008301
+    },
+    {
+      "word": " for",
+      "start": 12.38,
+      "end": 12.56,
+      "probability": 0.9964141249656677
+    },
+    {
+      "word": " these",
+      "start": 12.56,
+      "end": 12.76,
+      "probability": 0.9880601763725281
+    },
+    {
+      "word": " firms",
+      "start": 12.76,
+      "end": 13.2,
+      "probability": 0.9924893379211426
+    },
+    {
+      "word": " in",
+      "start": 13.2,
+      "end": 13.96,
+      "probability": 0.5675588846206665
+    },
+    {
+      "word": " areas",
+      "start": 13.96,
+      "end": 14.38,
+      "probability": 0.9965934157371521
+    },
+    {
+      "word": " from",
+      "start": 14.38,
+      "end": 14.92,
+      "probability": 0.9857024550437927
+    },
+    {
+      "word": " Nutra",
+      "start": 14.92,
+      "end": 15.44,
+      "probability": 0.3737177401781082
+    },
+    {
+      "word": " Genomics",
+      "start": 15.44,
+      "end": 15.94,
+      "probability": 0.6689026802778244
+    },
+    {
+      "word": " and",
+      "start": 15.94,
+      "end": 16.34,
+      "probability": 0.9665136933326721
+    },
+    {
+      "word": " Pharmaceuticals",
+      "start": 16.34,
+      "end": 17.38,
+      "probability": 0.8813852469126383
+    },
+    {
+      "word": " to",
+      "start": 17.38,
+      "end": 17.72,
+      "probability": 0.6164632439613342
+    },
+    {
+      "word": " nanotechnology",
+      "start": 17.72,
+      "end": 18.58,
+      "probability": 0.7640593349933624
+    },
+    {
+      "word": " and",
+      "start": 18.58,
+      "end": 18.86,
+      "probability": 0.9671115875244141
+    },
+    {
+      "word": " medical",
+      "start": 18.86,
+      "end": 19.12,
+      "probability": 0.9945936799049377
+    },
+    {
+      "word": " devices",
+      "start": 19.12,
+      "end": 19.64,
+      "probability": 0.9971596002578735
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 3.34,
+      "text": " This is Governor Steve Beshear about Kentucky.",
+      "avg_logprob": -0.2669433639808135,
+      "compression_ratio": 1.3936170212765957,
+      "no_speech_prob": 0.025656215846538544,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " This",
+          "start": 0.0,
+          "end": 0.68,
+          "probability": 0.6843568682670593
+        },
+        {
+          "word": " is",
+          "start": 0.68,
+          "end": 0.82,
+          "probability": 0.9959718585014343
+        },
+        {
+          "word": " Governor",
+          "start": 0.82,
+          "end": 1.12,
+          "probability": 0.9133269190788269
+        },
+        {
+          "word": " Steve",
+          "start": 1.12,
+          "end": 1.52,
+          "probability": 0.9913670420646667
+        },
+        {
+          "word": " Beshear",
+          "start": 1.52,
+          "end": 2.04,
+          "probability": 0.8068949381510416
+        },
+        {
+          "word": " about",
+          "start": 2.04,
+          "end": 2.76,
+          "probability": 0.1955925077199936
+        },
+        {
+          "word": " Kentucky.",
+          "start": 2.76,
+          "end": 3.34,
+          "probability": 0.9874690771102905
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3.98,
+      "end": 9.42,
+      "text": " Our state is home to more than 1,500 bioscience and life science companies",
+      "avg_logprob": -0.2669433639808135,
+      "compression_ratio": 1.3936170212765957,
+      "no_speech_prob": 0.025656215846538544,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Our",
+          "start": 3.98,
+          "end": 4.5,
+          "probability": 0.9923909306526184
+        },
+        {
+          "word": " state",
+          "start": 4.5,
+          "end": 4.8,
+          "probability": 0.9104369878768921
+        },
+        {
+          "word": " is",
+          "start": 4.8,
+          "end": 5.06,
+          "probability": 0.991747260093689
+        },
+        {
+          "word": " home",
+          "start": 5.06,
+          "end": 5.36,
+          "probability": 0.9909668564796448
+        },
+        {
+          "word": " to",
+          "start": 5.36,
+          "end": 5.6,
+          "probability": 0.9976623058319092
+        },
+        {
+          "word": " more",
+          "start": 5.6,
+          "end": 5.82,
+          "probability": 0.9976268410682678
+        },
+        {
+          "word": " than",
+          "start": 5.82,
+          "end": 6.04,
+          "probability": 0.9979985356330872
+        },
+        {
+          "word": " 1",
+          "start": 6.04,
+          "end": 6.28,
+          "probability": 0.41233396530151367
+        },
+        {
+          "word": ",500",
+          "start": 6.28,
+          "end": 7.08,
+          "probability": 0.9882033467292786
+        },
+        {
+          "word": " bioscience",
+          "start": 7.08,
+          "end": 7.94,
+          "probability": 0.7450656294822693
+        },
+        {
+          "word": " and",
+          "start": 7.94,
+          "end": 8.34,
+          "probability": 0.9805600643157959
+        },
+        {
+          "word": " life",
+          "start": 8.34,
+          "end": 8.6,
+          "probability": 0.8928741216659546
+        },
+        {
+          "word": " science",
+          "start": 8.6,
+          "end": 8.92,
+          "probability": 0.9166272878646851
+        },
+        {
+          "word": " companies",
+          "start": 8.92,
+          "end": 9.42,
+          "probability": 0.9961148500442505
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 10.0,
+      "end": 13.2,
+      "text": " and more than 100,000 people who work for these firms",
+      "avg_logprob": -0.2669433639808135,
+      "compression_ratio": 1.3936170212765957,
+      "no_speech_prob": 0.025656215846538544,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " and",
+          "start": 9.719999999999999,
+          "end": 10.12,
+          "probability": 0.7884950637817383
+        },
+        {
+          "word": " more",
+          "start": 10.12,
+          "end": 10.34,
+          "probability": 0.9892386198043823
+        },
+        {
+          "word": " than",
+          "start": 10.34,
+          "end": 10.5,
+          "probability": 0.9986155033111572
+        },
+        {
+          "word": " 100",
+          "start": 10.5,
+          "end": 10.92,
+          "probability": 0.6172007918357849
+        },
+        {
+          "word": ",000",
+          "start": 10.92,
+          "end": 11.46,
+          "probability": 0.9901412725448608
+        },
+        {
+          "word": " people",
+          "start": 11.46,
+          "end": 11.8,
+          "probability": 0.9919313788414001
+        },
+        {
+          "word": " who",
+          "start": 11.8,
+          "end": 12.16,
+          "probability": 0.9949970245361328
+        },
+        {
+          "word": " work",
+          "start": 12.16,
+          "end": 12.38,
+          "probability": 0.9448056221008301
+        },
+        {
+          "word": " for",
+          "start": 12.38,
+          "end": 12.56,
+          "probability": 0.9964141249656677
+        },
+        {
+          "word": " these",
+          "start": 12.56,
+          "end": 12.76,
+          "probability": 0.9880601763725281
+        },
+        {
+          "word": " firms",
+          "start": 12.76,
+          "end": 13.2,
+          "probability": 0.9924893379211426
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 13.2,
+      "end": 17.38,
+      "text": " in areas from Nutra Genomics and Pharmaceuticals",
+      "avg_logprob": -0.2669433639808135,
+      "compression_ratio": 1.3936170212765957,
+      "no_speech_prob": 0.025656215846538544,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " in",
+          "start": 13.2,
+          "end": 13.96,
+          "probability": 0.5675588846206665
+        },
+        {
+          "word": " areas",
+          "start": 13.96,
+          "end": 14.38,
+          "probability": 0.9965934157371521
+        },
+        {
+          "word": " from",
+          "start": 14.38,
+          "end": 14.92,
+          "probability": 0.9857024550437927
+        },
+        {
+          "word": " Nutra",
+          "start": 14.92,
+          "end": 15.44,
+          "probability": 0.3737177401781082
+        },
+        {
+          "word": " Genomics",
+          "start": 15.44,
+          "end": 15.94,
+          "probability": 0.6689026802778244
+        },
+        {
+          "word": " and",
+          "start": 15.94,
+          "end": 16.34,
+          "probability": 0.9665136933326721
+        },
+        {
+          "word": " Pharmaceuticals",
+          "start": 16.34,
+          "end": 17.38,
+          "probability": 0.8813852469126383
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 17.38,
+      "end": 19.64,
+      "text": " to nanotechnology and medical devices",
+      "avg_logprob": -0.2669433639808135,
+      "compression_ratio": 1.3936170212765957,
+      "no_speech_prob": 0.025656215846538544,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " to",
+          "start": 17.38,
+          "end": 17.72,
+          "probability": 0.6164632439613342
+        },
+        {
+          "word": " nanotechnology",
+          "start": 17.72,
+          "end": 18.58,
+          "probability": 0.7640593349933624
+        },
+        {
+          "word": " and",
+          "start": 18.58,
+          "end": 18.86,
+          "probability": 0.9671115875244141
+        },
+        {
+          "word": " medical",
+          "start": 18.86,
+          "end": 19.12,
+          "probability": 0.9945936799049377
+        },
+        {
+          "word": " devices",
+          "start": 19.12,
+          "end": 19.64,
+          "probability": 0.9971596002578735
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 44,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.3936170212765957
+  },
+  "text": "This is Governor Steve Beshear about Kentucky. Our state is home to more than 1,500 bioscience and life science companies and more than 100,000 people who work for these firms in areas from Nutra Genomics and Pharmaceuticals to nanotechnology and medical devices",
+  "language_probability": 0.9987541437149048,
+  "vad_intervals": [
+    {
+      "start": 9248,
+      "end": 34272
+    },
+    {
+      "start": 40480,
+      "end": 55776
+    },
+    {
+      "start": 69664,
+      "end": 214496
+    },
+    {
+      "start": 221216,
+      "end": 278496
+    },
+    {
+      "start": 282144,
+      "end": 319456
+    }
+  ],
+  "speech_sec": 17.484,
+  "elapsed_sec": 2.17769,
+  "completed_at": "2026-09-25T14:14:19.216401+00:00"
+}

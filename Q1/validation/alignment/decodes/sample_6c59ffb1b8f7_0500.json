@@ -1,0 +1,675 @@
+{
+  "signature": {
+    "sample_id": "-lzEya4AM_4$_$6",
+    "audio_sha256": "a8ba0b725223053e9058ca33cfc30e8e154fb492c0c6b3385f15ceab69e74380",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_6c59ffb1b8f7",
+  "started_at": "2026-09-25T14:15:44.842187+00:00",
+  "input_samples": 235846,
+  "transformed_samples": 243846,
+  "transformed_pcm_sha256": "b43a7f9b82037c1648bfeb4fc538bb6cdd69c1be49eb2c9f8379c83067317af7",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " If",
+      "start": 0.0,
+      "end": 1.16,
+      "probability": 0.8056118488311768
+    },
+    {
+      "word": " the",
+      "start": 1.16,
+      "end": 1.3,
+      "probability": 0.9842904210090637
+    },
+    {
+      "word": " product",
+      "start": 1.3,
+      "end": 1.66,
+      "probability": 0.997016429901123
+    },
+    {
+      "word": " or",
+      "start": 1.66,
+      "end": 2.12,
+      "probability": 0.8386984467506409
+    },
+    {
+      "word": " poison",
+      "start": 2.12,
+      "end": 2.52,
+      "probability": 0.8119208812713623
+    },
+    {
+      "word": " is",
+      "start": 2.52,
+      "end": 2.72,
+      "probability": 0.9402590990066528
+    },
+    {
+      "word": " some",
+      "start": 2.72,
+      "end": 2.9,
+      "probability": 0.9873043894767761
+    },
+    {
+      "word": " type",
+      "start": 2.9,
+      "end": 3.1,
+      "probability": 0.9611654281616211
+    },
+    {
+      "word": " of",
+      "start": 3.1,
+      "end": 3.34,
+      "probability": 0.9920588731765747
+    },
+    {
+      "word": " petroleum",
+      "start": 3.34,
+      "end": 3.72,
+      "probability": 0.956628680229187
+    },
+    {
+      "word": " product",
+      "start": 3.72,
+      "end": 4.2,
+      "probability": 0.9868329167366028
+    },
+    {
+      "word": " or",
+      "start": 4.2,
+      "end": 4.76,
+      "probability": 0.8724875450134277
+    },
+    {
+      "word": " corrosive",
+      "start": 4.76,
+      "end": 5.28,
+      "probability": 0.9967997074127197
+    },
+    {
+      "word": " product,",
+      "start": 5.28,
+      "end": 5.72,
+      "probability": 0.9924713373184204
+    },
+    {
+      "word": " you",
+      "start": 5.9,
+      "end": 6.38,
+      "probability": 0.9932011961936951
+    },
+    {
+      "word": " would",
+      "start": 6.38,
+      "end": 6.52,
+      "probability": 0.9893317222595215
+    },
+    {
+      "word": " not",
+      "start": 6.52,
+      "end": 6.72,
+      "probability": 0.9981579184532166
+    },
+    {
+      "word": " attempt",
+      "start": 6.72,
+      "end": 7.32,
+      "probability": 0.9984311461448669
+    },
+    {
+      "word": " to",
+      "start": 7.32,
+      "end": 7.78,
+      "probability": 0.9967669248580933
+    },
+    {
+      "word": " induce",
+      "start": 7.78,
+      "end": 8.34,
+      "probability": 0.9896169900894165
+    },
+    {
+      "word": " vomiting",
+      "start": 8.34,
+      "end": 8.74,
+      "probability": 0.9939340949058533
+    },
+    {
+      "word": " and",
+      "start": 8.74,
+      "end": 9.18,
+      "probability": 0.849562406539917
+    },
+    {
+      "word": " nausea.",
+      "start": 9.18,
+      "end": 9.74,
+      "probability": 0.9967504441738129
+    },
+    {
+      "word": " As",
+      "start": 9.98,
+      "end": 10.2,
+      "probability": 0.9734522700309753
+    },
+    {
+      "word": " it's",
+      "start": 10.2,
+      "end": 10.34,
+      "probability": 0.48641373962163925
+    },
+    {
+      "word": " the",
+      "start": 10.34,
+      "end": 10.42,
+      "probability": 0.9756463170051575
+    },
+    {
+      "word": " product",
+      "start": 10.42,
+      "end": 10.72,
+      "probability": 0.9984613656997681
+    },
+    {
+      "word": " burned",
+      "start": 10.72,
+      "end": 11.08,
+      "probability": 0.9618610143661499
+    },
+    {
+      "word": " on",
+      "start": 11.08,
+      "end": 11.28,
+      "probability": 0.9918604493141174
+    },
+    {
+      "word": " the",
+      "start": 11.28,
+      "end": 11.4,
+      "probability": 0.9980249404907227
+    },
+    {
+      "word": " way",
+      "start": 11.4,
+      "end": 11.56,
+      "probability": 0.9957928657531738
+    },
+    {
+      "word": " down,",
+      "start": 11.56,
+      "end": 11.9,
+      "probability": 0.9978420734405518
+    },
+    {
+      "word": " it",
+      "start": 11.9,
+      "end": 12.34,
+      "probability": 0.41113683581352234
+    },
+    {
+      "word": " could",
+      "start": 12.34,
+      "end": 12.46,
+      "probability": 0.9814607501029968
+    },
+    {
+      "word": " cause",
+      "start": 12.46,
+      "end": 12.74,
+      "probability": 0.9976810216903687
+    },
+    {
+      "word": " damage",
+      "start": 12.74,
+      "end": 13.1,
+      "probability": 0.9908846020698547
+    },
+    {
+      "word": " and",
+      "start": 13.1,
+      "end": 13.32,
+      "probability": 0.9072259664535522
+    },
+    {
+      "word": " burning",
+      "start": 13.32,
+      "end": 13.62,
+      "probability": 0.9905291199684143
+    },
+    {
+      "word": " on",
+      "start": 13.62,
+      "end": 14.0,
+      "probability": 0.9738045930862427
+    },
+    {
+      "word": " the",
+      "start": 14.0,
+      "end": 14.12,
+      "probability": 0.9965640902519226
+    },
+    {
+      "word": " way",
+      "start": 14.12,
+      "end": 14.24,
+      "probability": 0.9995216131210327
+    },
+    {
+      "word": " back",
+      "start": 14.24,
+      "end": 14.44,
+      "probability": 0.9973416924476624
+    },
+    {
+      "word": " up.",
+      "start": 14.44,
+      "end": 14.68,
+      "probability": 0.9983882904052734
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.2,
+      "text": " If the product or poison is some type of petroleum product",
+      "avg_logprob": -0.24053376977858337,
+      "compression_ratio": 1.416,
+      "no_speech_prob": 0.06288888305425644,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " If",
+          "start": 0.0,
+          "end": 1.16,
+          "probability": 0.8056118488311768
+        },
+        {
+          "word": " the",
+          "start": 1.16,
+          "end": 1.3,
+          "probability": 0.9842904210090637
+        },
+        {
+          "word": " product",
+          "start": 1.3,
+          "end": 1.66,
+          "probability": 0.997016429901123
+        },
+        {
+          "word": " or",
+          "start": 1.66,
+          "end": 2.12,
+          "probability": 0.8386984467506409
+        },
+        {
+          "word": " poison",
+          "start": 2.12,
+          "end": 2.52,
+          "probability": 0.8119208812713623
+        },
+        {
+          "word": " is",
+          "start": 2.52,
+          "end": 2.72,
+          "probability": 0.9402590990066528
+        },
+        {
+          "word": " some",
+          "start": 2.72,
+          "end": 2.9,
+          "probability": 0.9873043894767761
+        },
+        {
+          "word": " type",
+          "start": 2.9,
+          "end": 3.1,
+          "probability": 0.9611654281616211
+        },
+        {
+          "word": " of",
+          "start": 3.1,
+          "end": 3.34,
+          "probability": 0.9920588731765747
+        },
+        {
+          "word": " petroleum",
+          "start": 3.34,
+          "end": 3.72,
+          "probability": 0.956628680229187
+        },
+        {
+          "word": " product",
+          "start": 3.72,
+          "end": 4.2,
+          "probability": 0.9868329167366028
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.2,
+      "end": 9.74,
+      "text": " or corrosive product, you would not attempt to induce vomiting and nausea.",
+      "avg_logprob": -0.24053376977858337,
+      "compression_ratio": 1.416,
+      "no_speech_prob": 0.06288888305425644,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " or",
+          "start": 4.2,
+          "end": 4.76,
+          "probability": 0.8724875450134277
+        },
+        {
+          "word": " corrosive",
+          "start": 4.76,
+          "end": 5.28,
+          "probability": 0.9967997074127197
+        },
+        {
+          "word": " product,",
+          "start": 5.28,
+          "end": 5.72,
+          "probability": 0.9924713373184204
+        },
+        {
+          "word": " you",
+          "start": 5.9,
+          "end": 6.38,
+          "probability": 0.9932011961936951
+        },
+        {
+          "word": " would",
+          "start": 6.38,
+          "end": 6.52,
+          "probability": 0.9893317222595215
+        },
+        {
+          "word": " not",
+          "start": 6.52,
+          "end": 6.72,
+          "probability": 0.9981579184532166
+        },
+        {
+          "word": " attempt",
+          "start": 6.72,
+          "end": 7.32,
+          "probability": 0.9984311461448669
+        },
+        {
+          "word": " to",
+          "start": 7.32,
+          "end": 7.78,
+          "probability": 0.9967669248580933
+        },
+        {
+          "word": " induce",
+          "start": 7.78,
+          "end": 8.34,
+          "probability": 0.9896169900894165
+        },
+        {
+          "word": " vomiting",
+          "start": 8.34,
+          "end": 8.74,
+          "probability": 0.9939340949058533
+        },
+        {
+          "word": " and",
+          "start": 8.74,
+          "end": 9.18,
+          "probability": 0.849562406539917
+        },
+        {
+          "word": " nausea.",
+          "start": 9.18,
+          "end": 9.74,
+          "probability": 0.9967504441738129
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 9.98,
+      "end": 11.9,
+      "text": " As it's the product burned on the way down,",
+      "avg_logprob": -0.24053376977858337,
+      "compression_ratio": 1.416,
+      "no_speech_prob": 0.06288888305425644,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " As",
+          "start": 9.98,
+          "end": 10.2,
+          "probability": 0.9734522700309753
+        },
+        {
+          "word": " it's",
+          "start": 10.2,
+          "end": 10.34,
+          "probability": 0.48641373962163925
+        },
+        {
+          "word": " the",
+          "start": 10.34,
+          "end": 10.42,
+          "probability": 0.9756463170051575
+        },
+        {
+          "word": " product",
+          "start": 10.42,
+          "end": 10.72,
+          "probability": 0.9984613656997681
+        },
+        {
+          "word": " burned",
+          "start": 10.72,
+          "end": 11.08,
+          "probability": 0.9618610143661499
+        },
+        {
+          "word": " on",
+          "start": 11.08,
+          "end": 11.28,
+          "probability": 0.9918604493141174
+        },
+        {
+          "word": " the",
+          "start": 11.28,
+          "end": 11.4,
+          "probability": 0.9980249404907227
+        },
+        {
+          "word": " way",
+          "start": 11.4,
+          "end": 11.56,
+          "probability": 0.9957928657531738
+        },
+        {
+          "word": " down,",
+          "start": 11.56,
+          "end": 11.9,
+          "probability": 0.9978420734405518
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 11.9,
+      "end": 14.68,
+      "text": " it could cause damage and burning on the way back up.",
+      "avg_logprob": -0.34277870655059817,
+      "compression_ratio": 0.9137931034482759,
+      "no_speech_prob": 0.008048615418374538,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " it",
+          "start": 11.9,
+          "end": 12.34,
+          "probability": 0.41113683581352234
+        },
+        {
+          "word": " could",
+          "start": 12.34,
+          "end": 12.46,
+          "probability": 0.9814607501029968
+        },
+        {
+          "word": " cause",
+          "start": 12.46,
+          "end": 12.74,
+          "probability": 0.9976810216903687
+        },
+        {
+          "word": " damage",
+          "start": 12.74,
+          "end": 13.1,
+          "probability": 0.9908846020698547
+        },
+        {
+          "word": " and",
+          "start": 13.1,
+          "end": 13.32,
+          "probability": 0.9072259664535522
+        },
+        {
+          "word": " burning",
+          "start": 13.32,
+          "end": 13.62,
+          "probability": 0.9905291199684143
+        },
+        {
+          "word": " on",
+          "start": 13.62,
+          "end": 14.0,
+          "probability": 0.9738045930862427
+        },
+        {
+          "word": " the",
+          "start": 14.0,
+          "end": 14.12,
+          "probability": 0.9965640902519226
+        },
+        {
+          "word": " way",
+          "start": 14.12,
+          "end": 14.24,
+          "probability": 0.9995216131210327
+        },
+        {
+          "word": " back",
+          "start": 14.24,
+          "end": 14.44,
+          "probability": 0.9973416924476624
+        },
+        {
+          "word": " up.",
+          "start": 14.44,
+          "end": 14.68,
+          "probability": 0.9983882904052734
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 43,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.416
+  },
+  "text": "If the product or poison is some type of petroleum product or corrosive product, you would not attempt to induce vomiting and nausea. As it's the product burned on the way down, it could cause damage and burning on the way back up.",
+  "language_probability": 0.997150719165802,
+  "vad_intervals": [
+    {
+      "start": 15904,
+      "end": 93664
+    },
+    {
+      "start": 100384,
+      "end": 155104
+    },
+    {
+      "start": 161312,
+      "end": 236512
+    },
+    {
+      "start": 240672,
+      "end": 243846
+    }
+  ],
+  "speech_sec": 13.178375,
+  "elapsed_sec": 4.08795,
+  "completed_at": "2026-09-25T14:15:48.929295+00:00"
+}

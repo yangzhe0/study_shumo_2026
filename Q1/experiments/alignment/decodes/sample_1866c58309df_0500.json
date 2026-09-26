@@ -1,0 +1,507 @@
+{
+  "signature": {
+    "sample_id": "-3g5yACwYnA$_$3",
+    "audio_sha256": "af09929a0caf3d34eeccfd36ec9033c89d23d2bb7f68dea5b8a77c16cb324e25",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_1866c58309df",
+  "started_at": "2026-09-25T14:08:39.829304+00:00",
+  "input_samples": 229246,
+  "transformed_samples": 237246,
+  "transformed_pcm_sha256": "525940ae0fd6ff0de601862ebec6663b32a7154bc1002c11d213cd699a34ecc8",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " We're",
+      "start": 0.7600000000000011,
+      "end": 1.4,
+      "probability": 0.5389645248651505
+    },
+    {
+      "word": " a",
+      "start": 1.4,
+      "end": 1.78,
+      "probability": 0.9897366762161255
+    },
+    {
+      "word": " huge",
+      "start": 1.78,
+      "end": 2.3,
+      "probability": 0.9941476583480835
+    },
+    {
+      "word": " user",
+      "start": 2.3,
+      "end": 3.32,
+      "probability": 0.9727254509925842
+    },
+    {
+      "word": " of",
+      "start": 3.32,
+      "end": 3.58,
+      "probability": 0.9913027286529541
+    },
+    {
+      "word": " adhesives",
+      "start": 3.58,
+      "end": 4.02,
+      "probability": 0.7048300156990687
+    },
+    {
+      "word": " for",
+      "start": 4.02,
+      "end": 4.82,
+      "probability": 0.9326719045639038
+    },
+    {
+      "word": " our",
+      "start": 4.82,
+      "end": 5.14,
+      "probability": 0.9919387698173523
+    },
+    {
+      "word": " operation",
+      "start": 5.14,
+      "end": 5.62,
+      "probability": 0.9753590822219849
+    },
+    {
+      "word": " called",
+      "start": 5.62,
+      "end": 6.26,
+      "probability": 0.9030061960220337
+    },
+    {
+      "word": " flocking",
+      "start": 6.26,
+      "end": 6.68,
+      "probability": 0.9237302243709564
+    },
+    {
+      "word": " and",
+      "start": 6.68,
+      "end": 7.28,
+      "probability": 0.5281655192375183
+    },
+    {
+      "word": " we",
+      "start": 7.28,
+      "end": 7.6,
+      "probability": 0.9830080270767212
+    },
+    {
+      "word": " don't",
+      "start": 7.6,
+      "end": 7.72,
+      "probability": 0.9959551393985748
+    },
+    {
+      "word": " have",
+      "start": 7.72,
+      "end": 7.84,
+      "probability": 0.9969528913497925
+    },
+    {
+      "word": " the",
+      "start": 7.84,
+      "end": 7.92,
+      "probability": 0.955599308013916
+    },
+    {
+      "word": " technical",
+      "start": 7.92,
+      "end": 8.34,
+      "probability": 0.9586738348007202
+    },
+    {
+      "word": " inside",
+      "start": 8.34,
+      "end": 8.96,
+      "probability": 0.47690996527671814
+    },
+    {
+      "word": "-in",
+      "start": 8.96,
+      "end": 9.24,
+      "probability": 0.5904011279344559
+    },
+    {
+      "word": " from",
+      "start": 9.24,
+      "end": 9.36,
+      "probability": 0.36180585622787476
+    },
+    {
+      "word": " compounding",
+      "start": 9.36,
+      "end": 10.48,
+      "probability": 0.9670861959457397
+    },
+    {
+      "word": " or",
+      "start": 10.48,
+      "end": 10.72,
+      "probability": 0.8827436566352844
+    },
+    {
+      "word": " the",
+      "start": 10.72,
+      "end": 10.9,
+      "probability": 0.9808134436607361
+    },
+    {
+      "word": " technical",
+      "start": 10.9,
+      "end": 11.2,
+      "probability": 0.9950910806655884
+    },
+    {
+      "word": " expertise",
+      "start": 11.2,
+      "end": 11.6,
+      "probability": 0.998502254486084
+    },
+    {
+      "word": " to",
+      "start": 11.6,
+      "end": 11.88,
+      "probability": 0.9791282415390015
+    },
+    {
+      "word": " do",
+      "start": 11.88,
+      "end": 11.98,
+      "probability": 0.9880978465080261
+    },
+    {
+      "word": " these",
+      "start": 11.98,
+      "end": 12.2,
+      "probability": 0.9898281097412109
+    },
+    {
+      "word": " types",
+      "start": 12.2,
+      "end": 12.42,
+      "probability": 0.9672553539276123
+    },
+    {
+      "word": " of",
+      "start": 12.42,
+      "end": 12.52,
+      "probability": 0.9972355961799622
+    },
+    {
+      "word": " things.",
+      "start": 12.52,
+      "end": 12.82,
+      "probability": 0.9962533712387085
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.7600000000000011,
+      "end": 8.34,
+      "text": " We're a huge user of adhesives for our operation called flocking and we don't have the technical",
+      "avg_logprob": -0.3324482088739222,
+      "compression_ratio": 1.4094488188976377,
+      "no_speech_prob": 0.1009734570980072,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " We're",
+          "start": 0.7600000000000011,
+          "end": 1.4,
+          "probability": 0.5389645248651505
+        },
+        {
+          "word": " a",
+          "start": 1.4,
+          "end": 1.78,
+          "probability": 0.9897366762161255
+        },
+        {
+          "word": " huge",
+          "start": 1.78,
+          "end": 2.3,
+          "probability": 0.9941476583480835
+        },
+        {
+          "word": " user",
+          "start": 2.3,
+          "end": 3.32,
+          "probability": 0.9727254509925842
+        },
+        {
+          "word": " of",
+          "start": 3.32,
+          "end": 3.58,
+          "probability": 0.9913027286529541
+        },
+        {
+          "word": " adhesives",
+          "start": 3.58,
+          "end": 4.02,
+          "probability": 0.7048300156990687
+        },
+        {
+          "word": " for",
+          "start": 4.02,
+          "end": 4.82,
+          "probability": 0.9326719045639038
+        },
+        {
+          "word": " our",
+          "start": 4.82,
+          "end": 5.14,
+          "probability": 0.9919387698173523
+        },
+        {
+          "word": " operation",
+          "start": 5.14,
+          "end": 5.62,
+          "probability": 0.9753590822219849
+        },
+        {
+          "word": " called",
+          "start": 5.62,
+          "end": 6.26,
+          "probability": 0.9030061960220337
+        },
+        {
+          "word": " flocking",
+          "start": 6.26,
+          "end": 6.68,
+          "probability": 0.9237302243709564
+        },
+        {
+          "word": " and",
+          "start": 6.68,
+          "end": 7.28,
+          "probability": 0.5281655192375183
+        },
+        {
+          "word": " we",
+          "start": 7.28,
+          "end": 7.6,
+          "probability": 0.9830080270767212
+        },
+        {
+          "word": " don't",
+          "start": 7.6,
+          "end": 7.72,
+          "probability": 0.9959551393985748
+        },
+        {
+          "word": " have",
+          "start": 7.72,
+          "end": 7.84,
+          "probability": 0.9969528913497925
+        },
+        {
+          "word": " the",
+          "start": 7.84,
+          "end": 7.92,
+          "probability": 0.955599308013916
+        },
+        {
+          "word": " technical",
+          "start": 7.92,
+          "end": 8.34,
+          "probability": 0.9586738348007202
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 8.34,
+      "end": 12.82,
+      "text": " inside-in from compounding or the technical expertise to do these types of things.",
+      "avg_logprob": -0.3324482088739222,
+      "compression_ratio": 1.4094488188976377,
+      "no_speech_prob": 0.1009734570980072,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " inside",
+          "start": 8.34,
+          "end": 8.96,
+          "probability": 0.47690996527671814
+        },
+        {
+          "word": "-in",
+          "start": 8.96,
+          "end": 9.24,
+          "probability": 0.5904011279344559
+        },
+        {
+          "word": " from",
+          "start": 9.24,
+          "end": 9.36,
+          "probability": 0.36180585622787476
+        },
+        {
+          "word": " compounding",
+          "start": 9.36,
+          "end": 10.48,
+          "probability": 0.9670861959457397
+        },
+        {
+          "word": " or",
+          "start": 10.48,
+          "end": 10.72,
+          "probability": 0.8827436566352844
+        },
+        {
+          "word": " the",
+          "start": 10.72,
+          "end": 10.9,
+          "probability": 0.9808134436607361
+        },
+        {
+          "word": " technical",
+          "start": 10.9,
+          "end": 11.2,
+          "probability": 0.9950910806655884
+        },
+        {
+          "word": " expertise",
+          "start": 11.2,
+          "end": 11.6,
+          "probability": 0.998502254486084
+        },
+        {
+          "word": " to",
+          "start": 11.6,
+          "end": 11.88,
+          "probability": 0.9791282415390015
+        },
+        {
+          "word": " do",
+          "start": 11.88,
+          "end": 11.98,
+          "probability": 0.9880978465080261
+        },
+        {
+          "word": " these",
+          "start": 11.98,
+          "end": 12.2,
+          "probability": 0.9898281097412109
+        },
+        {
+          "word": " types",
+          "start": 12.2,
+          "end": 12.42,
+          "probability": 0.9672553539276123
+        },
+        {
+          "word": " of",
+          "start": 12.42,
+          "end": 12.52,
+          "probability": 0.9972355961799622
+        },
+        {
+          "word": " things.",
+          "start": 12.52,
+          "end": 12.82,
+          "probability": 0.9962533712387085
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 31,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.4094488188976377
+  },
+  "text": "We're a huge user of adhesives for our operation called flocking and we don't have the technical inside-in from compounding or the technical expertise to do these types of things.",
+  "language_probability": 0.9928020238876343,
+  "vad_intervals": [
+    {
+      "start": 8224,
+      "end": 39392
+    },
+    {
+      "start": 43040,
+      "end": 69088
+    },
+    {
+      "start": 75296,
+      "end": 209888
+    },
+    {
+      "start": 215072,
+      "end": 237246
+    }
+  ],
+  "speech_sec": 13.373875,
+  "elapsed_sec": 1.42136,
+  "completed_at": "2026-09-25T14:08:41.250742+00:00"
+}

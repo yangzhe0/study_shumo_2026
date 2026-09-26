@@ -1,0 +1,26 @@
+--- Q3_作者原始材料/Q3_up/figure_sources/plots/model_tradeoff.py
++++ Q3/figure_sources/plots/model_tradeoff.py
+@@ -1,10 +1,12 @@
+ from pathlib import Path
++import os
++OUTPUT=Path(os.environ['Q3_FIGURE_OUTPUT'])
+ import re,json,hashlib
+ import numpy as np
+ import matplotlib.pyplot as plt
+ from style_config import apply_style,export,MODEL,MARKERS,WIDTH_CM
+-ROOT=Path(__file__).resolve().parents[1];apply_style()
+-src=ROOT/'paper_final_unified/sections/q3.tex';s=src.read_text(encoding='utf-8')
++ROOT=Path(__file__).resolve().parents[2];apply_style()
++src=ROOT/'paper/sections/q3.tex';s=src.read_text(encoding='utf-8')
+ rows=[]
+ for name in ['M1','M2','M3','M4']:
+  line=next(x for x in s.splitlines() if x.startswith(name+' ') and '&' in x)
+@@ -23,6 +25,6 @@
+ a.set(xlim=(.598,.661),ylim=(55.35,58.4),xlabel='MAE（越低越好）',ylabel='Macro-F1 / %（越高越好）')
+ a.set_xticks([.60,.62,.64,.66]);a.grid(alpha=.7);a.set_title('(a) 分类—回归性能权衡',loc='left',pad=12)
+ b.set(xlim=(.595,.648),ylim=(3.55,-.65),xlabel='Pearson（越高越好）');b.set_yticks(range(4),['M1','M2','M3','M4']);b.set_xticks([.60,.62,.64]);b.grid(axis='x',alpha=.7);b.set_title('(b) 强度相关性',loc='left',pad=12)
+-export(fig,ROOT/'picture/final/model_tradeoff');plt.close(fig)
+-out=ROOT/'picture/source_data/model_tradeoff';out.mkdir(parents=True,exist_ok=True)
++export(fig,OUTPUT/'figures/model_tradeoff');plt.close(fig)
++out=OUTPUT/'source_data/model_tradeoff';out.mkdir(parents=True,exist_ok=True)
+ (out/'data_audit.json').write_text(json.dumps({'source':str(src),'source_sha256':hashlib.sha256(src.read_bytes()).hexdigest(),'stage':'candidate structures; three-seed means; ordinary CE; not final alpha=.75 M3','rows':rows,'rounding':'exact displayed table means','training':False,'predictions_recomputed':False},ensure_ascii=False,indent=2))

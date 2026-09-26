@@ -1,0 +1,363 @@
+{
+  "signature": {
+    "sample_id": "-UUCSKoHeMA$_$0",
+    "audio_sha256": "c59a89629b2dd29d70320212982216bb8b5095626c549fa789203e3a787c03a0",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_e595c3acb2be",
+  "started_at": "2026-09-25T14:19:03.831051+00:00",
+  "input_samples": 123712,
+  "transformed_samples": 123712,
+  "transformed_pcm_sha256": "d3c754430c8767a9a655a9240f18caf128a1edbf71602aef50d82ab8091d7803",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " Okay,",
+      "start": 0.8599999999999999,
+      "end": 1.4,
+      "probability": 0.49385765194892883
+    },
+    {
+      "word": " I",
+      "start": 1.58,
+      "end": 1.6,
+      "probability": 0.9931495785713196
+    },
+    {
+      "word": " mentioned",
+      "start": 1.6,
+      "end": 1.88,
+      "probability": 0.9330815076828003
+    },
+    {
+      "word": " a",
+      "start": 1.88,
+      "end": 2.14,
+      "probability": 0.6978942155838013
+    },
+    {
+      "word": " word",
+      "start": 2.14,
+      "end": 2.36,
+      "probability": 0.9964057207107544
+    },
+    {
+      "word": " in",
+      "start": 2.36,
+      "end": 2.72,
+      "probability": 0.984994113445282
+    },
+    {
+      "word": " the",
+      "start": 2.72,
+      "end": 2.86,
+      "probability": 0.9924196600914001
+    },
+    {
+      "word": " last",
+      "start": 2.86,
+      "end": 3.24,
+      "probability": 0.9992307424545288
+    },
+    {
+      "word": " clip",
+      "start": 3.24,
+      "end": 3.54,
+      "probability": 0.9960674047470093
+    },
+    {
+      "word": " called",
+      "start": 3.54,
+      "end": 4.0,
+      "probability": 0.9864094853401184
+    },
+    {
+      "word": " monotone",
+      "start": 4.0,
+      "end": 4.94,
+      "probability": 0.739662786324819
+    },
+    {
+      "word": " and",
+      "start": 4.94,
+      "end": 5.52,
+      "probability": 0.3915777802467346
+    },
+    {
+      "word": " I",
+      "start": 5.52,
+      "end": 5.62,
+      "probability": 0.9976429343223572
+    },
+    {
+      "word": " want",
+      "start": 5.62,
+      "end": 5.74,
+      "probability": 0.9086514115333557
+    },
+    {
+      "word": " to",
+      "start": 5.74,
+      "end": 5.84,
+      "probability": 0.9989743232727051
+    },
+    {
+      "word": " talk",
+      "start": 5.84,
+      "end": 6.04,
+      "probability": 0.9965552091598511
+    },
+    {
+      "word": " about",
+      "start": 6.04,
+      "end": 6.36,
+      "probability": 0.9985246062278748
+    },
+    {
+      "word": " that",
+      "start": 6.36,
+      "end": 6.6,
+      "probability": 0.9946459531784058
+    },
+    {
+      "word": " briefly",
+      "start": 6.6,
+      "end": 7.1,
+      "probability": 0.9925932288169861
+    },
+    {
+      "word": " what",
+      "start": 7.1,
+      "end": 7.4,
+      "probability": 0.08804360032081604
+    },
+    {
+      "word": " you",
+      "start": 7.4,
+      "end": 7.58,
+      "probability": 0.9509832262992859
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.8599999999999999,
+      "end": 7.58,
+      "text": " Okay, I mentioned a word in the last clip called monotone and I want to talk about that briefly what you",
+      "avg_logprob": -0.36513214861905136,
+      "compression_ratio": 1.1685393258426966,
+      "no_speech_prob": 0.3401791751384735,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Okay,",
+          "start": 0.8599999999999999,
+          "end": 1.4,
+          "probability": 0.49385765194892883
+        },
+        {
+          "word": " I",
+          "start": 1.58,
+          "end": 1.6,
+          "probability": 0.9931495785713196
+        },
+        {
+          "word": " mentioned",
+          "start": 1.6,
+          "end": 1.88,
+          "probability": 0.9330815076828003
+        },
+        {
+          "word": " a",
+          "start": 1.88,
+          "end": 2.14,
+          "probability": 0.6978942155838013
+        },
+        {
+          "word": " word",
+          "start": 2.14,
+          "end": 2.36,
+          "probability": 0.9964057207107544
+        },
+        {
+          "word": " in",
+          "start": 2.36,
+          "end": 2.72,
+          "probability": 0.984994113445282
+        },
+        {
+          "word": " the",
+          "start": 2.72,
+          "end": 2.86,
+          "probability": 0.9924196600914001
+        },
+        {
+          "word": " last",
+          "start": 2.86,
+          "end": 3.24,
+          "probability": 0.9992307424545288
+        },
+        {
+          "word": " clip",
+          "start": 3.24,
+          "end": 3.54,
+          "probability": 0.9960674047470093
+        },
+        {
+          "word": " called",
+          "start": 3.54,
+          "end": 4.0,
+          "probability": 0.9864094853401184
+        },
+        {
+          "word": " monotone",
+          "start": 4.0,
+          "end": 4.94,
+          "probability": 0.739662786324819
+        },
+        {
+          "word": " and",
+          "start": 4.94,
+          "end": 5.52,
+          "probability": 0.3915777802467346
+        },
+        {
+          "word": " I",
+          "start": 5.52,
+          "end": 5.62,
+          "probability": 0.9976429343223572
+        },
+        {
+          "word": " want",
+          "start": 5.62,
+          "end": 5.74,
+          "probability": 0.9086514115333557
+        },
+        {
+          "word": " to",
+          "start": 5.74,
+          "end": 5.84,
+          "probability": 0.9989743232727051
+        },
+        {
+          "word": " talk",
+          "start": 5.84,
+          "end": 6.04,
+          "probability": 0.9965552091598511
+        },
+        {
+          "word": " about",
+          "start": 6.04,
+          "end": 6.36,
+          "probability": 0.9985246062278748
+        },
+        {
+          "word": " that",
+          "start": 6.36,
+          "end": 6.6,
+          "probability": 0.9946459531784058
+        },
+        {
+          "word": " briefly",
+          "start": 6.6,
+          "end": 7.1,
+          "probability": 0.9925932288169861
+        },
+        {
+          "word": " what",
+          "start": 7.1,
+          "end": 7.4,
+          "probability": 0.08804360032081604
+        },
+        {
+          "word": " you",
+          "start": 7.4,
+          "end": 7.58,
+          "probability": 0.9509832262992859
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 21,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.1685393258426966
+  },
+  "text": "Okay, I mentioned a word in the last clip called monotone and I want to talk about that briefly what you",
+  "language_probability": 0.9882793426513672,
+  "vad_intervals": [
+    {
+      "start": 18976,
+      "end": 123712
+    }
+  ],
+  "speech_sec": 6.546,
+  "elapsed_sec": 2.16845,
+  "completed_at": "2026-09-25T14:19:05.999208+00:00"
+}

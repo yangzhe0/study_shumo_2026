@@ -1,0 +1,315 @@
+{
+  "signature": {
+    "sample_id": "-RfYyzHpjk4$_$11",
+    "audio_sha256": "dd2cbccf1e09ad693f3aaed5ee8b04a80ca0a9b5c58f5954cff0763406566e74",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_72e07b1b22a0",
+  "started_at": "2026-09-25T14:18:50.878740+00:00",
+  "input_samples": 81184,
+  "transformed_samples": 89184,
+  "transformed_pcm_sha256": "37980e7f99a65f3bee7e2c067f27d228d4d9ef1d142ac8639961e87b5dfc8ef5",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " So",
+      "start": 1.0999999999999992,
+      "end": 1.4999999999999996,
+      "probability": 0.6741137504577637
+    },
+    {
+      "word": " get",
+      "start": 1.4999999999999996,
+      "end": 1.9,
+      "probability": 0.6375755071640015
+    },
+    {
+      "word": " your",
+      "start": 1.9,
+      "end": 2.1,
+      "probability": 0.9953461289405823
+    },
+    {
+      "word": " friends",
+      "start": 2.1,
+      "end": 2.28,
+      "probability": 0.9657602310180664
+    },
+    {
+      "word": " lined",
+      "start": 2.28,
+      "end": 2.54,
+      "probability": 0.9725015759468079
+    },
+    {
+      "word": " up,",
+      "start": 2.54,
+      "end": 2.8,
+      "probability": 0.9964587092399597
+    },
+    {
+      "word": " get",
+      "start": 2.88,
+      "end": 2.98,
+      "probability": 0.9891247749328613
+    },
+    {
+      "word": " your",
+      "start": 2.98,
+      "end": 3.16,
+      "probability": 0.9496226906776428
+    },
+    {
+      "word": " business",
+      "start": 3.16,
+      "end": 3.36,
+      "probability": 0.9921934008598328
+    },
+    {
+      "word": " colleagues",
+      "start": 3.36,
+      "end": 3.62,
+      "probability": 0.892114520072937
+    },
+    {
+      "word": " lined",
+      "start": 3.62,
+      "end": 3.98,
+      "probability": 0.9932481050491333
+    },
+    {
+      "word": " up",
+      "start": 3.98,
+      "end": 4.24,
+      "probability": 0.9978728294372559
+    },
+    {
+      "word": " and",
+      "start": 4.24,
+      "end": 4.34,
+      "probability": 0.7337142825126648
+    },
+    {
+      "word": " have",
+      "start": 4.34,
+      "end": 4.46,
+      "probability": 0.997768759727478
+    },
+    {
+      "word": " a",
+      "start": 4.46,
+      "end": 4.58,
+      "probability": 0.9935473799705505
+    },
+    {
+      "word": " good",
+      "start": 4.58,
+      "end": 4.7,
+      "probability": 0.9978727102279663
+    },
+    {
+      "word": " time.",
+      "start": 4.7,
+      "end": 5.02,
+      "probability": 0.995753288269043
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.0999999999999992,
+      "end": 5.02,
+      "text": " So get your friends lined up, get your business colleagues lined up and have a good time.",
+      "avg_logprob": -0.30904184688221326,
+      "compression_ratio": 1.1710526315789473,
+      "no_speech_prob": 0.09338798373937607,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " So",
+          "start": 1.0999999999999992,
+          "end": 1.4999999999999996,
+          "probability": 0.6741137504577637
+        },
+        {
+          "word": " get",
+          "start": 1.4999999999999996,
+          "end": 1.9,
+          "probability": 0.6375755071640015
+        },
+        {
+          "word": " your",
+          "start": 1.9,
+          "end": 2.1,
+          "probability": 0.9953461289405823
+        },
+        {
+          "word": " friends",
+          "start": 2.1,
+          "end": 2.28,
+          "probability": 0.9657602310180664
+        },
+        {
+          "word": " lined",
+          "start": 2.28,
+          "end": 2.54,
+          "probability": 0.9725015759468079
+        },
+        {
+          "word": " up,",
+          "start": 2.54,
+          "end": 2.8,
+          "probability": 0.9964587092399597
+        },
+        {
+          "word": " get",
+          "start": 2.88,
+          "end": 2.98,
+          "probability": 0.9891247749328613
+        },
+        {
+          "word": " your",
+          "start": 2.98,
+          "end": 3.16,
+          "probability": 0.9496226906776428
+        },
+        {
+          "word": " business",
+          "start": 3.16,
+          "end": 3.36,
+          "probability": 0.9921934008598328
+        },
+        {
+          "word": " colleagues",
+          "start": 3.36,
+          "end": 3.62,
+          "probability": 0.892114520072937
+        },
+        {
+          "word": " lined",
+          "start": 3.62,
+          "end": 3.98,
+          "probability": 0.9932481050491333
+        },
+        {
+          "word": " up",
+          "start": 3.98,
+          "end": 4.24,
+          "probability": 0.9978728294372559
+        },
+        {
+          "word": " and",
+          "start": 4.24,
+          "end": 4.34,
+          "probability": 0.7337142825126648
+        },
+        {
+          "word": " have",
+          "start": 4.34,
+          "end": 4.46,
+          "probability": 0.997768759727478
+        },
+        {
+          "word": " a",
+          "start": 4.46,
+          "end": 4.58,
+          "probability": 0.9935473799705505
+        },
+        {
+          "word": " good",
+          "start": 4.58,
+          "end": 4.7,
+          "probability": 0.9978727102279663
+        },
+        {
+          "word": " time.",
+          "start": 4.7,
+          "end": 5.02,
+          "probability": 0.995753288269043
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 17,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.1710526315789473
+  },
+  "text": "So get your friends lined up, get your business colleagues lined up and have a good time.",
+  "language_probability": 0.9895405173301697,
+  "vad_intervals": [
+    {
+      "start": 17440,
+      "end": 89184
+    }
+  ],
+  "speech_sec": 4.484,
+  "elapsed_sec": 2.07702,
+  "completed_at": "2026-09-25T14:18:52.955701+00:00"
+}

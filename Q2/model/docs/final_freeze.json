@@ -1,0 +1,54 @@
+{
+  "stage": "frozen_before_new_test_and_attachment3_inference",
+  "model": "local_fusion_full_three_seed_ensemble",
+  "input_version": "Attachment 2 aligned_50; Attachment 3 aligned samples",
+  "checkpoint_entries": [
+    {
+      "seed": 2026,
+      "selected_epoch": 5,
+      "run": "outputs/local_fusion/20260925T125343675756Z",
+      "checkpoint": "outputs/local_fusion/20260925T125343675756Z/full_2026/best.pt",
+      "checkpoint_sha256": "3669bb91440657fbccb2d7b578f669534306e5ed5d2e56eb2e3862cd135935b7",
+      "config_sha256": "f5196422b4157850527a0752275d121d05e554a58e8da4a209c04c0e0555551f",
+      "training_source_sha256": "5982d70dbd167c571c74414e437ab1452a3a3bda80111e430468a2109711358c",
+      "normalization_sha256": "7cd566e5574a86f88f803003274a229c38943a77f0448a1beefe5804e7046bf5",
+      "source_sha256": "66e867aa74bc70a844e806e5571e371c9abb4a35f9e2887ce9b4d97ff2cb8fcd"
+    },
+    {
+      "seed": 2027,
+      "selected_epoch": 6,
+      "run": "outputs/local_fusion/20260925T130018618995Z",
+      "checkpoint": "outputs/local_fusion/20260925T130018618995Z/full_2027/best.pt",
+      "checkpoint_sha256": "6b6453da33533cb4d0ca6f1c1d820c51d0ef91c5e9e420b088b0067b53122d17",
+      "config_sha256": "b978ef03e84cdcdf10729bb519aa7ad79e62d355c7a89805a5177e42599a567b",
+      "training_source_sha256": "5982d70dbd167c571c74414e437ab1452a3a3bda80111e430468a2109711358c",
+      "normalization_sha256": "7cd566e5574a86f88f803003274a229c38943a77f0448a1beefe5804e7046bf5",
+      "source_sha256": "66e867aa74bc70a844e806e5571e371c9abb4a35f9e2887ce9b4d97ff2cb8fcd"
+    },
+    {
+      "seed": 2028,
+      "selected_epoch": 4,
+      "run": "outputs/local_fusion/20260925T130219238135Z",
+      "checkpoint": "outputs/local_fusion/20260925T130219238135Z/full_2028/best.pt",
+      "checkpoint_sha256": "23770ee802b0b4207077fbd7396f8c170be51daf5f74772f5a2f764e1427e144",
+      "config_sha256": "b27951880771571627223eeed6480f89f3e8fb998c1f1e59307a503bb9da5d8b",
+      "training_source_sha256": "5982d70dbd167c571c74414e437ab1452a3a3bda80111e430468a2109711358c",
+      "normalization_sha256": "7cd566e5574a86f88f803003274a229c38943a77f0448a1beefe5804e7046bf5",
+      "source_sha256": "66e867aa74bc70a844e806e5571e371c9abb4a35f9e2887ce9b4d97ff2cb8fcd"
+    }
+  ],
+  "selection_evidence": "outputs/ensemble_valid/20260925T140356568988Z/result.json",
+  "selection_evidence_sha256": "4dc6537e5b774b9575ad907c1e54081f1f739a93ca9471fdd1d49646f13d06b8",
+  "selection_reason": "On valid, full ensemble has the highest clean and 63-scenario mean Accuracy and macro-F1 among evaluated variants, with better Neutral recall than no_cross. The no_cross variant has slightly lower MAE; that tradeoff is retained, not hidden.",
+  "mechanism_limit": "The independent benefit of position-level cross-modal attention is unproven; this choice does not establish causal compensation.",
+  "prediction_rule": "Arithmetic mean of three seed softmax probability vectors and arithmetic mean of three regression outputs.",
+  "attachment3_known_missing_rule": "Within content, common text [UNK] token 100 and entire audio and vision zero rows; any unmatched zero row remains unknown.",
+  "class_mapping": {
+    "0": "Negative",
+    "1": "Neutral",
+    "2": "Positive"
+  },
+  "no_new_test_or_attachment3_predictions_used_to_select": true,
+  "old_q2_test_already_seen_by_team": true,
+  "state_pool_untrained_excluded": true
+}

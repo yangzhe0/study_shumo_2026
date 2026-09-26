@@ -1,0 +1,198 @@
+{
+  "id": "14",
+  "main_modality": "Vision",
+  "aligned_50_key_window": "[14,19)",
+  "raw_text": "He is the co-founder of Rossen and Vettese Limited and the former Executive Director of Uniform Final Examination (UFE) courses at Toronto's York University.",
+  "text_tokens": [
+    {
+      "position": 14,
+      "token": "limited",
+      "token_id": 3132,
+      "word_id": 10,
+      "char_start": 43,
+      "char_end": 50,
+      "text": "Limited"
+    },
+    {
+      "position": 15,
+      "token": "and",
+      "token_id": 1998,
+      "word_id": 11,
+      "char_start": 51,
+      "char_end": 54,
+      "text": "and"
+    },
+    {
+      "position": 16,
+      "token": "the",
+      "token_id": 1996,
+      "word_id": 12,
+      "char_start": 55,
+      "char_end": 58,
+      "text": "the"
+    },
+    {
+      "position": 17,
+      "token": "former",
+      "token_id": 2280,
+      "word_id": 13,
+      "char_start": 59,
+      "char_end": 65,
+      "text": "former"
+    },
+    {
+      "position": 18,
+      "token": "executive",
+      "token_id": 3237,
+      "word_id": 14,
+      "char_start": 66,
+      "char_end": 75,
+      "text": "Executive"
+    }
+  ],
+  "text_fragment": "Limited and the former Executive",
+  "token_id_channels_match": true,
+  "effective_content_length": 35,
+  "sep_position": 36,
+  "padding_positions": [
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "text_truncated": false,
+  "feature_file": "/home/yz/数学建模比赛/题目/E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/14.pkl",
+  "video_file": "/home/yz/数学建模比赛/题目/E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/videos/14.mp4",
+  "feature_sha256": "5a07719d0610e979be9cc58f4137c951259048fe6ab9918cafd9e27d62f0b5dd",
+  "video_sha256": "8f1c4cb4b1c97b31cd065317faef41465cfcda403ef12d1defce4a5d23b8e18e",
+  "pkl_keys": [
+    "raw_text",
+    "audio",
+    "vision",
+    "id",
+    "text",
+    "text_bert"
+  ],
+  "av_diagnostics": {
+    "audio": {
+      "shape": [
+        50,
+        74
+      ],
+      "dtype": "float64",
+      "cls_zero": true,
+      "sep_zero": true,
+      "padding_all_zero": true,
+      "nonzero_content_rows": 35,
+      "wordpiece_duplicate_diagnostic": [
+        {
+          "left": 8,
+          "right": 9,
+          "same_as_preceding_row": true,
+          "both_zero": false
+        },
+        {
+          "left": 11,
+          "right": 12,
+          "same_as_preceding_row": true,
+          "both_zero": false
+        },
+        {
+          "left": 12,
+          "right": 13,
+          "same_as_preceding_row": true,
+          "both_zero": false
+        },
+        {
+          "left": 25,
+          "right": 26,
+          "same_as_preceding_row": true,
+          "both_zero": false
+        }
+      ]
+    },
+    "vision": {
+      "shape": [
+        50,
+        35
+      ],
+      "dtype": "float64",
+      "cls_zero": true,
+      "sep_zero": true,
+      "padding_all_zero": true,
+      "nonzero_content_rows": 35,
+      "wordpiece_duplicate_diagnostic": [
+        {
+          "left": 8,
+          "right": 9,
+          "same_as_preceding_row": true,
+          "both_zero": false
+        },
+        {
+          "left": 11,
+          "right": 12,
+          "same_as_preceding_row": true,
+          "both_zero": false
+        },
+        {
+          "left": 12,
+          "right": 13,
+          "same_as_preceding_row": true,
+          "both_zero": false
+        },
+        {
+          "left": 25,
+          "right": 26,
+          "same_as_preceding_row": true,
+          "both_zero": false
+        }
+      ]
+    }
+  },
+  "feature_row_to_token": "not_confirmed",
+  "token_to_audio_time": "not_confirmed",
+  "audio_time_to_video_pts": "not_confirmed",
+  "video_pts_readable": true,
+  "pts_checks": {
+    "video_frames": 308,
+    "video_pts_strictly_increasing": true,
+    "video_time_base": "1/15360",
+    "video_first_pts_seconds": 0.0,
+    "audio_first_pts_seconds": 0.0,
+    "audio_pts_max_discontinuity": 9.54648527340396e-07,
+    "reported_avg_frame_rate": "30/1",
+    "fps_used_to_map": false
+  },
+  "existing_asr_diagnostic": {
+    "text": "HE'S A COFOUNDER OF RAWSEN AND VITESTE LIMITED AND THE FORMER EXECUTIVE DIRECTOR OF UNIFORM FINAL EXAMINATION COURSES U F AT TORONO'S YORK UNIVERSITY",
+    "wer": 0.44,
+    "source": "existing attachment4 mapping_preflight.json; same video SHA256 rechecked",
+    "checks": {
+      "transcript_matches_speech": false,
+      "effective_human_speech": true,
+      "no_blocking_long_silence": true,
+      "language_correspondence_reliable": false,
+      "key_words_locatable": true,
+      "evidence_note": "Unprompted English ASR WER=0.440000; normalized key words=['LIMITED', 'AND', 'THE', 'FORMER', 'EXECUTIVE']; exact occurrence count=1. No human review of this Attachment4 sample."
+    },
+    "human_review_done": false
+  },
+  "semantic_anchor_available": true,
+  "semantic_anchor_scope": "text token offsets only; not verified A/V feature semantics",
+  "media_time_anchor_available": false,
+  "forced_alignment_run_this_audit": false,
+  "audio_start": null,
+  "audio_end": null,
+  "representative_frame_path": null,
+  "final_status": "unresolved",
+  "status_reason": "No traceable original A/V extractor, word/token interval map, or generation manifest for supplied pkl. Existing transcript-match gate failed and no new listening confirmation exists. Readable media PTS alone cannot identify the critical source interval."
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "q1-build-report/2.0",
+  "sample_count": 100,
+  "failed": 0,
+  "primary_quality_counts": {
+    "Q1": 23,
+    "Q0": 52,
+    "Q6": 6,
+    "Q3": 4,
+    "Q2": 12,
+    "Q4": 3
+  },
+  "quality_flags_are_model_candidates": true,
+  "manual_review_count": 0,
+  "time_windows": 1627,
+  "max_windows": 59,
+  "total_official_words": 1932,
+  "aligned_official_words": 1395,
+  "total_duration_sec": 787.4980179999997,
+  "source_hashes_verified": 100,
+  "samples_with_no_face": 10,
+  "padded_shapes": {
+    "sample_id": [
+      100
+    ],
+    "valid_length": [
+      100
+    ],
+    "official_label": [
+      100
+    ],
+    "text_feature": [
+      100,
+      59,
+      768
+    ],
+    "audio_feature": [
+      100,
+      59,
+      25
+    ],
+    "vision_feature": [
+      100,
+      59,
+      1404
+    ],
+    "text_mask": [
+      100,
+      59
+    ],
+    "audio_mask": [
+      100,
+      59
+    ],
+    "vision_mask": [
+      100,
+      59
+    ],
+    "time_mask": [
+      100,
+      59
+    ],
+    "time_index_us": [
+      100,
+      59,
+      2
+    ],
+    "audio_observed_feature": [
+      100,
+      59,
+      25
+    ],
+    "audio_observed_mask": [
+      100,
+      59
+    ]
+  },
+  "config": {
+    "schema_version": "q1-config/2.0",
+    "window_sec": 0.5,
+    "time_unit": "integer_microseconds",
+    "presentation_policy": "honor_edit_list",
+    "official_text_policy": "immutable; ASR diagnostics only",
+    "threshold_status": "engineering_defaults_not_human_calibrated",
+    "quality": {
+      "min_speech_sec": 0.12,
+      "language_confident": 0.8,
+      "english_candidate": 0.5,
+      "asr_mean_word_probability": 0.6,
+      "asr_low_word_probability": 0.35,
+      "asr_avg_logprob_min": -1.0,
+      "asr_compression_ratio_max": 2.4,
+      "clip_fraction_max": 0.05,
+      "official_match_normal": 0.8,
+      "official_match_mismatch": 0.5,
+      "extra_word_fraction": 0.15,
+      "min_extra_words": 2
+    },
+    "alignment": {
+      "min_word_probability": 0.5,
+      "min_contiguous_matched_units": 2,
+      "min_vad_overlap_fraction": 0.1,
+      "ctc_comparison_tolerance_sec": 0.25
+    },
+    "vision": {
+      "sampling": "all_native_decoded_frames_with_original_PTS",
+      "feature": "468_landmarks_centered_and_scaled_per_frame",
+      "blur_laplacian_variance_min": 4.0,
+      "brightness_min": 8.0,
+      "brightness_max": 247.0,
+      "quality_proxy_resolution": [
+        160,
+        90
+      ],
+      "threshold_status": "global_frame_proxies_not_calibrated_face_occlusion_detection"
+    }
+  },
+  "code_sha256": "89e1fb544fa252ed5603ec4185afc2ca5d22efb29f7cf17295152088491c615a",
+  "inputs_sha256": {
+    "asr_audit.json": "c6a157916ac83b4792a790561b6864e545324a4322502458de323c4509f6515c",
+    "media_audit.json": "3280e31f077e8854f9b242f422905cdd13a3ef8a012f5dd8be21cd25b7513bef",
+    "inventory_100.csv": "47ce4480c2fe1f9e95c988919d3523df13a532c8cbadf7e7af807c6a0c9ada04"
+  }
+}

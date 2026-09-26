@@ -1,0 +1,291 @@
+{
+  "signature": {
+    "sample_id": "-mJ2ud6oKI8$_$8",
+    "audio_sha256": "d04de227674e3f6969d1ec37f742670adad9c8d5c4378bf7a68d78e99646eabb",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_c18b255f41fc",
+  "started_at": "2026-09-25T14:15:57.752897+00:00",
+  "input_samples": 66742,
+  "transformed_samples": 74742,
+  "transformed_pcm_sha256": "c36647cab57c5450637ef20bb31fc647f00ca4dd30aff211b261b7a78d7e4955",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " We",
+      "start": 0.98,
+      "end": 1.38,
+      "probability": 0.5656716227531433
+    },
+    {
+      "word": " want",
+      "start": 1.38,
+      "end": 1.52,
+      "probability": 0.8768255114555359
+    },
+    {
+      "word": " to",
+      "start": 1.52,
+      "end": 1.62,
+      "probability": 0.9855900406837463
+    },
+    {
+      "word": " evaluate",
+      "start": 1.62,
+      "end": 2.0,
+      "probability": 0.9974713325500488
+    },
+    {
+      "word": " them,",
+      "start": 2.0,
+      "end": 2.3,
+      "probability": 0.9791592359542847
+    },
+    {
+      "word": " you",
+      "start": 2.52,
+      "end": 2.54,
+      "probability": 0.6516419053077698
+    },
+    {
+      "word": " know",
+      "start": 2.54,
+      "end": 2.62,
+      "probability": 0.9947845339775085
+    },
+    {
+      "word": " give",
+      "start": 2.62,
+      "end": 2.76,
+      "probability": 0.3239891231060028
+    },
+    {
+      "word": " them",
+      "start": 2.76,
+      "end": 2.88,
+      "probability": 0.9686269760131836
+    },
+    {
+      "word": " a",
+      "start": 2.88,
+      "end": 2.96,
+      "probability": 0.9638659358024597
+    },
+    {
+      "word": " full",
+      "start": 2.96,
+      "end": 3.22,
+      "probability": 0.8009113073348999
+    },
+    {
+      "word": " thorough",
+      "start": 3.22,
+      "end": 3.62,
+      "probability": 0.9582089781761169
+    },
+    {
+      "word": " evaluation",
+      "start": 3.62,
+      "end": 4.1,
+      "probability": 0.9904174208641052
+    },
+    {
+      "word": " to",
+      "start": 4.1,
+      "end": 4.46,
+      "probability": 0.8254197239875793
+    },
+    {
+      "word": " find.",
+      "start": 4.46,
+      "end": 4.64,
+      "probability": 0.9615728855133057
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.98,
+      "end": 4.64,
+      "text": " We want to evaluate them, you know give them a full thorough evaluation to find.",
+      "avg_logprob": -0.36494006365537646,
+      "compression_ratio": 1.0810810810810811,
+      "no_speech_prob": 0.3129751682281494,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " We",
+          "start": 0.98,
+          "end": 1.38,
+          "probability": 0.5656716227531433
+        },
+        {
+          "word": " want",
+          "start": 1.38,
+          "end": 1.52,
+          "probability": 0.8768255114555359
+        },
+        {
+          "word": " to",
+          "start": 1.52,
+          "end": 1.62,
+          "probability": 0.9855900406837463
+        },
+        {
+          "word": " evaluate",
+          "start": 1.62,
+          "end": 2.0,
+          "probability": 0.9974713325500488
+        },
+        {
+          "word": " them,",
+          "start": 2.0,
+          "end": 2.3,
+          "probability": 0.9791592359542847
+        },
+        {
+          "word": " you",
+          "start": 2.52,
+          "end": 2.54,
+          "probability": 0.6516419053077698
+        },
+        {
+          "word": " know",
+          "start": 2.54,
+          "end": 2.62,
+          "probability": 0.9947845339775085
+        },
+        {
+          "word": " give",
+          "start": 2.62,
+          "end": 2.76,
+          "probability": 0.3239891231060028
+        },
+        {
+          "word": " them",
+          "start": 2.76,
+          "end": 2.88,
+          "probability": 0.9686269760131836
+        },
+        {
+          "word": " a",
+          "start": 2.88,
+          "end": 2.96,
+          "probability": 0.9638659358024597
+        },
+        {
+          "word": " full",
+          "start": 2.96,
+          "end": 3.22,
+          "probability": 0.8009113073348999
+        },
+        {
+          "word": " thorough",
+          "start": 3.22,
+          "end": 3.62,
+          "probability": 0.9582089781761169
+        },
+        {
+          "word": " evaluation",
+          "start": 3.62,
+          "end": 4.1,
+          "probability": 0.9904174208641052
+        },
+        {
+          "word": " to",
+          "start": 4.1,
+          "end": 4.46,
+          "probability": 0.8254197239875793
+        },
+        {
+          "word": " find.",
+          "start": 4.46,
+          "end": 4.64,
+          "probability": 0.9615728855133057
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 15,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.0810810810810811
+  },
+  "text": "We want to evaluate them, you know give them a full thorough evaluation to find.",
+  "language_probability": 0.9555348753929138,
+  "vad_intervals": [
+    {
+      "start": 20512,
+      "end": 74742
+    }
+  ],
+  "speech_sec": 3.389375,
+  "elapsed_sec": 1.98059,
+  "completed_at": "2026-09-25T14:15:59.733506+00:00"
+}

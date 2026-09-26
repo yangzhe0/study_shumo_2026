@@ -1,0 +1,6 @@
+{
+  "sample_count": 1,
+  "status": "completed",
+  "source_sha256": "eff8cfefba2425155f2b72656829b34b23be8bfe1dcbece384154f56818aa26d",
+  "purpose": "new-decoding entry-point smoke test; not a replacement for locked ASR"
+}

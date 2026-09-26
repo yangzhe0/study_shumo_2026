@@ -1,0 +1,32 @@
+{
+  "data": "../题目/E题数据/附件2-数据集特征文件/aligned_50.pkl",
+  "output": "EXTERNAL_NEW_OUTPUT_REQUIRED",
+  "seeds": [
+    42
+  ],
+  "models": [
+    "M3"
+  ],
+  "batch_size": 32,
+  "epochs": 50,
+  "patience": 8,
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "lambda_reg": 1.0,
+  "gradient_clip": 1.0,
+  "projection_dim": 128,
+  "gru_hidden_per_direction": 64,
+  "dropout": 0.2,
+  "router_hidden": 64,
+  "m2_shared_bottleneck": 48,
+  "m3_expert_bottleneck": 16,
+  "threads": 4,
+  "class_weights": [
+    1.1251723139732,
+    1.350631855766565,
+    0.7468812202232288
+  ],
+  "class_weight_alpha": 0.75,
+  "classification_loss": "weighted CrossEntropyLoss, reduction=mean",
+  "class_weight_source": "attachment2 train classification_labels only"
+}

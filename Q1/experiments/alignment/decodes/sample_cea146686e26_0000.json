@@ -1,0 +1,575 @@
+{
+  "signature": {
+    "sample_id": "-dxfTGcXJoc$_$1",
+    "audio_sha256": "56035419f16a506c9ef0edd2c5f8c3edee35eb05a5991d9da5304c375121a407",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_cea146686e26",
+  "started_at": "2026-09-25T14:14:13.136694+00:00",
+  "input_samples": 256290,
+  "transformed_samples": 256290,
+  "transformed_pcm_sha256": "35b3d49bef4df92314ad7b5881a1e295b692bccf5e03b362e85eaa62e03a0ca8",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " For",
+      "start": 0.0,
+      "end": 0.58,
+      "probability": 0.6344361305236816
+    },
+    {
+      "word": " the",
+      "start": 0.58,
+      "end": 0.74,
+      "probability": 0.9956361651420593
+    },
+    {
+      "word": " 10th",
+      "start": 0.74,
+      "end": 1.08,
+      "probability": 0.946958065032959
+    },
+    {
+      "word": " straight",
+      "start": 1.08,
+      "end": 1.32,
+      "probability": 0.8931373953819275
+    },
+    {
+      "word": " year,",
+      "start": 1.32,
+      "end": 1.72,
+      "probability": 0.962935209274292
+    },
+    {
+      "word": " some",
+      "start": 2.12,
+      "end": 2.42,
+      "probability": 0.9309757351875305
+    },
+    {
+      "word": " of",
+      "start": 2.42,
+      "end": 2.72,
+      "probability": 0.9969193935394287
+    },
+    {
+      "word": " Kentucky's",
+      "start": 2.72,
+      "end": 3.28,
+      "probability": 0.9902671873569489
+    },
+    {
+      "word": " best",
+      "start": 3.28,
+      "end": 3.62,
+      "probability": 0.9888709187507629
+    },
+    {
+      "word": " and",
+      "start": 3.62,
+      "end": 3.96,
+      "probability": 0.9795915484428406
+    },
+    {
+      "word": " most",
+      "start": 3.96,
+      "end": 4.28,
+      "probability": 0.9981843829154968
+    },
+    {
+      "word": " innovative",
+      "start": 4.28,
+      "end": 4.74,
+      "probability": 0.9087144136428833
+    },
+    {
+      "word": " biotech",
+      "start": 4.74,
+      "end": 5.5,
+      "probability": 0.9426020979881287
+    },
+    {
+      "word": " companies",
+      "start": 5.5,
+      "end": 5.9,
+      "probability": 0.9859930276870728
+    },
+    {
+      "word": " and",
+      "start": 5.9,
+      "end": 6.12,
+      "probability": 0.9930260181427002
+    },
+    {
+      "word": " technologies",
+      "start": 6.12,
+      "end": 6.82,
+      "probability": 0.9895628094673157
+    },
+    {
+      "word": " were",
+      "start": 6.82,
+      "end": 7.42,
+      "probability": 0.9868130087852478
+    },
+    {
+      "word": " on",
+      "start": 7.42,
+      "end": 7.74,
+      "probability": 0.9978294968605042
+    },
+    {
+      "word": " display",
+      "start": 7.74,
+      "end": 8.3,
+      "probability": 0.999261200428009
+    },
+    {
+      "word": " at",
+      "start": 8.3,
+      "end": 8.7,
+      "probability": 0.9880164861679077
+    },
+    {
+      "word": " the",
+      "start": 8.7,
+      "end": 8.88,
+      "probability": 0.9908472299575806
+    },
+    {
+      "word": " annual",
+      "start": 8.88,
+      "end": 9.34,
+      "probability": 0.6697167158126831
+    },
+    {
+      "word": " bio",
+      "start": 9.34,
+      "end": 9.78,
+      "probability": 0.25026822090148926
+    },
+    {
+      "word": "-international",
+      "start": 9.78,
+      "end": 10.74,
+      "probability": 0.906103253364563
+    },
+    {
+      "word": " convention",
+      "start": 10.74,
+      "end": 11.24,
+      "probability": 0.9734869599342346
+    },
+    {
+      "word": " which",
+      "start": 11.24,
+      "end": 12.02,
+      "probability": 0.1565639078617096
+    },
+    {
+      "word": " I",
+      "start": 12.02,
+      "end": 12.34,
+      "probability": 0.9412668943405151
+    },
+    {
+      "word": " and",
+      "start": 12.34,
+      "end": 12.68,
+      "probability": 0.9709032773971558
+    },
+    {
+      "word": " other",
+      "start": 12.68,
+      "end": 12.9,
+      "probability": 0.9962648749351501
+    },
+    {
+      "word": " state",
+      "start": 12.9,
+      "end": 13.16,
+      "probability": 0.9124031662940979
+    },
+    {
+      "word": " officials",
+      "start": 13.16,
+      "end": 13.58,
+      "probability": 0.9917795062065125
+    },
+    {
+      "word": " attended",
+      "start": 13.58,
+      "end": 14.02,
+      "probability": 0.9637834429740906
+    },
+    {
+      "word": " this",
+      "start": 14.02,
+      "end": 14.34,
+      "probability": 0.9945245981216431
+    },
+    {
+      "word": " week",
+      "start": 14.34,
+      "end": 14.56,
+      "probability": 0.9940703511238098
+    },
+    {
+      "word": " in",
+      "start": 14.56,
+      "end": 14.9,
+      "probability": 0.9889912605285645
+    },
+    {
+      "word": " Chicago.",
+      "start": 14.9,
+      "end": 15.24,
+      "probability": 0.9981983304023743
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.9,
+      "text": " For the 10th straight year, some of Kentucky's best and most innovative biotech companies",
+      "avg_logprob": -0.23658436651413256,
+      "compression_ratio": 1.4024390243902438,
+      "no_speech_prob": 0.009409915655851364,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " For",
+          "start": 0.0,
+          "end": 0.58,
+          "probability": 0.6344361305236816
+        },
+        {
+          "word": " the",
+          "start": 0.58,
+          "end": 0.74,
+          "probability": 0.9956361651420593
+        },
+        {
+          "word": " 10th",
+          "start": 0.74,
+          "end": 1.08,
+          "probability": 0.946958065032959
+        },
+        {
+          "word": " straight",
+          "start": 1.08,
+          "end": 1.32,
+          "probability": 0.8931373953819275
+        },
+        {
+          "word": " year,",
+          "start": 1.32,
+          "end": 1.72,
+          "probability": 0.962935209274292
+        },
+        {
+          "word": " some",
+          "start": 2.12,
+          "end": 2.42,
+          "probability": 0.9309757351875305
+        },
+        {
+          "word": " of",
+          "start": 2.42,
+          "end": 2.72,
+          "probability": 0.9969193935394287
+        },
+        {
+          "word": " Kentucky's",
+          "start": 2.72,
+          "end": 3.28,
+          "probability": 0.9902671873569489
+        },
+        {
+          "word": " best",
+          "start": 3.28,
+          "end": 3.62,
+          "probability": 0.9888709187507629
+        },
+        {
+          "word": " and",
+          "start": 3.62,
+          "end": 3.96,
+          "probability": 0.9795915484428406
+        },
+        {
+          "word": " most",
+          "start": 3.96,
+          "end": 4.28,
+          "probability": 0.9981843829154968
+        },
+        {
+          "word": " innovative",
+          "start": 4.28,
+          "end": 4.74,
+          "probability": 0.9087144136428833
+        },
+        {
+          "word": " biotech",
+          "start": 4.74,
+          "end": 5.5,
+          "probability": 0.9426020979881287
+        },
+        {
+          "word": " companies",
+          "start": 5.5,
+          "end": 5.9,
+          "probability": 0.9859930276870728
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.9,
+      "end": 12.9,
+      "text": " and technologies were on display at the annual bio-international convention which I and other",
+      "avg_logprob": -0.23658436651413256,
+      "compression_ratio": 1.4024390243902438,
+      "no_speech_prob": 0.009409915655851364,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " and",
+          "start": 5.9,
+          "end": 6.12,
+          "probability": 0.9930260181427002
+        },
+        {
+          "word": " technologies",
+          "start": 6.12,
+          "end": 6.82,
+          "probability": 0.9895628094673157
+        },
+        {
+          "word": " were",
+          "start": 6.82,
+          "end": 7.42,
+          "probability": 0.9868130087852478
+        },
+        {
+          "word": " on",
+          "start": 7.42,
+          "end": 7.74,
+          "probability": 0.9978294968605042
+        },
+        {
+          "word": " display",
+          "start": 7.74,
+          "end": 8.3,
+          "probability": 0.999261200428009
+        },
+        {
+          "word": " at",
+          "start": 8.3,
+          "end": 8.7,
+          "probability": 0.9880164861679077
+        },
+        {
+          "word": " the",
+          "start": 8.7,
+          "end": 8.88,
+          "probability": 0.9908472299575806
+        },
+        {
+          "word": " annual",
+          "start": 8.88,
+          "end": 9.34,
+          "probability": 0.6697167158126831
+        },
+        {
+          "word": " bio",
+          "start": 9.34,
+          "end": 9.78,
+          "probability": 0.25026822090148926
+        },
+        {
+          "word": "-international",
+          "start": 9.78,
+          "end": 10.74,
+          "probability": 0.906103253364563
+        },
+        {
+          "word": " convention",
+          "start": 10.74,
+          "end": 11.24,
+          "probability": 0.9734869599342346
+        },
+        {
+          "word": " which",
+          "start": 11.24,
+          "end": 12.02,
+          "probability": 0.1565639078617096
+        },
+        {
+          "word": " I",
+          "start": 12.02,
+          "end": 12.34,
+          "probability": 0.9412668943405151
+        },
+        {
+          "word": " and",
+          "start": 12.34,
+          "end": 12.68,
+          "probability": 0.9709032773971558
+        },
+        {
+          "word": " other",
+          "start": 12.68,
+          "end": 12.9,
+          "probability": 0.9962648749351501
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 12.9,
+      "end": 15.24,
+      "text": " state officials attended this week in Chicago.",
+      "avg_logprob": -0.23658436651413256,
+      "compression_ratio": 1.4024390243902438,
+      "no_speech_prob": 0.009409915655851364,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " state",
+          "start": 12.9,
+          "end": 13.16,
+          "probability": 0.9124031662940979
+        },
+        {
+          "word": " officials",
+          "start": 13.16,
+          "end": 13.58,
+          "probability": 0.9917795062065125
+        },
+        {
+          "word": " attended",
+          "start": 13.58,
+          "end": 14.02,
+          "probability": 0.9637834429740906
+        },
+        {
+          "word": " this",
+          "start": 14.02,
+          "end": 14.34,
+          "probability": 0.9945245981216431
+        },
+        {
+          "word": " week",
+          "start": 14.34,
+          "end": 14.56,
+          "probability": 0.9940703511238098
+        },
+        {
+          "word": " in",
+          "start": 14.56,
+          "end": 14.9,
+          "probability": 0.9889912605285645
+        },
+        {
+          "word": " Chicago.",
+          "start": 14.9,
+          "end": 15.24,
+          "probability": 0.9981983304023743
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 36,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.4024390243902438
+  },
+  "text": "For the 10th straight year, some of Kentucky's best and most innovative biotech companies and technologies were on display at the annual bio-international convention which I and other state officials attended this week in Chicago.",
+  "language_probability": 0.9996650218963623,
+  "vad_intervals": [
+    {
+      "start": 8224,
+      "end": 29664
+    },
+    {
+      "start": 34336,
+      "end": 182240
+    },
+    {
+      "start": 189472,
+      "end": 248800
+    }
+  ],
+  "speech_sec": 14.292,
+  "elapsed_sec": 1.86296,
+  "completed_at": "2026-09-25T14:14:14.998716+00:00"
+}

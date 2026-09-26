@@ -1,0 +1,391 @@
+{
+  "signature": {
+    "sample_id": "-wMB_hJL-3o$_$7",
+    "audio_sha256": "f036fdefbc5f85898450f5c027788c1a40bd31015570b044fe227a157f528e5c",
+    "shift_sec": 1.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_635e21a80b69",
+  "started_at": "2026-09-25T14:16:53.189389+00:00",
+  "input_samples": 95609,
+  "transformed_samples": 111609,
+  "transformed_pcm_sha256": "3d64425541b9429eae53fbe98904c7d46351afa42ef570747734764bf471d62f",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " So,",
+      "start": 1.4399999999999997,
+      "end": 1.78,
+      "probability": 0.8460792899131775
+    },
+    {
+      "word": " if",
+      "start": 2.04,
+      "end": 2.18,
+      "probability": 0.993733823299408
+    },
+    {
+      "word": " you",
+      "start": 2.18,
+      "end": 2.28,
+      "probability": 0.9972767233848572
+    },
+    {
+      "word": " have",
+      "start": 2.28,
+      "end": 2.42,
+      "probability": 0.9893025755882263
+    },
+    {
+      "word": " a",
+      "start": 2.42,
+      "end": 2.54,
+      "probability": 0.985527515411377
+    },
+    {
+      "word": " loved",
+      "start": 2.54,
+      "end": 2.7,
+      "probability": 0.9865403771400452
+    },
+    {
+      "word": " one",
+      "start": 2.7,
+      "end": 2.94,
+      "probability": 0.9939238429069519
+    },
+    {
+      "word": " who",
+      "start": 2.94,
+      "end": 3.12,
+      "probability": 0.9776084423065186
+    },
+    {
+      "word": " is",
+      "start": 3.12,
+      "end": 3.26,
+      "probability": 0.6058909296989441
+    },
+    {
+      "word": " depressed",
+      "start": 3.26,
+      "end": 3.64,
+      "probability": 0.996648371219635
+    },
+    {
+      "word": " those",
+      "start": 3.64,
+      "end": 4.38,
+      "probability": 0.06745966523885727
+    },
+    {
+      "word": " are",
+      "start": 4.38,
+      "end": 4.52,
+      "probability": 0.9931347370147705
+    },
+    {
+      "word": " some",
+      "start": 4.52,
+      "end": 4.7,
+      "probability": 0.9888911247253418
+    },
+    {
+      "word": " of",
+      "start": 4.7,
+      "end": 4.82,
+      "probability": 0.9849892854690552
+    },
+    {
+      "word": " the",
+      "start": 4.82,
+      "end": 4.92,
+      "probability": 0.9976398944854736
+    },
+    {
+      "word": " things",
+      "start": 4.92,
+      "end": 5.12,
+      "probability": 0.9946421384811401
+    },
+    {
+      "word": " that",
+      "start": 5.12,
+      "end": 5.32,
+      "probability": 0.8671555519104004
+    },
+    {
+      "word": " you",
+      "start": 5.32,
+      "end": 5.48,
+      "probability": 0.3955003619194031
+    },
+    {
+      "word": " should",
+      "start": 5.48,
+      "end": 5.64,
+      "probability": 0.9956243634223938
+    },
+    {
+      "word": " think",
+      "start": 5.64,
+      "end": 5.84,
+      "probability": 0.9972620010375977
+    },
+    {
+      "word": " about",
+      "start": 5.84,
+      "end": 6.06,
+      "probability": 0.9967634677886963
+    },
+    {
+      "word": " doing.",
+      "start": 6.06,
+      "end": 6.36,
+      "probability": 0.996364951133728
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.4399999999999997,
+      "end": 5.32,
+      "text": " So, if you have a loved one who is depressed those are some of the things that",
+      "avg_logprob": -0.23756971819834274,
+      "compression_ratio": 1.0684931506849316,
+      "no_speech_prob": 0.049179792404174805,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " So,",
+          "start": 1.4399999999999997,
+          "end": 1.78,
+          "probability": 0.8460792899131775
+        },
+        {
+          "word": " if",
+          "start": 2.04,
+          "end": 2.18,
+          "probability": 0.993733823299408
+        },
+        {
+          "word": " you",
+          "start": 2.18,
+          "end": 2.28,
+          "probability": 0.9972767233848572
+        },
+        {
+          "word": " have",
+          "start": 2.28,
+          "end": 2.42,
+          "probability": 0.9893025755882263
+        },
+        {
+          "word": " a",
+          "start": 2.42,
+          "end": 2.54,
+          "probability": 0.985527515411377
+        },
+        {
+          "word": " loved",
+          "start": 2.54,
+          "end": 2.7,
+          "probability": 0.9865403771400452
+        },
+        {
+          "word": " one",
+          "start": 2.7,
+          "end": 2.94,
+          "probability": 0.9939238429069519
+        },
+        {
+          "word": " who",
+          "start": 2.94,
+          "end": 3.12,
+          "probability": 0.9776084423065186
+        },
+        {
+          "word": " is",
+          "start": 3.12,
+          "end": 3.26,
+          "probability": 0.6058909296989441
+        },
+        {
+          "word": " depressed",
+          "start": 3.26,
+          "end": 3.64,
+          "probability": 0.996648371219635
+        },
+        {
+          "word": " those",
+          "start": 3.64,
+          "end": 4.38,
+          "probability": 0.06745966523885727
+        },
+        {
+          "word": " are",
+          "start": 4.38,
+          "end": 4.52,
+          "probability": 0.9931347370147705
+        },
+        {
+          "word": " some",
+          "start": 4.52,
+          "end": 4.7,
+          "probability": 0.9888911247253418
+        },
+        {
+          "word": " of",
+          "start": 4.7,
+          "end": 4.82,
+          "probability": 0.9849892854690552
+        },
+        {
+          "word": " the",
+          "start": 4.82,
+          "end": 4.92,
+          "probability": 0.9976398944854736
+        },
+        {
+          "word": " things",
+          "start": 4.92,
+          "end": 5.12,
+          "probability": 0.9946421384811401
+        },
+        {
+          "word": " that",
+          "start": 5.12,
+          "end": 5.32,
+          "probability": 0.8671555519104004
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.32,
+      "end": 6.36,
+      "text": " you should think about doing.",
+      "avg_logprob": -0.4652722676595052,
+      "compression_ratio": 0.7837837837837838,
+      "no_speech_prob": 0.01760788820683956,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " you",
+          "start": 5.32,
+          "end": 5.48,
+          "probability": 0.3955003619194031
+        },
+        {
+          "word": " should",
+          "start": 5.48,
+          "end": 5.64,
+          "probability": 0.9956243634223938
+        },
+        {
+          "word": " think",
+          "start": 5.64,
+          "end": 5.84,
+          "probability": 0.9972620010375977
+        },
+        {
+          "word": " about",
+          "start": 5.84,
+          "end": 6.06,
+          "probability": 0.9967634677886963
+        },
+        {
+          "word": " doing.",
+          "start": 6.06,
+          "end": 6.36,
+          "probability": 0.996364951133728
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 22,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.0684931506849316
+  },
+  "text": "So, if you have a loved one who is depressed those are some of the things that you should think about doing.",
+  "language_probability": 0.9930709004402161,
+  "vad_intervals": [
+    {
+      "start": 25632,
+      "end": 64480
+    },
+    {
+      "start": 68128,
+      "end": 104928
+    }
+  ],
+  "speech_sec": 4.728,
+  "elapsed_sec": 2.76522,
+  "completed_at": "2026-09-25T14:16:55.954778+00:00"
+}

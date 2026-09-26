@@ -1,0 +1,375 @@
+{
+  "signature": {
+    "sample_id": "-qDkUB0GgYY$_$6",
+    "audio_sha256": "fe863bf3131c4c516c49a652474d7971ab12588208885d5a555e597bdcd45513",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_efcda9457dbc",
+  "started_at": "2026-09-25T14:18:01.085908+00:00",
+  "input_samples": 73824,
+  "transformed_samples": 81824,
+  "transformed_pcm_sha256": "bed606ca76ab75ad33e792fd050fc9b938e70675440e418f67ed3372476ac520",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " So",
+      "start": 0.0,
+      "end": 0.64,
+      "probability": 0.18972407281398773
+    },
+    {
+      "word": " with",
+      "start": 0.64,
+      "end": 0.74,
+      "probability": 0.8122202754020691
+    },
+    {
+      "word": " us,",
+      "start": 0.74,
+      "end": 0.9,
+      "probability": 0.990929901599884
+    },
+    {
+      "word": " we",
+      "start": 0.9,
+      "end": 1.08,
+      "probability": 0.9937084913253784
+    },
+    {
+      "word": " always",
+      "start": 1.08,
+      "end": 1.26,
+      "probability": 0.9936057329177856
+    },
+    {
+      "word": " love",
+      "start": 1.26,
+      "end": 1.58,
+      "probability": 0.9835270047187805
+    },
+    {
+      "word": " to",
+      "start": 1.58,
+      "end": 1.74,
+      "probability": 0.9946858882904053
+    },
+    {
+      "word": " hear",
+      "start": 1.74,
+      "end": 1.88,
+      "probability": 0.9938779473304749
+    },
+    {
+      "word": " what",
+      "start": 1.88,
+      "end": 2.02,
+      "probability": 0.9952613711357117
+    },
+    {
+      "word": " you",
+      "start": 2.02,
+      "end": 2.14,
+      "probability": 0.9978618025779724
+    },
+    {
+      "word": " have",
+      "start": 2.14,
+      "end": 2.26,
+      "probability": 0.9238300919532776
+    },
+    {
+      "word": " to",
+      "start": 2.26,
+      "end": 2.38,
+      "probability": 0.9822173714637756
+    },
+    {
+      "word": " say",
+      "start": 2.38,
+      "end": 2.64,
+      "probability": 0.9986265897750854
+    },
+    {
+      "word": " and",
+      "start": 2.64,
+      "end": 3.14,
+      "probability": 0.7490043640136719
+    },
+    {
+      "word": " like",
+      "start": 3.14,
+      "end": 3.34,
+      "probability": 0.9496039748191833
+    },
+    {
+      "word": " and",
+      "start": 3.34,
+      "end": 3.48,
+      "probability": 0.9809755086898804
+    },
+    {
+      "word": " share",
+      "start": 3.48,
+      "end": 3.64,
+      "probability": 0.9578632116317749
+    },
+    {
+      "word": " this",
+      "start": 3.64,
+      "end": 3.8,
+      "probability": 0.9666991233825684
+    },
+    {
+      "word": " video",
+      "start": 3.8,
+      "end": 3.98,
+      "probability": 0.9958252906799316
+    },
+    {
+      "word": " as",
+      "start": 3.98,
+      "end": 4.22,
+      "probability": 0.9849132895469666
+    },
+    {
+      "word": " well",
+      "start": 4.22,
+      "end": 4.4,
+      "probability": 0.9953672885894775
+    },
+    {
+      "word": " and",
+      "start": 4.4,
+      "end": 4.96,
+      "probability": 0.31841418147087097
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.96,
+      "text": " So with us, we always love to hear what you have to say and like and share this video as well and",
+      "avg_logprob": -0.2536090807272838,
+      "compression_ratio": 1.1975308641975309,
+      "no_speech_prob": 0.22889229655265808,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " So",
+          "start": 0.0,
+          "end": 0.64,
+          "probability": 0.18972407281398773
+        },
+        {
+          "word": " with",
+          "start": 0.64,
+          "end": 0.74,
+          "probability": 0.8122202754020691
+        },
+        {
+          "word": " us,",
+          "start": 0.74,
+          "end": 0.9,
+          "probability": 0.990929901599884
+        },
+        {
+          "word": " we",
+          "start": 0.9,
+          "end": 1.08,
+          "probability": 0.9937084913253784
+        },
+        {
+          "word": " always",
+          "start": 1.08,
+          "end": 1.26,
+          "probability": 0.9936057329177856
+        },
+        {
+          "word": " love",
+          "start": 1.26,
+          "end": 1.58,
+          "probability": 0.9835270047187805
+        },
+        {
+          "word": " to",
+          "start": 1.58,
+          "end": 1.74,
+          "probability": 0.9946858882904053
+        },
+        {
+          "word": " hear",
+          "start": 1.74,
+          "end": 1.88,
+          "probability": 0.9938779473304749
+        },
+        {
+          "word": " what",
+          "start": 1.88,
+          "end": 2.02,
+          "probability": 0.9952613711357117
+        },
+        {
+          "word": " you",
+          "start": 2.02,
+          "end": 2.14,
+          "probability": 0.9978618025779724
+        },
+        {
+          "word": " have",
+          "start": 2.14,
+          "end": 2.26,
+          "probability": 0.9238300919532776
+        },
+        {
+          "word": " to",
+          "start": 2.26,
+          "end": 2.38,
+          "probability": 0.9822173714637756
+        },
+        {
+          "word": " say",
+          "start": 2.38,
+          "end": 2.64,
+          "probability": 0.9986265897750854
+        },
+        {
+          "word": " and",
+          "start": 2.64,
+          "end": 3.14,
+          "probability": 0.7490043640136719
+        },
+        {
+          "word": " like",
+          "start": 3.14,
+          "end": 3.34,
+          "probability": 0.9496039748191833
+        },
+        {
+          "word": " and",
+          "start": 3.34,
+          "end": 3.48,
+          "probability": 0.9809755086898804
+        },
+        {
+          "word": " share",
+          "start": 3.48,
+          "end": 3.64,
+          "probability": 0.9578632116317749
+        },
+        {
+          "word": " this",
+          "start": 3.64,
+          "end": 3.8,
+          "probability": 0.9666991233825684
+        },
+        {
+          "word": " video",
+          "start": 3.8,
+          "end": 3.98,
+          "probability": 0.9958252906799316
+        },
+        {
+          "word": " as",
+          "start": 3.98,
+          "end": 4.22,
+          "probability": 0.9849132895469666
+        },
+        {
+          "word": " well",
+          "start": 4.22,
+          "end": 4.4,
+          "probability": 0.9953672885894775
+        },
+        {
+          "word": " and",
+          "start": 4.4,
+          "end": 4.96,
+          "probability": 0.31841418147087097
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 22,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.1975308641975309
+  },
+  "text": "So with us, we always love to hear what you have to say and like and share this video as well and",
+  "language_probability": 0.9845722913742065,
+  "vad_intervals": [
+    {
+      "start": 8736,
+      "end": 81824
+    }
+  ],
+  "speech_sec": 4.568,
+  "elapsed_sec": 2.05728,
+  "completed_at": "2026-09-25T14:18:03.143110+00:00"
+}

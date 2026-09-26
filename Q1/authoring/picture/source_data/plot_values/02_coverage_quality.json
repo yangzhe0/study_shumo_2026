@@ -1,0 +1,31 @@
+{
+  "figure": "02_coverage_quality",
+  "sources": [
+    "results/statistics.json"
+  ],
+  "note": "Q codes retain the original automatic quality taxonomy; they are not manual ground truth.",
+  "values": {
+    "denominator": 1627,
+    "modalities": [
+      "text",
+      "audio",
+      "vision",
+      "audio_observed"
+    ],
+    "valid": [
+      1017,
+      1477,
+      1431,
+      1601
+    ],
+    "quality": {
+      "Q0": 52,
+      "Q1": 23,
+      "Q2": 12,
+      "Q3": 4,
+      "Q4": 3,
+      "Q5": 0,
+      "Q6": 6
+    }
+  }
+}

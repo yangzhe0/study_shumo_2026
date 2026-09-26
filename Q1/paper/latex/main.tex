@@ -1,0 +1,53 @@
+% !TEX program = xelatex
+\documentclass[bwprint,fontset=fandol]{gmcmthesis}
+\newif\ifSubmissionLayout
+\SubmissionLayoutfalse
+\usepackage{microtype}
+\usepackage{bookmark}
+\usepackage{placeins}
+\usepackage{needspace}
+\usepackage{etoolbox}
+\usepackage{xurl}
+\pdfstringdefDisableCommands{\def\thinskip{}\def\quad{ }}
+\hypersetup{hidelinks,pdftitle={问题1 多模态情感特征提取与时序对齐},pdfauthor={},pdfsubject={100条样本的自动文本异常检测与人脸有效帧掩码}}
+\setmonofont{texgyrecursor-regular.otf}[BoldFont=texgyrecursor-bold.otf,ItalicFont=texgyrecursor-italic.otf,BoldItalicFont=texgyrecursor-bolditalic.otf,Scale=0.88]
+\setlength{\emergencystretch}{2em}
+\setlength{\LTpre}{8pt}
+\setlength{\LTpost}{10pt}
+\setcounter{topnumber}{3}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.7}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\passthrough}[1]{#1}
+\setcounter{tocdepth}{3}
+\setlength{\cftsubsecnumwidth}{3.5em}
+\setlength{\cftsubsubsecnumwidth}{4.5em}
+\input{template_compat}
+\input{metadata}
+\input{layout}
+\begin{document}
+\hypersetup{pageanchor=false}
+\maketitle
+\hypersetup{pageanchor=true}
+\begin{abstract}
+\input{sections/abstract}
+\keywords{多模态特征\quad 时序对齐\quad 质量门控\quad 独立掩码\quad 可追溯输出}
+\end{abstract}
+\clearpage
+\pagestyle{plain}
+\ifSubmissionLayout\else
+\maketoc
+\clearpage
+\fi
+\input{sections/preliminaries}
+\clearpage
+\input{sections/q1}
+\input{sections/evaluation_references}
+\clearpage
+\appendix
+\renewcommand{\theHsection}{appendix.\Alph{section}}
+\renewcommand{\theHsubsection}{appendix.\Alph{section}.\arabic{subsection}}
+\renewcommand{\thesubsection}{\Alph{section}.\arabic{subsection}}
+{\def\BodyBaseline{14.4bp}\normalsize\input{sections/appendix}}
+\end{document}

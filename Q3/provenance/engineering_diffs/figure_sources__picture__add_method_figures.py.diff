@@ -1,0 +1,42 @@
+--- Q3_作者原始材料/Q3_up/figure_sources/picture/add_method_figures.py
++++ Q3/figure_sources/picture/add_method_figures.py
+@@ -1,13 +1,16 @@
+ from pathlib import Path
++import os
++OUTPUT=Path(os.environ['Q3_FIGURE_OUTPUT'])
+ import matplotlib
+ matplotlib.use('Agg')
+ import matplotlib.pyplot as plt
+ from matplotlib import font_manager as fm
+ from matplotlib.patches import Rectangle,Circle,Polygon,FancyArrowPatch
+-P=Path(__file__).resolve().parents[1]
+-OUT=P/'final';OUT.mkdir(exist_ok=True)
++P=OUTPUT
++ROOT=Path(__file__).resolve().parents[2]
++OUT=P/'figures';OUT.mkdir(parents=True,exist_ok=True)
+ import sys
+-sys.path.insert(0,str(P.parent/'plots'))
++sys.path.insert(0,str(ROOT/'figure_sources/plots'))
+ from style_config import apply_style,export,MODALITY,FUSION,INK,BASELINE,METRIC
+ apply_style()
+ C=list(MODALITY.values());F=FUSION;GRAY=BASELINE
+@@ -129,7 +132,7 @@
+ """Appendix to the approved method_figure_v2 renderer; no model execution."""
+ import re,json,hashlib
+ import numpy as np
+-source=P.parent/'paper_final_unified/sections/q3.tex'
++source=ROOT/'paper/sections/q3.tex'
+ tex=source.read_text(encoding='utf-8')
+ table=tex[tex.index('\\label{tab:q3_alpha}'):]
+ table=table[:table.index('\\end{table}')]
+@@ -180,8 +183,5 @@
+ names=['q3_method_overview_v2','q3_m3_architecture_v2','q3_alpha_sensitivity','q3_evidence_boundary']
+ source_dir=P/'source_data/method_figures';source_dir.mkdir(parents=True,exist_ok=True)
+ (source_dir/'alpha_from_table.json').write_text(json.dumps({'columns':['alpha','accuracy','macro_f1','neutral_recall','positive_recall','mae'],'rows':rows,'source':'paper_final_unified/sections/q3.tex: tab:q3_alpha'},ensure_ascii=False,indent=2))
+-audit={'no_training':True,'model_loaded':False,'new_results_computed':False,'alpha_matches_existing_table':True,'font_zh':'Noto Serif CJK SC','font_en':'Times New Roman','width_cm':16.8,'png_dpi':450,'png_width_px':2976,'figures':names,'router_input':'run_comparison.py Candidate.forward: concat(hs), before experts','media_unresolved':['05','13','14']}
+-(source_dir/'audit.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2))
+-import shutil
+-for n in names:
+- for ext in ['pdf','png','svg']:shutil.copy2(OUT/(n+'.'+ext),P.parent/'paper_final_unified/figures'/(n+'.'+ext))
++audit={'no_training':True,'model_loaded':False,'new_results_computed':False,'alpha_matches_existing_table':True,'font_zh':'Noto Sans CJK SC','font_en':'Noto Sans CJK SC','width_cm':16.8,'png_dpi':600,'figures':names,'router_input':'run_comparison.py Candidate.forward: concat(hs), before experts','media_unresolved':['05','13','14']}
++(source_dir/'audit.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2))

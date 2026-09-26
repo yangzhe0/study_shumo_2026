@@ -1,0 +1,11 @@
+{
+  "n": 30,
+  "samples_with_common_sentinel": 27,
+  "common_sentinel_positions": 131,
+  "residual_unknown_positions_per_modality": [
+    0,
+    0,
+    4
+  ],
+  "mask_rule": "Within content, common text [UNK] token 100 and entire audio and vision zero rows; any unmatched zero row remains unknown."
+}

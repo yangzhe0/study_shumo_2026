@@ -1,0 +1,375 @@
+{
+  "signature": {
+    "sample_id": "-wny0OAz3g8$_$3",
+    "audio_sha256": "6d1fc26cff49802120a8408233ff34e23b95388b352864dc6571a9a58fb62ae4",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_9b69b68bcd25",
+  "started_at": "2026-09-25T14:16:58.401573+00:00",
+  "input_samples": 97598,
+  "transformed_samples": 97598,
+  "transformed_pcm_sha256": "85526fc6db72f356ae5666c5050eb346c8f6221b9bc88a4e921e73b9d97c6595",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " behavior",
+      "start": 0.0,
+      "end": 0.42,
+      "probability": 0.4076763689517975
+    },
+    {
+      "word": " which",
+      "start": 0.42,
+      "end": 0.66,
+      "probability": 0.1885560005903244
+    },
+    {
+      "word": " then",
+      "start": 0.66,
+      "end": 0.86,
+      "probability": 0.9535828232765198
+    },
+    {
+      "word": " allowed",
+      "start": 0.86,
+      "end": 1.06,
+      "probability": 0.9927940964698792
+    },
+    {
+      "word": " the",
+      "start": 1.06,
+      "end": 1.24,
+      "probability": 0.9693945050239563
+    },
+    {
+      "word": " white",
+      "start": 1.24,
+      "end": 1.4,
+      "probability": 0.8323063254356384
+    },
+    {
+      "word": " workers",
+      "start": 1.4,
+      "end": 1.68,
+      "probability": 0.9903783798217773
+    },
+    {
+      "word": " and",
+      "start": 1.68,
+      "end": 1.86,
+      "probability": 0.9386552572250366
+    },
+    {
+      "word": " unions",
+      "start": 1.86,
+      "end": 2.08,
+      "probability": 0.9838427305221558
+    },
+    {
+      "word": " to",
+      "start": 2.08,
+      "end": 2.32,
+      "probability": 0.9933736324310303
+    },
+    {
+      "word": " justify",
+      "start": 2.32,
+      "end": 2.72,
+      "probability": 0.9924730062484741
+    },
+    {
+      "word": " their",
+      "start": 2.72,
+      "end": 2.94,
+      "probability": 0.9946449995040894
+    },
+    {
+      "word": " decision",
+      "start": 2.94,
+      "end": 3.22,
+      "probability": 0.9658536314964294
+    },
+    {
+      "word": " to",
+      "start": 3.22,
+      "end": 3.44,
+      "probability": 0.9863691329956055
+    },
+    {
+      "word": " not",
+      "start": 3.44,
+      "end": 3.62,
+      "probability": 0.9923047423362732
+    },
+    {
+      "word": " allow",
+      "start": 3.62,
+      "end": 3.88,
+      "probability": 0.8761717081069946
+    },
+    {
+      "word": " black",
+      "start": 3.88,
+      "end": 4.16,
+      "probability": 0.9590414762496948
+    },
+    {
+      "word": " workers",
+      "start": 4.16,
+      "end": 4.56,
+      "probability": 0.98868727684021
+    },
+    {
+      "word": " into",
+      "start": 4.56,
+      "end": 4.92,
+      "probability": 0.939615786075592
+    },
+    {
+      "word": " their",
+      "start": 4.92,
+      "end": 5.14,
+      "probability": 0.9928440451622009
+    },
+    {
+      "word": " union.",
+      "start": 5.14,
+      "end": 5.52,
+      "probability": 0.9654548168182373
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 3.22,
+      "text": " behavior which then allowed the white workers and unions to justify their decision",
+      "avg_logprob": -0.3055590170401114,
+      "compression_ratio": 1.351063829787234,
+      "no_speech_prob": 0.4206518232822418,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " behavior",
+          "start": 0.0,
+          "end": 0.42,
+          "probability": 0.4076763689517975
+        },
+        {
+          "word": " which",
+          "start": 0.42,
+          "end": 0.66,
+          "probability": 0.1885560005903244
+        },
+        {
+          "word": " then",
+          "start": 0.66,
+          "end": 0.86,
+          "probability": 0.9535828232765198
+        },
+        {
+          "word": " allowed",
+          "start": 0.86,
+          "end": 1.06,
+          "probability": 0.9927940964698792
+        },
+        {
+          "word": " the",
+          "start": 1.06,
+          "end": 1.24,
+          "probability": 0.9693945050239563
+        },
+        {
+          "word": " white",
+          "start": 1.24,
+          "end": 1.4,
+          "probability": 0.8323063254356384
+        },
+        {
+          "word": " workers",
+          "start": 1.4,
+          "end": 1.68,
+          "probability": 0.9903783798217773
+        },
+        {
+          "word": " and",
+          "start": 1.68,
+          "end": 1.86,
+          "probability": 0.9386552572250366
+        },
+        {
+          "word": " unions",
+          "start": 1.86,
+          "end": 2.08,
+          "probability": 0.9838427305221558
+        },
+        {
+          "word": " to",
+          "start": 2.08,
+          "end": 2.32,
+          "probability": 0.9933736324310303
+        },
+        {
+          "word": " justify",
+          "start": 2.32,
+          "end": 2.72,
+          "probability": 0.9924730062484741
+        },
+        {
+          "word": " their",
+          "start": 2.72,
+          "end": 2.94,
+          "probability": 0.9946449995040894
+        },
+        {
+          "word": " decision",
+          "start": 2.94,
+          "end": 3.22,
+          "probability": 0.9658536314964294
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3.22,
+      "end": 5.52,
+      "text": " to not allow black workers into their union.",
+      "avg_logprob": -0.3055590170401114,
+      "compression_ratio": 1.351063829787234,
+      "no_speech_prob": 0.4206518232822418,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " to",
+          "start": 3.22,
+          "end": 3.44,
+          "probability": 0.9863691329956055
+        },
+        {
+          "word": " not",
+          "start": 3.44,
+          "end": 3.62,
+          "probability": 0.9923047423362732
+        },
+        {
+          "word": " allow",
+          "start": 3.62,
+          "end": 3.88,
+          "probability": 0.8761717081069946
+        },
+        {
+          "word": " black",
+          "start": 3.88,
+          "end": 4.16,
+          "probability": 0.9590414762496948
+        },
+        {
+          "word": " workers",
+          "start": 4.16,
+          "end": 4.56,
+          "probability": 0.98868727684021
+        },
+        {
+          "word": " into",
+          "start": 4.56,
+          "end": 4.92,
+          "probability": 0.939615786075592
+        },
+        {
+          "word": " their",
+          "start": 4.92,
+          "end": 5.14,
+          "probability": 0.9928440451622009
+        },
+        {
+          "word": " union.",
+          "start": 5.14,
+          "end": 5.52,
+          "probability": 0.9654548168182373
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 21,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.351063829787234
+  },
+  "text": "behavior which then allowed the white workers and unions to justify their decision to not allow black workers into their union.",
+  "language_probability": 0.9839305281639099,
+  "vad_intervals": [
+    {
+      "start": 0,
+      "end": 97598
+    }
+  ],
+  "speech_sec": 6.099875,
+  "elapsed_sec": 1.99179,
+  "completed_at": "2026-09-25T14:17:00.392873+00:00"
+}

@@ -1,0 +1,195 @@
+{
+  "source_root": "Q1",
+  "release": {
+    "schema_version": "q1-delivery-revision/1.0",
+    "delivery_revision": "Q1-delivery-20260925-r3",
+    "experiment_release": "Q1-current-ASR-20260924",
+    "manuscript_revision": "q1-automatic-alignment-validation-20260925",
+    "artifact_kind": "project",
+    "created_at_utc": "2026-09-25T14:39:16.143319+00:00",
+    "sample_count": 100,
+    "sample_order_sha256": "4918a9997106b565e0f990975bec41f118fc7b33cb54e25e21882996055bb0ac",
+    "asr_sha256": "c6a157916ac83b4792a790561b6864e545324a4322502458de323c4509f6515c",
+    "source_manifest_schema": "q1-source-manifest/2.0",
+    "historical_archive": "Q1_current_locked.zip",
+    "historical_archive_sha256": "201f177f8653025ff2844948ec42809cda4b572d9ea1aac71977b8c87c6eefaf",
+    "changes": [
+      "Correct current feature hashes and retain historical full-feature hashes",
+      "Add current artifact-relative paths and explicit external input status",
+      "Validate CSV, JSON and actual file references together",
+      "Add independent nine-window feature reconstruction and original-observation correspondence",
+      "Update manuscript, numeric table, feature figure and reproducibility instructions",
+      "Add 400 time-shift decode records, cross-model diagnostics and nine parameter configurations",
+      "Preserve lost/added words, zero-audio status and inserted-silence anomalies",
+      "Replace main text sensitivity section with alignment validation; retain full text study as supplement"
+    ],
+    "feature_and_asr_bytes_changed": false,
+    "paper_changed": true,
+    "previous_delivery_revision": "Q1-delivery-20260925-r2",
+    "experiment_asr_sha256": "c6a157916ac83b4792a790561b6864e545324a4322502458de323c4509f6515c",
+    "asr_json_sha256": "e7113567bc24c54e8bf4ae0ad44705ab93a41ab5394e944a86d05b7e23e1e38c"
+  },
+  "files": [
+    {
+      "path": "results/statistics.json",
+      "sha256": "f5310e42f1b71ab9d5be9c2d5e8a2944ae5522c250aee354fcc84a1ea60e7451",
+      "bytes": 4848
+    },
+    {
+      "path": "results/automatic_diagnostics_100.csv",
+      "sha256": "fd11cd0a90c87593011b6e8ea847029d87e733e7ea9e7c88080ee3f4148018fb",
+      "bytes": 16981
+    },
+    {
+      "path": "results/summary_100.csv",
+      "sha256": "ac552f11066d3a93394741a7dbf06c85888318f6fd94046e48f1bf49731d5448",
+      "bytes": 12843
+    },
+    {
+      "path": "evidence/asr_audit.json",
+      "sha256": "c6a157916ac83b4792a790561b6864e545324a4322502458de323c4509f6515c",
+      "bytes": 2337776
+    },
+    {
+      "path": "results/04_normal_correspondence_source.json",
+      "sha256": "142e608ad39a67f40a468b96dda9880f5d12a4d3931c2528307ac9dfbcb09dae",
+      "bytes": 9918
+    },
+    {
+      "path": "results/05_mismatch_case_source.json",
+      "sha256": "814e3309d67211fe5f833968b45fbd9a98d76f3255de75939590503e2334119d",
+      "bytes": 6189
+    },
+    {
+      "path": "results/sample_181201990630/metadata.json",
+      "sha256": "971b7f0fc12bb7643271d4873c1d815a8fcbc20a1ec8c47c1573cbeed82e4933",
+      "bytes": 2540
+    },
+    {
+      "path": "results/sample_181201990630/alignment.json",
+      "sha256": "2d968b738217841ba02e844f538f8c2f991e51bd31c5f4995f74a8ee921e5dca",
+      "bytes": 21109
+    },
+    {
+      "path": "results/sample_181201990630/quality.json",
+      "sha256": "6425eca4b57d46f14df04f10461b8dbd551172b247d13a5ac33c7b679a3c28ec",
+      "bytes": 972
+    },
+    {
+      "path": "results/sample_181201990630/features.npz",
+      "sha256": "b19c419ff856830c7c226eb0570bacd0957f89689b53b402de1777580fc87271",
+      "bytes": 105683
+    },
+    {
+      "path": "native/sample_181201990630/audio_16k.wav",
+      "sha256": "04ed369d22bc7240b9b6c579fafd6450ab6a8551e5100efe96e55b628f22674f",
+      "bytes": 129294
+    },
+    {
+      "path": "data/raw/sample_181201990630.mp4",
+      "sha256": "eddb408f25bdc13e6de2fb74caeed709cb7a8f00640e7897135330437f66a2aa",
+      "bytes": 1424269
+    },
+    {
+      "path": "results/sample_841d2f0b2bb5/metadata.json",
+      "sha256": "24ed35013c67cc5416fd372e4fb0cea555d67c9ba6f026b254d10c3475285881",
+      "bytes": 2440
+    },
+    {
+      "path": "results/sample_841d2f0b2bb5/alignment.json",
+      "sha256": "9440aebc3ec3fa04e46ca053f40f554c223b12777ed50f664a59d4d48ea43b33",
+      "bytes": 10911
+    },
+    {
+      "path": "results/sample_841d2f0b2bb5/quality.json",
+      "sha256": "0202355ffad1ee5ef6d54b4b0920955571a3e84631ce1cc9b4e0b00545ee4b1e",
+      "bytes": 985
+    },
+    {
+      "path": "results/sample_841d2f0b2bb5/features.npz",
+      "sha256": "172054111a2115e9810d6e6f7fe497262ce1391e48bbc170bf1eb55be31b5dc0",
+      "bytes": 28907
+    },
+    {
+      "path": "native/sample_841d2f0b2bb5/audio_16k.wav",
+      "sha256": "fcec82f1e2c510fa36e9b04cccbd7232db292ad01fc1954d6ec573d977c29e5c",
+      "bytes": 90332
+    },
+    {
+      "path": "data/raw/sample_841d2f0b2bb5.mp4",
+      "sha256": "030b0b8d8d4ae47799432ab71b66fcc881f077c5b0feef892c1f146dc0a592e3",
+      "bytes": 1286164
+    },
+    {
+      "path": "experiments/text/metrics.csv",
+      "sha256": "86f8bd29fd929c322bffd63918ceec7e6af63e64a54467710215ef5b78bced5c",
+      "bytes": 353
+    },
+    {
+      "path": "experiments/text/token_cosines.csv",
+      "sha256": "9228fe60434f5e6a3d0122dfd96b8c9416366a52a89ccc14412b927304d477f9",
+      "bytes": 285900
+    },
+    {
+      "path": "experiments/text/representation_changes.csv",
+      "sha256": "2f835d98c566d7af67c1e657882c0241000d2149da3a690d3b8793b3eb0740ed",
+      "bytes": 22400
+    },
+    {
+      "path": "experiments/text/summary.json",
+      "sha256": "5b1e3dc6a983a1ba5d6f46e24dbb7dd73cedff4f122c837c77413d184574154a",
+      "bytes": 1288
+    },
+    {
+      "path": "experiments/alignment/shift_summary.csv",
+      "sha256": "47c0c91f1dcbbbbb108c4fa8eab8e4276358e9be922d041fce7af2e79b8a3605",
+      "bytes": 1935
+    },
+    {
+      "path": "experiments/alignment/shift_words.csv",
+      "sha256": "8060d4221cb9da3d5af803729a8e398e9b7ea73bd1f664dbfa094b9a7d4f08e1",
+      "bytes": 645578
+    },
+    {
+      "path": "experiments/alignment/parameter_summary.csv",
+      "sha256": "4c33a0a2924d3eef9ab7c4390e426846fdfb1f9c090ea03f9061815ed3419cf5",
+      "bytes": 7682
+    },
+    {
+      "path": "experiments/alignment/typical_curves.csv",
+      "sha256": "99c06813f26d2395d2a0eba9da003619fa36374672cd7394efa82ba3b3b7f32e",
+      "bytes": 24403
+    },
+    {
+      "path": "experiments/alignment/protocol.json",
+      "sha256": "4bebc6cde8f0f8f5f2f684eeb20a29f196d26f612b78fb587b9880d6d027fbe9",
+      "bytes": 13995
+    },
+    {
+      "path": "experiments/alignment/shift_protocol.json",
+      "sha256": "ede32a9743d937b5959c50f025f6874c3d6e1a0391811ccaa6524568aea764e7",
+      "bytes": 1788
+    },
+    {
+      "path": "experiments/typical_window/window_details.json",
+      "sha256": "1f1b0c0a5bc4cc16f988de9d92fe3fc6d33775875701fbe796f5d9a2c25232f0",
+      "bytes": 34284
+    },
+    {
+      "path": "experiments/typical_window/audio_observations.csv",
+      "sha256": "e61fb02a5f2656260faec5af52f58682a74234a9f0e6118e6475740d6a329dbd",
+      "bytes": 23171
+    },
+    {
+      "path": "experiments/typical_window/vision_observations.csv",
+      "sha256": "f279b0a7dd377cf3c41bca3be27b7472be2bed120014a8b5cf7419696dc97ee7",
+      "bytes": 9744
+    },
+    {
+      "path": "experiments/typical_window/verification.json",
+      "sha256": "c46b1d3958a7af33fc8737d8b968e5230324e5ebc5c43485011a7f5b43ab3e4d",
+      "bytes": 786
+    }
+  ],
+  "note": "Exact byte copies of existing measured results and two original source videos."
+}

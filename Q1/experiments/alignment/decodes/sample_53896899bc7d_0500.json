@@ -1,0 +1,327 @@
+{
+  "signature": {
+    "sample_id": "-I_e4mIh0yE$_$1",
+    "audio_sha256": "9a5888b1284f229f38f79cf092082e85a404ed815b5d4c737f2486065b046cdd",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_53896899bc7d",
+  "started_at": "2026-09-25T14:17:33.322058+00:00",
+  "input_samples": 119104,
+  "transformed_samples": 127104,
+  "transformed_pcm_sha256": "728795ce099bf1c865bcdc2e5c4a9fae34aa622e3c9770cfa823f551fdfdd4b0",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " In",
+      "start": 0.0,
+      "end": 1.36,
+      "probability": 0.5606613755226135
+    },
+    {
+      "word": " the",
+      "start": 1.36,
+      "end": 1.48,
+      "probability": 0.9765793085098267
+    },
+    {
+      "word": " United",
+      "start": 1.48,
+      "end": 1.66,
+      "probability": 0.9849328398704529
+    },
+    {
+      "word": " States,",
+      "start": 1.66,
+      "end": 2.02,
+      "probability": 0.9975942969322205
+    },
+    {
+      "word": " we",
+      "start": 2.04,
+      "end": 2.26,
+      "probability": 0.995122492313385
+    },
+    {
+      "word": " don't",
+      "start": 2.26,
+      "end": 2.62,
+      "probability": 0.9918675720691681
+    },
+    {
+      "word": " punish",
+      "start": 2.62,
+      "end": 2.94,
+      "probability": 0.9942378997802734
+    },
+    {
+      "word": " failure",
+      "start": 2.94,
+      "end": 3.5,
+      "probability": 0.9847483038902283
+    },
+    {
+      "word": " to",
+      "start": 3.5,
+      "end": 4.1,
+      "probability": 0.6418403387069702
+    },
+    {
+      "word": " the",
+      "start": 4.1,
+      "end": 4.24,
+      "probability": 0.997253954410553
+    },
+    {
+      "word": " degree",
+      "start": 4.24,
+      "end": 4.58,
+      "probability": 0.9803403615951538
+    },
+    {
+      "word": " to",
+      "start": 4.58,
+      "end": 4.82,
+      "probability": 0.9193416237831116
+    },
+    {
+      "word": " which",
+      "start": 4.82,
+      "end": 5.18,
+      "probability": 0.9988123178482056
+    },
+    {
+      "word": " failure",
+      "start": 5.18,
+      "end": 5.7,
+      "probability": 0.9925780892372131
+    },
+    {
+      "word": " is",
+      "start": 5.7,
+      "end": 5.9,
+      "probability": 0.9806845784187317
+    },
+    {
+      "word": " punished",
+      "start": 5.9,
+      "end": 6.36,
+      "probability": 0.9918451905250549
+    },
+    {
+      "word": " in",
+      "start": 6.36,
+      "end": 6.84,
+      "probability": 0.9905139207839966
+    },
+    {
+      "word": " Europe.",
+      "start": 6.84,
+      "end": 7.26,
+      "probability": 0.9960548877716064
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 7.26,
+      "text": " In the United States, we don't punish failure to the degree to which failure is punished in Europe.",
+      "avg_logprob": -0.28940511494874954,
+      "compression_ratio": 1.1511627906976745,
+      "no_speech_prob": 0.24026603996753693,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " In",
+          "start": 0.0,
+          "end": 1.36,
+          "probability": 0.5606613755226135
+        },
+        {
+          "word": " the",
+          "start": 1.36,
+          "end": 1.48,
+          "probability": 0.9765793085098267
+        },
+        {
+          "word": " United",
+          "start": 1.48,
+          "end": 1.66,
+          "probability": 0.9849328398704529
+        },
+        {
+          "word": " States,",
+          "start": 1.66,
+          "end": 2.02,
+          "probability": 0.9975942969322205
+        },
+        {
+          "word": " we",
+          "start": 2.04,
+          "end": 2.26,
+          "probability": 0.995122492313385
+        },
+        {
+          "word": " don't",
+          "start": 2.26,
+          "end": 2.62,
+          "probability": 0.9918675720691681
+        },
+        {
+          "word": " punish",
+          "start": 2.62,
+          "end": 2.94,
+          "probability": 0.9942378997802734
+        },
+        {
+          "word": " failure",
+          "start": 2.94,
+          "end": 3.5,
+          "probability": 0.9847483038902283
+        },
+        {
+          "word": " to",
+          "start": 3.5,
+          "end": 4.1,
+          "probability": 0.6418403387069702
+        },
+        {
+          "word": " the",
+          "start": 4.1,
+          "end": 4.24,
+          "probability": 0.997253954410553
+        },
+        {
+          "word": " degree",
+          "start": 4.24,
+          "end": 4.58,
+          "probability": 0.9803403615951538
+        },
+        {
+          "word": " to",
+          "start": 4.58,
+          "end": 4.82,
+          "probability": 0.9193416237831116
+        },
+        {
+          "word": " which",
+          "start": 4.82,
+          "end": 5.18,
+          "probability": 0.9988123178482056
+        },
+        {
+          "word": " failure",
+          "start": 5.18,
+          "end": 5.7,
+          "probability": 0.9925780892372131
+        },
+        {
+          "word": " is",
+          "start": 5.7,
+          "end": 5.9,
+          "probability": 0.9806845784187317
+        },
+        {
+          "word": " punished",
+          "start": 5.9,
+          "end": 6.36,
+          "probability": 0.9918451905250549
+        },
+        {
+          "word": " in",
+          "start": 6.36,
+          "end": 6.84,
+          "probability": 0.9905139207839966
+        },
+        {
+          "word": " Europe.",
+          "start": 6.84,
+          "end": 7.26,
+          "probability": 0.9960548877716064
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 18,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.1511627906976745
+  },
+  "text": "In the United States, we don't punish failure to the degree to which failure is punished in Europe.",
+  "language_probability": 0.9806564450263977,
+  "vad_intervals": [
+    {
+      "start": 9760,
+      "end": 127104
+    }
+  ],
+  "speech_sec": 7.334,
+  "elapsed_sec": 1.99447,
+  "completed_at": "2026-09-25T14:17:35.316598+00:00"
+}

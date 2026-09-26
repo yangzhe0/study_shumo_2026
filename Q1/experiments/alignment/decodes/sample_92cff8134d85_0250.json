@@ -1,0 +1,351 @@
+{
+  "signature": {
+    "sample_id": "-wny0OAz3g8$_$5",
+    "audio_sha256": "bc219fb6fa98b2d0e6f3b93cc68203c0561e6460aa46e03e11400ed412ec43c2",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_92cff8134d85",
+  "started_at": "2026-09-25T14:17:08.677332+00:00",
+  "input_samples": 107856,
+  "transformed_samples": 111856,
+  "transformed_pcm_sha256": "7366dd7122db83c8b7f4cbded14cc00b6123214236ed8b804549c7194d46c8e1",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " This",
+      "start": 0.0,
+      "end": 0.48,
+      "probability": 0.22689209878444672
+    },
+    {
+      "word": " is",
+      "start": 0.48,
+      "end": 1.06,
+      "probability": 0.9811330437660217
+    },
+    {
+      "word": " what's",
+      "start": 1.06,
+      "end": 1.3,
+      "probability": 0.9172427952289581
+    },
+    {
+      "word": " now",
+      "start": 1.3,
+      "end": 1.42,
+      "probability": 0.9958438277244568
+    },
+    {
+      "word": " known",
+      "start": 1.42,
+      "end": 1.72,
+      "probability": 0.9875192642211914
+    },
+    {
+      "word": " as",
+      "start": 1.72,
+      "end": 1.88,
+      "probability": 0.9940956830978394
+    },
+    {
+      "word": " Racial",
+      "start": 1.88,
+      "end": 2.16,
+      "probability": 0.5485829673707485
+    },
+    {
+      "word": " Formation",
+      "start": 2.16,
+      "end": 2.64,
+      "probability": 0.9622248411178589
+    },
+    {
+      "word": " Theory,",
+      "start": 2.64,
+      "end": 2.98,
+      "probability": 0.8405091166496277
+    },
+    {
+      "word": " a",
+      "start": 3.28,
+      "end": 3.38,
+      "probability": 0.9673118591308594
+    },
+    {
+      "word": " theory",
+      "start": 3.38,
+      "end": 3.56,
+      "probability": 0.9856846332550049
+    },
+    {
+      "word": " formalized",
+      "start": 3.56,
+      "end": 4.12,
+      "probability": 0.8689578175544739
+    },
+    {
+      "word": " by",
+      "start": 4.12,
+      "end": 4.26,
+      "probability": 0.9987241625785828
+    },
+    {
+      "word": " modern",
+      "start": 4.26,
+      "end": 4.5,
+      "probability": 0.9412814378738403
+    },
+    {
+      "word": " sociologist",
+      "start": 4.5,
+      "end": 5.04,
+      "probability": 0.8121775686740875
+    },
+    {
+      "word": " Michael",
+      "start": 5.04,
+      "end": 5.36,
+      "probability": 0.983897864818573
+    },
+    {
+      "word": " Omi",
+      "start": 5.36,
+      "end": 5.68,
+      "probability": 0.4661478251218796
+    },
+    {
+      "word": " and",
+      "start": 5.68,
+      "end": 5.86,
+      "probability": 0.8689000010490417
+    },
+    {
+      "word": " Howard",
+      "start": 5.86,
+      "end": 6.1,
+      "probability": 0.9917198419570923
+    },
+    {
+      "word": " Wynand.",
+      "start": 6.1,
+      "end": 6.4,
+      "probability": 0.5277703801790873
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 6.4,
+      "text": " This is what's now known as Racial Formation Theory, a theory formalized by modern sociologist Michael Omi and Howard Wynand.",
+      "avg_logprob": -0.38623780915231415,
+      "compression_ratio": 1.146788990825688,
+      "no_speech_prob": 0.23410074412822723,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " This",
+          "start": 0.0,
+          "end": 0.48,
+          "probability": 0.22689209878444672
+        },
+        {
+          "word": " is",
+          "start": 0.48,
+          "end": 1.06,
+          "probability": 0.9811330437660217
+        },
+        {
+          "word": " what's",
+          "start": 1.06,
+          "end": 1.3,
+          "probability": 0.9172427952289581
+        },
+        {
+          "word": " now",
+          "start": 1.3,
+          "end": 1.42,
+          "probability": 0.9958438277244568
+        },
+        {
+          "word": " known",
+          "start": 1.42,
+          "end": 1.72,
+          "probability": 0.9875192642211914
+        },
+        {
+          "word": " as",
+          "start": 1.72,
+          "end": 1.88,
+          "probability": 0.9940956830978394
+        },
+        {
+          "word": " Racial",
+          "start": 1.88,
+          "end": 2.16,
+          "probability": 0.5485829673707485
+        },
+        {
+          "word": " Formation",
+          "start": 2.16,
+          "end": 2.64,
+          "probability": 0.9622248411178589
+        },
+        {
+          "word": " Theory,",
+          "start": 2.64,
+          "end": 2.98,
+          "probability": 0.8405091166496277
+        },
+        {
+          "word": " a",
+          "start": 3.28,
+          "end": 3.38,
+          "probability": 0.9673118591308594
+        },
+        {
+          "word": " theory",
+          "start": 3.38,
+          "end": 3.56,
+          "probability": 0.9856846332550049
+        },
+        {
+          "word": " formalized",
+          "start": 3.56,
+          "end": 4.12,
+          "probability": 0.8689578175544739
+        },
+        {
+          "word": " by",
+          "start": 4.12,
+          "end": 4.26,
+          "probability": 0.9987241625785828
+        },
+        {
+          "word": " modern",
+          "start": 4.26,
+          "end": 4.5,
+          "probability": 0.9412814378738403
+        },
+        {
+          "word": " sociologist",
+          "start": 4.5,
+          "end": 5.04,
+          "probability": 0.8121775686740875
+        },
+        {
+          "word": " Michael",
+          "start": 5.04,
+          "end": 5.36,
+          "probability": 0.983897864818573
+        },
+        {
+          "word": " Omi",
+          "start": 5.36,
+          "end": 5.68,
+          "probability": 0.4661478251218796
+        },
+        {
+          "word": " and",
+          "start": 5.68,
+          "end": 5.86,
+          "probability": 0.8689000010490417
+        },
+        {
+          "word": " Howard",
+          "start": 5.86,
+          "end": 6.1,
+          "probability": 0.9917198419570923
+        },
+        {
+          "word": " Wynand.",
+          "start": 6.1,
+          "end": 6.4,
+          "probability": 0.5277703801790873
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 20,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.146788990825688
+  },
+  "text": "This is what's now known as Racial Formation Theory, a theory formalized by modern sociologist Michael Omi and Howard Wynand.",
+  "language_probability": 0.9953206181526184,
+  "vad_intervals": [
+    {
+      "start": 3616,
+      "end": 111856
+    }
+  ],
+  "speech_sec": 6.765,
+  "elapsed_sec": 2.09202,
+  "completed_at": "2026-09-25T14:17:10.769363+00:00"
+}

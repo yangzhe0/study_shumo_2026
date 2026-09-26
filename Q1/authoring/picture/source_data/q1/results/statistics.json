@@ -1,0 +1,197 @@
+{
+  "sample_count": 100,
+  "failed": 0,
+  "total_duration_sec": 787.498018,
+  "time_windows": 1627,
+  "max_windows": 59,
+  "padded_shapes": {
+    "sample_id": [
+      100
+    ],
+    "valid_length": [
+      100
+    ],
+    "official_label": [
+      100
+    ],
+    "text_feature": [
+      100,
+      59,
+      768
+    ],
+    "audio_feature": [
+      100,
+      59,
+      25
+    ],
+    "vision_feature": [
+      100,
+      59,
+      1404
+    ],
+    "text_mask": [
+      100,
+      59
+    ],
+    "audio_mask": [
+      100,
+      59
+    ],
+    "vision_mask": [
+      100,
+      59
+    ],
+    "time_mask": [
+      100,
+      59
+    ],
+    "time_index_us": [
+      100,
+      59,
+      2
+    ],
+    "audio_observed_feature": [
+      100,
+      59,
+      25
+    ],
+    "audio_observed_mask": [
+      100,
+      59
+    ]
+  },
+  "valid_windows": {
+    "text": 1017,
+    "audio": 1477,
+    "vision": 1431,
+    "audio_observed": 1601
+  },
+  "zero_modality_samples": {
+    "text": 25,
+    "audio": 4,
+    "vision": 10
+  },
+  "all_missing_real_windows": 70,
+  "all_missing_samples": 4,
+  "official_positions": 1932,
+  "timed_positions": 1395,
+  "nonspoken_or_punctuation_positions": 9,
+  "primary_quality_counts": {
+    "Q1": 23,
+    "Q0": 52,
+    "Q6": 6,
+    "Q3": 4,
+    "Q2": 12,
+    "Q4": 3
+  },
+  "word_rejection_reasons": {
+    "low_asr_word_probability": 50,
+    "empty_or_out_of_range_interval": 2,
+    "sample_quality_gate:Q6": 119,
+    "official_word_not_fully_matched": 68,
+    "isolated_lexical_match": 7,
+    "official_nonspoken_annotation_or_punctuation": 9,
+    "sample_quality_gate:Q3": 48,
+    "sample_quality_gate:Q2": 138,
+    "insufficient_vad_overlap": 3,
+    "sample_quality_gate:Q4": 93
+  },
+  "native_video_frames": 23241,
+  "max_bert_tokens": 84,
+  "review_completed": 25,
+  "review_conflicts": 2,
+  "snapshot_time_utc": "2026-09-24T09:22:35.767285+00:00",
+  "feature_source": "qyq/q1_pipeline_v2/outputs",
+  "asr_schema": "q1-asr-audit-v2.2",
+  "targeted_reruns": [
+    {
+      "sample_ids": [
+        "-3g5yACwYnA$_$3"
+      ],
+      "completed_at": "2026-09-24T09:03:35.982810+00:00",
+      "baseline_sha256": "954dc3c7625ba587475d6f5b653674e7ccad051180f3a49c001c2d112dcb0d16",
+      "parameters": {
+        "asr": {
+          "language": null,
+          "task": "transcribe",
+          "beam_size": 5,
+          "best_of": 3,
+          "temperature": [
+            0.0,
+            0.2,
+            0.4,
+            0.6,
+            0.8,
+            1.0
+          ],
+          "condition_on_previous_text": false,
+          "initial_prompt": null,
+          "hotwords": null,
+          "word_timestamps": true,
+          "vad_filter": false,
+          "multilingual": true,
+          "no_speech_threshold": 0.6,
+          "log_prob_threshold": -1.0,
+          "compression_ratio_threshold": 2.4,
+          "repetition_penalty": 1.05,
+          "no_repeat_ngram_size": 0
+        },
+        "retry_asr": {
+          "language": null,
+          "task": "transcribe",
+          "beam_size": 5,
+          "best_of": 3,
+          "temperature": [
+            0.0,
+            0.2,
+            0.4,
+            0.6,
+            0.8,
+            1.0
+          ],
+          "condition_on_previous_text": false,
+          "initial_prompt": null,
+          "hotwords": null,
+          "word_timestamps": true,
+          "vad_filter": true,
+          "multilingual": true,
+          "no_speech_threshold": 0.6,
+          "log_prob_threshold": -1.0,
+          "compression_ratio_threshold": 2.4,
+          "repetition_penalty": 1.15,
+          "no_repeat_ngram_size": 6,
+          "vad_parameters": {
+            "threshold": 0.5,
+            "neg_threshold": 0.35,
+            "min_speech_duration_ms": 100,
+            "min_silence_duration_ms": 200,
+            "speech_pad_ms": 30
+          }
+        },
+        "quality_guard": {
+          "max_compression_ratio": 2.4,
+          "min_segment_logprob": -1.0,
+          "max_invalid_word_fraction": 0.1,
+          "invalid_word_tolerance": 2,
+          "consecutive_phrase_repetitions": 3,
+          "phrase_min_words": 3,
+          "phrase_max_words": 12,
+          "min_speech_sec_for_nonempty_text": 0.3
+        },
+        "vad": {
+          "threshold": 0.5,
+          "neg_threshold": 0.35,
+          "min_speech_duration_ms": 100,
+          "min_silence_duration_ms": 200,
+          "speech_pad_ms": 30
+        },
+        "device": "cpu",
+        "compute_type": "int8",
+        "cpu_threads": 4,
+        "language_local_window_sec": 6,
+        "language_local_min_speech_sec": 1
+      },
+      "code_sha256": "09c35d1c9e0b061acf4c7695c96eafbdcfbd7506dea5c4bc2e769a16f87ed726"
+    }
+  ]
+}

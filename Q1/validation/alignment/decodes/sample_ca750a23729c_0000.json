@@ -1,0 +1,287 @@
+{
+  "signature": {
+    "sample_id": "-iRBcNs9oI8$_$3",
+    "audio_sha256": "509de02489d938baca4b4abcf99369f1b58ab2429b5a6fb9575a2e984c6df8a6",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_ca750a23729c",
+  "started_at": "2026-09-25T14:15:11.087607+00:00",
+  "input_samples": 88608,
+  "transformed_samples": 88608,
+  "transformed_pcm_sha256": "067c7341cdca5af4b5727403faaca2c91dd1a5e414a36d7a1387834a1d6df341",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " is",
+      "start": 0.0,
+      "end": 0.5,
+      "probability": 0.5856532454490662
+    },
+    {
+      "word": " going",
+      "start": 0.5,
+      "end": 0.68,
+      "probability": 0.9923515915870667
+    },
+    {
+      "word": " to",
+      "start": 0.68,
+      "end": 0.82,
+      "probability": 0.9987806677818298
+    },
+    {
+      "word": " help",
+      "start": 0.82,
+      "end": 1.02,
+      "probability": 0.9985131621360779
+    },
+    {
+      "word": " you",
+      "start": 1.02,
+      "end": 1.32,
+      "probability": 0.9973161816596985
+    },
+    {
+      "word": " on",
+      "start": 1.32,
+      "end": 2.0,
+      "probability": 0.9891566038131714
+    },
+    {
+      "word": " your",
+      "start": 2.0,
+      "end": 2.2,
+      "probability": 0.9986624717712402
+    },
+    {
+      "word": " tests",
+      "start": 2.2,
+      "end": 2.62,
+      "probability": 0.8750718832015991
+    },
+    {
+      "word": " such",
+      "start": 2.62,
+      "end": 3.52,
+      "probability": 0.5503702759742737
+    },
+    {
+      "word": " as",
+      "start": 3.52,
+      "end": 3.68,
+      "probability": 0.9981257319450378
+    },
+    {
+      "word": " TOEFL,",
+      "start": 3.68,
+      "end": 4.1,
+      "probability": 0.7337355117003123
+    },
+    {
+      "word": " IELTS",
+      "start": 4.34,
+      "end": 4.76,
+      "probability": 0.8038969039916992
+    },
+    {
+      "word": " or",
+      "start": 4.76,
+      "end": 4.94,
+      "probability": 0.6468210816383362
+    },
+    {
+      "word": " University.",
+      "start": 4.94,
+      "end": 5.3,
+      "probability": 0.47142043709754944
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.3,
+      "text": " is going to help you on your tests such as TOEFL, IELTS or University.",
+      "avg_logprob": -0.3816202360650767,
+      "compression_ratio": 0.9333333333333333,
+      "no_speech_prob": 0.13542471826076508,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " is",
+          "start": 0.0,
+          "end": 0.5,
+          "probability": 0.5856532454490662
+        },
+        {
+          "word": " going",
+          "start": 0.5,
+          "end": 0.68,
+          "probability": 0.9923515915870667
+        },
+        {
+          "word": " to",
+          "start": 0.68,
+          "end": 0.82,
+          "probability": 0.9987806677818298
+        },
+        {
+          "word": " help",
+          "start": 0.82,
+          "end": 1.02,
+          "probability": 0.9985131621360779
+        },
+        {
+          "word": " you",
+          "start": 1.02,
+          "end": 1.32,
+          "probability": 0.9973161816596985
+        },
+        {
+          "word": " on",
+          "start": 1.32,
+          "end": 2.0,
+          "probability": 0.9891566038131714
+        },
+        {
+          "word": " your",
+          "start": 2.0,
+          "end": 2.2,
+          "probability": 0.9986624717712402
+        },
+        {
+          "word": " tests",
+          "start": 2.2,
+          "end": 2.62,
+          "probability": 0.8750718832015991
+        },
+        {
+          "word": " such",
+          "start": 2.62,
+          "end": 3.52,
+          "probability": 0.5503702759742737
+        },
+        {
+          "word": " as",
+          "start": 3.52,
+          "end": 3.68,
+          "probability": 0.9981257319450378
+        },
+        {
+          "word": " TOEFL,",
+          "start": 3.68,
+          "end": 4.1,
+          "probability": 0.7337355117003123
+        },
+        {
+          "word": " IELTS",
+          "start": 4.34,
+          "end": 4.76,
+          "probability": 0.8038969039916992
+        },
+        {
+          "word": " or",
+          "start": 4.76,
+          "end": 4.94,
+          "probability": 0.6468210816383362
+        },
+        {
+          "word": " University.",
+          "start": 4.94,
+          "end": 5.3,
+          "probability": 0.47142043709754944
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 14,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 0.9333333333333333
+  },
+  "text": "is going to help you on your tests such as TOEFL, IELTS or University.",
+  "language_probability": 0.995804488658905,
+  "vad_intervals": [
+    {
+      "start": 5664,
+      "end": 24544
+    },
+    {
+      "start": 29728,
+      "end": 45024
+    },
+    {
+      "start": 53280,
+      "end": 88608
+    }
+  ],
+  "speech_sec": 4.344,
+  "elapsed_sec": 2.51802,
+  "completed_at": "2026-09-25T14:15:13.605261+00:00"
+}

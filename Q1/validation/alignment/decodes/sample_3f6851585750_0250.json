@@ -1,0 +1,243 @@
+{
+  "signature": {
+    "sample_id": "-egA8-b7-3M$_$16",
+    "audio_sha256": "ee3f7314700a52f2807bc889c03c663c6da85a6b88c9435a01ef30874e504e2f",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_3f6851585750",
+  "started_at": "2026-09-25T14:14:44.837616+00:00",
+  "input_samples": 87728,
+  "transformed_samples": 91728,
+  "transformed_pcm_sha256": "b94fca3d86f997d7df207d17f0ad9f01b75c968ef3184c7a64697734a6450ca0",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " Third,",
+      "start": 0.0,
+      "end": 0.92,
+      "probability": 0.9182549715042114
+    },
+    {
+      "word": " another",
+      "start": 1.18,
+      "end": 1.4,
+      "probability": 0.9893473386764526
+    },
+    {
+      "word": " big",
+      "start": 1.4,
+      "end": 1.74,
+      "probability": 0.922726571559906
+    },
+    {
+      "word": " benefit",
+      "start": 1.74,
+      "end": 2.14,
+      "probability": 0.9988884329795837
+    },
+    {
+      "word": " of",
+      "start": 2.14,
+      "end": 2.36,
+      "probability": 0.9969417452812195
+    },
+    {
+      "word": " exhibiting",
+      "start": 2.36,
+      "end": 2.86,
+      "probability": 0.9935059547424316
+    },
+    {
+      "word": " is",
+      "start": 2.86,
+      "end": 3.1,
+      "probability": 0.9887416958808899
+    },
+    {
+      "word": " connecting",
+      "start": 3.1,
+      "end": 3.52,
+      "probability": 0.979962944984436
+    },
+    {
+      "word": " with",
+      "start": 3.52,
+      "end": 3.88,
+      "probability": 0.9979355335235596
+    },
+    {
+      "word": " existing",
+      "start": 3.88,
+      "end": 4.42,
+      "probability": 0.989942193031311
+    },
+    {
+      "word": " clients.",
+      "start": 4.42,
+      "end": 4.9,
+      "probability": 0.9990870952606201
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.9,
+      "text": " Third, another big benefit of exhibiting is connecting with existing clients.",
+      "avg_logprob": -0.30301694309010224,
+      "compression_ratio": 1.0845070422535212,
+      "no_speech_prob": 0.04260123148560524,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Third,",
+          "start": 0.0,
+          "end": 0.92,
+          "probability": 0.9182549715042114
+        },
+        {
+          "word": " another",
+          "start": 1.18,
+          "end": 1.4,
+          "probability": 0.9893473386764526
+        },
+        {
+          "word": " big",
+          "start": 1.4,
+          "end": 1.74,
+          "probability": 0.922726571559906
+        },
+        {
+          "word": " benefit",
+          "start": 1.74,
+          "end": 2.14,
+          "probability": 0.9988884329795837
+        },
+        {
+          "word": " of",
+          "start": 2.14,
+          "end": 2.36,
+          "probability": 0.9969417452812195
+        },
+        {
+          "word": " exhibiting",
+          "start": 2.36,
+          "end": 2.86,
+          "probability": 0.9935059547424316
+        },
+        {
+          "word": " is",
+          "start": 2.86,
+          "end": 3.1,
+          "probability": 0.9887416958808899
+        },
+        {
+          "word": " connecting",
+          "start": 3.1,
+          "end": 3.52,
+          "probability": 0.979962944984436
+        },
+        {
+          "word": " with",
+          "start": 3.52,
+          "end": 3.88,
+          "probability": 0.9979355335235596
+        },
+        {
+          "word": " existing",
+          "start": 3.88,
+          "end": 4.42,
+          "probability": 0.989942193031311
+        },
+        {
+          "word": " clients.",
+          "start": 4.42,
+          "end": 4.9,
+          "probability": 0.9990870952606201
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 11,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.0845070422535212
+  },
+  "text": "Third, another big benefit of exhibiting is connecting with existing clients.",
+  "language_probability": 0.9858766794204712,
+  "vad_intervals": [
+    {
+      "start": 11808,
+      "end": 84960
+    }
+  ],
+  "speech_sec": 4.572,
+  "elapsed_sec": 2.22766,
+  "completed_at": "2026-09-25T14:14:47.065072+00:00"
+}

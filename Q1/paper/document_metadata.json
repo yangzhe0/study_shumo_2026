@@ -1,0 +1,20 @@
+{
+  "title": "多模态情感特征提取与时序对齐",
+  "problem": "E题第一问",
+  "school": "",
+  "team_number": "",
+  "members": [
+    "",
+    "",
+    ""
+  ],
+  "keywords": [
+    "多模态特征",
+    "时序对齐",
+    "质量门控",
+    "独立掩码",
+    "可追溯输出"
+  ],
+  "front_matter": "working_and_official_submission",
+  "unknown_identity_fields": "工作稿封面字段留空；提交版不生成身份封面，PDF作者字段为空"
+}

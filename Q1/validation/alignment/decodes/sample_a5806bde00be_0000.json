@@ -1,0 +1,331 @@
+{
+  "signature": {
+    "sample_id": "-egA8-b7-3M$_$17",
+    "audio_sha256": "f640713ddd2454390f8264f007a88b5c873f180ddba3607de2425bdadd759bad",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_a5806bde00be",
+  "started_at": "2026-09-25T14:14:34.566640+00:00",
+  "input_samples": 113520,
+  "transformed_samples": 113520,
+  "transformed_pcm_sha256": "709f0a995c86885e87ab755d3efb35b5393cb260f990133ae42ecb7f92d4fc15",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " As",
+      "start": 0.0,
+      "end": 0.68,
+      "probability": 0.6958895921707153
+    },
+    {
+      "word": " you",
+      "start": 0.68,
+      "end": 0.86,
+      "probability": 0.9979918003082275
+    },
+    {
+      "word": " have",
+      "start": 0.86,
+      "end": 1.04,
+      "probability": 0.9905455112457275
+    },
+    {
+      "word": " more",
+      "start": 1.04,
+      "end": 1.3,
+      "probability": 0.9924375414848328
+    },
+    {
+      "word": " experience,",
+      "start": 1.3,
+      "end": 1.94,
+      "probability": 0.9965792298316956
+    },
+    {
+      "word": " you'll",
+      "start": 2.86,
+      "end": 3.38,
+      "probability": 0.5577819347381592
+    },
+    {
+      "word": " have",
+      "start": 3.38,
+      "end": 3.46,
+      "probability": 0.9952882528305054
+    },
+    {
+      "word": " more",
+      "start": 3.46,
+      "end": 3.7,
+      "probability": 0.9973965883255005
+    },
+    {
+      "word": " time",
+      "start": 3.7,
+      "end": 4.02,
+      "probability": 0.8606365323066711
+    },
+    {
+      "word": " succeeding.",
+      "start": 4.02,
+      "end": 4.64,
+      "probability": 0.4826684594154358
+    },
+    {
+      "word": " You",
+      "start": 5.12,
+      "end": 5.34,
+      "probability": 0.9909785985946655
+    },
+    {
+      "word": " get",
+      "start": 5.34,
+      "end": 5.48,
+      "probability": 0.9761350750923157
+    },
+    {
+      "word": " to",
+      "start": 5.48,
+      "end": 5.64,
+      "probability": 0.9987737536430359
+    },
+    {
+      "word": " know",
+      "start": 5.64,
+      "end": 5.8,
+      "probability": 0.9973903298377991
+    },
+    {
+      "word": " more",
+      "start": 5.8,
+      "end": 6.06,
+      "probability": 0.9976217150688171
+    },
+    {
+      "word": " people.",
+      "start": 6.06,
+      "end": 6.44,
+      "probability": 0.9982393980026245
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 1.94,
+      "text": " As you have more experience,",
+      "avg_logprob": -0.427405352945681,
+      "compression_ratio": 1.1097560975609757,
+      "no_speech_prob": 0.031264256685972214,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " As",
+          "start": 0.0,
+          "end": 0.68,
+          "probability": 0.6958895921707153
+        },
+        {
+          "word": " you",
+          "start": 0.68,
+          "end": 0.86,
+          "probability": 0.9979918003082275
+        },
+        {
+          "word": " have",
+          "start": 0.86,
+          "end": 1.04,
+          "probability": 0.9905455112457275
+        },
+        {
+          "word": " more",
+          "start": 1.04,
+          "end": 1.3,
+          "probability": 0.9924375414848328
+        },
+        {
+          "word": " experience,",
+          "start": 1.3,
+          "end": 1.94,
+          "probability": 0.9965792298316956
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 2.86,
+      "end": 4.64,
+      "text": " you'll have more time succeeding.",
+      "avg_logprob": -0.427405352945681,
+      "compression_ratio": 1.1097560975609757,
+      "no_speech_prob": 0.031264256685972214,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " you'll",
+          "start": 2.86,
+          "end": 3.38,
+          "probability": 0.5577819347381592
+        },
+        {
+          "word": " have",
+          "start": 3.38,
+          "end": 3.46,
+          "probability": 0.9952882528305054
+        },
+        {
+          "word": " more",
+          "start": 3.46,
+          "end": 3.7,
+          "probability": 0.9973965883255005
+        },
+        {
+          "word": " time",
+          "start": 3.7,
+          "end": 4.02,
+          "probability": 0.8606365323066711
+        },
+        {
+          "word": " succeeding.",
+          "start": 4.02,
+          "end": 4.64,
+          "probability": 0.4826684594154358
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 5.12,
+      "end": 6.44,
+      "text": " You get to know more people.",
+      "avg_logprob": -0.427405352945681,
+      "compression_ratio": 1.1097560975609757,
+      "no_speech_prob": 0.031264256685972214,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " You",
+          "start": 5.12,
+          "end": 5.34,
+          "probability": 0.9909785985946655
+        },
+        {
+          "word": " get",
+          "start": 5.34,
+          "end": 5.48,
+          "probability": 0.9761350750923157
+        },
+        {
+          "word": " to",
+          "start": 5.48,
+          "end": 5.64,
+          "probability": 0.9987737536430359
+        },
+        {
+          "word": " know",
+          "start": 5.64,
+          "end": 5.8,
+          "probability": 0.9973903298377991
+        },
+        {
+          "word": " more",
+          "start": 5.8,
+          "end": 6.06,
+          "probability": 0.9976217150688171
+        },
+        {
+          "word": " people.",
+          "start": 6.06,
+          "end": 6.44,
+          "probability": 0.9982393980026245
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 16,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.1097560975609757
+  },
+  "text": "As you have more experience, you'll have more time succeeding. You get to know more people.",
+  "language_probability": 0.9931885004043579,
+  "vad_intervals": [
+    {
+      "start": 7712,
+      "end": 37344
+    },
+    {
+      "start": 51232,
+      "end": 106976
+    }
+  ],
+  "speech_sec": 5.336,
+  "elapsed_sec": 1.46425,
+  "completed_at": "2026-09-25T14:14:36.031092+00:00"
+}

@@ -1,0 +1,21 @@
+% !TEX program = xelatex
+\documentclass[bwprint,fontset=fandol]{gmcmthesis}
+\newif\ifSubmissionLayout\SubmissionLayoutfalse
+\usepackage{microtype,bookmark,placeins,needspace,etoolbox,xurl,float,textcomp}
+\setlength{\emergencystretch}{3em}
+\input{template_compat}
+\input{layout}
+\hypersetup{hidelinks,pdftitle={问题三：可解释性多模态情感预测（最终统一版）},pdfauthor={}}
+\pdfstringdefDisableCommands{\def\thinskip{}\def\quad{ }}
+\setcounter{secnumdepth}{3}
+\begin{document}
+\pagestyle{plain}
+\setcounter{section}{6}
+\input{sections/q3}
+\par\medskip
+\begingroup
+\renewcommand{\bibfont}{\small}
+\setlength{\bibsep}{2pt}
+\input{sections/references}
+\endgroup
+\end{document}

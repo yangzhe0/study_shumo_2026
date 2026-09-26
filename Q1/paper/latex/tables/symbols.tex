@@ -1,0 +1,32 @@
+\begingroup
+\fontsize{12bp}{14.4bp}\selectfont
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}p{4.0cm}p{11.5cm}@{}}
+\caption{主要符号及含义（T、A、V依次表示文本、语音、视觉）}\label{tab:q1:symbols}\\
+\toprule
+\textbf{符号} & \textbf{含义、维度与单位} \\
+\midrule
+\endfirsthead
+\multicolumn{2}{c}{表\thetable\quad 续表}\\
+\toprule
+\textbf{符号} & \textbf{含义、维度与单位} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{2}{r}{续下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+$i,r,j,k$ & 样本、原文词位、模态原生观测及统一窗口索引 \\
+$D_i,W_i$ & 样本默认呈现时长（秒）与原文空白分隔位置数 \\
+$H_{ij},h_{ir}$ & WordPiece上下文表示与原文词表示；均为768维 \\
+$f^m_{ij},t^m_{ij}$ & 模态原生表示及观测时刻（秒）；m为A或V，维度为25或1404 \\
+$g_{ir},J_{ir}$ & 官方词时间门控（0或1）及通过门控的候选区间（秒） \\
+$\rho_i,\eta_i$ & 原文有序词匹配率与ASR额外词比例；由规范化序列计算 \\
+$v^V_{ij},r_i^V$ & 帧级人脸有效掩码（0或1）与样本人脸有效帧比例 \\
+$I_{ik},L_i$ & 第k个真实窗口（秒）与样本真实窗口数；标称窗宽0.5秒 \\
+$x^m_{ik},M^m_{ik}$ & 模态窗口特征与独立有效性掩码；m为T、A或V \\
+$M^{\rm time}_{ik},L_{\max}$ & 真实时间掩码与批内最大窗口数；用于区分缺失与填充 \\
+\end{longtable}
+\endgroup

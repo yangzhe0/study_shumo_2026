@@ -1,0 +1,303 @@
+{
+  "signature": {
+    "sample_id": "-s9qJ7ATP7w$_$8",
+    "audio_sha256": "4276e6d34417f1386c5cd97133735cb4ba972790469887966be1168a8b389608",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_fe4e312dc606",
+  "started_at": "2026-09-25T14:19:44.120958+00:00",
+  "input_samples": 50944,
+  "transformed_samples": 50944,
+  "transformed_pcm_sha256": "aeb9d3f1c1d66b8c987e12e556200248e4f24c59b66da3c1600601e5a1e3a909",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " business",
+      "start": 0.0,
+      "end": 0.34,
+      "probability": 0.3781610131263733
+    },
+    {
+      "word": " and",
+      "start": 0.34,
+      "end": 0.56,
+      "probability": 0.5490213632583618
+    },
+    {
+      "word": " I",
+      "start": 0.56,
+      "end": 0.68,
+      "probability": 0.8351256251335144
+    },
+    {
+      "word": " said",
+      "start": 0.68,
+      "end": 0.86,
+      "probability": 0.9918316006660461
+    },
+    {
+      "word": " oh",
+      "start": 0.86,
+      "end": 1.04,
+      "probability": 0.5640732645988464
+    },
+    {
+      "word": " make",
+      "start": 1.04,
+      "end": 1.24,
+      "probability": 0.8096716403961182
+    },
+    {
+      "word": " a",
+      "start": 1.24,
+      "end": 1.36,
+      "probability": 0.9914769530296326
+    },
+    {
+      "word": " profit",
+      "start": 1.36,
+      "end": 1.76,
+      "probability": 0.9835118651390076
+    },
+    {
+      "word": " and",
+      "start": 1.76,
+      "end": 1.96,
+      "probability": 0.8947351574897766
+    },
+    {
+      "word": " all",
+      "start": 1.96,
+      "end": 2.04,
+      "probability": 0.9964224100112915
+    },
+    {
+      "word": " these",
+      "start": 2.04,
+      "end": 2.16,
+      "probability": 0.9937615990638733
+    },
+    {
+      "word": " other",
+      "start": 2.16,
+      "end": 2.32,
+      "probability": 0.9987119436264038
+    },
+    {
+      "word": " things",
+      "start": 2.32,
+      "end": 2.62,
+      "probability": 0.9962500929832458
+    },
+    {
+      "word": " they",
+      "start": 2.62,
+      "end": 2.76,
+      "probability": 0.23434235155582428
+    },
+    {
+      "word": " said",
+      "start": 2.76,
+      "end": 2.94,
+      "probability": 0.9760715961456299
+    },
+    {
+      "word": " no.",
+      "start": 2.94,
+      "end": 3.12,
+      "probability": 0.9431875348091125
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 3.12,
+      "text": " business and I said oh make a profit and all these other things they said no.",
+      "avg_logprob": -0.415185821056366,
+      "compression_ratio": 1.0694444444444444,
+      "no_speech_prob": 0.17615434527397156,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " business",
+          "start": 0.0,
+          "end": 0.34,
+          "probability": 0.3781610131263733
+        },
+        {
+          "word": " and",
+          "start": 0.34,
+          "end": 0.56,
+          "probability": 0.5490213632583618
+        },
+        {
+          "word": " I",
+          "start": 0.56,
+          "end": 0.68,
+          "probability": 0.8351256251335144
+        },
+        {
+          "word": " said",
+          "start": 0.68,
+          "end": 0.86,
+          "probability": 0.9918316006660461
+        },
+        {
+          "word": " oh",
+          "start": 0.86,
+          "end": 1.04,
+          "probability": 0.5640732645988464
+        },
+        {
+          "word": " make",
+          "start": 1.04,
+          "end": 1.24,
+          "probability": 0.8096716403961182
+        },
+        {
+          "word": " a",
+          "start": 1.24,
+          "end": 1.36,
+          "probability": 0.9914769530296326
+        },
+        {
+          "word": " profit",
+          "start": 1.36,
+          "end": 1.76,
+          "probability": 0.9835118651390076
+        },
+        {
+          "word": " and",
+          "start": 1.76,
+          "end": 1.96,
+          "probability": 0.8947351574897766
+        },
+        {
+          "word": " all",
+          "start": 1.96,
+          "end": 2.04,
+          "probability": 0.9964224100112915
+        },
+        {
+          "word": " these",
+          "start": 2.04,
+          "end": 2.16,
+          "probability": 0.9937615990638733
+        },
+        {
+          "word": " other",
+          "start": 2.16,
+          "end": 2.32,
+          "probability": 0.9987119436264038
+        },
+        {
+          "word": " things",
+          "start": 2.32,
+          "end": 2.62,
+          "probability": 0.9962500929832458
+        },
+        {
+          "word": " they",
+          "start": 2.62,
+          "end": 2.76,
+          "probability": 0.23434235155582428
+        },
+        {
+          "word": " said",
+          "start": 2.76,
+          "end": 2.94,
+          "probability": 0.9760715961456299
+        },
+        {
+          "word": " no.",
+          "start": 2.94,
+          "end": 3.12,
+          "probability": 0.9431875348091125
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 16,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.0694444444444444
+  },
+  "text": "business and I said oh make a profit and all these other things they said no.",
+  "language_probability": 0.9914072155952454,
+  "vad_intervals": [
+    {
+      "start": 0,
+      "end": 50944
+    }
+  ],
+  "speech_sec": 3.184,
+  "elapsed_sec": 1.52843,
+  "completed_at": "2026-09-25T14:19:45.648853+00:00"
+}

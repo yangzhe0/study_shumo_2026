@@ -1,0 +1,435 @@
+{
+  "signature": {
+    "sample_id": "-3g5yACwYnA$_$9",
+    "audio_sha256": "082d9f16d07c217a1673bac79d871f82d9cbb384af9516fadcf7d365773234b7",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_fbe93e7b19a5",
+  "started_at": "2026-09-25T14:13:17.719356+00:00",
+  "input_samples": 139136,
+  "transformed_samples": 147136,
+  "transformed_pcm_sha256": "85d23fd85c22da1ef7daf036269c81dbf19a5ba32950470a2b3e71a0c39b0bf2",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " We",
+      "start": 0.0,
+      "end": 0.56,
+      "probability": 0.3820505738258362
+    },
+    {
+      "word": " have",
+      "start": 0.56,
+      "end": 1.5,
+      "probability": 0.9828954935073853
+    },
+    {
+      "word": " many",
+      "start": 1.5,
+      "end": 1.76,
+      "probability": 0.9715877771377563
+    },
+    {
+      "word": " new",
+      "start": 1.76,
+      "end": 2.3,
+      "probability": 0.9843041300773621
+    },
+    {
+      "word": " opportunities",
+      "start": 2.3,
+      "end": 2.84,
+      "probability": 0.9923438429832458
+    },
+    {
+      "word": " through",
+      "start": 2.84,
+      "end": 3.16,
+      "probability": 0.9494310617446899
+    },
+    {
+      "word": " the",
+      "start": 3.16,
+      "end": 3.94,
+      "probability": 0.9815710186958313
+    },
+    {
+      "word": " way",
+      "start": 3.94,
+      "end": 4.08,
+      "probability": 0.993995726108551
+    },
+    {
+      "word": " things",
+      "start": 4.08,
+      "end": 4.3,
+      "probability": 0.9864221811294556
+    },
+    {
+      "word": " have",
+      "start": 4.3,
+      "end": 4.46,
+      "probability": 0.9462486505508423
+    },
+    {
+      "word": " changed",
+      "start": 4.46,
+      "end": 4.7,
+      "probability": 0.9462548494338989
+    },
+    {
+      "word": " to",
+      "start": 4.7,
+      "end": 4.9,
+      "probability": 0.2902233302593231
+    },
+    {
+      "word": " the",
+      "start": 4.9,
+      "end": 5.02,
+      "probability": 0.9828193783760071
+    },
+    {
+      "word": " years,",
+      "start": 5.02,
+      "end": 5.36,
+      "probability": 0.9940922856330872
+    },
+    {
+      "word": " looking",
+      "start": 5.88,
+      "end": 6.3,
+      "probability": 0.9277278780937195
+    },
+    {
+      "word": " for",
+      "start": 6.3,
+      "end": 6.48,
+      "probability": 0.9971141815185547
+    },
+    {
+      "word": " a",
+      "start": 6.48,
+      "end": 6.58,
+      "probability": 0.043730348348617554
+    },
+    {
+      "word": " new",
+      "start": 6.58,
+      "end": 6.68,
+      "probability": 0.993069052696228
+    },
+    {
+      "word": " niche",
+      "start": 6.68,
+      "end": 7.0,
+      "probability": 0.9525676369667053
+    },
+    {
+      "word": " high",
+      "start": 7.0,
+      "end": 7.32,
+      "probability": 0.7196659445762634
+    },
+    {
+      "word": "-end",
+      "start": 7.32,
+      "end": 7.5,
+      "probability": 0.8078916668891907
+    },
+    {
+      "word": " value",
+      "start": 7.5,
+      "end": 7.84,
+      "probability": 0.9754040837287903
+    },
+    {
+      "word": " out",
+      "start": 7.84,
+      "end": 8.0,
+      "probability": 0.3829168379306793
+    },
+    {
+      "word": " of",
+      "start": 8.0,
+      "end": 8.06,
+      "probability": 0.9819514751434326
+    },
+    {
+      "word": " products.",
+      "start": 8.06,
+      "end": 8.44,
+      "probability": 0.9759621024131775
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 6.3,
+      "text": " We have many new opportunities through the way things have changed to the years, looking",
+      "avg_logprob": -0.4572607965180368,
+      "compression_ratio": 1.2592592592592593,
+      "no_speech_prob": 0.044785670936107635,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " We",
+          "start": 0.0,
+          "end": 0.56,
+          "probability": 0.3820505738258362
+        },
+        {
+          "word": " have",
+          "start": 0.56,
+          "end": 1.5,
+          "probability": 0.9828954935073853
+        },
+        {
+          "word": " many",
+          "start": 1.5,
+          "end": 1.76,
+          "probability": 0.9715877771377563
+        },
+        {
+          "word": " new",
+          "start": 1.76,
+          "end": 2.3,
+          "probability": 0.9843041300773621
+        },
+        {
+          "word": " opportunities",
+          "start": 2.3,
+          "end": 2.84,
+          "probability": 0.9923438429832458
+        },
+        {
+          "word": " through",
+          "start": 2.84,
+          "end": 3.16,
+          "probability": 0.9494310617446899
+        },
+        {
+          "word": " the",
+          "start": 3.16,
+          "end": 3.94,
+          "probability": 0.9815710186958313
+        },
+        {
+          "word": " way",
+          "start": 3.94,
+          "end": 4.08,
+          "probability": 0.993995726108551
+        },
+        {
+          "word": " things",
+          "start": 4.08,
+          "end": 4.3,
+          "probability": 0.9864221811294556
+        },
+        {
+          "word": " have",
+          "start": 4.3,
+          "end": 4.46,
+          "probability": 0.9462486505508423
+        },
+        {
+          "word": " changed",
+          "start": 4.46,
+          "end": 4.7,
+          "probability": 0.9462548494338989
+        },
+        {
+          "word": " to",
+          "start": 4.7,
+          "end": 4.9,
+          "probability": 0.2902233302593231
+        },
+        {
+          "word": " the",
+          "start": 4.9,
+          "end": 5.02,
+          "probability": 0.9828193783760071
+        },
+        {
+          "word": " years,",
+          "start": 5.02,
+          "end": 5.36,
+          "probability": 0.9940922856330872
+        },
+        {
+          "word": " looking",
+          "start": 5.88,
+          "end": 6.3,
+          "probability": 0.9277278780937195
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 6.3,
+      "end": 8.44,
+      "text": " for a new niche high-end value out of products.",
+      "avg_logprob": -0.4572607965180368,
+      "compression_ratio": 1.2592592592592593,
+      "no_speech_prob": 0.044785670936107635,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " for",
+          "start": 6.3,
+          "end": 6.48,
+          "probability": 0.9971141815185547
+        },
+        {
+          "word": " a",
+          "start": 6.48,
+          "end": 6.58,
+          "probability": 0.043730348348617554
+        },
+        {
+          "word": " new",
+          "start": 6.58,
+          "end": 6.68,
+          "probability": 0.993069052696228
+        },
+        {
+          "word": " niche",
+          "start": 6.68,
+          "end": 7.0,
+          "probability": 0.9525676369667053
+        },
+        {
+          "word": " high",
+          "start": 7.0,
+          "end": 7.32,
+          "probability": 0.7196659445762634
+        },
+        {
+          "word": "-end",
+          "start": 7.32,
+          "end": 7.5,
+          "probability": 0.8078916668891907
+        },
+        {
+          "word": " value",
+          "start": 7.5,
+          "end": 7.84,
+          "probability": 0.9754040837287903
+        },
+        {
+          "word": " out",
+          "start": 7.84,
+          "end": 8.0,
+          "probability": 0.3829168379306793
+        },
+        {
+          "word": " of",
+          "start": 8.0,
+          "end": 8.06,
+          "probability": 0.9819514751434326
+        },
+        {
+          "word": " products.",
+          "start": 8.06,
+          "end": 8.44,
+          "probability": 0.9759621024131775
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 25,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.2592592592592593
+  },
+  "text": "We have many new opportunities through the way things have changed to the years, looking for a new niche high-end value out of products.",
+  "language_probability": 0.9938871264457703,
+  "vad_intervals": [
+    {
+      "start": 7712,
+      "end": 11744
+    },
+    {
+      "start": 20000,
+      "end": 56800
+    },
+    {
+      "start": 61472,
+      "end": 89568
+    },
+    {
+      "start": 94752,
+      "end": 147136
+    }
+  ],
+  "speech_sec": 7.582,
+  "elapsed_sec": 1.3989,
+  "completed_at": "2026-09-25T14:13:19.117455+00:00"
+}

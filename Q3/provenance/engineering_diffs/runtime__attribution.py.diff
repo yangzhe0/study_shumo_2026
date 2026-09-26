@@ -1,0 +1,42 @@
+--- Q3_作者原始材料/Q3_up/runtime/attribution.py
++++ Q3/runtime/attribution.py
+@@ -14,6 +14,8 @@
+ import torch
+ from scipy.stats import spearmanr
+ import run_comparison as base
++from runtime.compat import configure
++configure()
+ from read_valid_only import read_valid
+ 
+ NAMES=['Text','Audio','Vision'];SHORT=['T','A','V'];EPS=1e-8
+@@ -39,8 +41,9 @@
+     assert before[str(root/'run_comparison.py')]=='170192759ace604368a41d1bb8edda563173113dceae024ab5cd0a39a2315056'
+     ck=torch.load(cp,map_location='cpu',weights_only=True);cfg=ck['config']
+     assert ck['model']=='M3' and ck['seed']==42 and cfg['class_weight_alpha']==.75
++    device=torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+     base.seed_all(42);torch.set_num_threads(4)
+-    model=base.Candidate('M3',cfg).cuda();model.load_state_dict(ck['state_dict']);model.requires_grad_(False);model.eval()
++    model=base.Candidate('M3',cfg).to(device);model.load_state_dict(ck['state_dict']);model.requires_grad_(False);model.eval()
+     out.mkdir(parents=True)
+     saved_valid=pd.read_csv(final/'modality_ablation_valid.csv');old_local=pd.read_csv(final/'local_evidence_valid.csv')
+     from runtime.support import aligned_data
+@@ -77,7 +80,7 @@
+     for split,(xx,lengths,splitids,mask) in sets.items():
+         indices=[i for i in range(len(splitids)) if not args.smoke or (split=='attachment4' and splitids[i] in ['16','13','14']) or (split=='valid' and i==0)]
+         xx=[x[indices] for x in xx];lengths=lengths[indices];splitids=[splitids[i] for i in indices]
+-        tensors=[torch.from_numpy(x).cuda() for x in xx];lens=torch.tensor(lengths,dtype=torch.long)
++        tensors=[torch.from_numpy(x).to(device) for x in xx];lens=torch.tensor(lengths,dtype=torch.long)
+         n=len(splitids);subreg=np.zeros((n,8));subprob=np.zeros((n,8,3));sublogit=np.zeros((n,8,3))
+         for subset in range(8):
+             with torch.no_grad():
+@@ -116,8 +119,8 @@
+             # leave model.eval(), dropout, weights and all input lengths unchanged.
+             with torch.backends.cudnn.flags(enabled=False):
+                 for lo in range(0,args.n_steps,10):
+-                    aa=torch.as_tensor(nodes[lo:lo+10],dtype=delta.dtype,device='cuda')[:,None,None]
+-                    weight=torch.as_tensor(weights[lo:lo+10],dtype=delta.dtype,device='cuda')[:,None,None]
++                    aa=torch.as_tensor(nodes[lo:lo+10],dtype=delta.dtype,device=device)[:,None,None]
++                    weight=torch.as_tensor(weights[lo:lo+10],dtype=delta.dtype,device=device)[:,None,None]
+                     z=(aa*delta).detach().requires_grad_(True);batch=[x.expand(len(aa),-1,-1) for x in real];batch[primary]=z
+                     logits,y,_=model(batch,lens[i:i+1].repeat(len(aa)))
+                     gr=torch.autograd.grad(y.sum(),z,retain_graph=True)[0]

@@ -1,0 +1,1017 @@
+{
+  "sample_count": 100,
+  "word_positions": 1932,
+  "max_tokens_including_specials": 84,
+  "model_max_positions": 512,
+  "hidden_size": 768,
+  "maximum_absolute_word_mean_error": 0.0,
+  "source_hashes": {
+    "qyq/tools/MMSA-FET/src/MSA_FET/extractors/text/bert.py": "1d11fe79cf301c098948fe8cc3243e4f29a32bee090dcb363d3021399af95ae5",
+    "qyq/q1_mmsa_test/run_three.py": "b69cd4d8a43284a783f3aebea2364d53a5c04f504d9a7a3b11b1baa03d1e606d",
+    "qyq/q1_pipeline_v2/build_features.py": "6156399e452541bbf449d393d4d8e647493b1a06ee0e7408a7ecaf4ee4a82f3b",
+    "qyq/q1_mmsa_test/models/bert/config.json": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20"
+  },
+  "scope": "Tokenization, mapping, arithmetic means, finite values and saved CLS representation; not sentiment or timing accuracy. No model inference or source mutation.",
+  "samples": [
+    {
+      "sample_id": "-3g5yACwYnA$_$3",
+      "word_positions": 29,
+      "tokens_including_specials": 42,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-tANM6ETl_M$_$3",
+      "word_positions": 22,
+      "tokens_including_specials": 31,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-tPCytz4rww$_$11",
+      "word_positions": 17,
+      "tokens_including_specials": 22,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-HwX2H8Z4hY$_$2",
+      "word_positions": 8,
+      "tokens_including_specials": 14,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-s9qJ7ATP7w$_$6",
+      "word_positions": 5,
+      "tokens_including_specials": 7,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-dxfTGcXJoc$_$6",
+      "word_positions": 27,
+      "tokens_including_specials": 34,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-egA8-b7-3M$_$9",
+      "word_positions": 10,
+      "tokens_including_specials": 14,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-I_e4mIh0yE$_$3",
+      "word_positions": 22,
+      "tokens_including_specials": 32,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-tPCytz4rww$_$16",
+      "word_positions": 16,
+      "tokens_including_specials": 19,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-UuX1xuaiiE$_$3",
+      "word_positions": 9,
+      "tokens_including_specials": 11,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-NFrJFQijFE$_$2",
+      "word_positions": 18,
+      "tokens_including_specials": 20,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-egA8-b7-3M$_$1",
+      "word_positions": 20,
+      "tokens_including_specials": 24,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-egA8-b7-3M$_$20",
+      "word_positions": 20,
+      "tokens_including_specials": 26,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-yRb-Jum7EQ$_$6",
+      "word_positions": 19,
+      "tokens_including_specials": 26,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-HwX2H8Z4hY$_$5",
+      "word_positions": 10,
+      "tokens_including_specials": 12,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-egA8-b7-3M$_$6",
+      "word_positions": 12,
+      "tokens_including_specials": 15,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-tPCytz4rww$_$10",
+      "word_positions": 12,
+      "tokens_including_specials": 17,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-HwX2H8Z4hY$_$9",
+      "word_positions": 22,
+      "tokens_including_specials": 26,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-egA8-b7-3M$_$16",
+      "word_positions": 11,
+      "tokens_including_specials": 15,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-9y-fZ3swSY$_$8",
+      "word_positions": 12,
+      "tokens_including_specials": 16,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-RfYyzHpjk4$_$2",
+      "word_positions": 25,
+      "tokens_including_specials": 31,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-AUZQgSxyPQ$_$2",
+      "word_positions": 41,
+      "tokens_including_specials": 58,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-wny0OAz3g8$_$9",
+      "word_positions": 20,
+      "tokens_including_specials": 24,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-hnBHBN8p5A$_$6",
+      "word_positions": 13,
+      "tokens_including_specials": 16,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-I_e4mIh0yE$_$1",
+      "word_positions": 18,
+      "tokens_including_specials": 23,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-3g5yACwYnA$_$2",
+      "word_positions": 14,
+      "tokens_including_specials": 19,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-lzEya4AM_4$_$5",
+      "word_positions": 19,
+      "tokens_including_specials": 23,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-MeTTeMJBNc$_$13",
+      "word_positions": 14,
+      "tokens_including_specials": 18,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-mJ2ud6oKI8$_$6",
+      "word_positions": 5,
+      "tokens_including_specials": 7,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-hnBHBN8p5A$_$7",
+      "word_positions": 13,
+      "tokens_including_specials": 19,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-9y-fZ3swSY$_$4",
+      "word_positions": 9,
+      "tokens_including_specials": 13,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-iRBcNs9oI8$_$7",
+      "word_positions": 9,
+      "tokens_including_specials": 17,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-wMB_hJL-3o$_$7",
+      "word_positions": 22,
+      "tokens_including_specials": 25,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-ri04Z7vwnc$_$5",
+      "word_positions": 9,
+      "tokens_including_specials": 13,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-3nNcZdcdvU$_$5",
+      "word_positions": 18,
+      "tokens_including_specials": 24,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-UacrmKiTn4$_$10",
+      "word_positions": 18,
+      "tokens_including_specials": 24,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-THoVjtIkeU$_$6",
+      "word_positions": 30,
+      "tokens_including_specials": 34,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-UacrmKiTn4$_$4",
+      "word_positions": 14,
+      "tokens_including_specials": 17,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-lzEya4AM_4$_$6",
+      "word_positions": 43,
+      "tokens_including_specials": 50,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-THoVjtIkeU$_$12",
+      "word_positions": 39,
+      "tokens_including_specials": 44,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-RfYyzHpjk4$_$11",
+      "word_positions": 17,
+      "tokens_including_specials": 21,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-ri04Z7vwnc$_$0",
+      "word_positions": 8,
+      "tokens_including_specials": 10,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-HwX2H8Z4hY$_$6",
+      "word_positions": 7,
+      "tokens_including_specials": 11,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-egA8-b7-3M$_$13",
+      "word_positions": 11,
+      "tokens_including_specials": 18,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-mJ2ud6oKI8$_$9",
+      "word_positions": 22,
+      "tokens_including_specials": 31,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-HeZS2-Prhc$_$2",
+      "word_positions": 16,
+      "tokens_including_specials": 19,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-iRBcNs9oI8$_$6",
+      "word_positions": 5,
+      "tokens_including_specials": 7,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-iRBcNs9oI8$_$9",
+      "word_positions": 5,
+      "tokens_including_specials": 7,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-tPCytz4rww$_$12",
+      "word_positions": 26,
+      "tokens_including_specials": 30,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-wny0OAz3g8$_$2",
+      "word_positions": 23,
+      "tokens_including_specials": 30,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-571d8cVauQ$_$0",
+      "word_positions": 12,
+      "tokens_including_specials": 18,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-THoVjtIkeU$_$2",
+      "word_positions": 10,
+      "tokens_including_specials": 13,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-wny0OAz3g8$_$0",
+      "word_positions": 9,
+      "tokens_including_specials": 13,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-dxfTGcXJoc$_$2",
+      "word_positions": 34,
+      "tokens_including_specials": 42,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-s9qJ7ATP7w$_$1",
+      "word_positions": 11,
+      "tokens_including_specials": 14,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-3g5yACwYnA$_$13",
+      "word_positions": 15,
+      "tokens_including_specials": 20,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-MeTTeMJBNc$_$0",
+      "word_positions": 21,
+      "tokens_including_specials": 28,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-mJ2ud6oKI8$_$1",
+      "word_positions": 13,
+      "tokens_including_specials": 15,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-wny0OAz3g8$_$5",
+      "word_positions": 20,
+      "tokens_including_specials": 29,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-uywlfIYOS8$_$4",
+      "word_positions": 18,
+      "tokens_including_specials": 24,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-s9qJ7ATP7w$_$5",
+      "word_positions": 19,
+      "tokens_including_specials": 22,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-wny0OAz3g8$_$3",
+      "word_positions": 20,
+      "tokens_including_specials": 22,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-mJ2ud6oKI8$_$2",
+      "word_positions": 11,
+      "tokens_including_specials": 19,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-a55Q6RWvTA$_$3",
+      "word_positions": 65,
+      "tokens_including_specials": 84,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-aqamKhZ1Ec$_$0",
+      "word_positions": 14,
+      "tokens_including_specials": 18,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-egA8-b7-3M$_$17",
+      "word_positions": 16,
+      "tokens_including_specials": 21,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-UuX1xuaiiE$_$6",
+      "word_positions": 22,
+      "tokens_including_specials": 25,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-s9qJ7ATP7w$_$0",
+      "word_positions": 24,
+      "tokens_including_specials": 30,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-mqbVkbCndg$_$0",
+      "word_positions": 12,
+      "tokens_including_specials": 19,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-RfYyzHpjk4$_$8",
+      "word_positions": 17,
+      "tokens_including_specials": 23,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-wny0OAz3g8$_$1",
+      "word_positions": 23,
+      "tokens_including_specials": 30,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-dxfTGcXJoc$_$0",
+      "word_positions": 41,
+      "tokens_including_specials": 62,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-mJ2ud6oKI8$_$8",
+      "word_positions": 11,
+      "tokens_including_specials": 13,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-MeTTeMJBNc$_$7",
+      "word_positions": 31,
+      "tokens_including_specials": 35,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-9y-fZ3swSY$_$0",
+      "word_positions": 22,
+      "tokens_including_specials": 30,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-vxjVxOeScU$_$4",
+      "word_positions": 21,
+      "tokens_including_specials": 29,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-571d8cVauQ$_$5",
+      "word_positions": 43,
+      "tokens_including_specials": 54,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-egA8-b7-3M$_$18",
+      "word_positions": 22,
+      "tokens_including_specials": 29,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-tPCytz4rww$_$18",
+      "word_positions": 16,
+      "tokens_including_specials": 24,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-iRBcNs9oI8$_$3",
+      "word_positions": 8,
+      "tokens_including_specials": 11,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-dxfTGcXJoc$_$1",
+      "word_positions": 36,
+      "tokens_including_specials": 44,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-6rXp3zJ3kc$_$8",
+      "word_positions": 34,
+      "tokens_including_specials": 40,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-iRBcNs9oI8$_$8",
+      "word_positions": 21,
+      "tokens_including_specials": 28,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-t217m2on-s$_$2",
+      "word_positions": 12,
+      "tokens_including_specials": 18,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-egA8-b7-3M$_$26",
+      "word_positions": 15,
+      "tokens_including_specials": 21,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-UuX1xuaiiE$_$1",
+      "word_positions": 27,
+      "tokens_including_specials": 35,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-s9qJ7ATP7w$_$7",
+      "word_positions": 28,
+      "tokens_including_specials": 40,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-yRb-Jum7EQ$_$5",
+      "word_positions": 25,
+      "tokens_including_specials": 33,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-t217m2on-s$_$7",
+      "word_positions": 45,
+      "tokens_including_specials": 55,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-UUCSKoHeMA$_$0",
+      "word_positions": 18,
+      "tokens_including_specials": 25,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-wny0OAz3g8$_$7",
+      "word_positions": 29,
+      "tokens_including_specials": 33,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-aNfi7CP8vM$_$7",
+      "word_positions": 18,
+      "tokens_including_specials": 25,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-qDkUB0GgYY$_$6",
+      "word_positions": 16,
+      "tokens_including_specials": 20,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-yRb-Jum7EQ$_$1",
+      "word_positions": 49,
+      "tokens_including_specials": 57,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-ri04Z7vwnc$_$2",
+      "word_positions": 16,
+      "tokens_including_specials": 28,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-s9qJ7ATP7w$_$4",
+      "word_positions": 9,
+      "tokens_including_specials": 12,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-3g5yACwYnA$_$9",
+      "word_positions": 21,
+      "tokens_including_specials": 30,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-s9qJ7ATP7w$_$8",
+      "word_positions": 13,
+      "tokens_including_specials": 19,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-NFrJFQijFE$_$1",
+      "word_positions": 16,
+      "tokens_including_specials": 18,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    },
+    {
+      "sample_id": "-UuX1xuaiiE$_$0",
+      "word_positions": 9,
+      "tokens_including_specials": 14,
+      "maximum_absolute_word_mean_error": 0.0,
+      "token_ids_and_offsets_match": true,
+      "all_positions_have_wordpieces": true,
+      "all_features_finite": true,
+      "cls_vector_matches": true
+    }
+  ]
+}

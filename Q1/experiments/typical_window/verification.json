@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "sample_id": "-UuX1xuaiiE$_$3",
+  "windows_checked": 9,
+  "feature_values_checked": 19773,
+  "maximum_absolute_error": {
+    "text": 0.0,
+    "audio": 0.0,
+    "vision": 0.0
+  },
+  "absolute_tolerance": 1e-06,
+  "all_feature_components_checked": true,
+  "masks_and_source_indices_exact": true,
+  "word_mapping_exact": true,
+  "cross_window_duration_conserved": true,
+  "real_missing_window_checked": true,
+  "input_bytes_unchanged": true,
+  "dtype": "float32 means and per-frame normalization; float64 text weighted accumulation then float32 storage",
+  "code_sha256": "51e6107682565da36b3df0d0867d733258257855ea1e7c1e3b5b12e41669164d",
+  "evidence_scope": "construction consistency, not word-boundary accuracy or sentiment performance"
+}

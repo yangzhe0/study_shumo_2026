@@ -1,0 +1,447 @@
+{
+  "signature": {
+    "sample_id": "-UuX1xuaiiE$_$1",
+    "audio_sha256": "44951f6e9014e7a142b8c39ecd67c934a643358d604954bf18bae0cc3b3a0cad",
+    "shift_sec": 1.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_df0a27c811a1",
+  "started_at": "2026-09-25T14:13:54.038521+00:00",
+  "input_samples": 164272,
+  "transformed_samples": 180272,
+  "transformed_pcm_sha256": "983b6ec435c0c94f73dce4cb4345e8b9fa500f188f389b2d1c4829886aff5225",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " and",
+      "start": 0.9400000000000008,
+      "end": 1.56,
+      "probability": 0.3033209443092346
+    },
+    {
+      "word": " all",
+      "start": 1.56,
+      "end": 1.76,
+      "probability": 0.9938870072364807
+    },
+    {
+      "word": " of",
+      "start": 1.76,
+      "end": 1.92,
+      "probability": 0.9990257024765015
+    },
+    {
+      "word": " them",
+      "start": 1.92,
+      "end": 2.06,
+      "probability": 0.9940415024757385
+    },
+    {
+      "word": " are",
+      "start": 2.06,
+      "end": 2.24,
+      "probability": 0.9938663840293884
+    },
+    {
+      "word": " really",
+      "start": 2.24,
+      "end": 2.58,
+      "probability": 0.9934331178665161
+    },
+    {
+      "word": " being",
+      "start": 2.58,
+      "end": 2.84,
+      "probability": 0.8776389360427856
+    },
+    {
+      "word": " able",
+      "start": 2.84,
+      "end": 3.66,
+      "probability": 0.9919609427452087
+    },
+    {
+      "word": " to",
+      "start": 3.66,
+      "end": 3.86,
+      "probability": 0.9994946718215942
+    },
+    {
+      "word": " explore",
+      "start": 3.86,
+      "end": 4.42,
+      "probability": 0.999118983745575
+    },
+    {
+      "word": " these",
+      "start": 4.42,
+      "end": 5.18,
+      "probability": 0.9889028668403625
+    },
+    {
+      "word": " different",
+      "start": 5.18,
+      "end": 5.76,
+      "probability": 0.9976930022239685
+    },
+    {
+      "word": " areas",
+      "start": 5.76,
+      "end": 6.1,
+      "probability": 0.9974156618118286
+    },
+    {
+      "word": " in",
+      "start": 6.1,
+      "end": 6.62,
+      "probability": 0.9491893649101257
+    },
+    {
+      "word": " depth",
+      "start": 6.62,
+      "end": 7.2,
+      "probability": 0.7761253714561462
+    },
+    {
+      "word": " in",
+      "start": 7.2,
+      "end": 7.6,
+      "probability": 0.939601719379425
+    },
+    {
+      "word": " a",
+      "start": 7.6,
+      "end": 7.7,
+      "probability": 0.9979165196418762
+    },
+    {
+      "word": " way",
+      "start": 7.7,
+      "end": 7.86,
+      "probability": 0.9996004700660706
+    },
+    {
+      "word": " that",
+      "start": 7.86,
+      "end": 8.12,
+      "probability": 0.9946678876876831
+    },
+    {
+      "word": " really",
+      "start": 8.12,
+      "end": 8.48,
+      "probability": 0.9843772649765015
+    },
+    {
+      "word": " wasn't",
+      "start": 8.48,
+      "end": 8.78,
+      "probability": 0.9925093352794647
+    },
+    {
+      "word": " available",
+      "start": 8.78,
+      "end": 9.12,
+      "probability": 0.9989827275276184
+    },
+    {
+      "word": " before",
+      "start": 9.12,
+      "end": 9.58,
+      "probability": 0.992551326751709
+    },
+    {
+      "word": " the",
+      "start": 9.58,
+      "end": 9.78,
+      "probability": 0.9941059350967407
+    },
+    {
+      "word": " center",
+      "start": 9.78,
+      "end": 10.06,
+      "probability": 0.8174192309379578
+    },
+    {
+      "word": " was",
+      "start": 10.06,
+      "end": 10.32,
+      "probability": 0.9944157600402832
+    },
+    {
+      "word": " here.",
+      "start": 10.32,
+      "end": 10.64,
+      "probability": 0.9958307147026062
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.9400000000000008,
+      "end": 6.62,
+      "text": " and all of them are really being able to explore these different areas in",
+      "avg_logprob": -0.2808660312610514,
+      "compression_ratio": 1.3679245283018868,
+      "no_speech_prob": 0.0786501094698906,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " and",
+          "start": 0.9400000000000008,
+          "end": 1.56,
+          "probability": 0.3033209443092346
+        },
+        {
+          "word": " all",
+          "start": 1.56,
+          "end": 1.76,
+          "probability": 0.9938870072364807
+        },
+        {
+          "word": " of",
+          "start": 1.76,
+          "end": 1.92,
+          "probability": 0.9990257024765015
+        },
+        {
+          "word": " them",
+          "start": 1.92,
+          "end": 2.06,
+          "probability": 0.9940415024757385
+        },
+        {
+          "word": " are",
+          "start": 2.06,
+          "end": 2.24,
+          "probability": 0.9938663840293884
+        },
+        {
+          "word": " really",
+          "start": 2.24,
+          "end": 2.58,
+          "probability": 0.9934331178665161
+        },
+        {
+          "word": " being",
+          "start": 2.58,
+          "end": 2.84,
+          "probability": 0.8776389360427856
+        },
+        {
+          "word": " able",
+          "start": 2.84,
+          "end": 3.66,
+          "probability": 0.9919609427452087
+        },
+        {
+          "word": " to",
+          "start": 3.66,
+          "end": 3.86,
+          "probability": 0.9994946718215942
+        },
+        {
+          "word": " explore",
+          "start": 3.86,
+          "end": 4.42,
+          "probability": 0.999118983745575
+        },
+        {
+          "word": " these",
+          "start": 4.42,
+          "end": 5.18,
+          "probability": 0.9889028668403625
+        },
+        {
+          "word": " different",
+          "start": 5.18,
+          "end": 5.76,
+          "probability": 0.9976930022239685
+        },
+        {
+          "word": " areas",
+          "start": 5.76,
+          "end": 6.1,
+          "probability": 0.9974156618118286
+        },
+        {
+          "word": " in",
+          "start": 6.1,
+          "end": 6.62,
+          "probability": 0.9491893649101257
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 6.62,
+      "end": 10.64,
+      "text": " depth in a way that really wasn't available before the center was here.",
+      "avg_logprob": -0.2808660312610514,
+      "compression_ratio": 1.3679245283018868,
+      "no_speech_prob": 0.0786501094698906,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " depth",
+          "start": 6.62,
+          "end": 7.2,
+          "probability": 0.7761253714561462
+        },
+        {
+          "word": " in",
+          "start": 7.2,
+          "end": 7.6,
+          "probability": 0.939601719379425
+        },
+        {
+          "word": " a",
+          "start": 7.6,
+          "end": 7.7,
+          "probability": 0.9979165196418762
+        },
+        {
+          "word": " way",
+          "start": 7.7,
+          "end": 7.86,
+          "probability": 0.9996004700660706
+        },
+        {
+          "word": " that",
+          "start": 7.86,
+          "end": 8.12,
+          "probability": 0.9946678876876831
+        },
+        {
+          "word": " really",
+          "start": 8.12,
+          "end": 8.48,
+          "probability": 0.9843772649765015
+        },
+        {
+          "word": " wasn't",
+          "start": 8.48,
+          "end": 8.78,
+          "probability": 0.9925093352794647
+        },
+        {
+          "word": " available",
+          "start": 8.78,
+          "end": 9.12,
+          "probability": 0.9989827275276184
+        },
+        {
+          "word": " before",
+          "start": 9.12,
+          "end": 9.58,
+          "probability": 0.992551326751709
+        },
+        {
+          "word": " the",
+          "start": 9.58,
+          "end": 9.78,
+          "probability": 0.9941059350967407
+        },
+        {
+          "word": " center",
+          "start": 9.78,
+          "end": 10.06,
+          "probability": 0.8174192309379578
+        },
+        {
+          "word": " was",
+          "start": 10.06,
+          "end": 10.32,
+          "probability": 0.9944157600402832
+        },
+        {
+          "word": " here.",
+          "start": 10.32,
+          "end": 10.64,
+          "probability": 0.9958307147026062
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 27,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.3679245283018868
+  },
+  "text": "and all of them are really being able to explore these different areas in depth in a way that really wasn't available before the center was here.",
+  "language_probability": 0.9745245575904846,
+  "vad_intervals": [
+    {
+      "start": 23072,
+      "end": 180272
+    }
+  ],
+  "speech_sec": 9.825,
+  "elapsed_sec": 1.52435,
+  "completed_at": "2026-09-25T14:13:55.562564+00:00"
+}

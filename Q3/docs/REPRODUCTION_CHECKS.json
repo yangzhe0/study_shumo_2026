@@ -1,0 +1,116 @@
+{
+  "predict": {
+    "n": 20,
+    "device": "cuda",
+    "max_strength_error": 0.0,
+    "max_probability_error": 0.0,
+    "classes_match": true
+  },
+  "valid": {
+    "n": 728,
+    "max_strength_error": 5.9249877892852965e-08,
+    "classes_match": true,
+    "accuracy": 0.6346153846153846,
+    "macro_f1": 0.616090392303848,
+    "mae": 0.6025254726409912,
+    "pearson": 0.6362708933232398,
+    "reader": {
+      "reader": "early-stop pure Python unpickler; FRAME prefetch disabled",
+      "bytes_consumed": 845280911,
+      "test_payload_deserialized": false,
+      "stopped_at": "completed 728-row split; IDs/labels verified against saved valid outputs"
+    }
+  },
+  "token_mapping": {
+    "token_channels_match": 20,
+    "reg_cls_character_spans_match": 40,
+    "bert_feature_vectors_recomputed": false,
+    "media_unresolved": [
+      "05",
+      "13",
+      "14"
+    ]
+  },
+  "training_preflight": {
+    "train_n": 3395,
+    "valid_n": 728,
+    "class_counts": [
+      967,
+      758,
+      1670
+    ],
+    "normalizers_match_frozen_exactly": true,
+    "weighted_loss_check": true,
+    "reader": {
+      "bytes_consumed": 845280911,
+      "test_payload_deserialized": false,
+      "train_n": 3395,
+      "valid_n": 728
+    },
+    "training_executed": false
+  },
+  "feature_explanation": {
+    "n": 20,
+    "checked_fields": 1380,
+    "max_numeric_error": 0.0,
+    "existing_results_changed": false,
+    "raw_media_needed": false
+  },
+  "full_auxiliary_replay": {
+    "valid_attribution.csv": {
+      "rows": 728,
+      "max_numeric_error": 0.0,
+      "all_nonnumeric_values_equal": true
+    },
+    "valid_coalitions.csv": {
+      "rows": 5824,
+      "max_numeric_error": 0.0,
+      "all_nonnumeric_values_equal": true
+    },
+    "valid_ig_positions.csv": {
+      "rows": 34344,
+      "max_numeric_error": 0.0,
+      "all_nonnumeric_values_equal": true
+    },
+    "valid_ig_windows.csv": {
+      "rows": 35482,
+      "max_numeric_error": 0.0,
+      "all_nonnumeric_values_equal": true
+    },
+    "attachment4_attribution.csv": {
+      "rows": 20,
+      "max_numeric_error": 0.0,
+      "all_nonnumeric_values_equal": true
+    },
+    "attachment4_coalitions.csv": {
+      "rows": 160,
+      "max_numeric_error": 0.0,
+      "all_nonnumeric_values_equal": true
+    },
+    "attachment4_ig_positions.csv": {
+      "rows": 1128,
+      "max_numeric_error": 0.0,
+      "all_nonnumeric_values_equal": true
+    },
+    "attachment4_ig_windows.csv": {
+      "rows": 1156,
+      "max_numeric_error": 0.0,
+      "all_nonnumeric_values_equal": true
+    },
+    "enhanced_csv": {
+      "rows": 20,
+      "columns": 196,
+      "values_match": true,
+      "column_order_may_differ": true
+    }
+  },
+  "source_files_byte_preserved": 182,
+  "paper_unchanged": true,
+  "training_executed": false,
+  "unresolved": [
+    "05",
+    "13",
+    "14"
+  ],
+  "original_asr_emission_arrays_preserved": 3
+}

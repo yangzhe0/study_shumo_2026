@@ -1,0 +1,239 @@
+{
+  "signature": {
+    "sample_id": "-NFrJFQijFE$_$2",
+    "audio_sha256": "90fac444c4595bbdca6154fdd16d0bd1a5c4b4fc1c9098e79aa7c037a4da2a28",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_18b60ca4ad35",
+  "started_at": "2026-09-25T14:13:39.666404+00:00",
+  "input_samples": 107168,
+  "transformed_samples": 111168,
+  "transformed_pcm_sha256": "9265fd2ebaa29a7e2a0261182d69b0810c1cec6b3540b121d89ad77fd685ce07",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " Hawks",
+      "start": 3.7,
+      "end": 4.2,
+      "probability": 0.6453127264976501
+    },
+    {
+      "word": " sense",
+      "start": 4.2,
+      "end": 4.5,
+      "probability": 0.923841655254364
+    },
+    {
+      "word": " of",
+      "start": 4.5,
+      "end": 4.7,
+      "probability": 0.9654628038406372
+    },
+    {
+      "word": " hearing",
+      "start": 4.7,
+      "end": 4.92,
+      "probability": 0.5967219471931458
+    },
+    {
+      "word": " is",
+      "start": 4.92,
+      "end": 5.2,
+      "probability": 0.9742408394813538
+    },
+    {
+      "word": " excellent",
+      "start": 5.2,
+      "end": 5.74,
+      "probability": 0.9785642623901367
+    },
+    {
+      "word": " and",
+      "start": 5.74,
+      "end": 6.38,
+      "probability": 0.4152471721172333
+    },
+    {
+      "word": " their",
+      "start": 6.38,
+      "end": 6.54,
+      "probability": 0.9513658881187439
+    },
+    {
+      "word": " eyes",
+      "start": 6.54,
+      "end": 6.76,
+      "probability": 0.7205415964126587
+    },
+    {
+      "word": " saw",
+      "start": 6.76,
+      "end": 6.92,
+      "probability": 0.27643439173698425
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 3.7,
+      "end": 6.92,
+      "text": " Hawks sense of hearing is excellent and their eyes saw",
+      "avg_logprob": -0.5781166894095284,
+      "compression_ratio": 0.9152542372881356,
+      "no_speech_prob": 0.4226624071598053,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Hawks",
+          "start": 3.7,
+          "end": 4.2,
+          "probability": 0.6453127264976501
+        },
+        {
+          "word": " sense",
+          "start": 4.2,
+          "end": 4.5,
+          "probability": 0.923841655254364
+        },
+        {
+          "word": " of",
+          "start": 4.5,
+          "end": 4.7,
+          "probability": 0.9654628038406372
+        },
+        {
+          "word": " hearing",
+          "start": 4.7,
+          "end": 4.92,
+          "probability": 0.5967219471931458
+        },
+        {
+          "word": " is",
+          "start": 4.92,
+          "end": 5.2,
+          "probability": 0.9742408394813538
+        },
+        {
+          "word": " excellent",
+          "start": 5.2,
+          "end": 5.74,
+          "probability": 0.9785642623901367
+        },
+        {
+          "word": " and",
+          "start": 5.74,
+          "end": 6.38,
+          "probability": 0.4152471721172333
+        },
+        {
+          "word": " their",
+          "start": 6.38,
+          "end": 6.54,
+          "probability": 0.9513658881187439
+        },
+        {
+          "word": " eyes",
+          "start": 6.54,
+          "end": 6.76,
+          "probability": 0.7205415964126587
+        },
+        {
+          "word": " saw",
+          "start": 6.76,
+          "end": 6.92,
+          "probability": 0.27643439173698425
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 10,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 0.9152542372881356
+  },
+  "text": "Hawks sense of hearing is excellent and their eyes saw",
+  "language_probability": 0.926577091217041,
+  "vad_intervals": [
+    {
+      "start": 3616,
+      "end": 7136
+    },
+    {
+      "start": 62496,
+      "end": 95712
+    },
+    {
+      "start": 100384,
+      "end": 111168
+    }
+  ],
+  "speech_sec": 2.97,
+  "elapsed_sec": 1.33918,
+  "completed_at": "2026-09-25T14:13:41.005351+00:00"
+}

@@ -1,0 +1,1056 @@
+{
+  "requirements-tokenizer.txt": {
+    "source": "Q3_作者原始材料/Q3_up/requirements-tokenizer.txt",
+    "sha256": "324dda245b2f7a3155ea8e89382c0baa20b961b423d8ffb59f5b14ef93d76b93",
+    "bytes": 40
+  },
+  "docs/作者提交版说明_原文.md": {
+    "source": "Q3_作者原始材料/Q3_up/README.md",
+    "sha256": "146dbd754e97039682c9be7eaacc534ab4d657fe756f1c91a22fcb64ee687d4c",
+    "bytes": 6861
+  },
+  "mult_adapted.py": {
+    "source": "Q3_作者原始材料/Q3_up/mult_adapted.py",
+    "sha256": "a5479efb5e070a6223ebb76e3a0e601418fe7532729f0d0596cb4010d14aa917",
+    "bytes": 4390
+  },
+  "requirements-media-optional.txt": {
+    "source": "Q3_作者原始材料/Q3_up/requirements-media-optional.txt",
+    "sha256": "57503f84e98a45fa41951a1ef4a41f3758478225385ce886137129d58a25ec82",
+    "bytes": 245
+  },
+  "provenance/author_submission_MANIFEST.json": {
+    "source": "Q3_作者原始材料/Q3_up/MANIFEST.json",
+    "sha256": "070932bd7ff5ce52cd8d53e1b007362edf945bd8cce7809b89e813f40386638f",
+    "bytes": 33492
+  },
+  "mapping_failure_policy.py": {
+    "source": "Q3_作者原始材料/Q3_up/mapping_failure_policy.py",
+    "sha256": "5e4ecc334905f26fc74ea4efbf45332f5f3ac09b5f41f39859720c02a9047cd2",
+    "bytes": 3093
+  },
+  "run_final_m3.py": {
+    "source": "Q3_作者原始材料/Q3_up/run_final_m3.py",
+    "sha256": "ab1b7365ec47e735e08ff10415bcf65338974a57259ef68935ca50697f3c118e",
+    "bytes": 4881
+  },
+  "build_av_lineage_report.py": {
+    "source": "Q3_作者原始材料/Q3_up/build_av_lineage_report.py",
+    "sha256": "dec274d9bfb4a7b9e9176f00a73443a8181f1b8822c3b3c0e47bd01c5f30ed5f",
+    "bytes": 11520
+  },
+  "prepare_mapping_small_validation.py": {
+    "source": "Q3_作者原始材料/Q3_up/prepare_mapping_small_validation.py",
+    "sha256": "1d1ee543134afaa17f07117158f7417a4fb6343ffc7ba59dbb978b8721831a15",
+    "bytes": 11670
+  },
+  "requirements.txt": {
+    "source": "Q3_作者原始材料/Q3_up/requirements.txt",
+    "sha256": "10d72899a5159663f96cab261951ecea6ebb5be45e84cadee995b09836038dd3",
+    "bytes": 121
+  },
+  "export_site_assets.py": {
+    "source": "Q3_作者原始材料/Q3_up/export_site_assets.py",
+    "sha256": "04d5db0ccce6bf33d0cc2be0d30ad04e03b3fb455bd7e1fa244928cc5fb73844",
+    "bytes": 6168
+  },
+  "infer_attachment4_final.py": {
+    "source": "Q3_作者原始材料/Q3_up/infer_attachment4_final.py",
+    "sha256": "485833e099d4f11a2e9670cdbcdd8190113c22f5f03f7a7816001689204185ef",
+    "bytes": 13261
+  },
+  "audit_av_lineage_samples.py": {
+    "source": "Q3_作者原始材料/Q3_up/audit_av_lineage_samples.py",
+    "sha256": "42964ea9a2b8d62c91791361de92683c5816f4151fee0994d28f43d24a06da10",
+    "bytes": 7520
+  },
+  "run.py": {
+    "source": "Q3_作者原始材料/Q3_up/run.py",
+    "sha256": "f33aa32d5e2d106e7a6802c8e70bd85f165db08b35d2827fffb8db0a85026b16",
+    "bytes": 12541
+  },
+  "audit_av_lineage_search.py": {
+    "source": "Q3_作者原始材料/Q3_up/audit_av_lineage_search.py",
+    "sha256": "436cc3fc9ba8d9d67cbcf2d615ffe8006ba121fe34890d3c349d78bfde828051",
+    "bytes": 1835
+  },
+  "read_valid_only.py": {
+    "source": "Q3_作者原始材料/Q3_up/read_valid_only.py",
+    "sha256": "8920eb713c8bbb0c69c51fa106fc38693fd62fe1664d0781b3a02d0f294082d2",
+    "bytes": 2289
+  },
+  "plot_attribution_crosscheck.py": {
+    "source": "Q3_作者原始材料/Q3_up/plot_attribution_crosscheck.py",
+    "sha256": "c871bc5b101c057b75cfb3fcb3a810964b4c0ef0387fd0871f729aa78eec2cc8",
+    "bytes": 14225
+  },
+  "run_alpha_search.py": {
+    "source": "Q3_作者原始材料/Q3_up/run_alpha_search.py",
+    "sha256": "451c84718f49a7d7a8c40faf04ed980a98966144ef92afcb18fb7b3492e4c023",
+    "bytes": 6984
+  },
+  "run_weighted_ce.py": {
+    "source": "Q3_作者原始材料/Q3_up/run_weighted_ce.py",
+    "sha256": "83b18df41209e78f96a1edc8aee8754f7fbaf6cd0c01bc0289890cfc0fd68c9f",
+    "bytes": 7313
+  },
+  "run_alpha_stability.py": {
+    "source": "Q3_作者原始材料/Q3_up/run_alpha_stability.py",
+    "sha256": "a921b0e4818bf4428a8669c317d8cf0d8ff814f3f6a250d1ccc631bb10b04622",
+    "bytes": 6051
+  },
+  "verify_attribution_outputs.py": {
+    "source": "Q3_作者原始材料/Q3_up/verify_attribution_outputs.py",
+    "sha256": "ef7d08983854a958b2962fd8037f64a8a31b90cfd41e621824d9fff45f759839",
+    "bytes": 3131
+  },
+  "run_comparison.py": {
+    "source": "Q3_作者原始材料/Q3_up/run_comparison.py",
+    "sha256": "170192759ace604368a41d1bb8edda563173113dceae024ab5cd0a39a2315056",
+    "bytes": 16073
+  },
+  "attachment1_mapping_pilot.py": {
+    "source": "Q3_作者原始材料/Q3_up/attachment1_mapping_pilot.py",
+    "sha256": "fe5fc6bfe08b6e44802a7c641f98f980b344aa265df64563666d28505c1a1581",
+    "bytes": 11019
+  },
+  "local_evidence_final_valid.py": {
+    "source": "Q3_作者原始材料/Q3_up/local_evidence_final_valid.py",
+    "sha256": "bf273cc675bfa4b8d2b93078fc9a1de5b9701b219f7d010e09ced4ed52a5b133",
+    "bytes": 11804
+  },
+  "attachment1_check10.py": {
+    "source": "Q3_作者原始材料/Q3_up/attachment1_check10.py",
+    "sha256": "13101f5465c83266de7667677167887ae7f59bfad9c99d76bd0aded4447c7a80",
+    "bytes": 17237
+  },
+  "run_mult.py": {
+    "source": "Q3_作者原始材料/Q3_up/run_mult.py",
+    "sha256": "89424494c4ac96b505818c2ca5e5d392e0617b1aed609aab8c688c36be4163ac",
+    "bytes": 5055
+  },
+  "map_attachment4_final.py": {
+    "source": "Q3_作者原始材料/Q3_up/map_attachment4_final.py",
+    "sha256": "7ef9cff2c5bd880533766ad1fd92ce1797ff3e6f04fc5a4222cb1e975945defc",
+    "bytes": 21953
+  },
+  "explain_final_modality_valid.py": {
+    "source": "Q3_作者原始材料/Q3_up/explain_final_modality_valid.py",
+    "sha256": "bf27579af6bb9dcafd560afd8706517deea74f4f007f2135868895a392851e44",
+    "bytes": 10165
+  },
+  "faithfulness_final_valid.py": {
+    "source": "Q3_作者原始材料/Q3_up/faithfulness_final_valid.py",
+    "sha256": "725f5f9ead790eccef085a73690ecd99356fa5a03c10083a8c5c65548e95ce21",
+    "bytes": 14435
+  },
+  "augment_attribution_final.py": {
+    "source": "Q3_作者原始材料/Q3_up/augment_attribution_final.py",
+    "sha256": "80f438887af43bd1e807a0eaf445dad78afafc9b091e757224fea3e39180375e",
+    "bytes": 16324
+  },
+  "finalize_attribution_final.py": {
+    "source": "Q3_作者原始材料/Q3_up/finalize_attribution_final.py",
+    "sha256": "3d3d802dee4c27505c883ca944a1a89f7958ec2b12249288ffb87c3c90d243e0",
+    "bytes": 5670
+  },
+  "audit_evidence_mapping.py": {
+    "source": "Q3_作者原始材料/Q3_up/audit_evidence_mapping.py",
+    "sha256": "d473f1f8b12e461a305db7c175cc90d6d2d3328f5d268b2d8d32c7f54fe47b55",
+    "bytes": 18035
+  },
+  "tokenizer/vocab.txt": {
+    "source": "Q3_作者原始材料/Q3_up/tokenizer/vocab.txt",
+    "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "bytes": 231508
+  },
+  "tokenizer/config.json": {
+    "source": "Q3_作者原始材料/Q3_up/tokenizer/config.json",
+    "sha256": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+    "bytes": 570
+  },
+  "tokenizer/tokenizer_config.json": {
+    "source": "Q3_作者原始材料/Q3_up/tokenizer/tokenizer_config.json",
+    "sha256": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10",
+    "bytes": 48
+  },
+  "tokenizer/tokenizer.json": {
+    "source": "Q3_作者原始材料/Q3_up/tokenizer/tokenizer.json",
+    "sha256": "ce64fce797c24f68df90b40a3f74f579b336a493db14bd583fd520ea0d8c9a98",
+    "bytes": 466062
+  },
+  "submission/attachment4_predictions_explanations.csv": {
+    "source": "Q3_作者原始材料/Q3_up/submission/attachment4_predictions_explanations.csv",
+    "sha256": "4e1c0abb16212ebf5299e05ca7f3215013e209babd70c152e1375118127154f6",
+    "bytes": 80701
+  },
+  "data/attachment4/aligned_50/18.pkl": {
+    "source": "Q3_作者原始材料/Q3_up/data/attachment4/aligned_50/18.pkl",
+    "sha256": "1fc0a00c832183dceeae626937716da6c4c096f621a7706c9268b76dedfa7f06",
+    "bytes": 199908
+  },
+  "data/attachment4/aligned_50/07.pkl": {
+    "source": "Q3_作者原始材料/Q3_up/data/attachment4/aligned_50/07.pkl",
+    "sha256": "f16e44523bd82862435489552910ef3b801dd5b7501d67b84b83ee1496b0c5a0",
+    "bytes": 200148
+  },
+  "data/attachment4/aligned_50/03.pkl": {
+    "source": "Q3_作者原始材料/Q3_up/data/attachment4/aligned_50/03.pkl",
+    "sha256": "237a657ffb78b451b4e504ab8021e6072de404afd83d3b08be1560e98ca62860",
+    "bytes": 199400
+  },
+  "data/attachment4/aligned_50/19.pkl": {
+    "source": "Q3_作者原始材料/Q3_up/data/attachment4/aligned_50/19.pkl",
+    "sha256": "ef099682c44a9e6ba5135a74d4babf12a91ba5ee2895b32d191679244dd1c221",
+    "bytes": 199652
+  },
+  "data/attachment4/aligned_50/01.pkl": {
+    "source": "Q3_作者原始材料/Q3_up/data/attachment4/aligned_50/01.pkl",
+    "sha256": "5a08410ee779863238edcf349556a2f8e10490a70e02fc95001a64f6c8d17452",
+    "bytes": 199376
+  },
+  "data/attachment4/aligned_50/17.pkl": {
+    "source": "Q3_作者原始材料/Q3_up/data/attachment4/aligned_50/17.pkl",
+    "sha256": "7b841ea3fdea42ef7d0ba607d90ea61a86a44066eb4ee3d1a70e8180a7b47796",
+    "bytes": 199352
+  },
+  "data/attachment4/aligned_50/09.pkl": {
+    "source": "Q3_作者原始材料/Q3_up/data/attachment4/aligned_50/09.pkl",
+    "sha256": "f00ad50bdc14a4c9fe58fb4e421d6c8ee052d281d917766314f2846e48af8ff7",
+    "bytes": 199083
+  },
+  "data/attachment4/aligned_50/08.pkl": {
+    "source": "Q3_作者原始材料/Q3_up/data/attachment4/aligned_50/08.pkl",
+    "sha256": "a1cccd885234d22478f30d0a3b253277e0567abaecc6ac683734b7e3dfc255c4",
+    "bytes": 199075
+  },
+  "data/attachment4/aligned_50/05.pkl": {
+    "source": "Q3_作者原始材料/Q3_up/data/attachment4/aligned_50/05.pkl",
+    "sha256": "c6948e101e25656832290edf03daaf400b9a566e912775193d5f3ecdf9388eec",
+    "bytes": 199067
+  },
+  "data/attachment4/aligned_50/14.pkl": {
+    "source": "Q3_作者原始材料/Q3_up/data/attachment4/aligned_50/14.pkl",
+    "sha256": "5a07719d0610e979be9cc58f4137c951259048fe6ab9918cafd9e27d62f0b5dd",
+    "bytes": 199456
+  },
+  "data/attachment4/aligned_50/12.pkl": {
+    "source": "Q3_作者原始材料/Q3_up/data/attachment4/aligned_50/12.pkl",
+    "sha256": "5d003f471f20ac8d51553c3b217fc594075067a4c806fc07139839d681a97032",
+    "bytes": 199572
+  },
+  "data/attachment4/aligned_50/11.pkl": {
+    "source": "Q3_作者原始材料/Q3_up/data/attachment4/aligned_50/11.pkl",
+    "sha256": "6e4c4b2fe76d6bbc56d1d21447ec9dff5309adb1227de8adab116ff703f42ffb",
+    "bytes": 199067
+  },
+  "data/attachment4/aligned_50/02.pkl": {
+    "source": "Q3_作者原始材料/Q3_up/data/attachment4/aligned_50/02.pkl",
+    "sha256": "88ed34a500bd7f11027ffc97205e23fdcde162b32bee9c447367b026b41608ac",
+    "bytes": 199111
+  },
+  "data/attachment4/aligned_50/04.pkl": {
+    "source": "Q3_作者原始材料/Q3_up/data/attachment4/aligned_50/04.pkl",
+    "sha256": "f7d7291b6ed0050ad3fd439bd3f85ce6fafb230a6399366a76e0b52f017bf4a7",
+    "bytes": 199256
+  },
+  "data/attachment4/aligned_50/20.pkl": {
+    "source": "Q3_作者原始材料/Q3_up/data/attachment4/aligned_50/20.pkl",
+    "sha256": "c9aed197e075fa99518e71cbb2ed17406178d9237d40c785409eacf1fa7f1a68",
+    "bytes": 199516
+  },
+  "data/attachment4/aligned_50/06.pkl": {
+    "source": "Q3_作者原始材料/Q3_up/data/attachment4/aligned_50/06.pkl",
+    "sha256": "8c432420054ac28bfcacbbee18d0e8397bc87fa0c7e8cbb11f525d6e366fdd57",
+    "bytes": 199472
+  },
+  "data/attachment4/aligned_50/13.pkl": {
+    "source": "Q3_作者原始材料/Q3_up/data/attachment4/aligned_50/13.pkl",
+    "sha256": "e2d3d3c55bc52e7178e6e7f9b28e677018f14c76966d9ec5ac486d8fbbfd8281",
+    "bytes": 199352
+  },
+  "data/attachment4/aligned_50/10.pkl": {
+    "source": "Q3_作者原始材料/Q3_up/data/attachment4/aligned_50/10.pkl",
+    "sha256": "693326817b8253fc907a3c1df1b05dd1f10c7bc756a86ce125bb903b01eaf571",
+    "bytes": 199344
+  },
+  "data/attachment4/aligned_50/15.pkl": {
+    "source": "Q3_作者原始材料/Q3_up/data/attachment4/aligned_50/15.pkl",
+    "sha256": "1fd8521f61b769038a991088f11a9693e0ad9f05ad92f9924d502cc147a7cd1f",
+    "bytes": 199296
+  },
+  "data/attachment4/aligned_50/16.pkl": {
+    "source": "Q3_作者原始材料/Q3_up/data/attachment4/aligned_50/16.pkl",
+    "sha256": "5528f121c021c3648f41e013e829c0a73870eafbbde73415147a074be81d722f",
+    "bytes": 198987
+  },
+  "runtime/read_splits.py": {
+    "source": "Q3_作者原始材料/Q3_up/runtime/read_splits.py",
+    "sha256": "e58cb7aee0a99240164ced5139a225a05e853d5515c8623c28236f5aa1504120",
+    "bytes": 1043
+  },
+  "runtime/support.py": {
+    "source": "Q3_作者原始材料/Q3_up/runtime/support.py",
+    "sha256": "6d93d0540e2c955edfeb9b6b1998d701209284916aa3db9de0e9fe06414219bc",
+    "bytes": 638
+  },
+  "runtime/tokenizer_worker.py": {
+    "source": "Q3_作者原始材料/Q3_up/runtime/tokenizer_worker.py",
+    "sha256": "ec824bec96d7efc4e8158a74c233227ca6d5faed145425f50e698782c3d4d103",
+    "bytes": 797
+  },
+  "runtime/attribution.py": {
+    "source": "Q3_作者原始材料/Q3_up/runtime/attribution.py",
+    "sha256": "f74b5356eab44269a7fc2b53ee9ad240b5b424e874c5dffce3fc1debe8d82dd9",
+    "bytes": 16361
+  },
+  "runtime/infer_features.py": {
+    "source": "Q3_作者原始材料/Q3_up/runtime/infer_features.py",
+    "sha256": "2c9271ce57760398f6e7402189ace804601906cd70dcb85097c50ff6299cae1e",
+    "bytes": 13144
+  },
+  "provenance/attribution_smoke_audit.json": {
+    "source": "Q3_作者原始材料/Q3_up/provenance/attribution_smoke_audit.json",
+    "sha256": "3c3246ad24fd51f8e2b3b94f9110b9e7946c26f7074ed9490a1441695a047ec1",
+    "bytes": 63523
+  },
+  "provenance/attribution_io_adapter.diff": {
+    "source": "Q3_作者原始材料/Q3_up/provenance/attribution_io_adapter.diff",
+    "sha256": "acc8eec3cf9877ea1e9b96bc6bbf798613169c147b4bcb91d18e29990c1cdcdb",
+    "bytes": 2883
+  },
+  "provenance/inference_io_adapter.diff": {
+    "source": "Q3_作者原始材料/Q3_up/provenance/inference_io_adapter.diff",
+    "sha256": "dbfef30005483431b6cf58c5659b0a43651c99ef528dfc85659ebea004716726",
+    "bytes": 1063
+  },
+  "provenance/source_hashes.json": {
+    "source": "Q3_作者原始材料/Q3_up/provenance/source_hashes.json",
+    "sha256": "b2f9674a168f4246b14404ef7a927ec51dc5b7281a8baac3b6b6a71de44fbf82",
+    "bytes": 21523
+  },
+  "docs/REPRODUCTION_CHECKS.json": {
+    "source": "Q3_作者原始材料/Q3_up/docs/REPRODUCTION_CHECKS.json",
+    "sha256": "79730aa938c756094079633e310bba63c8cd23c14889766644892509bf0f6bb9",
+    "bytes": 2875
+  },
+  "docs/修改边界.md": {
+    "source": "Q3_作者原始材料/Q3_up/docs/修改边界.md",
+    "sha256": "be49ad6a737e83411cd0c2487dcfaa21199908db84a42a17e3bdd35bedc65eca",
+    "bytes": 421
+  },
+  "docs/验收说明.md": {
+    "source": "Q3_作者原始材料/Q3_up/docs/验收说明.md",
+    "sha256": "7ae5b3a50a2c56dec0517de399d5e694724b0312e00e86fd77dcf11d9c051098",
+    "bytes": 963
+  },
+  "docs/historical_media_environment.freeze.txt": {
+    "source": "Q3_作者原始材料/Q3_up/docs/historical_media_environment.freeze.txt",
+    "sha256": "6f27ea0a607a9f74e99cb72ad078d4172c02a13fedbbe8d2f19286c9619f0b5b",
+    "bytes": 2920
+  },
+  "training_record/valid_predictions.csv": {
+    "source": "Q3_作者原始材料/Q3_up/training_record/valid_predictions.csv",
+    "sha256": "d0ca90b02e384a0bfed4e9fa85e527a061c7595af495d05383ed0b2c88190824",
+    "bytes": 51196
+  },
+  "training_record/result.json": {
+    "source": "Q3_作者原始材料/Q3_up/training_record/result.json",
+    "sha256": "52a9f6f8cd91e432b94c4d4292bc6f31fe2cedd06a018255025769d4ca750de8",
+    "bytes": 304
+  },
+  "training_record/model_comparison.csv": {
+    "source": "Q3_作者原始材料/Q3_up/training_record/model_comparison.csv",
+    "sha256": "27c9b8b3ca22da715635da9ca38533beb1f67d8594193c6d4dc27c49918e3926",
+    "bytes": 1290
+  },
+  "training_record/mult_runs.csv": {
+    "source": "Q3_作者原始材料/Q3_up/training_record/mult_runs.csv",
+    "sha256": "fbf0f28a007666bd641d573e84e7b797b2bca8b7f0bdf80eefa8ca30cfab58c1",
+    "bytes": 518
+  },
+  "training_record/history.csv": {
+    "source": "Q3_作者原始材料/Q3_up/training_record/history.csv",
+    "sha256": "7b46cc3cf5778bb49b333898551711b2d10740fd06611916d2f24861b7618a69",
+    "bytes": 1556
+  },
+  "outputs_alpha_stability/verification.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_alpha_stability/verification.json",
+    "sha256": "dc64ad46fb971a920ad33c066d47ae3851810546f448d0976f4fc652d0223f15",
+    "bytes": 988
+  },
+  "outputs_alpha_stability/alpha_stability_runs.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_alpha_stability/alpha_stability_runs.csv",
+    "sha256": "e4eef32b10417e8fc3e685979c36ed07683a7930ca78abcc3b77cb7eaffd1115",
+    "bytes": 3253
+  },
+  "outputs_alpha_stability/experiment_config.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_alpha_stability/experiment_config.json",
+    "sha256": "1cfd9a32389b9947b12edb575efcfd7af53981a1c0ac2eb99374359256128010",
+    "bytes": 1490
+  },
+  "outputs_alpha_stability/diagnostics.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_alpha_stability/diagnostics.json",
+    "sha256": "0166e6472e940747edd4ead53aaf0ec73a199f6d2299f0b1077e8f043b7d773c",
+    "bytes": 5999
+  },
+  "outputs_alpha_stability/alpha_stability_summary.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_alpha_stability/alpha_stability_summary.csv",
+    "sha256": "55583d9bff61f25ae4bc4ef3aa48b8f1c538a6075d685fbd6745abf4ee38aadb",
+    "bytes": 2103
+  },
+  "outputs_alpha_stability/completion.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_alpha_stability/completion.json",
+    "sha256": "b6f94764e575d1b0ab2e3b4509e6acad46a79ca4459370f31a801df4da4b216f",
+    "bytes": 171
+  },
+  "outputs_alpha_stability/data_audit.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_alpha_stability/data_audit.json",
+    "sha256": "b675537d971b83e8b3142c0641310d34b567abb33f178a2c9c59924f077b4893",
+    "bytes": 861
+  },
+  "config/history_candidate_config.json": {
+    "source": "Q3_作者原始材料/Q3_up/config/history_candidate_config.json",
+    "sha256": "345985e6d211d05f3a4e72a4f4d83909dbd4d6960eb8cc1268b7fec93ae59bd3",
+    "bytes": 505
+  },
+  "config/optional_media_model_hashes.json": {
+    "source": "Q3_作者原始材料/Q3_up/config/optional_media_model_hashes.json",
+    "sha256": "34be93284c20d65c49e8c7e2b7093f675684f8aadc9eda1a55b586fd627226fc",
+    "bytes": 1576
+  },
+  "config/final_training.json": {
+    "source": "Q3_作者原始材料/Q3_up/config/final_training.json",
+    "sha256": "5e6b9074f4fb2f631cf4b3fb19ddc3f61456bd2d6d8693ca25fed9e9cd54a269",
+    "bytes": 758
+  },
+  "config/resources.json": {
+    "source": "Q3_作者原始材料/Q3_up/config/resources.json",
+    "sha256": "f53f487efad3cf4144925d0e14cc4c0eb00e631fdafd16f916afedd7f407388f",
+    "bytes": 445
+  },
+  "config/label_map.json": {
+    "source": "Q3_作者原始材料/Q3_up/config/label_map.json",
+    "sha256": "887c89b2a7edc38413bfcb73004f375503578f242220ec15808dfad899dbd417",
+    "bytes": 58
+  },
+  "paper/gmcm.bst": {
+    "source": "Q3_作者原始材料/Q3_up/paper/gmcm.bst",
+    "sha256": "cfd2ed609cfc7c7d5c2c2f4d84ee5f1a2300510cc22f5c3f6cf67d81e82ae03e",
+    "bytes": 35572
+  },
+  "paper/gmcmthesis.cls": {
+    "source": "Q3_作者原始材料/Q3_up/paper/gmcmthesis.cls",
+    "sha256": "e750d8285bff16a473ce5905cfc4947c971def9756c57825ab21135fd2686383",
+    "bytes": 21992
+  },
+  "paper/main.tex": {
+    "source": "Q3_作者原始材料/Q3_up/paper/main.tex",
+    "sha256": "28c6131999ae26121df90343c2d1d3689fab12189832a182ad6d45cddabac01a",
+    "bytes": 713
+  },
+  "paper/layout.tex": {
+    "source": "Q3_作者原始材料/Q3_up/paper/layout.tex",
+    "sha256": "e02de00baf9e4868764aa75a81c31c75167b9a6c4922cadb95726d467e830b48",
+    "bytes": 1910
+  },
+  "paper/问题三_最终定稿_一致性修订版.pdf": {
+    "source": "Q3_作者原始材料/Q3_up/paper/问题三_最终定稿_一致性修订版.pdf",
+    "sha256": "3474f51d3122b399490bda22752a2b71e05527f5bb84ac2c72f00783787264b2",
+    "bytes": 1521626
+  },
+  "paper/template_compat.tex": {
+    "source": "Q3_作者原始材料/Q3_up/paper/template_compat.tex",
+    "sha256": "199b2af77692d1935374f995d005a7cb55a352e23ac4b77c700f2e80aa432c51",
+    "bytes": 453
+  },
+  "paper/证据定位说明.md": {
+    "source": "Q3_作者原始材料/Q3_up/paper/证据定位说明.md",
+    "sha256": "fa1b8d296e7569f3ad996624e09959a8e2ed38835aed5ba80a1800a7d9285953",
+    "bytes": 534
+  },
+  "paper/sections/references.tex": {
+    "source": "Q3_作者原始材料/Q3_up/paper/sections/references.tex",
+    "sha256": "498ae4cb445f37793faadbc5d8376d70de47cc1e6ce449db1fcf44ed37037227",
+    "bytes": 1891
+  },
+  "paper/sections/q3.tex": {
+    "source": "Q3_作者原始材料/Q3_up/paper/sections/q3.tex",
+    "sha256": "73c6f098016b6df38aca7add0d107f2dd3f4820131f3ba66033247bea13dbf25",
+    "bytes": 42519
+  },
+  "paper/figures/validation_performance_triptych.png": {
+    "source": "Q3_作者原始材料/Q3_up/paper/figures/validation_performance_triptych.png",
+    "sha256": "8e465619f453d49e85653d1d0460dc0ff149bbf4318931b0bf56067906cf9529",
+    "bytes": 443415
+  },
+  "paper/figures/representative_local_strips.png": {
+    "source": "Q3_作者原始材料/Q3_up/paper/figures/representative_local_strips.png",
+    "sha256": "e5041f51e87e1de6e4618b742618f7cc876a520662bda84c37549076290cef7a",
+    "bytes": 303623
+  },
+  "paper/figures/model_tradeoff.pdf": {
+    "source": "Q3_作者原始材料/Q3_up/paper/figures/model_tradeoff.pdf",
+    "sha256": "83525bbb5edc2b24754d07a957c5b53db678b63f8f8ce30f7181e2ddad4f40f2",
+    "bytes": 46475
+  },
+  "paper/figures/modality_effects.pdf": {
+    "source": "Q3_作者原始材料/Q3_up/paper/figures/modality_effects.pdf",
+    "sha256": "ecf41f50fabf830efd31d3eb69d0fda56afc7ac822929b02c001bf118508ca89",
+    "bytes": 23794
+  },
+  "paper/figures/signed_shapley_distribution.pdf": {
+    "source": "Q3_作者原始材料/Q3_up/paper/figures/signed_shapley_distribution.pdf",
+    "sha256": "5e9351acb57a163b18eadd0b327af17e22cacf3763acbed7eabb67f1b4cb1abb",
+    "bytes": 71321
+  },
+  "paper/figures/alpha_sensitivity.pdf": {
+    "source": "Q3_作者原始材料/Q3_up/paper/figures/alpha_sensitivity.pdf",
+    "sha256": "7892f117f855132575f849df1a731b2d8affe3b9992b2e8f16f95d713e0ce991",
+    "bytes": 42574
+  },
+  "paper/figures/q3_m3_architecture_v2.pdf": {
+    "source": "Q3_作者原始材料/Q3_up/paper/figures/q3_m3_architecture_v2.pdf",
+    "sha256": "d2e104a56fa0c99dd488c4de9123ce19437d3e7ca216578272cd7ef99d242162",
+    "bytes": 85334
+  },
+  "paper/figures/figure_B_local_dual.pdf": {
+    "source": "Q3_作者原始材料/Q3_up/paper/figures/figure_B_local_dual.pdf",
+    "sha256": "3bd65a9f1704d0e7c1906b3d1e422396e5334595473236d11375ce752e4db38a",
+    "bytes": 42173
+  },
+  "paper/figures/class_error_distribution.pdf": {
+    "source": "Q3_作者原始材料/Q3_up/paper/figures/class_error_distribution.pdf",
+    "sha256": "d28b5986783f710675d41741ad3074d9022427b26b37ccdbdab68a4f655f68f5",
+    "bytes": 67461
+  },
+  "paper/figures/q3_method_overview_v2.pdf": {
+    "source": "Q3_作者原始材料/Q3_up/paper/figures/q3_method_overview_v2.pdf",
+    "sha256": "1c462dca8c35d0700f51efd1d6a21a32c1365ff912f10bd4b3d022dad1024f18",
+    "bytes": 86277
+  },
+  "paper/figures/figure_A_modality_dual.pdf": {
+    "source": "Q3_作者原始材料/Q3_up/paper/figures/figure_A_modality_dual.pdf",
+    "sha256": "ee8e7060bc2ad56f973b104c5837d53a2c8bc3c055f49dbba2ddba3647de7b61",
+    "bytes": 31300
+  },
+  "paper/figures/figure_C_validation_consistency.pdf": {
+    "source": "Q3_作者原始材料/Q3_up/paper/figures/figure_C_validation_consistency.pdf",
+    "sha256": "26be85a5c347156cd1c384fdcf8d6eec4c60a945fedf1a4f9f74b917d76d63f5",
+    "bytes": 42594
+  },
+  "figure_sources/style_guide.md": {
+    "source": "Q3_作者原始材料/Q3_up/figure_sources/style_guide.md",
+    "sha256": "91095beaa6c2d7d8d5c3afced14da4574de5d65b6caaec54963cade797e1d0d3",
+    "bytes": 11356
+  },
+  "figure_sources/plots/distribution_figures.py": {
+    "source": "Q3_作者原始材料/Q3_up/figure_sources/plots/distribution_figures.py",
+    "sha256": "a68b59dc2b3ba0d348d0c4d8a3f61b7f7e0a827a2f1bf2171e46cf7680967ce6",
+    "bytes": 5533
+  },
+  "figure_sources/plots/style_config.py": {
+    "source": "Q3_作者原始材料/Q3_up/figure_sources/plots/style_config.py",
+    "sha256": "2be02036f027396c231f524187bb265331e1c1103d00ee5b82b558d4cedc0e0f",
+    "bytes": 1693
+  },
+  "figure_sources/plots/results_figures.py": {
+    "source": "Q3_作者原始材料/Q3_up/figure_sources/plots/results_figures.py",
+    "sha256": "bfe1517395f10b7902dbb8a070de2af43535cf6f1dce246971011b5747247d23",
+    "bytes": 5109
+  },
+  "figure_sources/plots/model_tradeoff.py": {
+    "source": "Q3_作者原始材料/Q3_up/figure_sources/plots/model_tradeoff.py",
+    "sha256": "91575fba1f9b25e62256de073aa6e6244a811f6e495423a4fb1cf450f3f148dd",
+    "bytes": 2583
+  },
+  "figure_sources/picture/q3_plot_style.py": {
+    "source": "Q3_作者原始材料/Q3_up/figure_sources/picture/q3_plot_style.py",
+    "sha256": "6fcd71ac63f5b30136ae32df27e4bcdab8a80f345c55b9d96204b53de566b850",
+    "bytes": 2546
+  },
+  "figure_sources/picture/add_method_figures.py": {
+    "source": "Q3_作者原始材料/Q3_up/figure_sources/picture/add_method_figures.py",
+    "sha256": "e4307dd4fecc46407b68dcc98f0d2588c29d948c6c94684d508ad0c2db50b413",
+    "bytes": 11748
+  },
+  "figure_sources/picture/restyle_paper_figures.py": {
+    "source": "Q3_作者原始材料/Q3_up/figure_sources/picture/restyle_paper_figures.py",
+    "sha256": "f2e710f56e03d5d35efa3751e5fcdf917ae2bcd709f2c9c502d5e1c830c23a10",
+    "bytes": 10144
+  },
+  "outputs_q3_final/evidence_mapping_small_selected_ids.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/evidence_mapping_small_selected_ids.json",
+    "sha256": "d46220566b10008d845921260cf81c2b320dc35474f58d171fa52df734a542cc",
+    "bytes": 3733
+  },
+  "outputs_q3_final/m3_weighted_alpha075_seed42_final.pt": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/m3_weighted_alpha075_seed42_final.pt",
+    "sha256": "4a89a9b28feedf73bb382eb2de8461761f5892ee011cf16c993feb4e45a6d24e",
+    "bytes": 1510860
+  },
+  "outputs_q3_final/text_mapping_examples_valid.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/text_mapping_examples_valid.json",
+    "sha256": "d114cc39c4ee0d797c49ee87c6d2ad7d4647267a26c0a5042b3132e0894c9088",
+    "bytes": 105787
+  },
+  "outputs_q3_final/model_config.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/model_config.json",
+    "sha256": "46d99c4cd08cfaa14f011c5d2c74db77b75f41dd4a665b7cef9692062a8e1b49",
+    "bytes": 4359
+  },
+  "outputs_q3_final/evidence_mapping_small_validation.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/evidence_mapping_small_validation.csv",
+    "sha256": "62022599091d82505b135f8414294f35be28f11db0251bb969a19a7401cd6bcc",
+    "bytes": 8393
+  },
+  "outputs_q3_final/evidence_mapping_audit.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/evidence_mapping_audit.json",
+    "sha256": "4a08ee895b0c8eb010d7957859d005e96969922704220ae8b1625008602b9919",
+    "bytes": 5686
+  },
+  "outputs_q3_final/local_evidence_valid.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/local_evidence_valid.csv",
+    "sha256": "99ee19f610f1900c5eae6ae7bfb82fe51ff6aefdbf571b647d9343d9bc40c05f",
+    "bytes": 1388320
+  },
+  "outputs_q3_final/evidence_faithfulness_valid.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/evidence_faithfulness_valid.csv",
+    "sha256": "b095238963801e7b68c5c83cf8d213a0321da8d13a94901a6fa3ba6f587bdd5e",
+    "bytes": 513034
+  },
+  "outputs_q3_final/evidence_faithfulness_valid_summary.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/evidence_faithfulness_valid_summary.json",
+    "sha256": "ce37b12f316f8fa8cab73bcc9093c780f1f3254a9a40ac5573a73ef5d2dbcd71",
+    "bytes": 42521
+  },
+  "outputs_q3_final/local_evidence_valid_summary.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/local_evidence_valid_summary.json",
+    "sha256": "22f3f170c5252e1e93b47f0b0b53da733ea2770a17a18150701631a91a0758ae",
+    "bytes": 34057
+  },
+  "outputs_q3_final/modality_ablation_valid_summary.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/modality_ablation_valid_summary.json",
+    "sha256": "2e0312af94edba25fc92f691fb7986ae72af42443edcf716f9dd5f18db1d0fbe",
+    "bytes": 12025
+  },
+  "outputs_q3_final/class_reg_consistency_valid_summary.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/class_reg_consistency_valid_summary.json",
+    "sha256": "2716cc0bad0046def6713521d096a8544cbfab111d06e018ba29ca5bf30b9ccf",
+    "bytes": 4413
+  },
+  "outputs_q3_final/preprocessing.npz": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/preprocessing.npz",
+    "sha256": "c946c7054f3292d7620e62710196f8c6239aef2d926ea9462c845410a1fe8e27",
+    "bytes": 8544
+  },
+  "outputs_q3_final/class_reg_consistency_valid.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/class_reg_consistency_valid.csv",
+    "sha256": "3a26686bd56ac059fd2f49d41cdd6c155ace12760d2c0dd7d98a22a310305671",
+    "bytes": 2531
+  },
+  "outputs_q3_final/local_evidence_windows_valid.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/local_evidence_windows_valid.csv",
+    "sha256": "a1f4e89a77c4da2ea7e63b14b3394b7b84d28397cf9cd4e2ae4cc89f20128ed6",
+    "bytes": 5322135
+  },
+  "outputs_q3_final/modality_ablation_valid.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/modality_ablation_valid.csv",
+    "sha256": "17261956d4028a5b55bfd197dd0dc146fcd6067453e961231bc7694832ab32fc",
+    "bytes": 463687
+  },
+  "outputs_q3_final/attachment4_final/verification.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/verification.json",
+    "sha256": "ceb6b5d6d855cd557ea198e0ef1cda74e5b2e847b71af61d7eba3bbc0c772a5b",
+    "bytes": 571
+  },
+  "outputs_q3_final/attachment4_final/attachment4_representative_cases.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/attachment4_representative_cases.csv",
+    "sha256": "a6974c709423a587f726aed0befeefcbb774b05f8f0e712e135c871b8adf1997",
+    "bytes": 9581
+  },
+  "outputs_q3_final/attachment4_final/attachment4_predictions_feature_evidence.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/attachment4_predictions_feature_evidence.csv",
+    "sha256": "243f02f4d6215bbcd978d4af23ed21f113e2d0dc0a669ab6b40193ad35d0f325",
+    "bytes": 29102
+  },
+  "outputs_q3_final/attachment4_final/mapping_preflight_initial_diagnostic_gate.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/mapping_preflight_initial_diagnostic_gate.json",
+    "sha256": "113e8cae81e5bf91c02bc5c0040218e53a211b33aa882ac28c3298c6d8df1226",
+    "bytes": 98641
+  },
+  "outputs_q3_final/attachment4_final/attachment4_results.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/attachment4_results.csv",
+    "sha256": "aefc951fdddfd7acdad4a2222ffcb0ba4de7722b263f544bd71ced4e39bb702f",
+    "bytes": 47660
+  },
+  "outputs_q3_final/attachment4_final/summary.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/summary.json",
+    "sha256": "781690594602682e079e577bae54a88f8e9cb95f1b2e09140a44dc6c5e046110",
+    "bytes": 2329
+  },
+  "outputs_q3_final/attachment4_final/mapping_preflight.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/mapping_preflight.json",
+    "sha256": "01c703e0ae9f99bcfda43ab4dbd71ebb568352c148ea690a2f3492761b092c5d",
+    "bytes": 102239
+  },
+  "outputs_q3_final/attachment4_final/inference_audit.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/inference_audit.json",
+    "sha256": "77afb45c3f1b256ed5458e9a25f8e3a4f4926b79fa4773af9c93f3d52031006d",
+    "bytes": 4434
+  },
+  "outputs_q3_final/attachment4_final/attachment4_windows.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/attachment4_windows.csv",
+    "sha256": "870bff341b198f59b9e143ee0338096645f0030f58510ef36e96cd7fad3cdc29",
+    "bytes": 93385
+  },
+  "outputs_q3_final/attachment4_final/inference_results.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/inference_results.json",
+    "sha256": "6cd99a65978835b0f2d399fcc36a7e072eba9f9c075109abe3991c7d388e6203",
+    "bytes": 116259
+  },
+  "outputs_q3_final/attachment4_final/media_mapping_details.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/media_mapping_details.json",
+    "sha256": "1f86e43ac984427e95aa7275f4608cce1734a97956afe1d50a27e5f83bdc2115",
+    "bytes": 31582
+  },
+  "outputs_q3_final/attachment4_final/attachment4_results.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/attachment4_results.json",
+    "sha256": "cba0169c4c6119cbefbd17a69ad9115506ffa80d181e00c4c22fe054f00c6f32",
+    "bytes": 125782
+  },
+  "outputs_q3_final/attachment4_final/representative_cases.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/representative_cases.json",
+    "sha256": "517a0a248b1a5240c424c471a0d292d8e35232ba44ef067a367907376b1423fc",
+    "bytes": 3800
+  },
+  "outputs_q3_final/attachment4_final/media/14/video_frame_pts.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/media/14/video_frame_pts.json",
+    "sha256": "51354c96a8147fc1066bb0065480d426997af50e951f425701d17a9180529114",
+    "bytes": 30544
+  },
+  "outputs_q3_final/attachment4_final/media/14/emission.npy": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/media/14/emission.npy",
+    "sha256": "94eb859369c9c860ab60dc3ccbb4e1eb33c36ac6c591358facd95e7b6ef14e96",
+    "bytes": 65536
+  },
+  "outputs_q3_final/attachment4_final/media/14/cls/prealignment.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/media/14/cls/prealignment.json",
+    "sha256": "eebafe7fda1d7d95f56bdb21719c5f936a24861370d74958e4904cc467c88e2b",
+    "bytes": 3755
+  },
+  "outputs_q3_final/attachment4_final/media/14/cls/alignment.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/media/14/cls/alignment.json",
+    "sha256": "0badff42838f2ecd0da188fd05dfbe504450006e1be0526224c125be650ee9d0",
+    "bytes": 4451
+  },
+  "outputs_q3_final/attachment4_final/media/14/reg/prealignment.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/media/14/reg/prealignment.json",
+    "sha256": "2e1680de59810111e4078a05980b23b48a5251e38f24c5b689bbffab74586f46",
+    "bytes": 3812
+  },
+  "outputs_q3_final/attachment4_final/media/14/reg/alignment.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/media/14/reg/alignment.json",
+    "sha256": "84bee4c0724964cff61648de7cca7fb6792e5b2b24f39ae7b3a9e4e443032825",
+    "bytes": 4391
+  },
+  "outputs_q3_final/attachment4_final/media/05/video_frame_pts.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/media/05/video_frame_pts.json",
+    "sha256": "3449af0dca1dddef6bf3bbe7d7f6f8534699ebd0c160e890fdb7d4a6b1745082",
+    "bytes": 18290
+  },
+  "outputs_q3_final/attachment4_final/media/05/emission.npy": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/media/05/emission.npy",
+    "sha256": "e47dc0e54263ea19792f06fb2bd75b922b3ed9393666ff37796e60f7e444c430",
+    "bytes": 38528
+  },
+  "outputs_q3_final/attachment4_final/media/05/cls/prealignment.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/media/05/cls/prealignment.json",
+    "sha256": "6a8b9ae0751a08a0a6d1faca8f65a1e921a777e94b41922a7869f125ba4d5efc",
+    "bytes": 2482
+  },
+  "outputs_q3_final/attachment4_final/media/05/cls/alignment.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/media/05/cls/alignment.json",
+    "sha256": "41c6a6a5939ff301153ec8a697e6e254b76f45fde0b5cd8d0bacc6a13368257a",
+    "bytes": 3178
+  },
+  "outputs_q3_final/attachment4_final/media/05/reg/prealignment.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/media/05/reg/prealignment.json",
+    "sha256": "77ba01cf9fecc375761a646dd5c042713fbfd5e4245f30e8a8df10ad8cc5c13c",
+    "bytes": 2482
+  },
+  "outputs_q3_final/attachment4_final/media/05/reg/alignment.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/media/05/reg/alignment.json",
+    "sha256": "e2e1617e9330d9ae2df78665ed11ef3cc49c963ce4d7366c2b242decbb773a11",
+    "bytes": 3178
+  },
+  "outputs_q3_final/attachment4_final/media/13/video_frame_pts.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/media/13/video_frame_pts.json",
+    "sha256": "93fcdd1d0a293aa044ba2fd9abe087d04f68bf51374994b476bc78eb5d4377db",
+    "bytes": 25913
+  },
+  "outputs_q3_final/attachment4_final/media/13/emission.npy": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/media/13/emission.npy",
+    "sha256": "90b8fb1c848f87206ebf49ee66b4aec34c8efa0a851c947821f6a87888502237",
+    "bytes": 55552
+  },
+  "outputs_q3_final/attachment4_final/media/13/cls/prealignment.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/media/13/cls/prealignment.json",
+    "sha256": "c21c612ce56083eaa8ca93e2a5659d7eb0a10ac47445e34008fac7ea79751065",
+    "bytes": 3629
+  },
+  "outputs_q3_final/attachment4_final/media/13/cls/alignment.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/media/13/cls/alignment.json",
+    "sha256": "08aa1252e080d228a005881c96a1bfaa22e11c1b66895edf95b7c70b019e3233",
+    "bytes": 4325
+  },
+  "outputs_q3_final/attachment4_final/media/13/reg/prealignment.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/media/13/reg/prealignment.json",
+    "sha256": "712444253cb1ad416ee6d56e62cd5fb080decc90a1083a5e324cb601f2016a35",
+    "bytes": 3605
+  },
+  "outputs_q3_final/attachment4_final/media/13/reg/alignment.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attachment4_final/media/13/reg/alignment.json",
+    "sha256": "dc956a17ea26dd3601439bd9b7fd6c35247b1a27e44c04de6fe0435cc748af33",
+    "bytes": 4301
+  },
+  "outputs_q3_final/av_lineage_audit/samples.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/av_lineage_audit/samples.json",
+    "sha256": "ef7126f64c0e6646fc0301105a8546546b2ec6393b3bcef8d9dbcf9f6b2a993e",
+    "bytes": 15792
+  },
+  "outputs_q3_final/av_lineage_audit/source_manifest.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/av_lineage_audit/source_manifest.json",
+    "sha256": "4670c79267e758a63886014027aa848447ae5d817da1c480570bb1fc136164b4",
+    "bytes": 1577
+  },
+  "outputs_q3_final/av_lineage_audit/protected_hashes.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/av_lineage_audit/protected_hashes.json",
+    "sha256": "b9ab22d68b14f3af8bd4117cc258eadfe0a20df4fda6a9056b0937cfea27b958",
+    "bytes": 29467
+  },
+  "outputs_q3_final/av_lineage_audit/14/media_streams.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/av_lineage_audit/14/media_streams.json",
+    "sha256": "37c3fc5e4b2f88778e893419d6ce67c4b0be714a58fde2e9b9017ba4e47b2575",
+    "bytes": 3043
+  },
+  "outputs_q3_final/av_lineage_audit/14/sample_audit.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/av_lineage_audit/14/sample_audit.json",
+    "sha256": "f091811a4266883ee3cac6aed1ba64a6195b67333a770990b281636e4750c752",
+    "bytes": 5595
+  },
+  "outputs_q3_final/av_lineage_audit/14/audio_pts.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/av_lineage_audit/14/audio_pts.json",
+    "sha256": "a189f9786579ed833842ae32f5b4bdbbb5699fed1d9431914ee18c1f59108cd7",
+    "bytes": 34408
+  },
+  "outputs_q3_final/av_lineage_audit/14/video_pts.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/av_lineage_audit/14/video_pts.json",
+    "sha256": "454cbeb138ae93f414f36e9ae4d067cca13cc30ffa07cf3c035b385513ed9baf",
+    "bytes": 39214
+  },
+  "outputs_q3_final/av_lineage_audit/14/tokenization.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/av_lineage_audit/14/tokenization.json",
+    "sha256": "2749b2484b6fd7b306dd1ce5f375adc226b99d1ce63ade67a5d18b258ea5cba0",
+    "bytes": 3957
+  },
+  "outputs_q3_final/av_lineage_audit/05/media_streams.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/av_lineage_audit/05/media_streams.json",
+    "sha256": "c0ea632ba79de66d11d51d02475c12eef2e30f8f88a5dadecc43bd2a2cddfaf3",
+    "bytes": 3111
+  },
+  "outputs_q3_final/av_lineage_audit/05/sample_audit.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/av_lineage_audit/05/sample_audit.json",
+    "sha256": "f7a790711276850ea47d0f13257224a1197d043311203c8675a132fd7cf3c1c1",
+    "bytes": 4682
+  },
+  "outputs_q3_final/av_lineage_audit/05/audio_pts.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/av_lineage_audit/05/audio_pts.json",
+    "sha256": "e00744101cf126baedfa76a3829cfaad2a1a90a9236110496287cf34b9b4182f",
+    "bytes": 20204
+  },
+  "outputs_q3_final/av_lineage_audit/05/video_pts.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/av_lineage_audit/05/video_pts.json",
+    "sha256": "d7b6611ff8e51f13e56596eca91bbfb73a677356a440a5b3b355fd9f6455bbde",
+    "bytes": 23338
+  },
+  "outputs_q3_final/av_lineage_audit/05/tokenization.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/av_lineage_audit/05/tokenization.json",
+    "sha256": "c48592238159e64b44784e2db49f395dad85e7537e29717fb2d29cad29da5568",
+    "bytes": 3881
+  },
+  "outputs_q3_final/av_lineage_audit/13/media_streams.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/av_lineage_audit/13/media_streams.json",
+    "sha256": "fee621730a0bfd823f1ce71d17f3bd30fba119f3ed4fc9a4ae71badf4395cd09",
+    "bytes": 3106
+  },
+  "outputs_q3_final/av_lineage_audit/13/sample_audit.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/av_lineage_audit/13/sample_audit.json",
+    "sha256": "5ea7655a0d5577670b8b59cded5526f43bb3d373f3273bc4158d165a9c3cef6b",
+    "bytes": 4441
+  },
+  "outputs_q3_final/av_lineage_audit/13/audio_pts.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/av_lineage_audit/13/audio_pts.json",
+    "sha256": "b8f20a90658c886c9745e5303beb59a0bca9a1c73ab234e7051f49f509706309",
+    "bytes": 29174
+  },
+  "outputs_q3_final/av_lineage_audit/13/video_pts.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/av_lineage_audit/13/video_pts.json",
+    "sha256": "23751b6f77ff7e3685fcc532017804e0215b9063f5f0a3a7fdd150c041ce121b",
+    "bytes": 33181
+  },
+  "outputs_q3_final/av_lineage_audit/13/tokenization.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/av_lineage_audit/13/tokenization.json",
+    "sha256": "6d71b22b40dde6337d18d9086118ac2d6228eb59619464c233f2dc08bdd1d100",
+    "bytes": 3923
+  },
+  "outputs_q3_final/attribution_crosscheck/valid_ig_cls_numerical_flags.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attribution_crosscheck/valid_ig_cls_numerical_flags.csv",
+    "sha256": "b24ddd44cdf2f2f3af1801ab7379a75d40325ebdd47967c9cb11c79b923075b3",
+    "bytes": 1191
+  },
+  "outputs_q3_final/attribution_crosscheck/attachment4_modality_disagreements.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attribution_crosscheck/attachment4_modality_disagreements.csv",
+    "sha256": "ca615eb14d3ec4f63ce9a121324742e886c27d635592a13226c12fce3ca6327a",
+    "bytes": 2054
+  },
+  "outputs_q3_final/attribution_crosscheck/verification.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attribution_crosscheck/verification.json",
+    "sha256": "f6b22ecf684bc65071625d12fbaca7e875892b94e211f93378e5f5df5a80c247",
+    "bytes": 366
+  },
+  "outputs_q3_final/attribution_crosscheck/attachment4_results_enhanced.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attribution_crosscheck/attachment4_results_enhanced.csv",
+    "sha256": "16d16c1f5b9d349452d178c87d3511262437c93a91fac26374d74a98163b4170",
+    "bytes": 79795
+  },
+  "outputs_q3_final/attribution_crosscheck/audit.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attribution_crosscheck/audit.json",
+    "sha256": "de983ba5680a8c1b3e848a721409e1d9e92bd03bdf5ce38b231385b87da0d8a8",
+    "bytes": 66536
+  },
+  "outputs_q3_final/attribution_crosscheck/valid_ig_reg_numerical_flags.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attribution_crosscheck/valid_ig_reg_numerical_flags.csv",
+    "sha256": "b24ddd44cdf2f2f3af1801ab7379a75d40325ebdd47967c9cb11c79b923075b3",
+    "bytes": 1191
+  },
+  "outputs_q3_final/attribution_crosscheck/attachment4_ig_positions.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attribution_crosscheck/attachment4_ig_positions.csv",
+    "sha256": "9a5aa730259f29970e881ab0f1451c0aa02cd914aa4c3e87e69c8c10ed39922e",
+    "bytes": 65304
+  },
+  "outputs_q3_final/attribution_crosscheck/valid_ig_positions.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attribution_crosscheck/valid_ig_positions.csv",
+    "sha256": "a6413733638dc0d15ed7d9405ee3f8ab983a8fb61260da87e4f9b82a75a6dee6",
+    "bytes": 2392090
+  },
+  "outputs_q3_final/attribution_crosscheck/attachment4_ig_reg_numerical_flags.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attribution_crosscheck/attachment4_ig_reg_numerical_flags.csv",
+    "sha256": "b24ddd44cdf2f2f3af1801ab7379a75d40325ebdd47967c9cb11c79b923075b3",
+    "bytes": 1191
+  },
+  "outputs_q3_final/attribution_crosscheck/valid_modality_disagreements.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attribution_crosscheck/valid_modality_disagreements.csv",
+    "sha256": "e1aba94ef43c9d61879f3073fcdad5774a397f29be6bce9a25aa34224359db32",
+    "bytes": 19226
+  },
+  "outputs_q3_final/attribution_crosscheck/attachment4_ig_cls_numerical_flags.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attribution_crosscheck/attachment4_ig_cls_numerical_flags.csv",
+    "sha256": "b24ddd44cdf2f2f3af1801ab7379a75d40325ebdd47967c9cb11c79b923075b3",
+    "bytes": 1191
+  },
+  "outputs_q3_final/attribution_crosscheck/attachment4_coalitions.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attribution_crosscheck/attachment4_coalitions.csv",
+    "sha256": "126e8c9e12a1e382ade0ef3beabb0f11a0f33b91493874f37108b00d391dd7e5",
+    "bytes": 10960
+  },
+  "outputs_q3_final/attribution_crosscheck/consistency_summary.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attribution_crosscheck/consistency_summary.csv",
+    "sha256": "6a01338ca2053f0bcdd830c18f119ce8cc449d4178a3fdd5bcd1f2edc87bcfd8",
+    "bytes": 377
+  },
+  "outputs_q3_final/attribution_crosscheck/valid_coalitions.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attribution_crosscheck/valid_coalitions.csv",
+    "sha256": "9db4f6ac22a5abd039721996f26c3a0edaa7cf28d5f14973ff3a9e8158f0e35a",
+    "bytes": 465650
+  },
+  "outputs_q3_final/attribution_crosscheck/valid_attribution.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attribution_crosscheck/valid_attribution.csv",
+    "sha256": "0128f9648fea210ede3dcd15ffc83b42c2b575cbe0d4ee590ba2b2d32add6c5c",
+    "bytes": 623163
+  },
+  "outputs_q3_final/attribution_crosscheck/valid_ig_windows.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attribution_crosscheck/valid_ig_windows.csv",
+    "sha256": "77b4f460b977f5b2af8d38164cd0ddfb2d6987a912d86967bda5f1e0d1ff0909",
+    "bytes": 2337877
+  },
+  "outputs_q3_final/attribution_crosscheck/attachment4_attribution.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attribution_crosscheck/attachment4_attribution.csv",
+    "sha256": "45859c775c1769aa3fabfe893d1f490f2523a7d6e464abf35baed255d5609564",
+    "bytes": 18204
+  },
+  "outputs_q3_final/attribution_crosscheck/attachment4_ig_windows.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_q3_final/attribution_crosscheck/attachment4_ig_windows.csv",
+    "sha256": "457b026a666236bab97fcfcf522b4781defb45011928604668ca458e8f516bfc",
+    "bytes": 63241
+  },
+  "outputs_alpha_search/verification.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_alpha_search/verification.json",
+    "sha256": "5fc37b74e8931a5aa3bd9317b30ebba38fa25a91c679b91cad20c2bd5de4f8d8",
+    "bytes": 256
+  },
+  "outputs_alpha_search/diagnostics.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_alpha_search/diagnostics.json",
+    "sha256": "0d20feb732992397c1399e4ec8c5aae9dc1173ec99ed8d1b00b9425a728e863d",
+    "bytes": 4952
+  },
+  "outputs_alpha_search/completion.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_alpha_search/completion.json",
+    "sha256": "64aafa0ba537d259cf6634a14155fd5d0decf2d5c7e20be22d44456e72dc6320",
+    "bytes": 280
+  },
+  "outputs_alpha_search/class_weight_alpha_search.csv": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_alpha_search/class_weight_alpha_search.csv",
+    "sha256": "9960a4253e382718d7c556f03163a2d134b4be645d8f1228f657c90c42482f7d",
+    "bytes": 3077
+  },
+  "outputs_alpha_search/search_config.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_alpha_search/search_config.json",
+    "sha256": "851788ded03ab995e09c57b257218c9fbd7ebc406ac8631f5098fa1ebdc360c5",
+    "bytes": 1903
+  },
+  "outputs_alpha_search/data_audit.json": {
+    "source": "Q3_作者原始材料/Q3_up/outputs_alpha_search/data_audit.json",
+    "sha256": "b675537d971b83e8b3142c0641310d34b567abb33f178a2c9c59924f077b4893",
+    "bytes": 861
+  },
+  "figure_sources/data/site_data.json": {
+    "source": "Q3_作者原始材料/Q3/outputs_q3_final/attachment4_final/site_assets/data.json",
+    "sha256": "e13237d757368200d35749fff21031dfd2a6cc70d58629d47dad6966c588c248",
+    "bytes": 547226
+  },
+  "figure_sources/fonts/LICENSE.txt": {
+    "source": "Q1/authoring/picture/assets/fonts/LICENSE.txt",
+    "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+    "bytes": 4301,
+    "copy_only": "Independent font resource, not a runtime dependency on Q1"
+  },
+  "figure_sources/fonts/NotoSansCJKsc-Medium.otf": {
+    "source": "Q1/authoring/picture/assets/fonts/NotoSansCJKsc-Medium.otf",
+    "sha256": "ca094f6b0001fb048ca39ddd797a0cdb0179e1e55c6561e111c49c3e6a61d7b7",
+    "bytes": 16523632,
+    "copy_only": "Independent font resource, not a runtime dependency on Q1"
+  },
+  "figure_sources/fonts/NotoSansCJKsc-Regular.otf": {
+    "source": "Q1/authoring/picture/assets/fonts/NotoSansCJKsc-Regular.otf",
+    "sha256": "4ec315d3a6eaebf28565d8a463ac7dcd56d4fcfe29d512846f567f727f35cc3d",
+    "bytes": 16437340,
+    "copy_only": "Independent font resource, not a runtime dependency on Q1"
+  },
+  "figure_sources/fonts/SOURCE.md": {
+    "source": "Q1/authoring/picture/assets/fonts/SOURCE.md",
+    "sha256": "bdbc875b372fb5be87598d0dbd82b17196c4e9770f94fe15e17afa21dc444faf",
+    "bytes": 800,
+    "copy_only": "Independent font resource, not a runtime dependency on Q1"
+  }
+}

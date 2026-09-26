@@ -1,0 +1,507 @@
+{
+  "signature": {
+    "sample_id": "-MeTTeMJBNc$_$7",
+    "audio_sha256": "7a381fe26753d24ca53a2bbf3e3da89fcb714a8b4b5ef0693235ae98eaebf309",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_c4b14850b665",
+  "started_at": "2026-09-25T14:18:42.874942+00:00",
+  "input_samples": 166581,
+  "transformed_samples": 166581,
+  "transformed_pcm_sha256": "d371d193e866ce60fc4626d9ffd5e02d323573ae4f3a82758d6f7c15a003b56c",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " picture.",
+      "start": 0.0,
+      "end": 0.36,
+      "probability": 0.261491596698761
+    },
+    {
+      "word": " Maybe",
+      "start": 0.54,
+      "end": 0.7,
+      "probability": 0.9730011820793152
+    },
+    {
+      "word": " you",
+      "start": 0.7,
+      "end": 0.9,
+      "probability": 0.9848544597625732
+    },
+    {
+      "word": " could",
+      "start": 0.9,
+      "end": 1.1,
+      "probability": 0.9809194207191467
+    },
+    {
+      "word": " find",
+      "start": 1.1,
+      "end": 1.76,
+      "probability": 0.9930796027183533
+    },
+    {
+      "word": " a",
+      "start": 1.76,
+      "end": 1.96,
+      "probability": 0.9951825737953186
+    },
+    {
+      "word": " picture",
+      "start": 1.96,
+      "end": 2.34,
+      "probability": 0.9980486631393433
+    },
+    {
+      "word": " of",
+      "start": 2.34,
+      "end": 2.52,
+      "probability": 0.95417720079422
+    },
+    {
+      "word": " the",
+      "start": 2.52,
+      "end": 2.64,
+      "probability": 0.9917973279953003
+    },
+    {
+      "word": " couple",
+      "start": 2.64,
+      "end": 2.96,
+      "probability": 0.9921205043792725
+    },
+    {
+      "word": " from",
+      "start": 2.96,
+      "end": 3.32,
+      "probability": 0.9798674583435059
+    },
+    {
+      "word": " their",
+      "start": 3.32,
+      "end": 3.82,
+      "probability": 0.9778226017951965
+    },
+    {
+      "word": " wedding",
+      "start": 3.82,
+      "end": 4.24,
+      "probability": 0.9955171942710876
+    },
+    {
+      "word": " or",
+      "start": 4.24,
+      "end": 4.7,
+      "probability": 0.8662335276603699
+    },
+    {
+      "word": " sometime",
+      "start": 4.7,
+      "end": 5.18,
+      "probability": 0.8046757578849792
+    },
+    {
+      "word": " in",
+      "start": 5.18,
+      "end": 5.42,
+      "probability": 0.9976087808609009
+    },
+    {
+      "word": " their",
+      "start": 5.42,
+      "end": 5.58,
+      "probability": 0.9972442388534546
+    },
+    {
+      "word": " life,",
+      "start": 5.58,
+      "end": 6.0,
+      "probability": 0.8933229446411133
+    },
+    {
+      "word": " or",
+      "start": 6.12,
+      "end": 6.18,
+      "probability": 0.5762686729431152
+    },
+    {
+      "word": " maybe",
+      "start": 6.18,
+      "end": 6.42,
+      "probability": 0.9919726848602295
+    },
+    {
+      "word": " even",
+      "start": 6.42,
+      "end": 6.72,
+      "probability": 0.9935719966888428
+    },
+    {
+      "word": " a",
+      "start": 6.72,
+      "end": 6.82,
+      "probability": 0.9860157370567322
+    },
+    {
+      "word": " current",
+      "start": 6.82,
+      "end": 7.18,
+      "probability": 0.9942495822906494
+    },
+    {
+      "word": " picture",
+      "start": 7.18,
+      "end": 7.74,
+      "probability": 0.99874347448349
+    },
+    {
+      "word": " and",
+      "start": 7.74,
+      "end": 8.26,
+      "probability": 0.7047368288040161
+    },
+    {
+      "word": " have",
+      "start": 8.26,
+      "end": 8.4,
+      "probability": 0.9746001958847046
+    },
+    {
+      "word": " it",
+      "start": 8.4,
+      "end": 8.52,
+      "probability": 0.9824093580245972
+    },
+    {
+      "word": " put",
+      "start": 8.52,
+      "end": 8.68,
+      "probability": 0.9955074787139893
+    },
+    {
+      "word": " in",
+      "start": 8.68,
+      "end": 8.84,
+      "probability": 0.9881503582000732
+    },
+    {
+      "word": " a",
+      "start": 8.84,
+      "end": 8.88,
+      "probability": 0.9779492616653442
+    },
+    {
+      "word": " beautiful",
+      "start": 8.88,
+      "end": 9.22,
+      "probability": 0.9981170892715454
+    },
+    {
+      "word": " frame.",
+      "start": 9.22,
+      "end": 9.66,
+      "probability": 0.9918251037597656
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.42,
+      "text": " picture. Maybe you could find a picture of the couple from their wedding or sometime in",
+      "avg_logprob": -0.3041901558637619,
+      "compression_ratio": 1.4083333333333334,
+      "no_speech_prob": 0.08453184366226196,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " picture.",
+          "start": 0.0,
+          "end": 0.36,
+          "probability": 0.261491596698761
+        },
+        {
+          "word": " Maybe",
+          "start": 0.54,
+          "end": 0.7,
+          "probability": 0.9730011820793152
+        },
+        {
+          "word": " you",
+          "start": 0.7,
+          "end": 0.9,
+          "probability": 0.9848544597625732
+        },
+        {
+          "word": " could",
+          "start": 0.9,
+          "end": 1.1,
+          "probability": 0.9809194207191467
+        },
+        {
+          "word": " find",
+          "start": 1.1,
+          "end": 1.76,
+          "probability": 0.9930796027183533
+        },
+        {
+          "word": " a",
+          "start": 1.76,
+          "end": 1.96,
+          "probability": 0.9951825737953186
+        },
+        {
+          "word": " picture",
+          "start": 1.96,
+          "end": 2.34,
+          "probability": 0.9980486631393433
+        },
+        {
+          "word": " of",
+          "start": 2.34,
+          "end": 2.52,
+          "probability": 0.95417720079422
+        },
+        {
+          "word": " the",
+          "start": 2.52,
+          "end": 2.64,
+          "probability": 0.9917973279953003
+        },
+        {
+          "word": " couple",
+          "start": 2.64,
+          "end": 2.96,
+          "probability": 0.9921205043792725
+        },
+        {
+          "word": " from",
+          "start": 2.96,
+          "end": 3.32,
+          "probability": 0.9798674583435059
+        },
+        {
+          "word": " their",
+          "start": 3.32,
+          "end": 3.82,
+          "probability": 0.9778226017951965
+        },
+        {
+          "word": " wedding",
+          "start": 3.82,
+          "end": 4.24,
+          "probability": 0.9955171942710876
+        },
+        {
+          "word": " or",
+          "start": 4.24,
+          "end": 4.7,
+          "probability": 0.8662335276603699
+        },
+        {
+          "word": " sometime",
+          "start": 4.7,
+          "end": 5.18,
+          "probability": 0.8046757578849792
+        },
+        {
+          "word": " in",
+          "start": 5.18,
+          "end": 5.42,
+          "probability": 0.9976087808609009
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.42,
+      "end": 9.66,
+      "text": " their life, or maybe even a current picture and have it put in a beautiful frame.",
+      "avg_logprob": -0.3041901558637619,
+      "compression_ratio": 1.4083333333333334,
+      "no_speech_prob": 0.08453184366226196,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " their",
+          "start": 5.42,
+          "end": 5.58,
+          "probability": 0.9972442388534546
+        },
+        {
+          "word": " life,",
+          "start": 5.58,
+          "end": 6.0,
+          "probability": 0.8933229446411133
+        },
+        {
+          "word": " or",
+          "start": 6.12,
+          "end": 6.18,
+          "probability": 0.5762686729431152
+        },
+        {
+          "word": " maybe",
+          "start": 6.18,
+          "end": 6.42,
+          "probability": 0.9919726848602295
+        },
+        {
+          "word": " even",
+          "start": 6.42,
+          "end": 6.72,
+          "probability": 0.9935719966888428
+        },
+        {
+          "word": " a",
+          "start": 6.72,
+          "end": 6.82,
+          "probability": 0.9860157370567322
+        },
+        {
+          "word": " current",
+          "start": 6.82,
+          "end": 7.18,
+          "probability": 0.9942495822906494
+        },
+        {
+          "word": " picture",
+          "start": 7.18,
+          "end": 7.74,
+          "probability": 0.99874347448349
+        },
+        {
+          "word": " and",
+          "start": 7.74,
+          "end": 8.26,
+          "probability": 0.7047368288040161
+        },
+        {
+          "word": " have",
+          "start": 8.26,
+          "end": 8.4,
+          "probability": 0.9746001958847046
+        },
+        {
+          "word": " it",
+          "start": 8.4,
+          "end": 8.52,
+          "probability": 0.9824093580245972
+        },
+        {
+          "word": " put",
+          "start": 8.52,
+          "end": 8.68,
+          "probability": 0.9955074787139893
+        },
+        {
+          "word": " in",
+          "start": 8.68,
+          "end": 8.84,
+          "probability": 0.9881503582000732
+        },
+        {
+          "word": " a",
+          "start": 8.84,
+          "end": 8.88,
+          "probability": 0.9779492616653442
+        },
+        {
+          "word": " beautiful",
+          "start": 8.88,
+          "end": 9.22,
+          "probability": 0.9981170892715454
+        },
+        {
+          "word": " frame.",
+          "start": 9.22,
+          "end": 9.66,
+          "probability": 0.9918251037597656
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 32,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.4083333333333334
+  },
+  "text": "picture. Maybe you could find a picture of the couple from their wedding or sometime in their life, or maybe even a current picture and have it put in a beautiful frame.",
+  "language_probability": 0.997271716594696,
+  "vad_intervals": [
+    {
+      "start": 0,
+      "end": 166581
+    }
+  ],
+  "speech_sec": 10.4113125,
+  "elapsed_sec": 2.47337,
+  "completed_at": "2026-09-25T14:18:45.348379+00:00"
+}

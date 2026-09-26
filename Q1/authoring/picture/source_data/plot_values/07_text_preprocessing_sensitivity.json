@@ -1,0 +1,126 @@
+{
+  "figure": "07_text_preprocessing_sensitivity",
+  "sources": [
+    "experiments/text/representation_changes.csv",
+    "experiments/text/summary.json"
+  ],
+  "note": "Only the four affected samples are shown; cosine and relative L2 keep independent axes. Zero means unchanged for L2.",
+  "values": {
+    "sample_order": [
+      "-HwX2H8Z4hY$_$2",
+      "-HwX2H8Z4hY$_$5",
+      "-ri04Z7vwnc$_$5",
+      "-s9qJ7ATP7w$_$8"
+    ],
+    "measurements": {
+      "B": [
+        {
+          "sample_id": "-HwX2H8Z4hY$_$2",
+          "variant": "B",
+          "changed": "True",
+          "tokens": "8",
+          "removed_tokens": "6",
+          "common_tokens": "4",
+          "mapped_tokens": "4",
+          "mean_token_cosine": "0.8344411432421087",
+          "min_token_cosine": "0.7959463874603746",
+          "relative_l2": "0.5684990512499142",
+          "cls_cosine": "0.9562537846594783"
+        },
+        {
+          "sample_id": "-HwX2H8Z4hY$_$5",
+          "variant": "B",
+          "changed": "False",
+          "tokens": "12",
+          "removed_tokens": "0",
+          "common_tokens": "9",
+          "mapped_tokens": "9",
+          "mean_token_cosine": "1.0",
+          "min_token_cosine": "0.9999999999999998",
+          "relative_l2": "0.0",
+          "cls_cosine": "0.9999999999999999"
+        },
+        {
+          "sample_id": "-ri04Z7vwnc$_$5",
+          "variant": "B",
+          "changed": "False",
+          "tokens": "13",
+          "removed_tokens": "0",
+          "common_tokens": "9",
+          "mapped_tokens": "9",
+          "mean_token_cosine": "1.0",
+          "min_token_cosine": "1.0",
+          "relative_l2": "0.0",
+          "cls_cosine": "1.0"
+        },
+        {
+          "sample_id": "-s9qJ7ATP7w$_$8",
+          "variant": "B",
+          "changed": "False",
+          "tokens": "19",
+          "removed_tokens": "0",
+          "common_tokens": "12",
+          "mapped_tokens": "12",
+          "mean_token_cosine": "1.0",
+          "min_token_cosine": "1.0",
+          "relative_l2": "0.0",
+          "cls_cosine": "0.9999999999999999"
+        }
+      ],
+      "C": [
+        {
+          "sample_id": "-HwX2H8Z4hY$_$2",
+          "variant": "C",
+          "changed": "True",
+          "tokens": "7",
+          "removed_tokens": "7",
+          "common_tokens": "4",
+          "mapped_tokens": "4",
+          "mean_token_cosine": "0.8437744766848763",
+          "min_token_cosine": "0.8142460718430516",
+          "relative_l2": "0.5672852416898243",
+          "cls_cosine": "0.9582448316752332"
+        },
+        {
+          "sample_id": "-HwX2H8Z4hY$_$5",
+          "variant": "C",
+          "changed": "True",
+          "tokens": "11",
+          "removed_tokens": "1",
+          "common_tokens": "9",
+          "mapped_tokens": "9",
+          "mean_token_cosine": "0.9301132440555615",
+          "min_token_cosine": "0.6597075594070474",
+          "relative_l2": "0.3946593664884749",
+          "cls_cosine": "0.961634800287048"
+        },
+        {
+          "sample_id": "-ri04Z7vwnc$_$5",
+          "variant": "C",
+          "changed": "True",
+          "tokens": "12",
+          "removed_tokens": "1",
+          "common_tokens": "9",
+          "mapped_tokens": "9",
+          "mean_token_cosine": "0.9240153744694651",
+          "min_token_cosine": "0.7744244913937175",
+          "relative_l2": "0.39694356357667754",
+          "cls_cosine": "0.9477940782605561"
+        },
+        {
+          "sample_id": "-s9qJ7ATP7w$_$8",
+          "variant": "C",
+          "changed": "True",
+          "tokens": "18",
+          "removed_tokens": "1",
+          "common_tokens": "12",
+          "mapped_tokens": "12",
+          "mean_token_cosine": "0.9667287903221511",
+          "min_token_cosine": "0.8617303995197513",
+          "relative_l2": "0.2571251094600577",
+          "cls_cosine": "0.9798123301252343"
+        }
+      ]
+    }
+  }
+}

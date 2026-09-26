@@ -1,0 +1,153 @@
+{
+  "id": "13",
+  "main_modality": "Audio",
+  "aligned_50_key_window": "[2,7)",
+  "raw_text": "For example, I could take a set of data and from that data, I can find a relationship between any two of the given factors or more.",
+  "text_tokens": [
+    {
+      "position": 2,
+      "token": "example",
+      "token_id": 2742,
+      "word_id": 1,
+      "char_start": 4,
+      "char_end": 11,
+      "text": "example"
+    },
+    {
+      "position": 3,
+      "token": ",",
+      "token_id": 1010,
+      "word_id": 2,
+      "char_start": 11,
+      "char_end": 12,
+      "text": ","
+    },
+    {
+      "position": 4,
+      "token": "i",
+      "token_id": 1045,
+      "word_id": 3,
+      "char_start": 13,
+      "char_end": 14,
+      "text": "I"
+    },
+    {
+      "position": 5,
+      "token": "could",
+      "token_id": 2071,
+      "word_id": 4,
+      "char_start": 15,
+      "char_end": 20,
+      "text": "could"
+    },
+    {
+      "position": 6,
+      "token": "take",
+      "token_id": 2202,
+      "word_id": 5,
+      "char_start": 21,
+      "char_end": 25,
+      "text": "take"
+    }
+  ],
+  "text_fragment": "example, I could take",
+  "token_id_channels_match": true,
+  "effective_content_length": 30,
+  "sep_position": 31,
+  "padding_positions": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "text_truncated": false,
+  "feature_file": "/home/yz/数学建模比赛/题目/E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/13.pkl",
+  "video_file": "/home/yz/数学建模比赛/题目/E题数据/附件4-可解释专项视频样本与特征文件/附件4-可解释专项视频样本与特征文件/对齐版本/videos/13.mp4",
+  "feature_sha256": "e2d3d3c55bc52e7178e6e7f9b28e677018f14c76966d9ec5ac486d8fbbfd8281",
+  "video_sha256": "8a64f1201e0299f79d915aa87b4a9be811e346525589d1f41060c2533599a7cb",
+  "pkl_keys": [
+    "raw_text",
+    "audio",
+    "vision",
+    "id",
+    "text",
+    "text_bert"
+  ],
+  "av_diagnostics": {
+    "audio": {
+      "shape": [
+        50,
+        74
+      ],
+      "dtype": "float64",
+      "cls_zero": true,
+      "sep_zero": true,
+      "padding_all_zero": true,
+      "nonzero_content_rows": 30,
+      "wordpiece_duplicate_diagnostic": []
+    },
+    "vision": {
+      "shape": [
+        50,
+        35
+      ],
+      "dtype": "float64",
+      "cls_zero": true,
+      "sep_zero": true,
+      "padding_all_zero": true,
+      "nonzero_content_rows": 0,
+      "wordpiece_duplicate_diagnostic": []
+    }
+  },
+  "feature_row_to_token": "not_confirmed",
+  "token_to_audio_time": "not_confirmed",
+  "audio_time_to_video_pts": "not_confirmed",
+  "video_pts_readable": true,
+  "pts_checks": {
+    "video_frames": 260,
+    "video_pts_strictly_increasing": true,
+    "video_time_base": "1/15360",
+    "video_first_pts_seconds": 0.0,
+    "audio_first_pts_seconds": 0.0,
+    "audio_pts_max_discontinuity": 9.546485264522175e-07,
+    "reported_avg_frame_rate": "30/1",
+    "fps_used_to_map": false
+  },
+  "existing_asr_diagnostic": {
+    "text": "FOR EXAMPLE I CAN TAKE A SETOTATA AND FROM FROM THAT DATA A CONFEDER RELATIONSHIP BETWEEN ANY TWO OF THE GIVEN BEARER RMO",
+    "wer": 0.4444444444444444,
+    "source": "existing attachment4 mapping_preflight.json; same video SHA256 rechecked",
+    "checks": {
+      "transcript_matches_speech": false,
+      "effective_human_speech": true,
+      "no_blocking_long_silence": false,
+      "language_correspondence_reliable": false,
+      "key_words_locatable": false,
+      "evidence_note": "Unprompted English ASR WER=0.444444; normalized key words=['EXAMPLE', 'I', 'COULD', 'TAKE']; exact occurrence count=0. No human review of this Attachment4 sample."
+    },
+    "human_review_done": false
+  },
+  "semantic_anchor_available": true,
+  "semantic_anchor_scope": "text token offsets only; not verified A/V feature semantics",
+  "media_time_anchor_available": false,
+  "forced_alignment_run_this_audit": false,
+  "audio_start": null,
+  "audio_end": null,
+  "representative_frame_path": null,
+  "final_status": "unresolved",
+  "status_reason": "No traceable original A/V extractor, word/token interval map, or generation manifest for supplied pkl. Existing transcript-match gate failed and no new listening confirmation exists. Readable media PTS alone cannot identify the critical source interval."
+}

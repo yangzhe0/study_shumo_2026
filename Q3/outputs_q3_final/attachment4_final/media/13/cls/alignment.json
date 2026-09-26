@@ -1,0 +1,174 @@
+{
+  "id": "13",
+  "target": "cls",
+  "raw_text": "For example, I could take a set of data and from that data, I can find a relationship between any two of the given factors or more.",
+  "key_text_fragment": "I can find a relationship",
+  "key_words": [
+    "I",
+    "CAN",
+    "FIND",
+    "A",
+    "RELATIONSHIP"
+  ],
+  "prealignment_checks": {
+    "transcript_matches_speech": false,
+    "effective_human_speech": true,
+    "no_blocking_long_silence": false,
+    "language_correspondence_reliable": false,
+    "key_words_locatable": false,
+    "evidence_note": "Unprompted English ASR WER=0.444444; normalized key words=['I', 'CAN', 'FIND', 'A', 'RELATIONSHIP']; exact occurrence count=0. No human review of this Attachment4 sample."
+  },
+  "time_reference": {
+    "unit": "seconds from container format start_time",
+    "format_origin": 0.0,
+    "audio_origin": 0.0,
+    "video_time_base": "1/15360",
+    "reported_avg_frame_rate": "30/1",
+    "frame_rate_used_for_mapping": false,
+    "ctc_stride_samples": 320,
+    "ctc_receptive_field_samples": 400
+  },
+  "prealignment_observations": {
+    "blind_asr": "FOR EXAMPLE I CAN TAKE A SETOTATA AND FROM FROM THAT DATA A CONFEDER RELATIONSHIP BETWEEN ANY TWO OF THE GIVEN BEARER RMO",
+    "wer": 0.4444444444444444,
+    "key_max_interword_gap": null,
+    "audio_pts_max_discontinuity": 9.546485264522175e-07,
+    "timeline_ok": true,
+    "greedy_words": [
+      {
+        "word": "FOR",
+        "start": 0.0025,
+        "end": 0.1025
+      },
+      {
+        "word": "EXAMPLE",
+        "start": 0.1825,
+        "end": 0.5625
+      },
+      {
+        "word": "I",
+        "start": 0.8825,
+        "end": 0.9025
+      },
+      {
+        "word": "CAN",
+        "start": 0.9625,
+        "end": 1.0625
+      },
+      {
+        "word": "TAKE",
+        "start": 1.1025,
+        "end": 1.2425
+      },
+      {
+        "word": "A",
+        "start": 1.3225,
+        "end": 1.3425
+      },
+      {
+        "word": "SETOTATA",
+        "start": 1.4025,
+        "end": 2.0625
+      },
+      {
+        "word": "AND",
+        "start": 2.8825,
+        "end": 3.0025
+      },
+      {
+        "word": "FROM",
+        "start": 3.2825,
+        "end": 3.4425
+      },
+      {
+        "word": "FROM",
+        "start": 3.7225,
+        "end": 3.8425
+      },
+      {
+        "word": "THAT",
+        "start": 3.9025,
+        "end": 4.0225
+      },
+      {
+        "word": "DATA",
+        "start": 4.0625,
+        "end": 4.3625
+      },
+      {
+        "word": "A",
+        "start": 4.6825,
+        "end": 4.7025
+      },
+      {
+        "word": "CONFEDER",
+        "start": 4.7425,
+        "end": 5.0625
+      },
+      {
+        "word": "RELATIONSHIP",
+        "start": 5.1025,
+        "end": 5.6625
+      },
+      {
+        "word": "BETWEEN",
+        "start": 5.7625,
+        "end": 6.0625
+      },
+      {
+        "word": "ANY",
+        "start": 6.3225,
+        "end": 6.4425
+      },
+      {
+        "word": "TWO",
+        "start": 6.5425,
+        "end": 6.6625
+      },
+      {
+        "word": "OF",
+        "start": 6.7625,
+        "end": 6.8025
+      },
+      {
+        "word": "THE",
+        "start": 6.8625,
+        "end": 6.9225
+      },
+      {
+        "word": "GIVEN",
+        "start": 6.9825,
+        "end": 7.2025
+      },
+      {
+        "word": "BEARER",
+        "start": 7.2825,
+        "end": 7.5625
+      },
+      {
+        "word": "RMO",
+        "start": 8.3225,
+        "end": 8.5425
+      }
+    ]
+  },
+  "mapping_basis": "reconstructed token-text-speech semantic anchor; original A/V feature extraction time is not independently verified",
+  "feature_row_source_time_verified": false,
+  "alignment_status": "unresolved",
+  "alignment_note": "raw_text与真实语音的基本一致性未确认或不匹配；存在影响关键内容定位的长时间静音或尚未检查；语言与raw_text的可靠对应未确认；关键词在音频中无法定位或尚未确认",
+  "mapping_policy_version": "2.0",
+  "forced_alignment_run": false,
+  "audio_start": null,
+  "audio_end": null,
+  "evidence_audio_start": null,
+  "evidence_audio_end": null,
+  "video_frame_start": null,
+  "video_frame_mid": null,
+  "video_frame_end": null,
+  "frame_time_start": null,
+  "frame_time_mid": null,
+  "frame_time_end": null,
+  "frames": [],
+  "word_timestamps": [],
+  "word_alignment_candidates": []
+}

@@ -1,0 +1,355 @@
+{
+  "signature": {
+    "sample_id": "-mJ2ud6oKI8$_$9",
+    "audio_sha256": "13a0c6e4a391a492159678cd8c4270ad01b3c07d840baabc17e34165ed802daa",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_7bd68d8febc5",
+  "started_at": "2026-09-25T14:15:55.049341+00:00",
+  "input_samples": 110540,
+  "transformed_samples": 114540,
+  "transformed_pcm_sha256": "5eee1b783a867d0fda54cf151cd2a8dacfd410d30e6f8e80902d3dd57da1bd9d",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " to",
+      "start": 0.0,
+      "end": 0.64,
+      "probability": 0.12834042310714722
+    },
+    {
+      "word": " find",
+      "start": 0.64,
+      "end": 0.9,
+      "probability": 0.9769178628921509
+    },
+    {
+      "word": " out",
+      "start": 0.9,
+      "end": 1.16,
+      "probability": 0.9876533150672913
+    },
+    {
+      "word": " because",
+      "start": 1.16,
+      "end": 1.48,
+      "probability": 0.7487639784812927
+    },
+    {
+      "word": " you",
+      "start": 1.48,
+      "end": 1.68,
+      "probability": 0.9972033500671387
+    },
+    {
+      "word": " might",
+      "start": 1.68,
+      "end": 1.8,
+      "probability": 0.9910904169082642
+    },
+    {
+      "word": " have",
+      "start": 1.8,
+      "end": 2.04,
+      "probability": 0.995925784111023
+    },
+    {
+      "word": " hip",
+      "start": 2.04,
+      "end": 2.18,
+      "probability": 0.7317653298377991
+    },
+    {
+      "word": " osteoarthritis,",
+      "start": 2.18,
+      "end": 2.86,
+      "probability": 0.6931384857743979
+    },
+    {
+      "word": " but",
+      "start": 3.2,
+      "end": 3.26,
+      "probability": 0.9819343090057373
+    },
+    {
+      "word": " that",
+      "start": 3.26,
+      "end": 3.38,
+      "probability": 0.20359666645526886
+    },
+    {
+      "word": " you",
+      "start": 3.38,
+      "end": 3.5,
+      "probability": 0.9964861869812012
+    },
+    {
+      "word": " can",
+      "start": 3.5,
+      "end": 3.64,
+      "probability": 0.32128122448921204
+    },
+    {
+      "word": " also",
+      "start": 3.64,
+      "end": 3.86,
+      "probability": 0.9954103827476501
+    },
+    {
+      "word": " have",
+      "start": 3.86,
+      "end": 4.1,
+      "probability": 0.994759738445282
+    },
+    {
+      "word": " other",
+      "start": 4.1,
+      "end": 4.56,
+      "probability": 0.994662880897522
+    },
+    {
+      "word": " dysfunctions",
+      "start": 6.299999999999999,
+      "end": 6.76,
+      "probability": 0.8086624244848887
+    },
+    {
+      "word": " around",
+      "start": 6.76,
+      "end": 6.98,
+      "probability": 0.9927854537963867
+    },
+    {
+      "word": " your",
+      "start": 6.98,
+      "end": 7.12,
+      "probability": 0.8752636909484863
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.56,
+      "text": " to find out because you might have hip osteoarthritis, but that you can also have other",
+      "avg_logprob": -0.4589757154385249,
+      "compression_ratio": 1.2444444444444445,
+      "no_speech_prob": 0.25202465057373047,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " to",
+          "start": 0.0,
+          "end": 0.64,
+          "probability": 0.12834042310714722
+        },
+        {
+          "word": " find",
+          "start": 0.64,
+          "end": 0.9,
+          "probability": 0.9769178628921509
+        },
+        {
+          "word": " out",
+          "start": 0.9,
+          "end": 1.16,
+          "probability": 0.9876533150672913
+        },
+        {
+          "word": " because",
+          "start": 1.16,
+          "end": 1.48,
+          "probability": 0.7487639784812927
+        },
+        {
+          "word": " you",
+          "start": 1.48,
+          "end": 1.68,
+          "probability": 0.9972033500671387
+        },
+        {
+          "word": " might",
+          "start": 1.68,
+          "end": 1.8,
+          "probability": 0.9910904169082642
+        },
+        {
+          "word": " have",
+          "start": 1.8,
+          "end": 2.04,
+          "probability": 0.995925784111023
+        },
+        {
+          "word": " hip",
+          "start": 2.04,
+          "end": 2.18,
+          "probability": 0.7317653298377991
+        },
+        {
+          "word": " osteoarthritis,",
+          "start": 2.18,
+          "end": 2.86,
+          "probability": 0.6931384857743979
+        },
+        {
+          "word": " but",
+          "start": 3.2,
+          "end": 3.26,
+          "probability": 0.9819343090057373
+        },
+        {
+          "word": " that",
+          "start": 3.26,
+          "end": 3.38,
+          "probability": 0.20359666645526886
+        },
+        {
+          "word": " you",
+          "start": 3.38,
+          "end": 3.5,
+          "probability": 0.9964861869812012
+        },
+        {
+          "word": " can",
+          "start": 3.5,
+          "end": 3.64,
+          "probability": 0.32128122448921204
+        },
+        {
+          "word": " also",
+          "start": 3.64,
+          "end": 3.86,
+          "probability": 0.9954103827476501
+        },
+        {
+          "word": " have",
+          "start": 3.86,
+          "end": 4.1,
+          "probability": 0.994759738445282
+        },
+        {
+          "word": " other",
+          "start": 4.1,
+          "end": 4.56,
+          "probability": 0.994662880897522
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 6.299999999999999,
+      "end": 7.12,
+      "text": " dysfunctions around your",
+      "avg_logprob": -0.4589757154385249,
+      "compression_ratio": 1.2444444444444445,
+      "no_speech_prob": 0.25202465057373047,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " dysfunctions",
+          "start": 6.299999999999999,
+          "end": 6.76,
+          "probability": 0.8086624244848887
+        },
+        {
+          "word": " around",
+          "start": 6.76,
+          "end": 6.98,
+          "probability": 0.9927854537963867
+        },
+        {
+          "word": " your",
+          "start": 6.98,
+          "end": 7.12,
+          "probability": 0.8752636909484863
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 19,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.2444444444444445
+  },
+  "text": "to find out because you might have hip osteoarthritis, but that you can also have other dysfunctions around your",
+  "language_probability": 0.9931473135948181,
+  "vad_intervals": [
+    {
+      "start": 4128,
+      "end": 93152
+    },
+    {
+      "start": 97312,
+      "end": 114540
+    }
+  ],
+  "speech_sec": 6.64075,
+  "elapsed_sec": 2.16215,
+  "completed_at": "2026-09-25T14:15:57.211211+00:00"
+}

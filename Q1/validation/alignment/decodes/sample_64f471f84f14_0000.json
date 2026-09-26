@@ -1,0 +1,365 @@
+{
+  "signature": {
+    "sample_id": "-3nNcZdcdvU$_$5",
+    "audio_sha256": "d46e22234986a7ed18a6d48505b1dd3f58b1d57552d620f6541e63640d620acb",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_64f471f84f14",
+  "started_at": "2026-09-25T14:13:20.002785+00:00",
+  "input_samples": 124608,
+  "transformed_samples": 124608,
+  "transformed_pcm_sha256": "66f4693f7f86b0a6bd113a960324f0138fecea6a530e872fe9d812a35b8884d9",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " Non",
+      "start": 0.0,
+      "end": 0.78,
+      "probability": 0.8634013533592224
+    },
+    {
+      "word": "-compliance",
+      "start": 0.78,
+      "end": 1.48,
+      "probability": 0.8073055942853292
+    },
+    {
+      "word": " can",
+      "start": 1.48,
+      "end": 1.82,
+      "probability": 0.9831036329269409
+    },
+    {
+      "word": " resolve",
+      "start": 1.82,
+      "end": 2.36,
+      "probability": 0.9063622951507568
+    },
+    {
+      "word": " in",
+      "start": 2.36,
+      "end": 2.72,
+      "probability": 0.4494091868400574
+    },
+    {
+      "word": " legal",
+      "start": 2.72,
+      "end": 3.02,
+      "probability": 0.9803983569145203
+    },
+    {
+      "word": " liability",
+      "start": 3.02,
+      "end": 3.48,
+      "probability": 0.9979783892631531
+    },
+    {
+      "word": " to",
+      "start": 3.48,
+      "end": 4.12,
+      "probability": 0.9924126267433167
+    },
+    {
+      "word": " you",
+      "start": 4.12,
+      "end": 4.56,
+      "probability": 0.9888111352920532
+    },
+    {
+      "word": " and",
+      "start": 4.56,
+      "end": 5.08,
+      "probability": 0.9195764660835266
+    },
+    {
+      "word": " to",
+      "start": 5.08,
+      "end": 5.34,
+      "probability": 0.9604791402816772
+    },
+    {
+      "word": " the",
+      "start": 5.34,
+      "end": 5.48,
+      "probability": 0.9777995944023132
+    },
+    {
+      "word": " school",
+      "start": 5.48,
+      "end": 5.68,
+      "probability": 0.9595740437507629
+    },
+    {
+      "word": " district",
+      "start": 5.68,
+      "end": 6.04,
+      "probability": 0.9106218814849854
+    },
+    {
+      "word": " in",
+      "start": 6.04,
+      "end": 6.26,
+      "probability": 0.7170444130897522
+    },
+    {
+      "word": " which",
+      "start": 6.26,
+      "end": 6.38,
+      "probability": 0.9684847593307495
+    },
+    {
+      "word": " Make",
+      "start": 6.38,
+      "end": 6.54,
+      "probability": 0.10785018652677536
+    },
+    {
+      "word": " sure",
+      "start": 6.54,
+      "end": 6.66,
+      "probability": 0.9777596592903137
+    },
+    {
+      "word": " I",
+      "start": 6.66,
+      "end": 6.78,
+      "probability": 0.7629408836364746
+    },
+    {
+      "word": " employee.",
+      "start": 6.78,
+      "end": 7.16,
+      "probability": 0.2542961835861206
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 6.38,
+      "text": " Non-compliance can resolve in legal liability to you and to the school district in which",
+      "avg_logprob": -0.3790546669201417,
+      "compression_ratio": 1.1,
+      "no_speech_prob": 0.03738218545913696,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Non",
+          "start": 0.0,
+          "end": 0.78,
+          "probability": 0.8634013533592224
+        },
+        {
+          "word": "-compliance",
+          "start": 0.78,
+          "end": 1.48,
+          "probability": 0.8073055942853292
+        },
+        {
+          "word": " can",
+          "start": 1.48,
+          "end": 1.82,
+          "probability": 0.9831036329269409
+        },
+        {
+          "word": " resolve",
+          "start": 1.82,
+          "end": 2.36,
+          "probability": 0.9063622951507568
+        },
+        {
+          "word": " in",
+          "start": 2.36,
+          "end": 2.72,
+          "probability": 0.4494091868400574
+        },
+        {
+          "word": " legal",
+          "start": 2.72,
+          "end": 3.02,
+          "probability": 0.9803983569145203
+        },
+        {
+          "word": " liability",
+          "start": 3.02,
+          "end": 3.48,
+          "probability": 0.9979783892631531
+        },
+        {
+          "word": " to",
+          "start": 3.48,
+          "end": 4.12,
+          "probability": 0.9924126267433167
+        },
+        {
+          "word": " you",
+          "start": 4.12,
+          "end": 4.56,
+          "probability": 0.9888111352920532
+        },
+        {
+          "word": " and",
+          "start": 4.56,
+          "end": 5.08,
+          "probability": 0.9195764660835266
+        },
+        {
+          "word": " to",
+          "start": 5.08,
+          "end": 5.34,
+          "probability": 0.9604791402816772
+        },
+        {
+          "word": " the",
+          "start": 5.34,
+          "end": 5.48,
+          "probability": 0.9777995944023132
+        },
+        {
+          "word": " school",
+          "start": 5.48,
+          "end": 5.68,
+          "probability": 0.9595740437507629
+        },
+        {
+          "word": " district",
+          "start": 5.68,
+          "end": 6.04,
+          "probability": 0.9106218814849854
+        },
+        {
+          "word": " in",
+          "start": 6.04,
+          "end": 6.26,
+          "probability": 0.7170444130897522
+        },
+        {
+          "word": " which",
+          "start": 6.26,
+          "end": 6.38,
+          "probability": 0.9684847593307495
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 6.38,
+      "end": 7.16,
+      "text": " Make sure I employee.",
+      "avg_logprob": -1.0669900625944138,
+      "compression_ratio": 0.7241379310344828,
+      "no_speech_prob": 0.22933806478977203,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Make",
+          "start": 6.38,
+          "end": 6.54,
+          "probability": 0.10785018652677536
+        },
+        {
+          "word": " sure",
+          "start": 6.54,
+          "end": 6.66,
+          "probability": 0.9777596592903137
+        },
+        {
+          "word": " I",
+          "start": 6.66,
+          "end": 6.78,
+          "probability": 0.7629408836364746
+        },
+        {
+          "word": " employee.",
+          "start": 6.78,
+          "end": 7.16,
+          "probability": 0.2542961835861206
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": false,
+  "quality": {
+    "accepted": false,
+    "reasons": [
+      "low_segment_log_probability"
+    ],
+    "repetition": null,
+    "word_count": 20,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.1
+  },
+  "text": "Non-compliance can resolve in legal liability to you and to the school district in which Make sure I employee.",
+  "language_probability": 0.996027946472168,
+  "vad_intervals": [
+    {
+      "start": 7712,
+      "end": 117728
+    }
+  ],
+  "speech_sec": 6.876,
+  "elapsed_sec": 2.088,
+  "completed_at": "2026-09-25T14:13:22.090315+00:00"
+}

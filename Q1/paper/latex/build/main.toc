@@ -1,0 +1,56 @@
+\contentsline {section}{\numberline {1}问题背景与问题重述}{4}{section.1}%
+\contentsline {subsection}{\numberline {1\hskip 0.05em\relax .\hskip 0.05em\relax 1}问题分析}{4}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1\hskip 0.05em\relax .\hskip 0.05em\relax 2}问题重述}{5}{subsection.1.2}%
+\contentsline {section}{\numberline {2}模型的假设与符号说明}{5}{section.2}%
+\contentsline {subsection}{\numberline {2\hskip 0.05em\relax .\hskip 0.05em\relax 1}模型的假设}{5}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2\hskip 0.05em\relax .\hskip 0.05em\relax 2}符号说明}{6}{subsection.2.2}%
+\contentsline {section}{\numberline {3}数据统计分析及预处理}{6}{section.3}%
+\contentsline {subsection}{\numberline {3\hskip 0.05em\relax .\hskip 0.05em\relax 1}数据来源与基本参数}{6}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3\hskip 0.05em\relax .\hskip 0.05em\relax 2}数据统计分析}{6}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3\hskip 0.05em\relax .\hskip 0.05em\relax 3}数据预处理}{7}{subsection.3.3}%
+\contentsline {section}{\numberline {4}问题一：多模态情感特征提取与时序对齐模型}{8}{section.4}%
+\contentsline {subsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 1}建模目标与总体方案}{8}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 2}特征定义与提取}{9}{subsection.4.2}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 2\hskip 0.05em\relax .\hskip 0.05em\relax 1}文本上下文表示}{9}{subsubsection.4.2.1}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 2\hskip 0.05em\relax .\hskip 0.05em\relax 2}语音低层声学表示}{9}{subsubsection.4.2.2}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 2\hskip 0.05em\relax .\hskip 0.05em\relax 3}人脸几何表示}{10}{subsubsection.4.2.3}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 2\hskip 0.05em\relax .\hskip 0.05em\relax 4}实现参数}{11}{subsubsection.4.2.4}%
+\contentsline {subsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 3}时序对齐规则}{11}{subsection.4.3}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 3\hskip 0.05em\relax .\hskip 0.05em\relax 1}共同呈现时间基准}{12}{subsubsection.4.3.1}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 3\hskip 0.05em\relax .\hskip 0.05em\relax 2}独立识别与有序词匹配}{12}{subsubsection.4.3.2}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 3\hskip 0.05em\relax .\hskip 0.05em\relax 3}样本与词的两级门控}{13}{subsubsection.4.3.3}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 3\hskip 0.05em\relax .\hskip 0.05em\relax 4}时间网格与有效长度}{14}{subsubsection.4.3.4}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 3\hskip 0.05em\relax .\hskip 0.05em\relax 5}文本交叠加权}{14}{subsubsection.4.3.5}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 3\hskip 0.05em\relax .\hskip 0.05em\relax 6}音频和视觉的有效观测均值}{14}{subsubsection.4.3.6}%
+\contentsline {subsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 4}标准化输出}{15}{subsection.4.4}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 4\hskip 0.05em\relax .\hskip 0.05em\relax 1}独立掩码与批量填充}{15}{subsubsection.4.4.1}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 4\hskip 0.05em\relax .\hskip 0.05em\relax 2}特征文件与来源追溯}{15}{subsubsection.4.4.2}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 4\hskip 0.05em\relax .\hskip 0.05em\relax 3}实现环境与复现约定}{16}{subsubsection.4.4.3}%
+\contentsline {subsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 5}全量结果与可核验性分析}{17}{subsection.4.5}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 5\hskip 0.05em\relax .\hskip 0.05em\relax 1}构建规模与时间覆盖}{17}{subsubsection.4.5.1}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 5\hskip 0.05em\relax .\hskip 0.05em\relax 2}质量门控对覆盖范围的影响}{18}{subsubsection.4.5.2}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 5\hskip 0.05em\relax .\hskip 0.05em\relax 3}全100条样本汇总}{18}{subsubsection.4.5.3}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 5\hskip 0.05em\relax .\hskip 0.05em\relax 4}输出一致性检查}{21}{subsubsection.4.5.4}%
+\contentsline {subsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 6}自动异常检测结果与案例分析}{22}{subsection.4.6}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 6\hskip 0.05em\relax .\hskip 0.05em\relax 1}文本异常指标与视觉有效性统计}{22}{subsubsection.4.6.1}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 6\hskip 0.05em\relax .\hskip 0.05em\relax 2}高匹配样本总览}{23}{subsubsection.4.6.2}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 6\hskip 0.05em\relax .\hskip 0.05em\relax 3}典型窗口的特征对应与计算核验}{25}{subsubsection.4.6.3}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 6\hskip 0.05em\relax .\hskip 0.05em\relax 4}局部文本差异}{27}{subsubsection.4.6.4}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 6\hskip 0.05em\relax .\hskip 0.05em\relax 5}明显文本不一致与人脸缺失}{27}{subsubsection.4.6.5}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 6\hskip 0.05em\relax .\hskip 0.05em\relax 6}语音证据缺失与语言不一致}{29}{subsubsection.4.6.6}%
+\contentsline {subsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 7}自动时序检验与参数敏感性实验}{29}{subsection.4.7}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 7\hskip 0.05em\relax .\hskip 0.05em\relax 1}实验设计与证据范围}{29}{subsubsection.4.7.1}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 7\hskip 0.05em\relax .\hskip 0.05em\relax 2}已知输入平移的稳定性}{29}{subsubsection.4.7.2}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 7\hskip 0.05em\relax .\hskip 0.05em\relax 3}跨模型差异与词门槛对照}{31}{subsubsection.4.7.3}%
+\contentsline {subsubsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 7\hskip 0.05em\relax .\hskip 0.05em\relax 4}窗宽与短时变化保留}{32}{subsubsection.4.7.4}%
+\contentsline {subsection}{\numberline {4\hskip 0.05em\relax .\hskip 0.05em\relax 8}本问小结}{34}{subsection.4.8}%
+\contentsline {section}{\numberline {5}模型评价}{35}{section.5}%
+\contentsline {subsection}{\numberline {5\hskip 0.05em\relax .\hskip 0.05em\relax 1}方法特点与适用范围}{35}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5\hskip 0.05em\relax .\hskip 0.05em\relax 2}局限性与改进方向}{35}{subsection.5.2}%
+\contentsline {section}{参考文献}{36}{section*.12}%
+\contentsline {section}{\numberline {附录A}配套材料与复现入口}{37}{section.appendix.A}%
+\contentsline {subsection}{\numberline {A.1}环境、模型与输入}{37}{subsection.appendix.A.1}%
+\contentsline {subsection}{\numberline {A.2}特征重算与原始视频重提取}{37}{subsection.appendix.A.2}%
+\contentsline {subsection}{\numberline {A.3}图件与论文生成}{37}{subsection.appendix.A.3}%
+\contentsline {subsection}{\numberline {A.4}补充实验}{38}{subsection.appendix.A.4}%
+\contentsfinish 

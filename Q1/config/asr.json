@@ -1,0 +1,78 @@
+{
+  "model_repository": "Systran/faster-whisper-base",
+  "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+  "vad": {
+    "threshold": 0.5,
+    "neg_threshold": 0.35,
+    "min_speech_duration_ms": 100,
+    "min_silence_duration_ms": 200,
+    "speech_pad_ms": 30
+  },
+  "primary": {
+    "language": null,
+    "task": "transcribe",
+    "beam_size": 5,
+    "best_of": 3,
+    "temperature": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1.0
+    ],
+    "condition_on_previous_text": false,
+    "initial_prompt": null,
+    "hotwords": null,
+    "word_timestamps": true,
+    "vad_filter": false,
+    "multilingual": true,
+    "no_speech_threshold": 0.6,
+    "log_prob_threshold": -1.0,
+    "compression_ratio_threshold": 2.4,
+    "repetition_penalty": 1.05,
+    "no_repeat_ngram_size": 0
+  },
+  "retry": {
+    "language": null,
+    "task": "transcribe",
+    "beam_size": 5,
+    "best_of": 3,
+    "temperature": [
+      0.0,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1.0
+    ],
+    "condition_on_previous_text": false,
+    "initial_prompt": null,
+    "hotwords": null,
+    "word_timestamps": true,
+    "vad_filter": true,
+    "multilingual": true,
+    "no_speech_threshold": 0.6,
+    "log_prob_threshold": -1.0,
+    "compression_ratio_threshold": 2.4,
+    "repetition_penalty": 1.15,
+    "no_repeat_ngram_size": 6,
+    "vad_parameters": {
+      "threshold": 0.5,
+      "neg_threshold": 0.35,
+      "min_speech_duration_ms": 100,
+      "min_silence_duration_ms": 200,
+      "speech_pad_ms": 30
+    }
+  },
+  "guard": {
+    "max_compression_ratio": 2.4,
+    "min_segment_logprob": -1.0,
+    "max_invalid_word_fraction": 0.1,
+    "invalid_word_tolerance": 2,
+    "consecutive_phrase_repetitions": 3,
+    "phrase_min_words": 3,
+    "phrase_max_words": 12,
+    "min_speech_sec_for_nonempty_text": 0.3
+  }
+}

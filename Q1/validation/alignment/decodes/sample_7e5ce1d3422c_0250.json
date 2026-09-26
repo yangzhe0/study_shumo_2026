@@ -1,0 +1,331 @@
+{
+  "signature": {
+    "sample_id": "-HeZS2-Prhc$_$2",
+    "audio_sha256": "aa761cbbe916725b1786f81fb1279fceb1b15b3823cf48b600fad9e94b68c352",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_7e5ce1d3422c",
+  "started_at": "2026-09-25T14:18:31.178497+00:00",
+  "input_samples": 130414,
+  "transformed_samples": 134414,
+  "transformed_pcm_sha256": "edb4e8785487f32d42104711ecdc999af30eb3bd8bf59f048be7c96d3a60503c",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " Okay",
+      "start": 0.0,
+      "end": 0.32,
+      "probability": 0.1163175106048584
+    },
+    {
+      "word": " today,",
+      "start": 0.32,
+      "end": 0.68,
+      "probability": 0.4427274167537689
+    },
+    {
+      "word": " the",
+      "start": 1.54,
+      "end": 2.06,
+      "probability": 0.8704652190208435
+    },
+    {
+      "word": " August",
+      "start": 2.06,
+      "end": 2.32,
+      "probability": 0.9110506176948547
+    },
+    {
+      "word": " jobs",
+      "start": 2.32,
+      "end": 2.84,
+      "probability": 0.741815984249115
+    },
+    {
+      "word": " report",
+      "start": 2.84,
+      "end": 3.14,
+      "probability": 0.803689181804657
+    },
+    {
+      "word": " is",
+      "start": 3.14,
+      "end": 3.4,
+      "probability": 0.9553329944610596
+    },
+    {
+      "word": " out",
+      "start": 3.4,
+      "end": 3.66,
+      "probability": 0.9972418546676636
+    },
+    {
+      "word": " and",
+      "start": 3.66,
+      "end": 4.24,
+      "probability": 0.8234655261039734
+    },
+    {
+      "word": " it",
+      "start": 4.24,
+      "end": 4.5,
+      "probability": 0.9935526847839355
+    },
+    {
+      "word": " was",
+      "start": 4.5,
+      "end": 4.64,
+      "probability": 0.9910515546798706
+    },
+    {
+      "word": " seen",
+      "start": 4.64,
+      "end": 4.98,
+      "probability": 0.9945670366287231
+    },
+    {
+      "word": " overall",
+      "start": 4.98,
+      "end": 5.84,
+      "probability": 0.9383177161216736
+    },
+    {
+      "word": " as",
+      "start": 5.84,
+      "end": 6.48,
+      "probability": 0.4030100107192993
+    },
+    {
+      "word": " solid",
+      "start": 6.48,
+      "end": 6.92,
+      "probability": 0.9883320927619934
+    },
+    {
+      "word": " but",
+      "start": 6.92,
+      "end": 7.14,
+      "probability": 0.8601796627044678
+    },
+    {
+      "word": " not",
+      "start": 7.14,
+      "end": 7.4,
+      "probability": 0.9965425133705139
+    },
+    {
+      "word": " great.",
+      "start": 7.4,
+      "end": 7.82,
+      "probability": 0.9358648657798767
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 7.82,
+      "text": " Okay today, the August jobs report is out and it was seen overall as solid but not great.",
+      "avg_logprob": -0.408687394598256,
+      "compression_ratio": 1.072289156626506,
+      "no_speech_prob": 0.43725162744522095,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Okay",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.1163175106048584
+        },
+        {
+          "word": " today,",
+          "start": 0.32,
+          "end": 0.68,
+          "probability": 0.4427274167537689
+        },
+        {
+          "word": " the",
+          "start": 1.54,
+          "end": 2.06,
+          "probability": 0.8704652190208435
+        },
+        {
+          "word": " August",
+          "start": 2.06,
+          "end": 2.32,
+          "probability": 0.9110506176948547
+        },
+        {
+          "word": " jobs",
+          "start": 2.32,
+          "end": 2.84,
+          "probability": 0.741815984249115
+        },
+        {
+          "word": " report",
+          "start": 2.84,
+          "end": 3.14,
+          "probability": 0.803689181804657
+        },
+        {
+          "word": " is",
+          "start": 3.14,
+          "end": 3.4,
+          "probability": 0.9553329944610596
+        },
+        {
+          "word": " out",
+          "start": 3.4,
+          "end": 3.66,
+          "probability": 0.9972418546676636
+        },
+        {
+          "word": " and",
+          "start": 3.66,
+          "end": 4.24,
+          "probability": 0.8234655261039734
+        },
+        {
+          "word": " it",
+          "start": 4.24,
+          "end": 4.5,
+          "probability": 0.9935526847839355
+        },
+        {
+          "word": " was",
+          "start": 4.5,
+          "end": 4.64,
+          "probability": 0.9910515546798706
+        },
+        {
+          "word": " seen",
+          "start": 4.64,
+          "end": 4.98,
+          "probability": 0.9945670366287231
+        },
+        {
+          "word": " overall",
+          "start": 4.98,
+          "end": 5.84,
+          "probability": 0.9383177161216736
+        },
+        {
+          "word": " as",
+          "start": 5.84,
+          "end": 6.48,
+          "probability": 0.4030100107192993
+        },
+        {
+          "word": " solid",
+          "start": 6.48,
+          "end": 6.92,
+          "probability": 0.9883320927619934
+        },
+        {
+          "word": " but",
+          "start": 6.92,
+          "end": 7.14,
+          "probability": 0.8601796627044678
+        },
+        {
+          "word": " not",
+          "start": 7.14,
+          "end": 7.4,
+          "probability": 0.9965425133705139
+        },
+        {
+          "word": " great.",
+          "start": 7.4,
+          "end": 7.82,
+          "probability": 0.9358648657798767
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 18,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.072289156626506
+  },
+  "text": "Okay today, the August jobs report is out and it was seen overall as solid but not great.",
+  "language_probability": 0.864064633846283,
+  "vad_intervals": [
+    {
+      "start": 3616,
+      "end": 17888
+    },
+    {
+      "start": 23584,
+      "end": 134414
+    }
+  ],
+  "speech_sec": 7.818875,
+  "elapsed_sec": 2.1484,
+  "completed_at": "2026-09-25T14:18:33.326638+00:00"
+}

@@ -1,0 +1,32 @@
+\begingroup
+\fontsize{12bp}{14.4bp}\selectfont
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}p{2.5cm}p{13cm}@{}}
+\caption{特征定义与关键参数（阈值为固定工程设定，未经独立标定）}\label{tab:q1:parameters}\\
+\toprule
+\textbf{环节} & \textbf{表示与关键参数} \\
+\midrule
+\endfirsthead
+\multicolumn{2}{c}{表\thetable\quad 续表}\\
+\toprule
+\textbf{环节} & \textbf{表示与关键参数} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{2}{r}{续下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+样本与时间轴 & 100条；唯一键video\_id与clip\_id；默认edit list；真实PTS；整数微秒入窗 \\
+文本 & 冻结bert-base-uncased；最后层768维；WordPiece按原词均值；特殊token不入词均值 \\
+音频 & 16 kHz单声道PCM16；eGeMAPSv02低层25维；10 ms步长；工具窗口中心入窗 \\
+视觉 & 全部原生帧；单人脸468×3；检测/跟踪阈值0.5；不启用精细虹膜点；质心与二维RMS归一化 \\
+视觉质量代理 & 160×90整帧灰度；拉普拉斯方差下限4；亮度范围8—247；非人脸遮挡概率 \\
+VAD & Silero；阈值0.5/回落0.35；最短语音100 ms、最短静音200 ms；两侧补边30 ms \\
+ASR原批次 & Whisper base；CPU int8；beam=5；best\_of=1；temperature=0；不提供官方文本提示 \\
+ASR修正记录 & 1条定向重识别；best\_of=3；温度回退0至1、步长0.2；重复惩罚1.05；可触发VAD重试与1.15重复惩罚 \\
+词时间门控 & 仅Q0/Q1；完整规范化匹配；连续段≥2单元；最低词分数≥0.5；VAD交叠比例≥0.1 \\
+窗口与缺失 & 0.5秒左闭右开；文本交叠加权；音视频有效观测均值；零填充同时保存独立mask \\
+\end{longtable}
+\endgroup

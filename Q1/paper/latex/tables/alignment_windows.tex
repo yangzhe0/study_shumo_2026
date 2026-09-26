@@ -1,0 +1,26 @@
+\Needspace{9\baselineskip}
+\begingroup
+\fontsize{12bp}{14.4bp}\selectfont
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}rrrrrr@{}}
+\caption{三种窗宽的覆盖与归一化平滑损失（观测中位数按各模态有效窗口计算）}\label{tab:q1:alignment_windows}\\
+\toprule
+\textbf{窗宽/s} & \textbf{窗口数} & \textbf{联合覆盖/\%} & \textbf{语音损失} & \textbf{视觉损失} & \textbf{行/帧中位数} \\
+\midrule
+\endfirsthead
+\multicolumn{6}{c}{表\thetable\quad 续表}\\
+\toprule
+\textbf{窗宽/s} & \textbf{窗口数} & \textbf{联合覆盖/\%} & \textbf{语音损失} & \textbf{视觉损失} & \textbf{行/帧中位数} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{续下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+0.25 & 3202 & 56.16 & 0.803 & 0.365 & 25/7 \\
+0.5 & 1627 & 60.06 & 0.889 & 0.498 & 50/15 \\
+1 & 840 & 67.02 & 0.942 & 0.653 & 100/30 \\
+\end{longtable}
+\endgroup

@@ -1,0 +1,387 @@
+{
+  "signature": {
+    "sample_id": "-9y-fZ3swSY$_$0",
+    "audio_sha256": "b17d5083b1b4181dbd3e2afde6d365b50bb358981c0207d7cf7f151b9bb0d8d1",
+    "shift_sec": 1.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_c60ab78f9e41",
+  "started_at": "2026-09-25T14:18:19.667681+00:00",
+  "input_samples": 108112,
+  "transformed_samples": 124112,
+  "transformed_pcm_sha256": "42912415e01483460d35b76b15b602936ad7f666237670cbda2ba3e864a42330",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " You",
+      "start": 0.7399999999999995,
+      "end": 1.2,
+      "probability": 0.17820249497890472
+    },
+    {
+      "word": " can",
+      "start": 1.2,
+      "end": 1.3,
+      "probability": 0.5913639068603516
+    },
+    {
+      "word": " say,",
+      "start": 1.3,
+      "end": 1.56,
+      "probability": 0.7757726311683655
+    },
+    {
+      "word": " hey,",
+      "start": 1.72,
+      "end": 1.96,
+      "probability": 0.3003483712673187
+    },
+    {
+      "word": " you",
+      "start": 2.46,
+      "end": 2.58,
+      "probability": 0.7839317917823792
+    },
+    {
+      "word": " know",
+      "start": 2.58,
+      "end": 2.64,
+      "probability": 0.991630494594574
+    },
+    {
+      "word": " what?",
+      "start": 2.64,
+      "end": 2.72,
+      "probability": 0.9750819802284241
+    },
+    {
+      "word": " I",
+      "start": 2.96,
+      "end": 2.96,
+      "probability": 0.9758608341217041
+    },
+    {
+      "word": " really",
+      "start": 2.96,
+      "end": 3.24,
+      "probability": 0.9868264198303223
+    },
+    {
+      "word": " like",
+      "start": 3.24,
+      "end": 3.68,
+      "probability": 0.9851566553115845
+    },
+    {
+      "word": " baby",
+      "start": 3.68,
+      "end": 4.16,
+      "probability": 0.6517018675804138
+    },
+    {
+      "word": " skin.",
+      "start": 4.16,
+      "end": 4.56,
+      "probability": 0.41447609663009644
+    },
+    {
+      "word": " They're",
+      "start": 4.72,
+      "end": 4.84,
+      "probability": 0.9224400818347931
+    },
+    {
+      "word": " so",
+      "start": 4.84,
+      "end": 5.02,
+      "probability": 0.9947448968887329
+    },
+    {
+      "word": " soft",
+      "start": 5.02,
+      "end": 5.54,
+      "probability": 0.9948855042457581
+    },
+    {
+      "word": " they",
+      "start": 5.54,
+      "end": 5.72,
+      "probability": 0.02965916134417057
+    },
+    {
+      "word": " don't",
+      "start": 5.72,
+      "end": 5.94,
+      "probability": 0.9980395138263702
+    },
+    {
+      "word": " have",
+      "start": 5.94,
+      "end": 6.16,
+      "probability": 0.9970245957374573
+    },
+    {
+      "word": " any",
+      "start": 6.16,
+      "end": 6.42,
+      "probability": 0.9927102327346802
+    },
+    {
+      "word": " hair",
+      "start": 6.42,
+      "end": 6.68,
+      "probability": 0.99894779920578
+    },
+    {
+      "word": " on",
+      "start": 6.68,
+      "end": 6.8,
+      "probability": 0.9896095991134644
+    },
+    {
+      "word": " the",
+      "start": 6.8,
+      "end": 6.92,
+      "probability": 0.6256027817726135
+    },
+    {
+      "word": " face",
+      "start": 6.92,
+      "end": 7.22,
+      "probability": 0.9991436004638672
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.7399999999999995,
+      "end": 7.22,
+      "text": " You can say, hey, you know what? I really like baby skin. They're so soft they don't have any hair on the face",
+      "avg_logprob": -0.4096833560615778,
+      "compression_ratio": 1.134020618556701,
+      "no_speech_prob": 0.3617137670516968,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " You",
+          "start": 0.7399999999999995,
+          "end": 1.2,
+          "probability": 0.17820249497890472
+        },
+        {
+          "word": " can",
+          "start": 1.2,
+          "end": 1.3,
+          "probability": 0.5913639068603516
+        },
+        {
+          "word": " say,",
+          "start": 1.3,
+          "end": 1.56,
+          "probability": 0.7757726311683655
+        },
+        {
+          "word": " hey,",
+          "start": 1.72,
+          "end": 1.96,
+          "probability": 0.3003483712673187
+        },
+        {
+          "word": " you",
+          "start": 2.46,
+          "end": 2.58,
+          "probability": 0.7839317917823792
+        },
+        {
+          "word": " know",
+          "start": 2.58,
+          "end": 2.64,
+          "probability": 0.991630494594574
+        },
+        {
+          "word": " what?",
+          "start": 2.64,
+          "end": 2.72,
+          "probability": 0.9750819802284241
+        },
+        {
+          "word": " I",
+          "start": 2.96,
+          "end": 2.96,
+          "probability": 0.9758608341217041
+        },
+        {
+          "word": " really",
+          "start": 2.96,
+          "end": 3.24,
+          "probability": 0.9868264198303223
+        },
+        {
+          "word": " like",
+          "start": 3.24,
+          "end": 3.68,
+          "probability": 0.9851566553115845
+        },
+        {
+          "word": " baby",
+          "start": 3.68,
+          "end": 4.16,
+          "probability": 0.6517018675804138
+        },
+        {
+          "word": " skin.",
+          "start": 4.16,
+          "end": 4.56,
+          "probability": 0.41447609663009644
+        },
+        {
+          "word": " They're",
+          "start": 4.72,
+          "end": 4.84,
+          "probability": 0.9224400818347931
+        },
+        {
+          "word": " so",
+          "start": 4.84,
+          "end": 5.02,
+          "probability": 0.9947448968887329
+        },
+        {
+          "word": " soft",
+          "start": 5.02,
+          "end": 5.54,
+          "probability": 0.9948855042457581
+        },
+        {
+          "word": " they",
+          "start": 5.54,
+          "end": 5.72,
+          "probability": 0.02965916134417057
+        },
+        {
+          "word": " don't",
+          "start": 5.72,
+          "end": 5.94,
+          "probability": 0.9980395138263702
+        },
+        {
+          "word": " have",
+          "start": 5.94,
+          "end": 6.16,
+          "probability": 0.9970245957374573
+        },
+        {
+          "word": " any",
+          "start": 6.16,
+          "end": 6.42,
+          "probability": 0.9927102327346802
+        },
+        {
+          "word": " hair",
+          "start": 6.42,
+          "end": 6.68,
+          "probability": 0.99894779920578
+        },
+        {
+          "word": " on",
+          "start": 6.68,
+          "end": 6.8,
+          "probability": 0.9896095991134644
+        },
+        {
+          "word": " the",
+          "start": 6.8,
+          "end": 6.92,
+          "probability": 0.6256027817726135
+        },
+        {
+          "word": " face",
+          "start": 6.92,
+          "end": 7.22,
+          "probability": 0.9991436004638672
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 23,
+    "invalid_word_timestamps": 1,
+    "max_compression_ratio": 1.134020618556701
+  },
+  "text": "You can say, hey, you know what? I really like baby skin. They're so soft they don't have any hair on the face",
+  "language_probability": 0.976905882358551,
+  "vad_intervals": [
+    {
+      "start": 15904,
+      "end": 124112
+    }
+  ],
+  "speech_sec": 6.763,
+  "elapsed_sec": 2.0693,
+  "completed_at": "2026-09-25T14:18:21.736728+00:00"
+}

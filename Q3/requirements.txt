@@ -1,0 +1,4 @@
+# Use the shared MS environment. From the project root:
+# source activate_MS.sh
+# python -m pip install -r requirements-MS.lock.txt
+# Do not install author historical version pins into MS.

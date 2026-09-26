@@ -1,0 +1,130 @@
+{
+  "cases": [
+    {
+      "main_modality": "Text",
+      "id": "16",
+      "alignment_status": "reliable",
+      "reason": "Prefer usable mapping, then largest normalized primary regression effect, then largest local regression deletion effect, then id. Selection does not change predictions/windows.",
+      "candidates": [
+        {
+          "id": "16",
+          "alignment_status": "reliable",
+          "primary_effect_norm": 0.9908478653063681
+        },
+        {
+          "id": "17",
+          "alignment_status": "reliable",
+          "primary_effect_norm": 0.9513904752139757
+        },
+        {
+          "id": "09",
+          "alignment_status": "reliable",
+          "primary_effect_norm": 0.9484326350825556
+        },
+        {
+          "id": "11",
+          "alignment_status": "reliable",
+          "primary_effect_norm": 0.9185703515288295
+        },
+        {
+          "id": "12",
+          "alignment_status": "reliable",
+          "primary_effect_norm": 0.9170993681975104
+        },
+        {
+          "id": "10",
+          "alignment_status": "reliable",
+          "primary_effect_norm": 0.9153609708082777
+        },
+        {
+          "id": "07",
+          "alignment_status": "reliable",
+          "primary_effect_norm": 0.8919762326108556
+        },
+        {
+          "id": "03",
+          "alignment_status": "reliable",
+          "primary_effect_norm": 0.8353994101345567
+        },
+        {
+          "id": "20",
+          "alignment_status": "reliable",
+          "primary_effect_norm": 0.808353572210244
+        },
+        {
+          "id": "01",
+          "alignment_status": "reliable",
+          "primary_effect_norm": 0.7795283461951519
+        },
+        {
+          "id": "15",
+          "alignment_status": "reliable",
+          "primary_effect_norm": 0.7592715567158652
+        },
+        {
+          "id": "18",
+          "alignment_status": "reliable",
+          "primary_effect_norm": 0.6555128944787204
+        },
+        {
+          "id": "19",
+          "alignment_status": "reliable",
+          "primary_effect_norm": 0.599249271790989
+        },
+        {
+          "id": "04",
+          "alignment_status": "reliable",
+          "primary_effect_norm": 0.5466713248844853
+        },
+        {
+          "id": "06",
+          "alignment_status": "reliable",
+          "primary_effect_norm": 0.5425702093550615
+        },
+        {
+          "id": "08",
+          "alignment_status": "reliable",
+          "primary_effect_norm": 0.5372529572566683
+        },
+        {
+          "id": "02",
+          "alignment_status": "reliable",
+          "primary_effect_norm": 0.3804044217100018
+        }
+      ]
+    },
+    {
+      "main_modality": "Audio",
+      "id": "13",
+      "alignment_status": "unresolved",
+      "reason": "Prefer usable mapping, then largest normalized primary regression effect, then largest local regression deletion effect, then id. Selection does not change predictions/windows.",
+      "candidates": [
+        {
+          "id": "13",
+          "alignment_status": "unresolved",
+          "primary_effect_norm": 0.7377074022622678
+        }
+      ]
+    },
+    {
+      "main_modality": "Vision",
+      "id": "14",
+      "alignment_status": "unresolved",
+      "reason": "Prefer usable mapping, then largest normalized primary regression effect, then largest local regression deletion effect, then id. Selection does not change predictions/windows.",
+      "candidates": [
+        {
+          "id": "14",
+          "alignment_status": "unresolved",
+          "primary_effect_norm": 0.7905538402695323
+        },
+        {
+          "id": "05",
+          "alignment_status": "unresolved",
+          "primary_effect_norm": 0.5417702229708707
+        }
+      ]
+    }
+  ],
+  "presentation_only": true,
+  "paper_written": false
+}

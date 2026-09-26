@@ -1,0 +1,98 @@
+% !TEX program = xelatex
+% 写作大纲草案。仅供讨论，不由main.tex引用，不进入最终交付。
+\documentclass[UTF8,fontset=fandol,a4paper,11pt]{ctexart}
+\usepackage[margin=2.1cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem,booktabs,tabularx}
+\ctexset{section={format=\large\bfseries,beforeskip=10pt,afterskip=4pt},subsection={format=\normalsize\bfseries,beforeskip=8pt,afterskip=3pt}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist[enumerate]{nosep,leftmargin=3em,topsep=2pt}
+\begin{document}
+\begin{center}{\Large\bfseries 全文整合方案：保留三问原有结构}\end{center}
+
+\textbf{材料性质：}本文为待确认的写作大纲，独立于正式论文编译，最终交付不包含本目录。
+
+\textbf{调整原则：}前后补齐、章内轻改。撤回上一版对各问内部的统一重排，保留三位作者已有的推导、实验顺序和图表位置。原稿Q1有8个二级小节、Q2有7个、Q3有10个，这一数量与层级均保留。
+
+\section*{一、全文的大章节}
+摘要与关键词
+\begin{enumerate}[label=\arabic*.]
+\item 问题重述
+\item 数据说明、基本约定与符号说明
+\item 问题一：多模态情感特征提取与时序对齐模型
+\item 问题二：局部模态缺失下的情感预测
+\item 问题三：可解释性多模态情感预测
+\item 模型评价与改进
+\end{enumerate}
+参考文献\quad 附录
+
+第3--5章直接承接现有三问正文。第1章简述背景与任务，第2章用附件用途表和通用符号表帮助读者理解全篇。具体问题分析和模型特有假设继续放在各问内部。
+
+\section*{二、真正需要新增的文字}
+\begin{tabularx}{\linewidth}{@{}lXX@{}}
+\toprule
+位置 & 内容 & 工作方式\\
+\midrule
+摘要 & 三问方法及主要结果 & 从现有正文与小结提炼\\
+问题重述 & 背景及三项任务 & 依据题面简写，不重复算法\\
+数据与约定 & 附件用途、独立关系、通用符号 & 补一张数据表，整理已有定义\\
+全文评价 & 三问优点、不足与改进 & 汇总已有局限，不增实验\\
+Q2结尾 & 方法与成果概括 & 原适用范围段前补一至两句\\
+\bottomrule
+\end{tabularx}
+
+预计新增篇幅以摘要约1页、正文前置约1--2页、全文评价约半页至1页为控制目标，实际按模板排版调整。当前只是整合计划，不表示这些文字已经补完；本大纲尚待确认。
+
+\section*{三、原文只做这些编辑}
+\begin{enumerate}
+\item Q1与Q3开头统一为“问题分析与总体思路”；Q2开头改为“问题分析与输入状态”，保留其中的数据与掩码说明，不拆节。
+\item 三问结尾统一为“本问小结”。Q1、Q3已有；Q2将“模型适用范围”改名并补简短成果概括，保留原局限说明。
+\item 已完成：三问共用\texttt{references.bib}和文末唯一参考文献表，Q1文献编号及固定节号已改为交叉引用。后续按全文核实引用、补充来源与去重。
+\item 检查同一指标的单位、同一术语的写法、表图标题和数值出处；保留各模型实际不同的输入处理、参数和实验口径。
+\end{enumerate}
+
+\textbf{提交内容保持完整：}Q1的100条特征汇总、Q2的30条预测、Q3的20条预测与解释，以及题面要求的方法与验证均保留正文。本轮不新增训练或实验；Q3尚未解决的声画来源回溯继续如实标注，不能通过文字整理写成已完成。
+
+\newpage
+\begin{center}{\Large\bfseries 整合后的三问目录}\end{center}
+\small
+以下直接取自现有\texttt{sections/q1.tex}、\texttt{q2.tex}、\texttt{q3.tex}。除明确标注的标题外，保留原小节顺序；三级及以下内容本轮不重排。
+\subsection*{第3章\quad 问题一：多模态情感特征提取与时序对齐模型}
+\begin{enumerate}[label=3.\arabic*]
+\item 问题分析与总体思路\hfill{\footnotesize（仅调整标题）}
+\item 特征定义与提取
+\item 时序对齐规则
+\item 标准化输出
+\item 全量结果与可核验性分析
+\item 自动异常检测结果与案例分析
+\item 自动时序检验与参数敏感性实验
+\item 本问小结
+\end{enumerate}
+\subsection*{第4章\quad 问题二：局部模态缺失下的情感预测}
+\begin{enumerate}[label=4.\arabic*]
+\item 问题分析与输入状态\hfill{\footnotesize（仅调整标题）}
+\item 从局部缺口到双任务输出
+\item 目标函数、缺失模拟与冻结规则
+\item 验证设计与缺失规律
+\item 完整输入的验证误差
+\item 附件3全量推理结果
+\item 本问小结\hfill{\footnotesize（改标题并补一至两句概括）}
+\end{enumerate}
+\subsection*{第5章\quad 问题三：可解释性多模态情感预测}
+\begin{enumerate}[label=5.\arabic*]
+\item 问题分析与总体思路\hfill{\footnotesize（仅调整标题）}
+\item 候选融合结构比较与基础模型确定
+\item 可解释性多模态预测模型的建立与训练
+\item 验证集性能可视化与错误归因
+\item 模态作用量化与主要参考模态判定
+\item 局部关键证据定位
+\item 局部解释的可信性检验
+\item 关键证据的原始内容回溯
+\item 附件4预测结果与典型案例分析
+\item 本问小结
+\end{enumerate}
+
+\vfill
+\textbf{与上一版相比：}不再拆分Q2的输入章节，不再将其误差分析移到缺失实验之前；不再将Q3的模型选择、解释方法与验证重新分组；不再为三问统一补出“模型建立”“模型求解”等空泛层级。全篇的一致性由前置说明、章首章尾和编辑规范实现。
+\end{document}

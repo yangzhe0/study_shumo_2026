@@ -1,0 +1,11 @@
+--- Q3_作者原始材料/Q3_up/figure_sources/picture/q3_plot_style.py
++++ Q3/figure_sources/picture/q3_plot_style.py
+@@ -7,6 +7,8 @@
+ from matplotlib import font_manager
+ COLORS={'Text':'#4C78A8','Audio':'#E28E2C','Vision':'#59A14F','Ours':'#8C6BB1','Warning':'#C96A62','Baseline':'#7A7A7A','TextBody':'#2B2B2B','Grid':'#DDE2E7','Panel':'#F5F7FA','Background':'#FFFFFF'}
+ def apply_style():
++    for path in (Path(__file__).resolve().parents[1]/'fonts').glob('*.otf'):
++        font_manager.fontManager.addfont(str(path))
+     fonts={name:font_manager.findfont(font_manager.FontProperties(family=name),fallback_to_default=False) for name in ['Noto Sans CJK SC','STIXGeneral']}
+     plt.rcParams.update({'font.family':'Noto Sans CJK SC','mathtext.fontset':'stix','font.size':9,'axes.titlesize':10.5,'axes.labelsize':9,'xtick.labelsize':8.5,'ytick.labelsize':8.5,'legend.fontsize':8.5,'legend.frameon':False,'axes.spines.top':False,'axes.spines.right':False,'axes.linewidth':.8,'lines.linewidth':1.8,'grid.linewidth':.5,'grid.color':COLORS['Grid'],'figure.facecolor':'white','axes.facecolor':'white','text.color':COLORS['TextBody'],'axes.labelcolor':COLORS['TextBody'],'savefig.dpi':600,'savefig.facecolor':'white','axes.unicode_minus':False})
+     return fonts

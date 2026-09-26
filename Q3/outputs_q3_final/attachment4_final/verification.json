@@ -1,0 +1,17 @@
+{
+  "sample_count": 20,
+  "all_feature_ids_preserved": true,
+  "prediction_and_intervention_values_unchanged_during_mapping": true,
+  "text_fragments_present": 20,
+  "unresolved_ids": [
+    "05",
+    "13",
+    "14"
+  ],
+  "unresolved_media_times_and_frames_empty": true,
+  "unresolved_forced_alignment_not_run": true,
+  "all_effect_formulas_checked": true,
+  "random_controls_equal_effective_length_and_distinct": true,
+  "model_and_preprocessing_and_original_features_unchanged": true,
+  "csv_sha256": "aefc951fdddfd7acdad4a2222ffcb0ba4de7722b263f544bd71ced4e39bb702f"
+}

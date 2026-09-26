@@ -1,0 +1,351 @@
+{
+  "signature": {
+    "sample_id": "-yRb-Jum7EQ$_$6",
+    "audio_sha256": "4718db25d221799769d9d5980ff5edd5d1388361346f88e49958624df0a78d7b",
+    "shift_sec": 1.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_24b60f4810cb",
+  "started_at": "2026-09-25T14:21:28.987687+00:00",
+  "input_samples": 179872,
+  "transformed_samples": 195872,
+  "transformed_pcm_sha256": "a89d458212d69b99ba8ffcce369acba67e7bd1c955f2dc25179b9656991cbce4",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " ולכן",
+      "start": 0.0,
+      "end": 1.74,
+      "probability": 0.8645530045032501
+    },
+    {
+      "word": " העולם",
+      "start": 1.74,
+      "end": 2.04,
+      "probability": 0.8724915087223053
+    },
+    {
+      "word": " צריך",
+      "start": 2.04,
+      "end": 2.34,
+      "probability": 0.896669328212738
+    },
+    {
+      "word": " להתייצב",
+      "start": 2.34,
+      "end": 2.96,
+      "probability": 0.7120419383049011
+    },
+    {
+      "word": " עם",
+      "start": 2.96,
+      "end": 3.34,
+      "probability": 0.8650355935096741
+    },
+    {
+      "word": " ישראל,",
+      "start": 3.34,
+      "end": 3.86,
+      "probability": 0.981602817773819
+    },
+    {
+      "word": " נגד",
+      "start": 4.58,
+      "end": 5.0,
+      "probability": 0.9293307264645895
+    },
+    {
+      "word": " ההשתעזות",
+      "start": 5.0,
+      "end": 5.88,
+      "probability": 0.5969806263844172
+    },
+    {
+      "word": " שהיא",
+      "start": 5.88,
+      "end": 6.66,
+      "probability": 0.5650481134653091
+    },
+    {
+      "word": " גורם",
+      "start": 6.66,
+      "end": 7.24,
+      "probability": 0.9625476201375326
+    },
+    {
+      "word": " מספר",
+      "start": 7.24,
+      "end": 7.82,
+      "probability": 0.9149948060512543
+    },
+    {
+      "word": " אחד",
+      "start": 7.82,
+      "end": 8.18,
+      "probability": 0.9686116576194763
+    },
+    {
+      "word": " לתבור.",
+      "start": 8.18,
+      "end": 8.92,
+      "probability": 0.7939153835177422
+    },
+    {
+      "word": " אני",
+      "start": 9.84,
+      "end": 10.78,
+      "probability": 0.9608063697814941
+    },
+    {
+      "word": " מודל",
+      "start": 10.78,
+      "end": 11.02,
+      "probability": 0.6924512982368469
+    },
+    {
+      "word": " לכם,",
+      "start": 11.02,
+      "end": 11.26,
+      "probability": 0.6389235109090805
+    },
+    {
+      "word": " תודה",
+      "start": 11.44,
+      "end": 11.52,
+      "probability": 0.8633077144622803
+    },
+    {
+      "word": " רבה.",
+      "start": 11.52,
+      "end": 11.8,
+      "probability": 0.9872126877307892
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 8.92,
+      "text": " ולכן העולם צריך להתייצב עם ישראל, נגד ההשתעזות שהיא גורם מספר אחד לתבור.",
+      "avg_logprob": -0.3460796629743917,
+      "compression_ratio": 1.4869565217391305,
+      "no_speech_prob": 0.06379367411136627,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " ולכן",
+          "start": 0.0,
+          "end": 1.74,
+          "probability": 0.8645530045032501
+        },
+        {
+          "word": " העולם",
+          "start": 1.74,
+          "end": 2.04,
+          "probability": 0.8724915087223053
+        },
+        {
+          "word": " צריך",
+          "start": 2.04,
+          "end": 2.34,
+          "probability": 0.896669328212738
+        },
+        {
+          "word": " להתייצב",
+          "start": 2.34,
+          "end": 2.96,
+          "probability": 0.7120419383049011
+        },
+        {
+          "word": " עם",
+          "start": 2.96,
+          "end": 3.34,
+          "probability": 0.8650355935096741
+        },
+        {
+          "word": " ישראל,",
+          "start": 3.34,
+          "end": 3.86,
+          "probability": 0.981602817773819
+        },
+        {
+          "word": " נגד",
+          "start": 4.58,
+          "end": 5.0,
+          "probability": 0.9293307264645895
+        },
+        {
+          "word": " ההשתעזות",
+          "start": 5.0,
+          "end": 5.88,
+          "probability": 0.5969806263844172
+        },
+        {
+          "word": " שהיא",
+          "start": 5.88,
+          "end": 6.66,
+          "probability": 0.5650481134653091
+        },
+        {
+          "word": " גורם",
+          "start": 6.66,
+          "end": 7.24,
+          "probability": 0.9625476201375326
+        },
+        {
+          "word": " מספר",
+          "start": 7.24,
+          "end": 7.82,
+          "probability": 0.9149948060512543
+        },
+        {
+          "word": " אחד",
+          "start": 7.82,
+          "end": 8.18,
+          "probability": 0.9686116576194763
+        },
+        {
+          "word": " לתבור.",
+          "start": 8.18,
+          "end": 8.92,
+          "probability": 0.7939153835177422
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 9.84,
+      "end": 11.8,
+      "text": " אני מודל לכם, תודה רבה.",
+      "avg_logprob": -0.3460796629743917,
+      "compression_ratio": 1.4869565217391305,
+      "no_speech_prob": 0.06379367411136627,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " אני",
+          "start": 9.84,
+          "end": 10.78,
+          "probability": 0.9608063697814941
+        },
+        {
+          "word": " מודל",
+          "start": 10.78,
+          "end": 11.02,
+          "probability": 0.6924512982368469
+        },
+        {
+          "word": " לכם,",
+          "start": 11.02,
+          "end": 11.26,
+          "probability": 0.6389235109090805
+        },
+        {
+          "word": " תודה",
+          "start": 11.44,
+          "end": 11.52,
+          "probability": 0.8633077144622803
+        },
+        {
+          "word": " רבה.",
+          "start": 11.52,
+          "end": 11.8,
+          "probability": 0.9872126877307892
+        }
+      ]
+    }
+  ],
+  "language": "he",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 18,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.4869565217391305
+  },
+  "text": "ולכן העולם צריך להתייצב עם ישראל, נגד ההשתעזות שהיא גורם מספר אחד לתבור. אני מודל לכם, תודה רבה.",
+  "language_probability": 0.9563539624214172,
+  "vad_intervals": [
+    {
+      "start": 22560,
+      "end": 62432
+    },
+    {
+      "start": 73760,
+      "end": 95712
+    },
+    {
+      "start": 102944,
+      "end": 141280
+    },
+    {
+      "start": 171552,
+      "end": 195872
+    }
+  ],
+  "speech_sec": 7.78,
+  "elapsed_sec": 1.25878,
+  "completed_at": "2026-09-25T14:21:30.245464+00:00"
+}

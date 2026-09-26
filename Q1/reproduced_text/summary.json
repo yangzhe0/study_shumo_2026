@@ -1,0 +1,51 @@
+{
+  "scope": "attachment_1_only",
+  "n": 100,
+  "metrics": [
+    {
+      "variant": "A",
+      "samples": 100,
+      "changed_samples": 0,
+      "changed_percent": 0,
+      "total_tokens": 2517,
+      "removed_tokens": 0,
+      "mapped_tokens": 2051,
+      "common_tokens": 2051,
+      "mapping_percent": 100.0,
+      "affected_mean_cosine": "",
+      "affected_mean_relative_l2": ""
+    },
+    {
+      "variant": "B",
+      "samples": 100,
+      "changed_samples": 1,
+      "changed_percent": 1,
+      "total_tokens": 2511,
+      "removed_tokens": 6,
+      "mapped_tokens": 2051,
+      "common_tokens": 2051,
+      "mapping_percent": 100.0,
+      "affected_mean_cosine": 0.8344412649709725,
+      "affected_mean_relative_l2": 0.5684988444188187
+    },
+    {
+      "variant": "C",
+      "samples": 100,
+      "changed_samples": 4,
+      "changed_percent": 4,
+      "total_tokens": 2507,
+      "removed_tokens": 10,
+      "mapped_tokens": 2051,
+      "common_tokens": 2051,
+      "mapping_percent": 100.0,
+      "affected_mean_cosine": 0.9161579839488438,
+      "affected_mean_relative_l2": 0.40400334818991684
+    }
+  ],
+  "changed_ids": [
+    "-HwX2H8Z4hY$_$2",
+    "-HwX2H8Z4hY$_$5",
+    "-ri04Z7vwnc$_$5",
+    "-s9qJ7ATP7w$_$8"
+  ]
+}

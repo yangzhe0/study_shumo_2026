@@ -1,0 +1,296 @@
+{
+  "alpha_0.5_seed42": {
+    "per_class": {
+      "Negative": {
+        "precision": 0.6534653465346535,
+        "recall": 0.6407766990291263,
+        "f1-score": 0.6470588235294118,
+        "support": 206.0
+      },
+      "Neutral": {
+        "precision": 0.47023809523809523,
+        "recall": 0.42934782608695654,
+        "f1-score": 0.44886363636363635,
+        "support": 184.0
+      },
+      "Positive": {
+        "precision": 0.6955307262569832,
+        "recall": 0.7366863905325444,
+        "f1-score": 0.7155172413793104,
+        "support": 338.0
+      }
+    },
+    "confusion_matrix_true_rows_predicted_columns": [
+      [
+        132,
+        35,
+        39
+      ],
+      [
+        35,
+        79,
+        70
+      ],
+      [
+        35,
+        54,
+        249
+      ]
+    ],
+    "prediction_distribution": {
+      "Negative": 202,
+      "Neutral": 168,
+      "Positive": 358
+    },
+    "true_neutral_predictions": {
+      "Negative": 35,
+      "Neutral": 79,
+      "Positive": 70
+    }
+  },
+  "alpha_0.75_seed42": {
+    "per_class": {
+      "Negative": {
+        "precision": 0.678391959798995,
+        "recall": 0.6553398058252428,
+        "f1-score": 0.6666666666666666,
+        "support": 206.0
+      },
+      "Neutral": {
+        "precision": 0.455,
+        "recall": 0.4945652173913043,
+        "f1-score": 0.4739583333333333,
+        "support": 184.0
+      },
+      "Positive": {
+        "precision": 0.7173252279635258,
+        "recall": 0.6982248520710059,
+        "f1-score": 0.7076461769115442,
+        "support": 338.0
+      }
+    },
+    "confusion_matrix_true_rows_predicted_columns": [
+      [
+        135,
+        40,
+        31
+      ],
+      [
+        31,
+        91,
+        62
+      ],
+      [
+        33,
+        69,
+        236
+      ]
+    ],
+    "prediction_distribution": {
+      "Negative": 199,
+      "Neutral": 200,
+      "Positive": 329
+    },
+    "true_neutral_predictions": {
+      "Negative": 31,
+      "Neutral": 91,
+      "Positive": 62
+    }
+  },
+  "alpha_0.5_seed2026": {
+    "per_class": {
+      "Negative": {
+        "precision": 0.6457399103139013,
+        "recall": 0.6990291262135923,
+        "f1-score": 0.6713286713286714,
+        "support": 206.0
+      },
+      "Neutral": {
+        "precision": 0.48936170212765956,
+        "recall": 0.375,
+        "f1-score": 0.4246153846153846,
+        "support": 184.0
+      },
+      "Positive": {
+        "precision": 0.695054945054945,
+        "recall": 0.7485207100591716,
+        "f1-score": 0.7207977207977208,
+        "support": 338.0
+      }
+    },
+    "confusion_matrix_true_rows_predicted_columns": [
+      [
+        144,
+        28,
+        34
+      ],
+      [
+        38,
+        69,
+        77
+      ],
+      [
+        41,
+        44,
+        253
+      ]
+    ],
+    "prediction_distribution": {
+      "Negative": 223,
+      "Neutral": 141,
+      "Positive": 364
+    },
+    "true_neutral_predictions": {
+      "Negative": 38,
+      "Neutral": 69,
+      "Positive": 77
+    }
+  },
+  "alpha_0.75_seed2026": {
+    "per_class": {
+      "Negative": {
+        "precision": 0.6351351351351351,
+        "recall": 0.6844660194174758,
+        "f1-score": 0.6588785046728972,
+        "support": 206.0
+      },
+      "Neutral": {
+        "precision": 0.4915254237288136,
+        "recall": 0.47282608695652173,
+        "f1-score": 0.481994459833795,
+        "support": 184.0
+      },
+      "Positive": {
+        "precision": 0.7173252279635258,
+        "recall": 0.6982248520710059,
+        "f1-score": 0.7076461769115442,
+        "support": 338.0
+      }
+    },
+    "confusion_matrix_true_rows_predicted_columns": [
+      [
+        141,
+        34,
+        31
+      ],
+      [
+        35,
+        87,
+        62
+      ],
+      [
+        46,
+        56,
+        236
+      ]
+    ],
+    "prediction_distribution": {
+      "Negative": 222,
+      "Neutral": 177,
+      "Positive": 329
+    },
+    "true_neutral_predictions": {
+      "Negative": 35,
+      "Neutral": 87,
+      "Positive": 62
+    }
+  },
+  "alpha_0.5_seed3407": {
+    "per_class": {
+      "Negative": {
+        "precision": 0.6435185185185185,
+        "recall": 0.6747572815533981,
+        "f1-score": 0.6587677725118484,
+        "support": 206.0
+      },
+      "Neutral": {
+        "precision": 0.5165562913907285,
+        "recall": 0.42391304347826086,
+        "f1-score": 0.46567164179104475,
+        "support": 184.0
+      },
+      "Positive": {
+        "precision": 0.703601108033241,
+        "recall": 0.7514792899408284,
+        "f1-score": 0.7267525035765379,
+        "support": 338.0
+      }
+    },
+    "confusion_matrix_true_rows_predicted_columns": [
+      [
+        139,
+        31,
+        36
+      ],
+      [
+        35,
+        78,
+        71
+      ],
+      [
+        42,
+        42,
+        254
+      ]
+    ],
+    "prediction_distribution": {
+      "Negative": 216,
+      "Neutral": 151,
+      "Positive": 361
+    },
+    "true_neutral_predictions": {
+      "Negative": 35,
+      "Neutral": 78,
+      "Positive": 71
+    }
+  },
+  "alpha_0.75_seed3407": {
+    "per_class": {
+      "Negative": {
+        "precision": 0.6278026905829597,
+        "recall": 0.6796116504854369,
+        "f1-score": 0.6526806526806527,
+        "support": 206.0
+      },
+      "Neutral": {
+        "precision": 0.47878787878787876,
+        "recall": 0.42934782608695654,
+        "f1-score": 0.45272206303724927,
+        "support": 184.0
+      },
+      "Positive": {
+        "precision": 0.7058823529411765,
+        "recall": 0.7100591715976331,
+        "f1-score": 0.7079646017699115,
+        "support": 338.0
+      }
+    },
+    "confusion_matrix_true_rows_predicted_columns": [
+      [
+        140,
+        34,
+        32
+      ],
+      [
+        37,
+        79,
+        68
+      ],
+      [
+        46,
+        52,
+        240
+      ]
+    ],
+    "prediction_distribution": {
+      "Negative": 223,
+      "Neutral": 165,
+      "Positive": 340
+    },
+    "true_neutral_predictions": {
+      "Negative": 37,
+      "Neutral": 79,
+      "Positive": 68
+    }
+  }
+}

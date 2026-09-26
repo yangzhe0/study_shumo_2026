@@ -1,0 +1,3 @@
+# Historical raw-media diagnostics are outside the current unified runtime.
+# See provenance/author_requirements-media-optional.txt for history only.
+# Any future adaptation must use MS and project-root weights, not a legacy environment.

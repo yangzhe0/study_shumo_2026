@@ -1,0 +1,113 @@
+[
+  {
+    "name": "verify_before",
+    "command": [
+      "/home/yz/.venvs/q1-handoff/bin/python",
+      "-B",
+      "run.py",
+      "verify"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "reproduce",
+    "command": [
+      "/home/yz/.venvs/q1-handoff/bin/python",
+      "-B",
+      "run.py",
+      "reproduce",
+      "--output",
+      "/home/yz/数学建模比赛/Q1上传版/validation/reproduced"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "alignment",
+    "command": [
+      "/home/yz/.venvs/q1-handoff/bin/python",
+      "-B",
+      "-c",
+      "import sys;from pathlib import Path;sys.path.insert(0,'src');import verify_alignment_experiment as v;v.OUT=Path('validation/alignment').resolve();v.main()"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "environment",
+    "command": [
+      "/home/yz/.venvs/q1-handoff/bin/python",
+      "-m",
+      "pip",
+      "freeze"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "python_version",
+    "command": [
+      "/home/yz/.venvs/q1-handoff/bin/python",
+      "--version"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "ffprobe",
+    "command": [
+      "ffprobe",
+      "-v",
+      "error",
+      "-show_streams",
+      "-of",
+      "json",
+      "/home/yz/数学建模比赛/Q1上传版/data/raw/sample_53896899bc7d.mp4"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "ffmpeg_decode",
+    "command": [
+      "ffmpeg",
+      "-v",
+      "error",
+      "-i",
+      "/home/yz/数学建模比赛/Q1上传版/data/raw/sample_53896899bc7d.mp4",
+      "-t",
+      "1",
+      "-ac",
+      "1",
+      "-ar",
+      "16000",
+      "/home/yz/数学建模比赛/Q1上传版/validation/media_smoke.wav"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "latex_pass_1",
+    "command": [
+      "xelatex",
+      "-interaction=nonstopmode",
+      "-halt-on-error",
+      "main.tex"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "latex_pass_2",
+    "command": [
+      "xelatex",
+      "-interaction=nonstopmode",
+      "-halt-on-error",
+      "main.tex"
+    ],
+    "exit_code": 0
+  },
+  {
+    "name": "latex_pass_3",
+    "command": [
+      "xelatex",
+      "-interaction=nonstopmode",
+      "-halt-on-error",
+      "main.tex"
+    ],
+    "exit_code": 0
+  }
+]

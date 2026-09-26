@@ -1,0 +1,279 @@
+{
+  "signature": {
+    "sample_id": "-ri04Z7vwnc$_$5",
+    "audio_sha256": "7f1c4ee5f3525270026237e45bdd5984337109d025ea0e811ff1d94e3ddd7998",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_638a5d64a9c4",
+  "started_at": "2026-09-25T14:19:12.700323+00:00",
+  "input_samples": 55036,
+  "transformed_samples": 55036,
+  "transformed_pcm_sha256": "c14da203ad340c9e5794309064614abf460848a2df58ff1678146e591c63d713",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " and",
+      "start": 0.0,
+      "end": 0.3,
+      "probability": 0.5034101009368896
+    },
+    {
+      "word": " a",
+      "start": 0.3,
+      "end": 0.54,
+      "probability": 0.8532110452651978
+    },
+    {
+      "word": " lot",
+      "start": 0.54,
+      "end": 0.72,
+      "probability": 0.9994140863418579
+    },
+    {
+      "word": " of",
+      "start": 0.72,
+      "end": 0.84,
+      "probability": 0.996717631816864
+    },
+    {
+      "word": " people",
+      "start": 0.84,
+      "end": 1.06,
+      "probability": 0.9956352114677429
+    },
+    {
+      "word": " who",
+      "start": 1.06,
+      "end": 1.22,
+      "probability": 0.919628381729126
+    },
+    {
+      "word": " are",
+      "start": 1.22,
+      "end": 1.28,
+      "probability": 0.9653991460800171
+    },
+    {
+      "word": " working,",
+      "start": 1.28,
+      "end": 1.62,
+      "probability": 0.992388904094696
+    },
+    {
+      "word": " you",
+      "start": 2.36,
+      "end": 2.36,
+      "probability": 0.7809382677078247
+    },
+    {
+      "word": " know",
+      "start": 2.36,
+      "end": 2.44,
+      "probability": 0.9980302453041077
+    },
+    {
+      "word": " money",
+      "start": 2.44,
+      "end": 2.62,
+      "probability": 0.2269345074892044
+    },
+    {
+      "word": " is",
+      "start": 2.62,
+      "end": 2.86,
+      "probability": 0.9688026309013367
+    },
+    {
+      "word": " very",
+      "start": 2.86,
+      "end": 3.0,
+      "probability": 0.9900878071784973
+    },
+    {
+      "word": " important.",
+      "start": 3.0,
+      "end": 3.24,
+      "probability": 0.9767599701881409
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 3.24,
+      "text": " and a lot of people who are working, you know money is very important.",
+      "avg_logprob": -0.3329547173098514,
+      "compression_ratio": 1.0294117647058822,
+      "no_speech_prob": 0.24333113431930542,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " and",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.5034101009368896
+        },
+        {
+          "word": " a",
+          "start": 0.3,
+          "end": 0.54,
+          "probability": 0.8532110452651978
+        },
+        {
+          "word": " lot",
+          "start": 0.54,
+          "end": 0.72,
+          "probability": 0.9994140863418579
+        },
+        {
+          "word": " of",
+          "start": 0.72,
+          "end": 0.84,
+          "probability": 0.996717631816864
+        },
+        {
+          "word": " people",
+          "start": 0.84,
+          "end": 1.06,
+          "probability": 0.9956352114677429
+        },
+        {
+          "word": " who",
+          "start": 1.06,
+          "end": 1.22,
+          "probability": 0.919628381729126
+        },
+        {
+          "word": " are",
+          "start": 1.22,
+          "end": 1.28,
+          "probability": 0.9653991460800171
+        },
+        {
+          "word": " working,",
+          "start": 1.28,
+          "end": 1.62,
+          "probability": 0.992388904094696
+        },
+        {
+          "word": " you",
+          "start": 2.36,
+          "end": 2.36,
+          "probability": 0.7809382677078247
+        },
+        {
+          "word": " know",
+          "start": 2.36,
+          "end": 2.44,
+          "probability": 0.9980302453041077
+        },
+        {
+          "word": " money",
+          "start": 2.44,
+          "end": 2.62,
+          "probability": 0.2269345074892044
+        },
+        {
+          "word": " is",
+          "start": 2.62,
+          "end": 2.86,
+          "probability": 0.9688026309013367
+        },
+        {
+          "word": " very",
+          "start": 2.86,
+          "end": 3.0,
+          "probability": 0.9900878071784973
+        },
+        {
+          "word": " important.",
+          "start": 3.0,
+          "end": 3.24,
+          "probability": 0.9767599701881409
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 14,
+    "invalid_word_timestamps": 1,
+    "max_compression_ratio": 1.0294117647058822
+  },
+  "text": "and a lot of people who are working, you know money is very important.",
+  "language_probability": 0.9424574971199036,
+  "vad_intervals": [
+    {
+      "start": 0,
+      "end": 55036
+    }
+  ],
+  "speech_sec": 3.43975,
+  "elapsed_sec": 2.1273,
+  "completed_at": "2026-09-25T14:19:14.827781+00:00"
+}

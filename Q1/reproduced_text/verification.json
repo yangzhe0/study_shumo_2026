@@ -1,0 +1,11 @@
+{
+  "scope": "attachment_1_only",
+  "input_rows": 100,
+  "variant_rows": 300,
+  "metric_recalculation_max_error": 5.551115123125783e-17,
+  "character_maps_verified": true,
+  "all_common_token_matrices_have_matching_shapes": true,
+  "unchanged_inputs_have_identical_vectors": true,
+  "finite_vectors": true,
+  "prediction_performance_evaluated": false
+}

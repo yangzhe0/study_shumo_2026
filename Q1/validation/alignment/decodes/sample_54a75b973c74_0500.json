@@ -1,0 +1,295 @@
+{
+  "signature": {
+    "sample_id": "-3g5yACwYnA$_$2",
+    "audio_sha256": "3445d36a91df31000f77f4c95868688478359d465435794a9d3b145baf07550a",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_54a75b973c74",
+  "started_at": "2026-09-25T14:13:17.463887+00:00",
+  "input_samples": 147696,
+  "transformed_samples": 155696,
+  "transformed_pcm_sha256": "c873a2ab766b568060cafd2cae953578ea66ce65f183b299f412018aaaea1269",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " Keep",
+      "start": 2.2400000000000007,
+      "end": 2.9600000000000004,
+      "probability": 0.1717471331357956
+    },
+    {
+      "word": " all",
+      "start": 2.9600000000000004,
+      "end": 3.68,
+      "probability": 0.4303770065307617
+    },
+    {
+      "word": " our",
+      "start": 3.68,
+      "end": 3.82,
+      "probability": 0.3681132197380066
+    },
+    {
+      "word": " brains",
+      "start": 3.82,
+      "end": 4.0,
+      "probability": 0.39655980467796326
+    },
+    {
+      "word": " a",
+      "start": 4.0,
+      "end": 4.18,
+      "probability": 0.5220475196838379
+    },
+    {
+      "word": " technical",
+      "start": 4.18,
+      "end": 4.56,
+      "probability": 0.9419006705284119
+    },
+    {
+      "word": " aspect",
+      "start": 4.56,
+      "end": 5.04,
+      "probability": 0.9824504256248474
+    },
+    {
+      "word": " to",
+      "start": 5.04,
+      "end": 5.38,
+      "probability": 0.75931715965271
+    },
+    {
+      "word": " our",
+      "start": 5.38,
+      "end": 6.38,
+      "probability": 0.9776556491851807
+    },
+    {
+      "word": " operation",
+      "start": 6.38,
+      "end": 6.84,
+      "probability": 0.8811197280883789
+    },
+    {
+      "word": " that",
+      "start": 6.84,
+      "end": 7.08,
+      "probability": 0.8159580230712891
+    },
+    {
+      "word": " we",
+      "start": 7.08,
+      "end": 7.26,
+      "probability": 0.997169554233551
+    },
+    {
+      "word": " don't",
+      "start": 7.26,
+      "end": 7.5,
+      "probability": 0.9934960007667542
+    },
+    {
+      "word": " have",
+      "start": 7.5,
+      "end": 7.66,
+      "probability": 0.9903509020805359
+    },
+    {
+      "word": " internally.",
+      "start": 7.66,
+      "end": 8.14,
+      "probability": 0.9949235320091248
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 2.2400000000000007,
+      "end": 8.14,
+      "text": " Keep all our brains a technical aspect to our operation that we don't have internally.",
+      "avg_logprob": -0.6154780328273773,
+      "compression_ratio": 1.0886075949367089,
+      "no_speech_prob": 0.13920332491397858,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Keep",
+          "start": 2.2400000000000007,
+          "end": 2.9600000000000004,
+          "probability": 0.1717471331357956
+        },
+        {
+          "word": " all",
+          "start": 2.9600000000000004,
+          "end": 3.68,
+          "probability": 0.4303770065307617
+        },
+        {
+          "word": " our",
+          "start": 3.68,
+          "end": 3.82,
+          "probability": 0.3681132197380066
+        },
+        {
+          "word": " brains",
+          "start": 3.82,
+          "end": 4.0,
+          "probability": 0.39655980467796326
+        },
+        {
+          "word": " a",
+          "start": 4.0,
+          "end": 4.18,
+          "probability": 0.5220475196838379
+        },
+        {
+          "word": " technical",
+          "start": 4.18,
+          "end": 4.56,
+          "probability": 0.9419006705284119
+        },
+        {
+          "word": " aspect",
+          "start": 4.56,
+          "end": 5.04,
+          "probability": 0.9824504256248474
+        },
+        {
+          "word": " to",
+          "start": 5.04,
+          "end": 5.38,
+          "probability": 0.75931715965271
+        },
+        {
+          "word": " our",
+          "start": 5.38,
+          "end": 6.38,
+          "probability": 0.9776556491851807
+        },
+        {
+          "word": " operation",
+          "start": 6.38,
+          "end": 6.84,
+          "probability": 0.8811197280883789
+        },
+        {
+          "word": " that",
+          "start": 6.84,
+          "end": 7.08,
+          "probability": 0.8159580230712891
+        },
+        {
+          "word": " we",
+          "start": 7.08,
+          "end": 7.26,
+          "probability": 0.997169554233551
+        },
+        {
+          "word": " don't",
+          "start": 7.26,
+          "end": 7.5,
+          "probability": 0.9934960007667542
+        },
+        {
+          "word": " have",
+          "start": 7.5,
+          "end": 7.66,
+          "probability": 0.9903509020805359
+        },
+        {
+          "word": " internally.",
+          "start": 7.66,
+          "end": 8.14,
+          "probability": 0.9949235320091248
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 15,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.0886075949367089
+  },
+  "text": "Keep all our brains a technical aspect to our operation that we don't have internally.",
+  "language_probability": 0.9938367009162903,
+  "vad_intervals": [
+    {
+      "start": 7712,
+      "end": 17888
+    },
+    {
+      "start": 27168,
+      "end": 155696
+    }
+  ],
+  "speech_sec": 8.669,
+  "elapsed_sec": 1.26074,
+  "completed_at": "2026-09-25T14:13:18.724037+00:00"
+}

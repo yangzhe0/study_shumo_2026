@@ -1,0 +1,29 @@
+{
+  "schema_version": "q1-delivery-revision/1.0",
+  "delivery_revision": "Q1-delivery-20260925-r3",
+  "experiment_release": "Q1-current-ASR-20260924",
+  "manuscript_revision": "q1-automatic-alignment-validation-20260925",
+  "artifact_kind": "project",
+  "created_at_utc": "2026-09-25T14:39:16.143319+00:00",
+  "sample_count": 100,
+  "sample_order_sha256": "4918a9997106b565e0f990975bec41f118fc7b33cb54e25e21882996055bb0ac",
+  "asr_sha256": "c6a157916ac83b4792a790561b6864e545324a4322502458de323c4509f6515c",
+  "source_manifest_schema": "q1-source-manifest/2.0",
+  "historical_archive": "Q1_current_locked.zip",
+  "historical_archive_sha256": "201f177f8653025ff2844948ec42809cda4b572d9ea1aac71977b8c87c6eefaf",
+  "changes": [
+    "Correct current feature hashes and retain historical full-feature hashes",
+    "Add current artifact-relative paths and explicit external input status",
+    "Validate CSV, JSON and actual file references together",
+    "Add independent nine-window feature reconstruction and original-observation correspondence",
+    "Update manuscript, numeric table, feature figure and reproducibility instructions",
+    "Add 400 time-shift decode records, cross-model diagnostics and nine parameter configurations",
+    "Preserve lost/added words, zero-audio status and inserted-silence anomalies",
+    "Replace main text sensitivity section with alignment validation; retain full text study as supplement"
+  ],
+  "feature_and_asr_bytes_changed": false,
+  "paper_changed": true,
+  "previous_delivery_revision": "Q1-delivery-20260925-r2",
+  "experiment_asr_sha256": "c6a157916ac83b4792a790561b6864e545324a4322502458de323c4509f6515c",
+  "asr_json_sha256": "e7113567bc24c54e8bf4ae0ad44705ab93a41ab5394e944a86d05b7e23e1e38c"
+}

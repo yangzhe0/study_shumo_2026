@@ -1,0 +1,695 @@
+{
+  "signature": {
+    "sample_id": "-yRb-Jum7EQ$_$1",
+    "audio_sha256": "8f8fe6c85cafc6ed36bed95f30d38c7b8481fbc8b7144165271aa45dc5012a2f",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_f1992cb41a33",
+  "started_at": "2026-09-25T14:21:19.272479+00:00",
+  "input_samples": 465744,
+  "transformed_samples": 473744,
+  "transformed_pcm_sha256": "86ab8924f963d5111bdd023801109c818aa353882f3b64475dc5d83911807482",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " בחלל",
+      "start": 0.0,
+      "end": 1.28,
+      "probability": 0.7269982099533081
+    },
+    {
+      "word": " רק,",
+      "start": 1.28,
+      "end": 1.7,
+      "probability": 0.4269424080848694
+    },
+    {
+      "word": " הוא",
+      "start": 2.34,
+      "end": 2.64,
+      "probability": 0.8981338739395142
+    },
+    {
+      "word": " בא",
+      "start": 2.64,
+      "end": 2.86,
+      "probability": 0.5627386569976807
+    },
+    {
+      "word": " אני",
+      "start": 2.86,
+      "end": 3.14,
+      "probability": 0.257877916097641
+    },
+    {
+      "word": " סיוע",
+      "start": 3.14,
+      "end": 4.08,
+      "probability": 0.8272097508112589
+    },
+    {
+      "word": " ועצשה",
+      "start": 4.08,
+      "end": 6.1,
+      "probability": 0.4846390336751938
+    },
+    {
+      "word": " של",
+      "start": 6.1,
+      "end": 7.3,
+      "probability": 0.9002634286880493
+    },
+    {
+      "word": " מדינות",
+      "start": 7.3,
+      "end": 8.66,
+      "probability": 0.9563381473223368
+    },
+    {
+      "word": " ומשתרים.",
+      "start": 8.66,
+      "end": 9.28,
+      "probability": 0.8219421654939651
+    },
+    {
+      "word": " את",
+      "start": 9.72,
+      "end": 9.94,
+      "probability": 0.8942399024963379
+    },
+    {
+      "word": " מול",
+      "start": 9.94,
+      "end": 10.14,
+      "probability": 0.6554835736751556
+    },
+    {
+      "word": " איראן",
+      "start": 10.14,
+      "end": 10.58,
+      "probability": 0.6209760208924612
+    },
+    {
+      "word": " הודיע",
+      "start": 10.58,
+      "end": 12.08,
+      "probability": 0.7345399955908457
+    },
+    {
+      "word": " שהיא",
+      "start": 12.08,
+      "end": 12.4,
+      "probability": 0.6788489520549774
+    },
+    {
+      "word": " הולכת",
+      "start": 12.4,
+      "end": 12.76,
+      "probability": 0.873974084854126
+    },
+    {
+      "word": " לממן",
+      "start": 12.76,
+      "end": 13.44,
+      "probability": 0.6902376810709635
+    },
+    {
+      "word": " את",
+      "start": 13.44,
+      "end": 14.4,
+      "probability": 0.9545941948890686
+    },
+    {
+      "word": " המשפחות",
+      "start": 14.4,
+      "end": 15.5,
+      "probability": 0.9843044996261596
+    },
+    {
+      "word": " של",
+      "start": 15.5,
+      "end": 15.9,
+      "probability": 0.994776725769043
+    },
+    {
+      "word": " הטרוריסטים",
+      "start": 15.9,
+      "end": 16.54,
+      "probability": 0.7626653867108482
+    },
+    {
+      "word": " המארצחים.",
+      "start": 16.54,
+      "end": 17.28,
+      "probability": 0.5628274977207184
+    },
+    {
+      "word": " וזה",
+      "start": 17.28,
+      "end": 18.26,
+      "probability": 0.6624463796615601
+    },
+    {
+      "word": " מראה",
+      "start": 18.26,
+      "end": 18.52,
+      "probability": 0.6595243712266287
+    },
+    {
+      "word": " שעירה",
+      "start": 18.52,
+      "end": 18.92,
+      "probability": 0.7321362346410751
+    },
+    {
+      "word": " נחר",
+      "start": 18.92,
+      "end": 19.3,
+      "probability": 0.4289756715297699
+    },
+    {
+      "word": " והסכם",
+      "start": 19.3,
+      "end": 19.82,
+      "probability": 0.5930576510727406
+    },
+    {
+      "word": " מגרים,",
+      "start": 19.82,
+      "end": 20.22,
+      "probability": 0.636447807153066
+    },
+    {
+      "word": " ממשיכה,",
+      "start": 20.56,
+      "end": 21.2,
+      "probability": 0.9069886803627014
+    },
+    {
+      "word": " בסילו",
+      "start": 22.02,
+      "end": 22.36,
+      "probability": 0.4373125582933426
+    },
+    {
+      "word": " לתרור,",
+      "start": 22.36,
+      "end": 22.88,
+      "probability": 0.7381348833441734
+    },
+    {
+      "word": " גם",
+      "start": 23.14,
+      "end": 23.28,
+      "probability": 0.9884722828865051
+    },
+    {
+      "word": " שם,",
+      "start": 23.28,
+      "end": 23.7,
+      "probability": 0.813388466835022
+    },
+    {
+      "word": " גם",
+      "start": 23.82,
+      "end": 23.98,
+      "probability": 0.9758416414260864
+    },
+    {
+      "word": " מהתרור",
+      "start": 23.98,
+      "end": 24.44,
+      "probability": 0.7602151185274124
+    },
+    {
+      "word": " הפלסטינית,",
+      "start": 24.44,
+      "end": 25.06,
+      "probability": 0.6810113539298376
+    },
+    {
+      "word": " גם",
+      "start": 25.2,
+      "end": 25.32,
+      "probability": 0.9852450489997864
+    },
+    {
+      "word": " התרור",
+      "start": 25.32,
+      "end": 25.7,
+      "probability": 0.777093897263209
+    },
+    {
+      "word": " של",
+      "start": 25.7,
+      "end": 25.9,
+      "probability": 0.5732225179672241
+    },
+    {
+      "word": " חיזבלה,",
+      "start": 25.9,
+      "end": 26.52,
+      "probability": 0.6860807612538338
+    },
+    {
+      "word": " תמובן",
+      "start": 27.22,
+      "end": 27.64,
+      "probability": 0.8341522663831711
+    },
+    {
+      "word": " גם",
+      "start": 27.64,
+      "end": 27.94,
+      "probability": 0.9592907428741455
+    },
+    {
+      "word": " בסילו",
+      "start": 27.94,
+      "end": 28.62,
+      "probability": 0.9333978593349457
+    },
+    {
+      "word": " לחמאס.",
+      "start": 28.62,
+      "end": 29.14,
+      "probability": 0.7088261395692825
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 17.28,
+      "text": " בחלל רק, הוא בא אני סיוע ועצשה של מדינות ומשתרים. את מול איראן הודיע שהיא הולכת לממן את המשפחות של הטרוריסטים המארצחים.",
+      "avg_logprob": -0.4968936158649957,
+      "compression_ratio": 1.646153846153846,
+      "no_speech_prob": 0.05838804319500923,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " בחלל",
+          "start": 0.0,
+          "end": 1.28,
+          "probability": 0.7269982099533081
+        },
+        {
+          "word": " רק,",
+          "start": 1.28,
+          "end": 1.7,
+          "probability": 0.4269424080848694
+        },
+        {
+          "word": " הוא",
+          "start": 2.34,
+          "end": 2.64,
+          "probability": 0.8981338739395142
+        },
+        {
+          "word": " בא",
+          "start": 2.64,
+          "end": 2.86,
+          "probability": 0.5627386569976807
+        },
+        {
+          "word": " אני",
+          "start": 2.86,
+          "end": 3.14,
+          "probability": 0.257877916097641
+        },
+        {
+          "word": " סיוע",
+          "start": 3.14,
+          "end": 4.08,
+          "probability": 0.8272097508112589
+        },
+        {
+          "word": " ועצשה",
+          "start": 4.08,
+          "end": 6.1,
+          "probability": 0.4846390336751938
+        },
+        {
+          "word": " של",
+          "start": 6.1,
+          "end": 7.3,
+          "probability": 0.9002634286880493
+        },
+        {
+          "word": " מדינות",
+          "start": 7.3,
+          "end": 8.66,
+          "probability": 0.9563381473223368
+        },
+        {
+          "word": " ומשתרים.",
+          "start": 8.66,
+          "end": 9.28,
+          "probability": 0.8219421654939651
+        },
+        {
+          "word": " את",
+          "start": 9.72,
+          "end": 9.94,
+          "probability": 0.8942399024963379
+        },
+        {
+          "word": " מול",
+          "start": 9.94,
+          "end": 10.14,
+          "probability": 0.6554835736751556
+        },
+        {
+          "word": " איראן",
+          "start": 10.14,
+          "end": 10.58,
+          "probability": 0.6209760208924612
+        },
+        {
+          "word": " הודיע",
+          "start": 10.58,
+          "end": 12.08,
+          "probability": 0.7345399955908457
+        },
+        {
+          "word": " שהיא",
+          "start": 12.08,
+          "end": 12.4,
+          "probability": 0.6788489520549774
+        },
+        {
+          "word": " הולכת",
+          "start": 12.4,
+          "end": 12.76,
+          "probability": 0.873974084854126
+        },
+        {
+          "word": " לממן",
+          "start": 12.76,
+          "end": 13.44,
+          "probability": 0.6902376810709635
+        },
+        {
+          "word": " את",
+          "start": 13.44,
+          "end": 14.4,
+          "probability": 0.9545941948890686
+        },
+        {
+          "word": " המשפחות",
+          "start": 14.4,
+          "end": 15.5,
+          "probability": 0.9843044996261596
+        },
+        {
+          "word": " של",
+          "start": 15.5,
+          "end": 15.9,
+          "probability": 0.994776725769043
+        },
+        {
+          "word": " הטרוריסטים",
+          "start": 15.9,
+          "end": 16.54,
+          "probability": 0.7626653867108482
+        },
+        {
+          "word": " המארצחים.",
+          "start": 16.54,
+          "end": 17.28,
+          "probability": 0.5628274977207184
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 17.28,
+      "end": 29.14,
+      "text": " וזה מראה שעירה נחר והסכם מגרים, ממשיכה, בסילו לתרור, גם שם, גם מהתרור הפלסטינית, גם התרור של חיזבלה, תמובן גם בסילו לחמאס.",
+      "avg_logprob": -0.4730482852622254,
+      "compression_ratio": 1.6875,
+      "no_speech_prob": 0.11607510596513748,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " וזה",
+          "start": 17.28,
+          "end": 18.26,
+          "probability": 0.6624463796615601
+        },
+        {
+          "word": " מראה",
+          "start": 18.26,
+          "end": 18.52,
+          "probability": 0.6595243712266287
+        },
+        {
+          "word": " שעירה",
+          "start": 18.52,
+          "end": 18.92,
+          "probability": 0.7321362346410751
+        },
+        {
+          "word": " נחר",
+          "start": 18.92,
+          "end": 19.3,
+          "probability": 0.4289756715297699
+        },
+        {
+          "word": " והסכם",
+          "start": 19.3,
+          "end": 19.82,
+          "probability": 0.5930576510727406
+        },
+        {
+          "word": " מגרים,",
+          "start": 19.82,
+          "end": 20.22,
+          "probability": 0.636447807153066
+        },
+        {
+          "word": " ממשיכה,",
+          "start": 20.56,
+          "end": 21.2,
+          "probability": 0.9069886803627014
+        },
+        {
+          "word": " בסילו",
+          "start": 22.02,
+          "end": 22.36,
+          "probability": 0.4373125582933426
+        },
+        {
+          "word": " לתרור,",
+          "start": 22.36,
+          "end": 22.88,
+          "probability": 0.7381348833441734
+        },
+        {
+          "word": " גם",
+          "start": 23.14,
+          "end": 23.28,
+          "probability": 0.9884722828865051
+        },
+        {
+          "word": " שם,",
+          "start": 23.28,
+          "end": 23.7,
+          "probability": 0.813388466835022
+        },
+        {
+          "word": " גם",
+          "start": 23.82,
+          "end": 23.98,
+          "probability": 0.9758416414260864
+        },
+        {
+          "word": " מהתרור",
+          "start": 23.98,
+          "end": 24.44,
+          "probability": 0.7602151185274124
+        },
+        {
+          "word": " הפלסטינית,",
+          "start": 24.44,
+          "end": 25.06,
+          "probability": 0.6810113539298376
+        },
+        {
+          "word": " גם",
+          "start": 25.2,
+          "end": 25.32,
+          "probability": 0.9852450489997864
+        },
+        {
+          "word": " התרור",
+          "start": 25.32,
+          "end": 25.7,
+          "probability": 0.777093897263209
+        },
+        {
+          "word": " של",
+          "start": 25.7,
+          "end": 25.9,
+          "probability": 0.5732225179672241
+        },
+        {
+          "word": " חיזבלה,",
+          "start": 25.9,
+          "end": 26.52,
+          "probability": 0.6860807612538338
+        },
+        {
+          "word": " תמובן",
+          "start": 27.22,
+          "end": 27.64,
+          "probability": 0.8341522663831711
+        },
+        {
+          "word": " גם",
+          "start": 27.64,
+          "end": 27.94,
+          "probability": 0.9592907428741455
+        },
+        {
+          "word": " בסילו",
+          "start": 27.94,
+          "end": 28.62,
+          "probability": 0.9333978593349457
+        },
+        {
+          "word": " לחמאס.",
+          "start": 28.62,
+          "end": 29.14,
+          "probability": 0.7088261395692825
+        }
+      ]
+    }
+  ],
+  "language": "he",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 44,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.6875
+  },
+  "text": "בחלל רק, הוא בא אני סיוע ועצשה של מדינות ומשתרים. את מול איראן הודיע שהיא הולכת לממן את המשפחות של הטרוריסטים המארצחים. וזה מראה שעירה נחר והסכם מגרים, ממשיכה, בסילו לתרור, גם שם, גם מהתרור הפלסטינית, גם התרור של חיזבלה, תמובן גם בסילו לחמאס.",
+  "language_probability": 0.9619938135147095,
+  "vad_intervals": [
+    {
+      "start": 15904,
+      "end": 28640
+    },
+    {
+      "start": 43552,
+      "end": 67552
+    },
+    {
+      "start": 80928,
+      "end": 100320
+    },
+    {
+      "start": 112160,
+      "end": 123872
+    },
+    {
+      "start": 131616,
+      "end": 151008
+    },
+    {
+      "start": 156704,
+      "end": 174560
+    },
+    {
+      "start": 183328,
+      "end": 216032
+    },
+    {
+      "start": 225824,
+      "end": 278496
+    },
+    {
+      "start": 288800,
+      "end": 327648
+    },
+    {
+      "start": 330784,
+      "end": 340960
+    },
+    {
+      "start": 351776,
+      "end": 427488
+    },
+    {
+      "start": 437792,
+      "end": 470496
+    }
+  ],
+  "speech_sec": 21.744,
+  "elapsed_sec": 3.13029,
+  "completed_at": "2026-09-25T14:21:22.402263+00:00"
+}

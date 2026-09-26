@@ -1,0 +1,21 @@
+{
+  "status": "user_selected",
+  "choice": "first native HTML candidate",
+  "selected_files": [
+    {
+      "path": "picture/final/fig_q1_browser_c1.png",
+      "sha256": "c553d5f061d1f6b1fb714938ac75ea2a8011a953f2ce90350b54784e4518bedb"
+    },
+    {
+      "path": "picture/final/fig_q1_browser_c1.pdf",
+      "sha256": "b0d5c1d2bd3255e9600fc406a08d38676bd7be16d16945a55dcd8ac6c4a17b7b"
+    },
+    {
+      "path": "picture/src/fig_q1_browser_c1.html",
+      "sha256": "7eb9e3d392ec01a98b5a5bdd0dba733203cae4e71e24d1dada69eaa74d3a5ede"
+    }
+  ],
+  "intended_latex_figure": "latex/figures/Q1/01_method.png",
+  "selected_at": "2026-09-26T02:53:55.883116+08:00",
+  "paper_and_server_modified": false
+}

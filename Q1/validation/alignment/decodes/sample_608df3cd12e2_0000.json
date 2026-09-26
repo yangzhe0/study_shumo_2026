@@ -1,0 +1,219 @@
+{
+  "signature": {
+    "sample_id": "-9y-fZ3swSY$_$4",
+    "audio_sha256": "3c7473c6fb70a279a063073635d7417b41b9722e707cbf98b4b23b65533df28e",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_608df3cd12e2",
+  "started_at": "2026-09-25T14:18:14.549379+00:00",
+  "input_samples": 42637,
+  "transformed_samples": 42637,
+  "transformed_pcm_sha256": "57a0083478f4c539d2c5384018b4bfbbd8b5379519ecc9d11cb82d633e3a5e13",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " I've",
+      "start": 0.0,
+      "end": 0.5,
+      "probability": 0.6690619587898254
+    },
+    {
+      "word": " seen",
+      "start": 0.5,
+      "end": 0.7,
+      "probability": 0.936618983745575
+    },
+    {
+      "word": " this",
+      "start": 0.7,
+      "end": 0.88,
+      "probability": 0.9907307028770447
+    },
+    {
+      "word": " in",
+      "start": 0.88,
+      "end": 1.08,
+      "probability": 0.9941462278366089
+    },
+    {
+      "word": " US",
+      "start": 1.08,
+      "end": 1.38,
+      "probability": 0.5143641829490662
+    },
+    {
+      "word": " or",
+      "start": 1.38,
+      "end": 1.88,
+      "probability": 0.7295182943344116
+    },
+    {
+      "word": " in",
+      "start": 1.88,
+      "end": 2.0,
+      "probability": 0.9051944613456726
+    },
+    {
+      "word": " the",
+      "start": 2.0,
+      "end": 2.12,
+      "probability": 0.9527021050453186
+    },
+    {
+      "word": " US.",
+      "start": 2.12,
+      "end": 2.38,
+      "probability": 0.9500804543495178
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 2.38,
+      "text": " I've seen this in US or in the US.",
+      "avg_logprob": -0.44686599501541685,
+      "compression_ratio": 0.8947368421052632,
+      "no_speech_prob": 0.03892854228615761,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " I've",
+          "start": 0.0,
+          "end": 0.5,
+          "probability": 0.6690619587898254
+        },
+        {
+          "word": " seen",
+          "start": 0.5,
+          "end": 0.7,
+          "probability": 0.936618983745575
+        },
+        {
+          "word": " this",
+          "start": 0.7,
+          "end": 0.88,
+          "probability": 0.9907307028770447
+        },
+        {
+          "word": " in",
+          "start": 0.88,
+          "end": 1.08,
+          "probability": 0.9941462278366089
+        },
+        {
+          "word": " US",
+          "start": 1.08,
+          "end": 1.38,
+          "probability": 0.5143641829490662
+        },
+        {
+          "word": " or",
+          "start": 1.38,
+          "end": 1.88,
+          "probability": 0.7295182943344116
+        },
+        {
+          "word": " in",
+          "start": 1.88,
+          "end": 2.0,
+          "probability": 0.9051944613456726
+        },
+        {
+          "word": " the",
+          "start": 2.0,
+          "end": 2.12,
+          "probability": 0.9527021050453186
+        },
+        {
+          "word": " US.",
+          "start": 2.12,
+          "end": 2.38,
+          "probability": 0.9500804543495178
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 9,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 0.8947368421052632
+  },
+  "text": "I've seen this in US or in the US.",
+  "language_probability": 0.8831471800804138,
+  "vad_intervals": [
+    {
+      "start": 4640,
+      "end": 42637
+    }
+  ],
+  "speech_sec": 2.3748125,
+  "elapsed_sec": 1.92902,
+  "completed_at": "2026-09-25T14:18:16.478794+00:00"
+}

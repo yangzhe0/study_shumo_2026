@@ -1,0 +1,49 @@
+{
+  "experiment": "Q1-current-ASR-20260924",
+  "paper_revision": "q1-ms-citations-20260926",
+  "scope": "MS server engineering repair, raw rerun and explicit baseline comparison; raw equality not achieved",
+  "samples": 100,
+  "selected_figure": "HTML c1; regenerated on server, actual hash in paper/figure_build.json",
+  "adapted_media_tool_scripts": [
+    "src/asr_audit.py",
+    "src/extract_native.py",
+    "src/make_figures.py",
+    "src/media_audit.py",
+    "src/plot_typical_window.py",
+    "src/visual_quality.py"
+  ],
+  "local_originals_retained": true,
+  "excluded": [
+    "Windows virtual environment",
+    "Windows FFmpeg binaries",
+    "native/short smoke sample",
+    "cleanup history",
+    "unselected diagram candidates"
+  ],
+  "paper_changes": [
+    "inline nine tables",
+    "namespace local labels and refs with q1:",
+    "rewrite figure paths",
+    "install selected method figure and explanatory caption"
+  ],
+  "server_environment": "MS",
+  "shared_weights": [
+    {
+      "path": "../weights/asr/model.bin",
+      "sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "bytes": 145217532
+    },
+    {
+      "path": "../weights/bert/model.safetensors",
+      "sha256": "68d45e234eb4a928074dfd868cead0219ab85354cc53d20e772753c6bb9169d3",
+      "bytes": 440449768
+    },
+    {
+      "path": "../weights/wav2vec2/model.safetensors",
+      "sha256": "8aa76ab2243c81747a1f832954586bc566090c83a0ac167df6f31f0fa917d74a",
+      "bytes": 377607901
+    }
+  ],
+  "historical_selected_figure_sha256": "c553d5f061d1f6b1fb714938ac75ea2a8011a953f2ce90350b54784e4518bedb",
+  "verification_status": "locked aggregation passed; raw inference differences explicitly retained"
+}

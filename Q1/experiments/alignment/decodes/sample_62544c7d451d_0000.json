@@ -1,0 +1,255 @@
+{
+  "signature": {
+    "sample_id": "-iRBcNs9oI8$_$7",
+    "audio_sha256": "effe39b27877760a14a8b94329c6124754636267e5e91e6467c490aa50c38c1b",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_62544c7d451d",
+  "started_at": "2026-09-25T14:15:20.100248+00:00",
+  "input_samples": 64092,
+  "transformed_samples": 64092,
+  "transformed_pcm_sha256": "3f5254a4905e7930e7f4dbf815874c41f22b9df4e1ebc647334843795176c4e1",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " interview.",
+      "start": 0.0,
+      "end": 0.34,
+      "probability": 0.12078741937875748
+    },
+    {
+      "word": " And",
+      "start": 0.96,
+      "end": 1.4,
+      "probability": 0.9265217781066895
+    },
+    {
+      "word": " the",
+      "start": 1.4,
+      "end": 1.52,
+      "probability": 0.7924303412437439
+    },
+    {
+      "word": " secret",
+      "start": 1.52,
+      "end": 1.9,
+      "probability": 0.948239266872406
+    },
+    {
+      "word": " will",
+      "start": 1.9,
+      "end": 2.5,
+      "probability": 0.987392246723175
+    },
+    {
+      "word": " also",
+      "start": 2.5,
+      "end": 2.82,
+      "probability": 0.9957669973373413
+    },
+    {
+      "word": " help",
+      "start": 2.82,
+      "end": 3.04,
+      "probability": 0.998400866985321
+    },
+    {
+      "word": " you",
+      "start": 3.04,
+      "end": 3.3,
+      "probability": 0.9914622902870178
+    },
+    {
+      "word": " if",
+      "start": 3.3,
+      "end": 3.68,
+      "probability": 0.8022234439849854
+    },
+    {
+      "word": " you",
+      "start": 3.68,
+      "end": 3.82,
+      "probability": 0.9908854365348816
+    },
+    {
+      "word": " ever",
+      "start": 3.82,
+      "end": 3.98,
+      "probability": 0.5810616612434387
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 3.98,
+      "text": " interview. And the secret will also help you if you ever",
+      "avg_logprob": -0.42895521720250446,
+      "compression_ratio": 0.9333333333333333,
+      "no_speech_prob": 0.26912346482276917,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " interview.",
+          "start": 0.0,
+          "end": 0.34,
+          "probability": 0.12078741937875748
+        },
+        {
+          "word": " And",
+          "start": 0.96,
+          "end": 1.4,
+          "probability": 0.9265217781066895
+        },
+        {
+          "word": " the",
+          "start": 1.4,
+          "end": 1.52,
+          "probability": 0.7924303412437439
+        },
+        {
+          "word": " secret",
+          "start": 1.52,
+          "end": 1.9,
+          "probability": 0.948239266872406
+        },
+        {
+          "word": " will",
+          "start": 1.9,
+          "end": 2.5,
+          "probability": 0.987392246723175
+        },
+        {
+          "word": " also",
+          "start": 2.5,
+          "end": 2.82,
+          "probability": 0.9957669973373413
+        },
+        {
+          "word": " help",
+          "start": 2.82,
+          "end": 3.04,
+          "probability": 0.998400866985321
+        },
+        {
+          "word": " you",
+          "start": 3.04,
+          "end": 3.3,
+          "probability": 0.9914622902870178
+        },
+        {
+          "word": " if",
+          "start": 3.3,
+          "end": 3.68,
+          "probability": 0.8022234439849854
+        },
+        {
+          "word": " you",
+          "start": 3.68,
+          "end": 3.82,
+          "probability": 0.9908854365348816
+        },
+        {
+          "word": " ever",
+          "start": 3.82,
+          "end": 3.98,
+          "probability": 0.5810616612434387
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 11,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 0.9333333333333333
+  },
+  "text": "interview. And the secret will also help you if you ever",
+  "language_probability": 0.9925345182418823,
+  "vad_intervals": [
+    {
+      "start": 0,
+      "end": 9184
+    },
+    {
+      "start": 12320,
+      "end": 15328
+    },
+    {
+      "start": 20512,
+      "end": 33760
+    },
+    {
+      "start": 37920,
+      "end": 64092
+    }
+  ],
+  "speech_sec": 3.22575,
+  "elapsed_sec": 2.18116,
+  "completed_at": "2026-09-25T14:15:22.280783+00:00"
+}

@@ -1,0 +1,387 @@
+{
+  "signature": {
+    "sample_id": "-uywlfIYOS8$_$4",
+    "audio_sha256": "528ab20c34ae5f7b0fbc1960ca93ee204d4da7cefde4fd2706e0af61c35503b7",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_9b236026ca3c",
+  "started_at": "2026-09-25T14:18:08.173121+00:00",
+  "input_samples": 94098,
+  "transformed_samples": 102098,
+  "transformed_pcm_sha256": "dfe461165f7e8bfba7f314840d6f9024fd1013bb0ef52bf4b21073a899ee5890",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " Gregor",
+      "start": 0.0,
+      "end": 0.68,
+      "probability": 0.1574288960546255
+    },
+    {
+      "word": " is",
+      "start": 0.68,
+      "end": 0.84,
+      "probability": 0.7687596082687378
+    },
+    {
+      "word": " not",
+      "start": 0.84,
+      "end": 0.96,
+      "probability": 0.9936380982398987
+    },
+    {
+      "word": " overdeveloped",
+      "start": 0.96,
+      "end": 1.58,
+      "probability": 0.9463399847348531
+    },
+    {
+      "word": " and",
+      "start": 1.58,
+      "end": 1.66,
+      "probability": 0.4625872075557709
+    },
+    {
+      "word": " then",
+      "start": 1.66,
+      "end": 1.76,
+      "probability": 0.9752352833747864
+    },
+    {
+      "word": " from",
+      "start": 1.76,
+      "end": 1.94,
+      "probability": 0.9858782291412354
+    },
+    {
+      "word": " a",
+      "start": 1.94,
+      "end": 2.08,
+      "probability": 0.9967048764228821
+    },
+    {
+      "word": " brand",
+      "start": 2.08,
+      "end": 2.42,
+      "probability": 0.9906559586524963
+    },
+    {
+      "word": " point",
+      "start": 2.42,
+      "end": 2.74,
+      "probability": 0.943850040435791
+    },
+    {
+      "word": " of",
+      "start": 2.74,
+      "end": 2.9,
+      "probability": 0.9873113632202148
+    },
+    {
+      "word": " view",
+      "start": 2.9,
+      "end": 3.06,
+      "probability": 0.9981223940849304
+    },
+    {
+      "word": " we",
+      "start": 3.06,
+      "end": 3.24,
+      "probability": 0.6059112548828125
+    },
+    {
+      "word": " need",
+      "start": 3.24,
+      "end": 3.46,
+      "probability": 0.9961987137794495
+    },
+    {
+      "word": " to",
+      "start": 3.46,
+      "end": 3.64,
+      "probability": 0.9979707598686218
+    },
+    {
+      "word": " make",
+      "start": 3.64,
+      "end": 3.78,
+      "probability": 0.9968509078025818
+    },
+    {
+      "word": " sure",
+      "start": 3.78,
+      "end": 4.0,
+      "probability": 0.9971581697463989
+    },
+    {
+      "word": " that",
+      "start": 4.0,
+      "end": 4.14,
+      "probability": 0.9267684817314148
+    },
+    {
+      "word": " we're",
+      "start": 4.14,
+      "end": 4.34,
+      "probability": 0.983872652053833
+    },
+    {
+      "word": " driving",
+      "start": 4.34,
+      "end": 4.64,
+      "probability": 0.9978147745132446
+    },
+    {
+      "word": " the",
+      "start": 4.64,
+      "end": 4.8,
+      "probability": 0.9142765402793884
+    },
+    {
+      "word": " relevant",
+      "start": 4.8,
+      "end": 5.12,
+      "probability": 0.9835686087608337
+    },
+    {
+      "word": " insights",
+      "start": 5.12,
+      "end": 5.68,
+      "probability": 0.515738844871521
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.68,
+      "text": " Gregor is not overdeveloped and then from a brand point of view we need to make sure that we're driving the relevant insights",
+      "avg_logprob": -0.3478193819522858,
+      "compression_ratio": 1.2626262626262625,
+      "no_speech_prob": 0.3497847616672516,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Gregor",
+          "start": 0.0,
+          "end": 0.68,
+          "probability": 0.1574288960546255
+        },
+        {
+          "word": " is",
+          "start": 0.68,
+          "end": 0.84,
+          "probability": 0.7687596082687378
+        },
+        {
+          "word": " not",
+          "start": 0.84,
+          "end": 0.96,
+          "probability": 0.9936380982398987
+        },
+        {
+          "word": " overdeveloped",
+          "start": 0.96,
+          "end": 1.58,
+          "probability": 0.9463399847348531
+        },
+        {
+          "word": " and",
+          "start": 1.58,
+          "end": 1.66,
+          "probability": 0.4625872075557709
+        },
+        {
+          "word": " then",
+          "start": 1.66,
+          "end": 1.76,
+          "probability": 0.9752352833747864
+        },
+        {
+          "word": " from",
+          "start": 1.76,
+          "end": 1.94,
+          "probability": 0.9858782291412354
+        },
+        {
+          "word": " a",
+          "start": 1.94,
+          "end": 2.08,
+          "probability": 0.9967048764228821
+        },
+        {
+          "word": " brand",
+          "start": 2.08,
+          "end": 2.42,
+          "probability": 0.9906559586524963
+        },
+        {
+          "word": " point",
+          "start": 2.42,
+          "end": 2.74,
+          "probability": 0.943850040435791
+        },
+        {
+          "word": " of",
+          "start": 2.74,
+          "end": 2.9,
+          "probability": 0.9873113632202148
+        },
+        {
+          "word": " view",
+          "start": 2.9,
+          "end": 3.06,
+          "probability": 0.9981223940849304
+        },
+        {
+          "word": " we",
+          "start": 3.06,
+          "end": 3.24,
+          "probability": 0.6059112548828125
+        },
+        {
+          "word": " need",
+          "start": 3.24,
+          "end": 3.46,
+          "probability": 0.9961987137794495
+        },
+        {
+          "word": " to",
+          "start": 3.46,
+          "end": 3.64,
+          "probability": 0.9979707598686218
+        },
+        {
+          "word": " make",
+          "start": 3.64,
+          "end": 3.78,
+          "probability": 0.9968509078025818
+        },
+        {
+          "word": " sure",
+          "start": 3.78,
+          "end": 4.0,
+          "probability": 0.9971581697463989
+        },
+        {
+          "word": " that",
+          "start": 4.0,
+          "end": 4.14,
+          "probability": 0.9267684817314148
+        },
+        {
+          "word": " we're",
+          "start": 4.14,
+          "end": 4.34,
+          "probability": 0.983872652053833
+        },
+        {
+          "word": " driving",
+          "start": 4.34,
+          "end": 4.64,
+          "probability": 0.9978147745132446
+        },
+        {
+          "word": " the",
+          "start": 4.64,
+          "end": 4.8,
+          "probability": 0.9142765402793884
+        },
+        {
+          "word": " relevant",
+          "start": 4.8,
+          "end": 5.12,
+          "probability": 0.9835686087608337
+        },
+        {
+          "word": " insights",
+          "start": 5.12,
+          "end": 5.68,
+          "probability": 0.515738844871521
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 23,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.2626262626262625
+  },
+  "text": "Gregor is not overdeveloped and then from a brand point of view we need to make sure that we're driving the relevant insights",
+  "language_probability": 0.9776581525802612,
+  "vad_intervals": [
+    {
+      "start": 7712,
+      "end": 102098
+    }
+  ],
+  "speech_sec": 5.899125,
+  "elapsed_sec": 1.97879,
+  "completed_at": "2026-09-25T14:18:10.151581+00:00"
+}

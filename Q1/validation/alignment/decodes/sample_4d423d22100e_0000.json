@@ -1,0 +1,435 @@
+{
+  "signature": {
+    "sample_id": "-RfYyzHpjk4$_$2",
+    "audio_sha256": "6829f6cac91376994c3875271d6ffe4943ac42edc046c6c81b403fe4e4fe7331",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_4d423d22100e",
+  "started_at": "2026-09-25T14:18:55.649163+00:00",
+  "input_samples": 86269,
+  "transformed_samples": 86269,
+  "transformed_pcm_sha256": "381fc04451d07a07a10edeb41089cbf93b72f21193aa7209f2eeed777fb5d73c",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " It",
+      "start": 0.33999999999999975,
+      "end": 0.58,
+      "probability": 0.3344530463218689
+    },
+    {
+      "word": " can",
+      "start": 0.58,
+      "end": 0.7,
+      "probability": 0.9363183379173279
+    },
+    {
+      "word": " make",
+      "start": 0.7,
+      "end": 0.86,
+      "probability": 0.9842075705528259
+    },
+    {
+      "word": " a",
+      "start": 0.86,
+      "end": 0.96,
+      "probability": 0.7915177345275879
+    },
+    {
+      "word": " confidence",
+      "start": 0.96,
+      "end": 1.28,
+      "probability": 0.7102360129356384
+    },
+    {
+      "word": " call,",
+      "start": 1.28,
+      "end": 1.5,
+      "probability": 0.9540417790412903
+    },
+    {
+      "word": " but",
+      "start": 1.6,
+      "end": 1.64,
+      "probability": 0.9849921464920044
+    },
+    {
+      "word": " it",
+      "start": 1.64,
+      "end": 1.74,
+      "probability": 0.9437119960784912
+    },
+    {
+      "word": " takes",
+      "start": 1.74,
+      "end": 1.88,
+      "probability": 0.8861412405967712
+    },
+    {
+      "word": " quite",
+      "start": 1.88,
+      "end": 2.16,
+      "probability": 0.9435262680053711
+    },
+    {
+      "word": " a",
+      "start": 2.16,
+      "end": 2.28,
+      "probability": 0.9903019070625305
+    },
+    {
+      "word": " bit",
+      "start": 2.28,
+      "end": 2.4,
+      "probability": 0.9921281337738037
+    },
+    {
+      "word": " of",
+      "start": 2.4,
+      "end": 2.52,
+      "probability": 0.9895126223564148
+    },
+    {
+      "word": " planning.",
+      "start": 2.52,
+      "end": 2.78,
+      "probability": 0.9198358654975891
+    },
+    {
+      "word": " Well",
+      "start": 2.88,
+      "end": 2.92,
+      "probability": 0.47258731722831726
+    },
+    {
+      "word": " not",
+      "start": 2.92,
+      "end": 3.02,
+      "probability": 0.3904961347579956
+    },
+    {
+      "word": " a",
+      "start": 3.02,
+      "end": 3.14,
+      "probability": 0.9656818509101868
+    },
+    {
+      "word": " lot",
+      "start": 3.14,
+      "end": 3.26,
+      "probability": 0.9948951601982117
+    },
+    {
+      "word": " of",
+      "start": 3.26,
+      "end": 3.38,
+      "probability": 0.9868628978729248
+    },
+    {
+      "word": " planning.",
+      "start": 3.38,
+      "end": 3.7,
+      "probability": 0.9917287230491638
+    },
+    {
+      "word": " It's",
+      "start": 3.82,
+      "end": 3.9,
+      "probability": 0.9739326238632202
+    },
+    {
+      "word": " pretty",
+      "start": 3.9,
+      "end": 4.12,
+      "probability": 0.9929927587509155
+    },
+    {
+      "word": " easy",
+      "start": 4.12,
+      "end": 4.42,
+      "probability": 0.9967333078384399
+    },
+    {
+      "word": " to",
+      "start": 4.42,
+      "end": 4.58,
+      "probability": 0.9960957169532776
+    },
+    {
+      "word": " do.",
+      "start": 4.58,
+      "end": 4.78,
+      "probability": 0.998562753200531
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.33999999999999975,
+      "end": 2.78,
+      "text": " It can make a confidence call, but it takes quite a bit of planning.",
+      "avg_logprob": -0.3462779973004315,
+      "compression_ratio": 1.2765957446808511,
+      "no_speech_prob": 0.08967164903879166,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " It",
+          "start": 0.33999999999999975,
+          "end": 0.58,
+          "probability": 0.3344530463218689
+        },
+        {
+          "word": " can",
+          "start": 0.58,
+          "end": 0.7,
+          "probability": 0.9363183379173279
+        },
+        {
+          "word": " make",
+          "start": 0.7,
+          "end": 0.86,
+          "probability": 0.9842075705528259
+        },
+        {
+          "word": " a",
+          "start": 0.86,
+          "end": 0.96,
+          "probability": 0.7915177345275879
+        },
+        {
+          "word": " confidence",
+          "start": 0.96,
+          "end": 1.28,
+          "probability": 0.7102360129356384
+        },
+        {
+          "word": " call,",
+          "start": 1.28,
+          "end": 1.5,
+          "probability": 0.9540417790412903
+        },
+        {
+          "word": " but",
+          "start": 1.6,
+          "end": 1.64,
+          "probability": 0.9849921464920044
+        },
+        {
+          "word": " it",
+          "start": 1.64,
+          "end": 1.74,
+          "probability": 0.9437119960784912
+        },
+        {
+          "word": " takes",
+          "start": 1.74,
+          "end": 1.88,
+          "probability": 0.8861412405967712
+        },
+        {
+          "word": " quite",
+          "start": 1.88,
+          "end": 2.16,
+          "probability": 0.9435262680053711
+        },
+        {
+          "word": " a",
+          "start": 2.16,
+          "end": 2.28,
+          "probability": 0.9903019070625305
+        },
+        {
+          "word": " bit",
+          "start": 2.28,
+          "end": 2.4,
+          "probability": 0.9921281337738037
+        },
+        {
+          "word": " of",
+          "start": 2.4,
+          "end": 2.52,
+          "probability": 0.9895126223564148
+        },
+        {
+          "word": " planning.",
+          "start": 2.52,
+          "end": 2.78,
+          "probability": 0.9198358654975891
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 2.88,
+      "end": 3.7,
+      "text": " Well not a lot of planning.",
+      "avg_logprob": -0.3462779973004315,
+      "compression_ratio": 1.2765957446808511,
+      "no_speech_prob": 0.08967164903879166,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Well",
+          "start": 2.88,
+          "end": 2.92,
+          "probability": 0.47258731722831726
+        },
+        {
+          "word": " not",
+          "start": 2.92,
+          "end": 3.02,
+          "probability": 0.3904961347579956
+        },
+        {
+          "word": " a",
+          "start": 3.02,
+          "end": 3.14,
+          "probability": 0.9656818509101868
+        },
+        {
+          "word": " lot",
+          "start": 3.14,
+          "end": 3.26,
+          "probability": 0.9948951601982117
+        },
+        {
+          "word": " of",
+          "start": 3.26,
+          "end": 3.38,
+          "probability": 0.9868628978729248
+        },
+        {
+          "word": " planning.",
+          "start": 3.38,
+          "end": 3.7,
+          "probability": 0.9917287230491638
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 3.82,
+      "end": 4.78,
+      "text": " It's pretty easy to do.",
+      "avg_logprob": -0.3462779973004315,
+      "compression_ratio": 1.2765957446808511,
+      "no_speech_prob": 0.08967164903879166,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " It's",
+          "start": 3.82,
+          "end": 3.9,
+          "probability": 0.9739326238632202
+        },
+        {
+          "word": " pretty",
+          "start": 3.9,
+          "end": 4.12,
+          "probability": 0.9929927587509155
+        },
+        {
+          "word": " easy",
+          "start": 4.12,
+          "end": 4.42,
+          "probability": 0.9967333078384399
+        },
+        {
+          "word": " to",
+          "start": 4.42,
+          "end": 4.58,
+          "probability": 0.9960957169532776
+        },
+        {
+          "word": " do.",
+          "start": 4.58,
+          "end": 4.78,
+          "probability": 0.998562753200531
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 25,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.2765957446808511
+  },
+  "text": "It can make a confidence call, but it takes quite a bit of planning. Well not a lot of planning. It's pretty easy to do.",
+  "language_probability": 0.9851346611976624,
+  "vad_intervals": [
+    {
+      "start": 7712,
+      "end": 86269
+    }
+  ],
+  "speech_sec": 4.9098125,
+  "elapsed_sec": 2.3884,
+  "completed_at": "2026-09-25T14:18:58.036479+00:00"
+}

@@ -1,0 +1,60 @@
+{
+  "schema": "q1-time-shift/1.0",
+  "shifts_sec": [
+    0.0,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "sample_rate": 16000,
+  "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+  "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+  "options": {
+    "language": null,
+    "task": "transcribe",
+    "beam_size": 5,
+    "best_of": 1,
+    "temperature": 0.0,
+    "condition_on_previous_text": false,
+    "initial_prompt": null,
+    "hotwords": null,
+    "word_timestamps": true,
+    "vad_filter": false,
+    "multilingual": true,
+    "no_speech_threshold": 0.6,
+    "log_prob_threshold": -1.0,
+    "compression_ratio_threshold": 2.4,
+    "repetition_penalty": 1.05,
+    "no_repeat_ngram_size": 0
+  },
+  "vad": {
+    "threshold": 0.5,
+    "neg_threshold": 0.35,
+    "min_speech_duration_ms": 100,
+    "min_silence_duration_ms": 200,
+    "speech_pad_ms": 30
+  },
+  "guard": {
+    "max_compression_ratio": 2.4,
+    "min_segment_logprob": -1.0,
+    "max_invalid_word_fraction": 0.1,
+    "invalid_word_tolerance": 2,
+    "consecutive_phrase_repetitions": 3,
+    "phrase_min_words": 3,
+    "phrase_max_words": 12,
+    "min_speech_sec_for_nonempty_text": 0.3
+  },
+  "device": "cpu",
+  "compute_type": "int8",
+  "cpu_threads_per_worker": 4,
+  "workers": 2,
+  "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+  "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+  "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+  "software": {
+    "numpy": "1.26.4",
+    "faster-whisper": "1.1.1",
+    "ctranslate2": "4.6.0",
+    "onnxruntime": "1.20.1"
+  }
+}

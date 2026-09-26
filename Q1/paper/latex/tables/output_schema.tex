@@ -1,0 +1,31 @@
+\begingroup
+\fontsize{12bp}{14.4bp}\selectfont
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}p{5.0cm}p{4.3cm}p{5.4cm}@{}}
+\caption{标准化输出的核心字段（当前批量结果；T/A/V分别对应文本、语音和视觉）}\label{tab:q1:output_schema}\\
+\toprule
+\textbf{字段} & \textbf{批量形状／类型} & \textbf{含义与缺失约定} \\
+\midrule
+\endfirsthead
+\multicolumn{3}{c}{表\thetable\quad 续表}\\
+\toprule
+\textbf{字段} & \textbf{批量形状／类型} & \textbf{含义与缺失约定} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{续下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\raggedright\arraybackslash \mbox{\texttt{sample\_id}} / \mbox{\texttt{valid\_length}} & (100,)；字符串／int32 & 样本键和真实窗口数；样本位置不因缺失而删除 \\
+\raggedright\arraybackslash \mbox{\texttt{text\_feature}} & (100,59,768)；float32 & 文本窗口表示；无有效词或padding时填零 \\
+\raggedright\arraybackslash \mbox{\texttt{audio\_feature}} & (100,59,25)；float32 & 有效语音窗口表示；无有效语音或padding时填零 \\
+\raggedright\arraybackslash \mbox{\texttt{vision\_feature}} & (100,59,1404)；float32 & 人脸几何窗口表示；无有效人脸或padding时填零 \\
+\raggedright\arraybackslash \mbox{\texttt{time\_mask}} & (100,59)；bool & 真实时间窗为1；padding为0 \\
+\raggedright\arraybackslash \mbox{\texttt{text\_mask}} / \mbox{\texttt{audio\_mask}} / \mbox{\texttt{vision\_mask}} & 各(100,59)；bool & 各模态独立标记；真实窗口内也允许为0 \\
+\raggedright\arraybackslash \mbox{\texttt{time\_index\_us}} & (100,59,2)；int64 & 左闭右开边界，单位微秒；padding为[-1,-1] \\
+\raggedright\arraybackslash \mbox{\texttt{audio\_observed\_feature}} / \mbox{\texttt{audio\_observed\_mask}} & (100,59,25)／(100,59) & 完整音频观测及布尔掩码；不要求处于VAD语音区间 \\
+\raggedright\arraybackslash \mbox{\texttt{official\_label}} & (100,)；float64 & 保留原标签；不参与质量门控 \\
+\end{longtable}
+\endgroup

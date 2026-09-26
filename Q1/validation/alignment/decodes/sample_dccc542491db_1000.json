@@ -1,0 +1,291 @@
+{
+  "signature": {
+    "sample_id": "-egA8-b7-3M$_$26",
+    "audio_sha256": "3839b31bb93b9881ee60618de8c6e96c2a4c2d72db82c620be5245a62b9a670a",
+    "shift_sec": 1.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_dccc542491db",
+  "started_at": "2026-09-25T14:14:34.593957+00:00",
+  "input_samples": 94720,
+  "transformed_samples": 110720,
+  "transformed_pcm_sha256": "0fc6b5a35b9f4b797b4332aaeaa976c58eda23f9d09241c8e17f5ca3efcf63e1",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " We're",
+      "start": 1.0000000000000002,
+      "end": 1.66,
+      "probability": 0.6913329362869263
+    },
+    {
+      "word": " updating",
+      "start": 1.66,
+      "end": 2.1,
+      "probability": 0.9982789754867554
+    },
+    {
+      "word": " it",
+      "start": 2.1,
+      "end": 2.3,
+      "probability": 0.9654571413993835
+    },
+    {
+      "word": " all",
+      "start": 2.3,
+      "end": 2.48,
+      "probability": 0.9963653087615967
+    },
+    {
+      "word": " the",
+      "start": 2.48,
+      "end": 2.66,
+      "probability": 0.9684487581253052
+    },
+    {
+      "word": " time",
+      "start": 2.66,
+      "end": 2.98,
+      "probability": 0.999175488948822
+    },
+    {
+      "word": " and",
+      "start": 2.98,
+      "end": 3.54,
+      "probability": 0.80446857213974
+    },
+    {
+      "word": " looking",
+      "start": 3.54,
+      "end": 3.84,
+      "probability": 0.9957874417304993
+    },
+    {
+      "word": " forward",
+      "start": 3.84,
+      "end": 4.18,
+      "probability": 0.9977388381958008
+    },
+    {
+      "word": " to",
+      "start": 4.18,
+      "end": 4.44,
+      "probability": 0.9959927797317505
+    },
+    {
+      "word": " your",
+      "start": 4.44,
+      "end": 4.64,
+      "probability": 0.9955340623855591
+    },
+    {
+      "word": " comments",
+      "start": 4.64,
+      "end": 5.12,
+      "probability": 0.9966290593147278
+    },
+    {
+      "word": " on",
+      "start": 5.12,
+      "end": 5.52,
+      "probability": 0.9941256046295166
+    },
+    {
+      "word": " our",
+      "start": 5.52,
+      "end": 5.66,
+      "probability": 0.998516857624054
+    },
+    {
+      "word": " videos.",
+      "start": 5.66,
+      "end": 6.04,
+      "probability": 0.9939151406288147
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.0000000000000002,
+      "end": 6.04,
+      "text": " We're updating it all the time and looking forward to your comments on our videos.",
+      "avg_logprob": -0.37421488761901855,
+      "compression_ratio": 1.0789473684210527,
+      "no_speech_prob": 0.16960975527763367,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " We're",
+          "start": 1.0000000000000002,
+          "end": 1.66,
+          "probability": 0.6913329362869263
+        },
+        {
+          "word": " updating",
+          "start": 1.66,
+          "end": 2.1,
+          "probability": 0.9982789754867554
+        },
+        {
+          "word": " it",
+          "start": 2.1,
+          "end": 2.3,
+          "probability": 0.9654571413993835
+        },
+        {
+          "word": " all",
+          "start": 2.3,
+          "end": 2.48,
+          "probability": 0.9963653087615967
+        },
+        {
+          "word": " the",
+          "start": 2.48,
+          "end": 2.66,
+          "probability": 0.9684487581253052
+        },
+        {
+          "word": " time",
+          "start": 2.66,
+          "end": 2.98,
+          "probability": 0.999175488948822
+        },
+        {
+          "word": " and",
+          "start": 2.98,
+          "end": 3.54,
+          "probability": 0.80446857213974
+        },
+        {
+          "word": " looking",
+          "start": 3.54,
+          "end": 3.84,
+          "probability": 0.9957874417304993
+        },
+        {
+          "word": " forward",
+          "start": 3.84,
+          "end": 4.18,
+          "probability": 0.9977388381958008
+        },
+        {
+          "word": " to",
+          "start": 4.18,
+          "end": 4.44,
+          "probability": 0.9959927797317505
+        },
+        {
+          "word": " your",
+          "start": 4.44,
+          "end": 4.64,
+          "probability": 0.9955340623855591
+        },
+        {
+          "word": " comments",
+          "start": 4.64,
+          "end": 5.12,
+          "probability": 0.9966290593147278
+        },
+        {
+          "word": " on",
+          "start": 5.12,
+          "end": 5.52,
+          "probability": 0.9941256046295166
+        },
+        {
+          "word": " our",
+          "start": 5.52,
+          "end": 5.66,
+          "probability": 0.998516857624054
+        },
+        {
+          "word": " videos.",
+          "start": 5.66,
+          "end": 6.04,
+          "probability": 0.9939151406288147
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 15,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.0789473684210527
+  },
+  "text": "We're updating it all the time and looking forward to your comments on our videos.",
+  "language_probability": 0.9592774510383606,
+  "vad_intervals": [
+    {
+      "start": 15392,
+      "end": 103904
+    }
+  ],
+  "speech_sec": 5.532,
+  "elapsed_sec": 1.39812,
+  "completed_at": "2026-09-25T14:14:35.991843+00:00"
+}

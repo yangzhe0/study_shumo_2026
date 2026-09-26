@@ -1,0 +1,199 @@
+{
+  "signature": {
+    "sample_id": "-s9qJ7ATP7w$_$6",
+    "audio_sha256": "fa96b28ee11dd18659121157168d6ae42970a816905d89578b9acce601a16420",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_117efd28b91a",
+  "started_at": "2026-09-25T14:19:39.315270+00:00",
+  "input_samples": 37037,
+  "transformed_samples": 41037,
+  "transformed_pcm_sha256": "f3542a20df49696bffd88b82b1f70375848412803488941de6e2177eacc04384",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " For",
+      "start": 0.0,
+      "end": 0.4,
+      "probability": 0.3689030110836029
+    },
+    {
+      "word": " me,",
+      "start": 0.4,
+      "end": 0.62,
+      "probability": 0.9959443211555481
+    },
+    {
+      "word": " but",
+      "start": 0.8,
+      "end": 0.92,
+      "probability": 0.9843548536300659
+    },
+    {
+      "word": " I",
+      "start": 0.92,
+      "end": 1.24,
+      "probability": 0.9040018916130066
+    },
+    {
+      "word": " just",
+      "start": 1.24,
+      "end": 1.64,
+      "probability": 0.7687361240386963
+    },
+    {
+      "word": " keep",
+      "start": 1.64,
+      "end": 1.8,
+      "probability": 0.8039637207984924
+    },
+    {
+      "word": " going",
+      "start": 1.8,
+      "end": 2.04,
+      "probability": 0.9682213664054871
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 2.04,
+      "text": " For me, but I just keep going",
+      "avg_logprob": -0.4255346818403764,
+      "compression_ratio": 0.7837837837837838,
+      "no_speech_prob": 0.22820034623146057,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " For",
+          "start": 0.0,
+          "end": 0.4,
+          "probability": 0.3689030110836029
+        },
+        {
+          "word": " me,",
+          "start": 0.4,
+          "end": 0.62,
+          "probability": 0.9959443211555481
+        },
+        {
+          "word": " but",
+          "start": 0.8,
+          "end": 0.92,
+          "probability": 0.9843548536300659
+        },
+        {
+          "word": " I",
+          "start": 0.92,
+          "end": 1.24,
+          "probability": 0.9040018916130066
+        },
+        {
+          "word": " just",
+          "start": 1.24,
+          "end": 1.64,
+          "probability": 0.7687361240386963
+        },
+        {
+          "word": " keep",
+          "start": 1.64,
+          "end": 1.8,
+          "probability": 0.8039637207984924
+        },
+        {
+          "word": " going",
+          "start": 1.8,
+          "end": 2.04,
+          "probability": 0.9682213664054871
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 7,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 0.7837837837837838
+  },
+  "text": "For me, but I just keep going",
+  "language_probability": 0.9689944386482239,
+  "vad_intervals": [
+    {
+      "start": 4640,
+      "end": 35296
+    },
+    {
+      "start": 38944,
+      "end": 41037
+    }
+  ],
+  "speech_sec": 2.0468125,
+  "elapsed_sec": 1.59025,
+  "completed_at": "2026-09-25T14:19:40.905517+00:00"
+}

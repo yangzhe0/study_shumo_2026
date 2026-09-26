@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "sample_count": 100,
+  "configurations": 9,
+  "baseline_exact_samples": 100,
+  "baseline_compared_arrays": 800,
+  "protected_files": 504,
+  "elapsed_sec": 24.89853320000111,
+  "completed_at": "2026-09-25T14:15:21.768014+00:00",
+  "implementation_sha256": "5ee04208bcb70b7ccce38372b3ea818847f0937f6931d34f09683fffd71ea7b1"
+}

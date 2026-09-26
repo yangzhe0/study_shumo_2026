@@ -1,0 +1,37 @@
+--- original/augment_attribution_final.py
++++ runtime/attribution.py
+@@ -30,7 +30,7 @@
+ 
+ def main():
+     ap=argparse.ArgumentParser();ap.add_argument('--output',default='outputs_q3_final/attribution_crosscheck');ap.add_argument('--baseline',default='standardized_zero',choices=['standardized_zero']);ap.add_argument('--n-steps',type=int,default=50);ap.add_argument('--smoke',action='store_true');args=ap.parse_args()
+-    root=Path(__file__).resolve().parent;final=root/'outputs_q3_final';out=root/args.output
++    root=Path(__file__).resolve().parents[1];final=root/'outputs_q3_final';out=root/args.output
+     assert not out.exists(),'Refusing to overwrite any earlier run'
+     cp=final/'m3_weighted_alpha075_seed42_final.pt';meta=json.loads((final/'model_config.json').read_text())
+     protected=[p for p in final.rglob('*') if p.is_file()]+[root/n for n in ['run_comparison.py','local_evidence_final_valid.py','faithfulness_final_valid.py','infer_attachment4_final.py']]
+@@ -43,13 +43,14 @@
+     model=base.Candidate('M3',cfg).cuda();model.load_state_dict(ck['state_dict']);model.requires_grad_(False);model.eval()
+     out.mkdir(parents=True)
+     saved_valid=pd.read_csv(final/'modality_ablation_valid.csv');old_local=pd.read_csv(final/'local_evidence_valid.csv')
+-    s,read_audit=read_valid(cfg['data']);xs,ln,ys,cs,ids,content=base.extract_split(s)
++    from runtime.support import aligned_data
++    s,read_audit=read_valid(aligned_data());xs,ln,ys,cs,ids,content=base.extract_split(s)
+     assert ids==saved_valid.id.tolist()==old_local.id.tolist()
+     assert np.array_equal(cs,saved_valid.true_class) and np.allclose(ys,saved_valid.true_reg,atol=1e-7)
+     data_a4=json.loads((final/'attachment4_final/attachment4_results.json').read_text())['results']
+     records=[]
+     for r in data_a4:
+-        p=Path(r['feature_file']);assert p.parent.name=='对齐版本';records.append(pickle.load(p.open('rb')))
++        p=root/'data/attachment4/aligned_50'/(str(r['id'])+'.pkl');records.append(pickle.load(p.open('rb')))
+     bs=np.stack([r['text_bert'] for r in records]);a4len=bs[:,1].sum(1).astype(int)-2
+     a4content=np.arange(48)[None,:]<a4len[:,None]
+     a4xs=[np.stack([r[m] for r in records])[:,1:49].astype(np.float32) for m in base.MODALITIES]
+@@ -149,7 +150,7 @@
+         audits[split]={'overall':summary(frame),'by_existing_main':{m:summary(g) for m,g in frame.groupby('existing_ablation_main_modality')}}
+         all_results[split]=output
+     if not args.smoke:
+-        from finalize_attribution_final import tokenize_existing
++        from runtime.support import tokenize_existing
+         token_map=tokenize_existing(final)
+         rawcsv=pd.read_csv(final/'attachment4_final/attachment4_results.csv',dtype=str,keep_default_na=False)
+         enrich=pd.DataFrame(all_results['attachment4']);enrich=enrich.drop(columns=['pred_class','pred_strength'])

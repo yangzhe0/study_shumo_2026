@@ -1,0 +1,311 @@
+{
+  "signature": {
+    "sample_id": "-hnBHBN8p5A$_$7",
+    "audio_sha256": "bf2248687c167702330ccbb014e784cb73830770c80fe67ae9812f19bac39867",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_5e3f10b5cb4b",
+  "started_at": "2026-09-25T14:17:50.757570+00:00",
+  "input_samples": 116928,
+  "transformed_samples": 120928,
+  "transformed_pcm_sha256": "2211d651ef8dd4745f2607ebe9d61a12c1e396f41e7e9667ff5ca3bc9c659e5e",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " the",
+      "start": 0.0,
+      "end": 0.42,
+      "probability": 0.17833369970321655
+    },
+    {
+      "word": " majority",
+      "start": 0.42,
+      "end": 0.86,
+      "probability": 0.9938212037086487
+    },
+    {
+      "word": " of",
+      "start": 0.86,
+      "end": 1.26,
+      "probability": 0.9986787438392639
+    },
+    {
+      "word": " an",
+      "start": 1.26,
+      "end": 1.4,
+      "probability": 0.9431649446487427
+    },
+    {
+      "word": " entire",
+      "start": 1.4,
+      "end": 2.04,
+      "probability": 0.9963370561599731
+    },
+    {
+      "word": " nation",
+      "start": 2.04,
+      "end": 2.62,
+      "probability": 0.9919238686561584
+    },
+    {
+      "word": " to",
+      "start": 2.62,
+      "end": 3.84,
+      "probability": 0.8270263671875
+    },
+    {
+      "word": " believe",
+      "start": 3.84,
+      "end": 4.24,
+      "probability": 0.9970234036445618
+    },
+    {
+      "word": " and",
+      "start": 4.24,
+      "end": 4.5,
+      "probability": 0.9514198303222656
+    },
+    {
+      "word": " trust",
+      "start": 4.5,
+      "end": 4.98,
+      "probability": 0.9967848062515259
+    },
+    {
+      "word": " his",
+      "start": 4.98,
+      "end": 5.3,
+      "probability": 0.5493694543838501
+    },
+    {
+      "word": " or",
+      "start": 5.3,
+      "end": 5.48,
+      "probability": 0.9809397459030151
+    },
+    {
+      "word": " her",
+      "start": 5.48,
+      "end": 5.66,
+      "probability": 0.9960086345672607
+    },
+    {
+      "word": " words.",
+      "start": 5.66,
+      "end": 6.18,
+      "probability": 0.9863266944885254
+    },
+    {
+      "word": " Isn't",
+      "start": 6.52,
+      "end": 7.32,
+      "probability": 0.98037189245224
+    },
+    {
+      "word": " that?",
+      "start": 7.32,
+      "end": 7.44,
+      "probability": 0.9806153178215027
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 7.44,
+      "text": " the majority of an entire nation to believe and trust his or her words. Isn't that?",
+      "avg_logprob": -0.41282193904573267,
+      "compression_ratio": 1.0921052631578947,
+      "no_speech_prob": 0.07678862661123276,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " the",
+          "start": 0.0,
+          "end": 0.42,
+          "probability": 0.17833369970321655
+        },
+        {
+          "word": " majority",
+          "start": 0.42,
+          "end": 0.86,
+          "probability": 0.9938212037086487
+        },
+        {
+          "word": " of",
+          "start": 0.86,
+          "end": 1.26,
+          "probability": 0.9986787438392639
+        },
+        {
+          "word": " an",
+          "start": 1.26,
+          "end": 1.4,
+          "probability": 0.9431649446487427
+        },
+        {
+          "word": " entire",
+          "start": 1.4,
+          "end": 2.04,
+          "probability": 0.9963370561599731
+        },
+        {
+          "word": " nation",
+          "start": 2.04,
+          "end": 2.62,
+          "probability": 0.9919238686561584
+        },
+        {
+          "word": " to",
+          "start": 2.62,
+          "end": 3.84,
+          "probability": 0.8270263671875
+        },
+        {
+          "word": " believe",
+          "start": 3.84,
+          "end": 4.24,
+          "probability": 0.9970234036445618
+        },
+        {
+          "word": " and",
+          "start": 4.24,
+          "end": 4.5,
+          "probability": 0.9514198303222656
+        },
+        {
+          "word": " trust",
+          "start": 4.5,
+          "end": 4.98,
+          "probability": 0.9967848062515259
+        },
+        {
+          "word": " his",
+          "start": 4.98,
+          "end": 5.3,
+          "probability": 0.5493694543838501
+        },
+        {
+          "word": " or",
+          "start": 5.3,
+          "end": 5.48,
+          "probability": 0.9809397459030151
+        },
+        {
+          "word": " her",
+          "start": 5.48,
+          "end": 5.66,
+          "probability": 0.9960086345672607
+        },
+        {
+          "word": " words.",
+          "start": 5.66,
+          "end": 6.18,
+          "probability": 0.9863266944885254
+        },
+        {
+          "word": " Isn't",
+          "start": 6.52,
+          "end": 7.32,
+          "probability": 0.98037189245224
+        },
+        {
+          "word": " that?",
+          "start": 7.32,
+          "end": 7.44,
+          "probability": 0.9806153178215027
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 16,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.0921052631578947
+  },
+  "text": "the majority of an entire nation to believe and trust his or her words. Isn't that?",
+  "language_probability": 0.9842844009399414,
+  "vad_intervals": [
+    {
+      "start": 4128,
+      "end": 45024
+    },
+    {
+      "start": 60448,
+      "end": 103904
+    },
+    {
+      "start": 114208,
+      "end": 120928
+    }
+  ],
+  "speech_sec": 5.692,
+  "elapsed_sec": 2.2632,
+  "completed_at": "2026-09-25T14:17:53.020875+00:00"
+}

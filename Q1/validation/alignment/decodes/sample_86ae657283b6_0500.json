@@ -1,0 +1,255 @@
+{
+  "signature": {
+    "sample_id": "-571d8cVauQ$_$0",
+    "audio_sha256": "9e5fe946c41d9b6d06f073cfd72df3d34fe722b2b09c3fcc7ade7fdd4a5d817a",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_86ae657283b6",
+  "started_at": "2026-09-25T14:17:25.633668+00:00",
+  "input_samples": 79872,
+  "transformed_samples": 87872,
+  "transformed_pcm_sha256": "fc3d6394cfc6c459d51f75da4889ca44563f694e8f35ab6f90cee499f4dda8b4",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " This",
+      "start": 1.0799999999999998,
+      "end": 1.66,
+      "probability": 0.7923012375831604
+    },
+    {
+      "word": " is",
+      "start": 1.66,
+      "end": 1.8,
+      "probability": 0.982982873916626
+    },
+    {
+      "word": " Rhett",
+      "start": 1.8,
+      "end": 2.04,
+      "probability": 0.6267218887805939
+    },
+    {
+      "word": " Ryger,",
+      "start": 2.04,
+      "end": 2.34,
+      "probability": 0.7299832999706268
+    },
+    {
+      "word": " White",
+      "start": 2.52,
+      "end": 2.6,
+      "probability": 0.5871871113777161
+    },
+    {
+      "word": " Caspian",
+      "start": 2.6,
+      "end": 3.04,
+      "probability": 0.7474475502967834
+    },
+    {
+      "word": " Studios",
+      "start": 3.04,
+      "end": 3.4,
+      "probability": 0.8368841409683228
+    },
+    {
+      "word": " on",
+      "start": 3.4,
+      "end": 3.68,
+      "probability": 0.6742620468139648
+    },
+    {
+      "word": " behalf",
+      "start": 3.68,
+      "end": 3.92,
+      "probability": 0.997092604637146
+    },
+    {
+      "word": " of",
+      "start": 3.92,
+      "end": 4.14,
+      "probability": 0.9969402551651001
+    },
+    {
+      "word": " Expert",
+      "start": 4.14,
+      "end": 4.44,
+      "probability": 0.4159351587295532
+    },
+    {
+      "word": " Village.",
+      "start": 4.44,
+      "end": 4.8,
+      "probability": 0.9660981297492981
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.0799999999999998,
+      "end": 4.8,
+      "text": " This is Rhett Ryger, White Caspian Studios on behalf of Expert Village.",
+      "avg_logprob": -0.4648581856773013,
+      "compression_ratio": 0.9342105263157895,
+      "no_speech_prob": 0.21608324348926544,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " This",
+          "start": 1.0799999999999998,
+          "end": 1.66,
+          "probability": 0.7923012375831604
+        },
+        {
+          "word": " is",
+          "start": 1.66,
+          "end": 1.8,
+          "probability": 0.982982873916626
+        },
+        {
+          "word": " Rhett",
+          "start": 1.8,
+          "end": 2.04,
+          "probability": 0.6267218887805939
+        },
+        {
+          "word": " Ryger,",
+          "start": 2.04,
+          "end": 2.34,
+          "probability": 0.7299832999706268
+        },
+        {
+          "word": " White",
+          "start": 2.52,
+          "end": 2.6,
+          "probability": 0.5871871113777161
+        },
+        {
+          "word": " Caspian",
+          "start": 2.6,
+          "end": 3.04,
+          "probability": 0.7474475502967834
+        },
+        {
+          "word": " Studios",
+          "start": 3.04,
+          "end": 3.4,
+          "probability": 0.8368841409683228
+        },
+        {
+          "word": " on",
+          "start": 3.4,
+          "end": 3.68,
+          "probability": 0.6742620468139648
+        },
+        {
+          "word": " behalf",
+          "start": 3.68,
+          "end": 3.92,
+          "probability": 0.997092604637146
+        },
+        {
+          "word": " of",
+          "start": 3.92,
+          "end": 4.14,
+          "probability": 0.9969402551651001
+        },
+        {
+          "word": " Expert",
+          "start": 4.14,
+          "end": 4.44,
+          "probability": 0.4159351587295532
+        },
+        {
+          "word": " Village.",
+          "start": 4.44,
+          "end": 4.8,
+          "probability": 0.9660981297492981
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 12,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 0.9342105263157895
+  },
+  "text": "This is Rhett Ryger, White Caspian Studios on behalf of Expert Village.",
+  "language_probability": 0.9745292067527771,
+  "vad_intervals": [
+    {
+      "start": 25120,
+      "end": 87872
+    }
+  ],
+  "speech_sec": 3.922,
+  "elapsed_sec": 1.87102,
+  "completed_at": "2026-09-25T14:17:27.504312+00:00"
+}

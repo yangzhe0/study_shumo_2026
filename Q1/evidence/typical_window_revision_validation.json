@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "baseline_manifest_sha256": "7f47461fdd70af7d09acf2e7bf6d0978ff6a3a8cc9874e5ed2f88ec52bb09fd1",
+  "protected_inputs_and_results_checked": 1138,
+  "final_sample_npz_unchanged": 100,
+  "changed_existing_files": [
+    "README.md",
+    "config/delivery_revision.json",
+    "docs/DELIVERY_REVISION.md",
+    "docs/REPRODUCE.md",
+    "paper/README.md",
+    "paper/latex/sections/appendix.tex",
+    "paper/latex/sections/q1.tex",
+    "paper/source/appendix_source.md",
+    "paper/source/paper_source.md",
+    "paper/问题1官方提交版.pdf",
+    "paper/问题1正式章节.pdf",
+    "paper/问题1正文.md",
+    "run.py",
+    "src/build_documents.py"
+  ],
+  "feature_and_asr_bytes_changed": false,
+  "experiment_check": {
+    "status": "passed",
+    "sample_id": "-UuX1xuaiiE$_$3",
+    "windows_checked": 9,
+    "feature_values_checked": 19773,
+    "maximum_absolute_error": {
+      "text": 0.0,
+      "audio": 0.0,
+      "vision": 0.0
+    },
+    "absolute_tolerance": 1e-06,
+    "all_feature_components_checked": true,
+    "masks_and_source_indices_exact": true,
+    "word_mapping_exact": true,
+    "cross_window_duration_conserved": true,
+    "real_missing_window_checked": true,
+    "input_bytes_unchanged": true,
+    "dtype": "float32 means and per-frame normalization; float64 text weighted accumulation then float32 storage",
+    "code_sha256": "51e6107682565da36b3df0d0867d733258257855ea1e7c1e3b5b12e41669164d",
+    "evidence_scope": "construction consistency, not word-boundary accuracy or sentiment performance"
+  },
+  "delivery_revision": "Q1-delivery-20260925-r2",
+  "completed_at_utc": "2026-09-25T14:27:33.156246+00:00",
+  "independent_extracted_package": {
+    "archive_sha256": "5c85ab546b1e25077bc11e3a1ab3552aa1cb19a4c9de7df77b28909e48712de5",
+    "integrity": "passed",
+    "typical_experiment": "passed",
+    "manuscript_regeneration": "three_markdown_files_byte_identical",
+    "xelatex_build": "both_variants_passed",
+    "log": "output/q1_typical_window_20260925/unpacked_validation.log"
+  },
+  "visual_review": {
+    "official_submission_pages": [
+      20,
+      21,
+      30
+    ],
+    "working_draft_physical_pages": [
+      26,
+      27,
+      28,
+      37
+    ],
+    "status": "passed",
+    "overfull_box_or_undefined_reference": false
+  }
+}

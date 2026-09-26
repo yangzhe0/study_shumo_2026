@@ -1,0 +1,699 @@
+{
+  "signature": {
+    "sample_id": "-t217m2on-s$_$7",
+    "audio_sha256": "3a3a4a237159fcaef7c014d39bdd34ca3aa89042e128450f606f2950ca43249b",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_e555ba3593e0",
+  "started_at": "2026-09-25T14:16:11.248572+00:00",
+  "input_samples": 272416,
+  "transformed_samples": 276416,
+  "transformed_pcm_sha256": "3d7646d10e4106aa6b796aeb632d457a6afddd898aba70f445857009f418064f",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " If",
+      "start": 0.0,
+      "end": 0.9,
+      "probability": 0.7851842045783997
+    },
+    {
+      "word": " you",
+      "start": 0.9,
+      "end": 0.98,
+      "probability": 0.998460054397583
+    },
+    {
+      "word": " find",
+      "start": 0.98,
+      "end": 1.26,
+      "probability": 0.9957610964775085
+    },
+    {
+      "word": " that",
+      "start": 1.26,
+      "end": 1.5,
+      "probability": 0.976711630821228
+    },
+    {
+      "word": " your",
+      "start": 1.5,
+      "end": 1.78,
+      "probability": 0.9675539135932922
+    },
+    {
+      "word": " ears",
+      "start": 1.78,
+      "end": 2.1,
+      "probability": 0.9846664667129517
+    },
+    {
+      "word": " consistently",
+      "start": 2.1,
+      "end": 3.8,
+      "probability": 0.5834662914276123
+    },
+    {
+      "word": " do",
+      "start": 3.8,
+      "end": 4.62,
+      "probability": 0.9817749261856079
+    },
+    {
+      "word": " this",
+      "start": 4.62,
+      "end": 4.96,
+      "probability": 0.9958769083023071
+    },
+    {
+      "word": " and",
+      "start": 4.96,
+      "end": 5.1,
+      "probability": 0.7118385434150696
+    },
+    {
+      "word": " you",
+      "start": 5.1,
+      "end": 5.22,
+      "probability": 0.9804266691207886
+    },
+    {
+      "word": " can't",
+      "start": 5.22,
+      "end": 5.66,
+      "probability": 0.9877592921257019
+    },
+    {
+      "word": " pop",
+      "start": 5.66,
+      "end": 5.96,
+      "probability": 0.9874272346496582
+    },
+    {
+      "word": " them",
+      "start": 5.96,
+      "end": 6.24,
+      "probability": 0.9982806444168091
+    },
+    {
+      "word": " often,",
+      "start": 6.24,
+      "end": 6.68,
+      "probability": 0.491906076669693
+    },
+    {
+      "word": " you'll",
+      "start": 7.04,
+      "end": 7.3,
+      "probability": 0.8921546339988708
+    },
+    {
+      "word": " definitely",
+      "start": 7.3,
+      "end": 7.56,
+      "probability": 0.9948824644088745
+    },
+    {
+      "word": " need",
+      "start": 7.56,
+      "end": 7.9,
+      "probability": 0.6296805739402771
+    },
+    {
+      "word": " to",
+      "start": 7.9,
+      "end": 8.26,
+      "probability": 0.9819527268409729
+    },
+    {
+      "word": " see",
+      "start": 8.26,
+      "end": 8.42,
+      "probability": 0.9593837857246399
+    },
+    {
+      "word": " a",
+      "start": 8.42,
+      "end": 8.54,
+      "probability": 0.9954623579978943
+    },
+    {
+      "word": " physician",
+      "start": 8.54,
+      "end": 9.06,
+      "probability": 0.9877147674560547
+    },
+    {
+      "word": " regarding",
+      "start": 9.06,
+      "end": 9.96,
+      "probability": 0.9581666588783264
+    },
+    {
+      "word": " those",
+      "start": 9.96,
+      "end": 10.36,
+      "probability": 0.9953669309616089
+    },
+    {
+      "word": " things.",
+      "start": 10.36,
+      "end": 10.74,
+      "probability": 0.9981916546821594
+    },
+    {
+      "word": " It",
+      "start": 11.06,
+      "end": 11.18,
+      "probability": 0.9851330518722534
+    },
+    {
+      "word": " could",
+      "start": 11.18,
+      "end": 11.38,
+      "probability": 0.9938797950744629
+    },
+    {
+      "word": " be",
+      "start": 11.38,
+      "end": 11.54,
+      "probability": 0.9970307350158691
+    },
+    {
+      "word": " something",
+      "start": 11.54,
+      "end": 11.9,
+      "probability": 0.9697117805480957
+    },
+    {
+      "word": " more",
+      "start": 11.9,
+      "end": 12.18,
+      "probability": 0.9934432506561279
+    },
+    {
+      "word": " of",
+      "start": 12.18,
+      "end": 12.32,
+      "probability": 0.9863104820251465
+    },
+    {
+      "word": " an",
+      "start": 12.32,
+      "end": 12.44,
+      "probability": 0.5632253885269165
+    },
+    {
+      "word": " nasal",
+      "start": 12.44,
+      "end": 12.72,
+      "probability": 0.97730553150177
+    },
+    {
+      "word": " infection",
+      "start": 12.72,
+      "end": 13.24,
+      "probability": 0.9885666966438293
+    },
+    {
+      "word": " or",
+      "start": 13.24,
+      "end": 13.52,
+      "probability": 0.8391007781028748
+    },
+    {
+      "word": " a",
+      "start": 13.52,
+      "end": 13.78,
+      "probability": 0.7478629350662231
+    },
+    {
+      "word": " sinus",
+      "start": 13.78,
+      "end": 14.08,
+      "probability": 0.9921714067459106
+    },
+    {
+      "word": " infection",
+      "start": 14.08,
+      "end": 14.72,
+      "probability": 0.9980472326278687
+    },
+    {
+      "word": " that",
+      "start": 14.72,
+      "end": 15.5,
+      "probability": 0.9263385534286499
+    },
+    {
+      "word": " he",
+      "start": 15.5,
+      "end": 15.74,
+      "probability": 0.9973745346069336
+    },
+    {
+      "word": " would",
+      "start": 15.74,
+      "end": 15.96,
+      "probability": 0.9738112688064575
+    },
+    {
+      "word": " need",
+      "start": 15.96,
+      "end": 16.18,
+      "probability": 0.4499087929725647
+    },
+    {
+      "word": " to",
+      "start": 16.18,
+      "end": 16.3,
+      "probability": 0.9071329832077026
+    },
+    {
+      "word": " deal",
+      "start": 16.3,
+      "end": 16.52,
+      "probability": 0.9978984594345093
+    },
+    {
+      "word": " with.",
+      "start": 16.52,
+      "end": 16.7,
+      "probability": 0.9979343414306641
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 6.68,
+      "text": " If you find that your ears consistently do this and you can't pop them often,",
+      "avg_logprob": -0.22789737413514335,
+      "compression_ratio": 1.493421052631579,
+      "no_speech_prob": 0.020931323990225792,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " If",
+          "start": 0.0,
+          "end": 0.9,
+          "probability": 0.7851842045783997
+        },
+        {
+          "word": " you",
+          "start": 0.9,
+          "end": 0.98,
+          "probability": 0.998460054397583
+        },
+        {
+          "word": " find",
+          "start": 0.98,
+          "end": 1.26,
+          "probability": 0.9957610964775085
+        },
+        {
+          "word": " that",
+          "start": 1.26,
+          "end": 1.5,
+          "probability": 0.976711630821228
+        },
+        {
+          "word": " your",
+          "start": 1.5,
+          "end": 1.78,
+          "probability": 0.9675539135932922
+        },
+        {
+          "word": " ears",
+          "start": 1.78,
+          "end": 2.1,
+          "probability": 0.9846664667129517
+        },
+        {
+          "word": " consistently",
+          "start": 2.1,
+          "end": 3.8,
+          "probability": 0.5834662914276123
+        },
+        {
+          "word": " do",
+          "start": 3.8,
+          "end": 4.62,
+          "probability": 0.9817749261856079
+        },
+        {
+          "word": " this",
+          "start": 4.62,
+          "end": 4.96,
+          "probability": 0.9958769083023071
+        },
+        {
+          "word": " and",
+          "start": 4.96,
+          "end": 5.1,
+          "probability": 0.7118385434150696
+        },
+        {
+          "word": " you",
+          "start": 5.1,
+          "end": 5.22,
+          "probability": 0.9804266691207886
+        },
+        {
+          "word": " can't",
+          "start": 5.22,
+          "end": 5.66,
+          "probability": 0.9877592921257019
+        },
+        {
+          "word": " pop",
+          "start": 5.66,
+          "end": 5.96,
+          "probability": 0.9874272346496582
+        },
+        {
+          "word": " them",
+          "start": 5.96,
+          "end": 6.24,
+          "probability": 0.9982806444168091
+        },
+        {
+          "word": " often,",
+          "start": 6.24,
+          "end": 6.68,
+          "probability": 0.491906076669693
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7.04,
+      "end": 11.54,
+      "text": " you'll definitely need to see a physician regarding those things. It could be",
+      "avg_logprob": -0.22789737413514335,
+      "compression_ratio": 1.493421052631579,
+      "no_speech_prob": 0.020931323990225792,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " you'll",
+          "start": 7.04,
+          "end": 7.3,
+          "probability": 0.8921546339988708
+        },
+        {
+          "word": " definitely",
+          "start": 7.3,
+          "end": 7.56,
+          "probability": 0.9948824644088745
+        },
+        {
+          "word": " need",
+          "start": 7.56,
+          "end": 7.9,
+          "probability": 0.6296805739402771
+        },
+        {
+          "word": " to",
+          "start": 7.9,
+          "end": 8.26,
+          "probability": 0.9819527268409729
+        },
+        {
+          "word": " see",
+          "start": 8.26,
+          "end": 8.42,
+          "probability": 0.9593837857246399
+        },
+        {
+          "word": " a",
+          "start": 8.42,
+          "end": 8.54,
+          "probability": 0.9954623579978943
+        },
+        {
+          "word": " physician",
+          "start": 8.54,
+          "end": 9.06,
+          "probability": 0.9877147674560547
+        },
+        {
+          "word": " regarding",
+          "start": 9.06,
+          "end": 9.96,
+          "probability": 0.9581666588783264
+        },
+        {
+          "word": " those",
+          "start": 9.96,
+          "end": 10.36,
+          "probability": 0.9953669309616089
+        },
+        {
+          "word": " things.",
+          "start": 10.36,
+          "end": 10.74,
+          "probability": 0.9981916546821594
+        },
+        {
+          "word": " It",
+          "start": 11.06,
+          "end": 11.18,
+          "probability": 0.9851330518722534
+        },
+        {
+          "word": " could",
+          "start": 11.18,
+          "end": 11.38,
+          "probability": 0.9938797950744629
+        },
+        {
+          "word": " be",
+          "start": 11.38,
+          "end": 11.54,
+          "probability": 0.9970307350158691
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 11.54,
+      "end": 15.96,
+      "text": " something more of an nasal infection or a sinus infection that he would",
+      "avg_logprob": -0.22789737413514335,
+      "compression_ratio": 1.493421052631579,
+      "no_speech_prob": 0.020931323990225792,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " something",
+          "start": 11.54,
+          "end": 11.9,
+          "probability": 0.9697117805480957
+        },
+        {
+          "word": " more",
+          "start": 11.9,
+          "end": 12.18,
+          "probability": 0.9934432506561279
+        },
+        {
+          "word": " of",
+          "start": 12.18,
+          "end": 12.32,
+          "probability": 0.9863104820251465
+        },
+        {
+          "word": " an",
+          "start": 12.32,
+          "end": 12.44,
+          "probability": 0.5632253885269165
+        },
+        {
+          "word": " nasal",
+          "start": 12.44,
+          "end": 12.72,
+          "probability": 0.97730553150177
+        },
+        {
+          "word": " infection",
+          "start": 12.72,
+          "end": 13.24,
+          "probability": 0.9885666966438293
+        },
+        {
+          "word": " or",
+          "start": 13.24,
+          "end": 13.52,
+          "probability": 0.8391007781028748
+        },
+        {
+          "word": " a",
+          "start": 13.52,
+          "end": 13.78,
+          "probability": 0.7478629350662231
+        },
+        {
+          "word": " sinus",
+          "start": 13.78,
+          "end": 14.08,
+          "probability": 0.9921714067459106
+        },
+        {
+          "word": " infection",
+          "start": 14.08,
+          "end": 14.72,
+          "probability": 0.9980472326278687
+        },
+        {
+          "word": " that",
+          "start": 14.72,
+          "end": 15.5,
+          "probability": 0.9263385534286499
+        },
+        {
+          "word": " he",
+          "start": 15.5,
+          "end": 15.74,
+          "probability": 0.9973745346069336
+        },
+        {
+          "word": " would",
+          "start": 15.74,
+          "end": 15.96,
+          "probability": 0.9738112688064575
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 15.96,
+      "end": 16.7,
+      "text": " need to deal with.",
+      "avg_logprob": -0.7277283445000648,
+      "compression_ratio": 0.6923076923076923,
+      "no_speech_prob": 0.2050005942583084,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " need",
+          "start": 15.96,
+          "end": 16.18,
+          "probability": 0.4499087929725647
+        },
+        {
+          "word": " to",
+          "start": 16.18,
+          "end": 16.3,
+          "probability": 0.9071329832077026
+        },
+        {
+          "word": " deal",
+          "start": 16.3,
+          "end": 16.52,
+          "probability": 0.9978984594345093
+        },
+        {
+          "word": " with.",
+          "start": 16.52,
+          "end": 16.7,
+          "probability": 0.9979343414306641
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 45,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.493421052631579
+  },
+  "text": "If you find that your ears consistently do this and you can't pop them often, you'll definitely need to see a physician regarding those things. It could be something more of an nasal infection or a sinus infection that he would need to deal with.",
+  "language_probability": 0.9969346523284912,
+  "vad_intervals": [
+    {
+      "start": 13344,
+      "end": 41440
+    },
+    {
+      "start": 47648,
+      "end": 148960
+    },
+    {
+      "start": 155168,
+      "end": 241632
+    },
+    {
+      "start": 246304,
+      "end": 269280
+    }
+  ],
+  "speech_sec": 14.928,
+  "elapsed_sec": 3.28838,
+  "completed_at": "2026-09-25T14:16:14.536555+00:00"
+}

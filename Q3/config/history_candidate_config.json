@@ -1,0 +1,20 @@
+{
+  "data": "/home/yz/数学建模比赛/题目/E题数据/附件2-数据集特征文件/aligned_50.pkl",
+  "output": "outputs",
+  "seeds": [42, 2026, 3407],
+  "models": ["M1", "M2", "M3"],
+  "batch_size": 32,
+  "epochs": 50,
+  "patience": 8,
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "lambda_reg": 1.0,
+  "gradient_clip": 1.0,
+  "projection_dim": 128,
+  "gru_hidden_per_direction": 64,
+  "dropout": 0.2,
+  "router_hidden": 64,
+  "m2_shared_bottleneck": 48,
+  "m3_expert_bottleneck": 16,
+  "threads": 4
+}

@@ -1,0 +1,271 @@
+{
+  "signature": {
+    "sample_id": "-s9qJ7ATP7w$_$1",
+    "audio_sha256": "4df5192baaf778031e6220053c7834c63b75c9fd676322b488b2cfac7bbf27c7",
+    "shift_sec": 0.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_8ae9d60691c2",
+  "started_at": "2026-09-25T14:19:20.468239+00:00",
+  "input_samples": 74301,
+  "transformed_samples": 74301,
+  "transformed_pcm_sha256": "1a7f1853c3172e4638f8d23ed59053ae3bf3e07de445f29192bfa8dd71bad4cc",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " The",
+      "start": 0.0,
+      "end": 0.62,
+      "probability": 0.5007491111755371
+    },
+    {
+      "word": " hardest",
+      "start": 0.62,
+      "end": 1.64,
+      "probability": 0.9506744742393494
+    },
+    {
+      "word": " thing",
+      "start": 1.64,
+      "end": 1.86,
+      "probability": 0.9970200657844543
+    },
+    {
+      "word": " in",
+      "start": 1.86,
+      "end": 2.0,
+      "probability": 0.8209661841392517
+    },
+    {
+      "word": " life",
+      "start": 2.0,
+      "end": 2.1,
+      "probability": 0.9964908957481384
+    },
+    {
+      "word": " to",
+      "start": 2.1,
+      "end": 2.28,
+      "probability": 0.9877079725265503
+    },
+    {
+      "word": " learn",
+      "start": 2.28,
+      "end": 2.5,
+      "probability": 0.9964146614074707
+    },
+    {
+      "word": " is",
+      "start": 2.5,
+      "end": 3.16,
+      "probability": 0.959881067276001
+    },
+    {
+      "word": " to",
+      "start": 3.16,
+      "end": 3.32,
+      "probability": 0.9977026581764221
+    },
+    {
+      "word": " lose.",
+      "start": 3.32,
+      "end": 3.54,
+      "probability": 0.9831897020339966
+    },
+    {
+      "word": " Winning's",
+      "start": 3.82,
+      "end": 4.14,
+      "probability": 0.7527590493361155
+    },
+    {
+      "word": " easy!",
+      "start": 4.14,
+      "end": 4.38,
+      "probability": 0.9881371855735779
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 3.54,
+      "text": " The hardest thing in life to learn is to lose.",
+      "avg_logprob": -0.4264076834633237,
+      "compression_ratio": 0.9538461538461539,
+      "no_speech_prob": 0.034789230674505234,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " The",
+          "start": 0.0,
+          "end": 0.62,
+          "probability": 0.5007491111755371
+        },
+        {
+          "word": " hardest",
+          "start": 0.62,
+          "end": 1.64,
+          "probability": 0.9506744742393494
+        },
+        {
+          "word": " thing",
+          "start": 1.64,
+          "end": 1.86,
+          "probability": 0.9970200657844543
+        },
+        {
+          "word": " in",
+          "start": 1.86,
+          "end": 2.0,
+          "probability": 0.8209661841392517
+        },
+        {
+          "word": " life",
+          "start": 2.0,
+          "end": 2.1,
+          "probability": 0.9964908957481384
+        },
+        {
+          "word": " to",
+          "start": 2.1,
+          "end": 2.28,
+          "probability": 0.9877079725265503
+        },
+        {
+          "word": " learn",
+          "start": 2.28,
+          "end": 2.5,
+          "probability": 0.9964146614074707
+        },
+        {
+          "word": " is",
+          "start": 2.5,
+          "end": 3.16,
+          "probability": 0.959881067276001
+        },
+        {
+          "word": " to",
+          "start": 3.16,
+          "end": 3.32,
+          "probability": 0.9977026581764221
+        },
+        {
+          "word": " lose.",
+          "start": 3.32,
+          "end": 3.54,
+          "probability": 0.9831897020339966
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3.82,
+      "end": 4.38,
+      "text": " Winning's easy!",
+      "avg_logprob": -0.4264076834633237,
+      "compression_ratio": 0.9538461538461539,
+      "no_speech_prob": 0.034789230674505234,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Winning's",
+          "start": 3.82,
+          "end": 4.14,
+          "probability": 0.7527590493361155
+        },
+        {
+          "word": " easy!",
+          "start": 4.14,
+          "end": 4.38,
+          "probability": 0.9881371855735779
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 12,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 0.9538461538461539
+  },
+  "text": "The hardest thing in life to learn is to lose. Winning's easy!",
+  "language_probability": 0.9893820285797119,
+  "vad_intervals": [
+    {
+      "start": 8224,
+      "end": 44512
+    },
+    {
+      "start": 49184,
+      "end": 74301
+    }
+  ],
+  "speech_sec": 3.8378125,
+  "elapsed_sec": 2.14742,
+  "completed_at": "2026-09-25T14:19:22.615095+00:00"
+}

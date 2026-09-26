@@ -1,0 +1,435 @@
+{
+  "signature": {
+    "sample_id": "-wny0OAz3g8$_$1",
+    "audio_sha256": "c39533ae4a8a1f80c5f8ed757c76c51260a8078afbb7109a6aa7d4fd4e9431e8",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_b4e6d85d7fc3",
+  "started_at": "2026-09-25T14:16:50.078906+00:00",
+  "input_samples": 108416,
+  "transformed_samples": 112416,
+  "transformed_pcm_sha256": "31fd53965ec97e3f8e22f16f8c6e48a439df3c40a2c021e0ef033341f5d8703d",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " to",
+      "start": 0.0,
+      "end": 0.4,
+      "probability": 0.5987874269485474
+    },
+    {
+      "word": " join.",
+      "start": 0.4,
+      "end": 0.64,
+      "probability": 0.988149106502533
+    },
+    {
+      "word": " And",
+      "start": 0.8,
+      "end": 0.86,
+      "probability": 0.9497671127319336
+    },
+    {
+      "word": " because",
+      "start": 0.86,
+      "end": 1.1,
+      "probability": 0.9449809193611145
+    },
+    {
+      "word": " they",
+      "start": 1.1,
+      "end": 1.3,
+      "probability": 0.9976508021354675
+    },
+    {
+      "word": " couldn't",
+      "start": 1.3,
+      "end": 1.56,
+      "probability": 0.981094628572464
+    },
+    {
+      "word": " join",
+      "start": 1.56,
+      "end": 1.74,
+      "probability": 0.9963144659996033
+    },
+    {
+      "word": " unions,",
+      "start": 1.74,
+      "end": 2.14,
+      "probability": 0.977206826210022
+    },
+    {
+      "word": " many",
+      "start": 2.42,
+      "end": 2.54,
+      "probability": 0.9889786839485168
+    },
+    {
+      "word": " black",
+      "start": 2.54,
+      "end": 2.74,
+      "probability": 0.7628673911094666
+    },
+    {
+      "word": " workers",
+      "start": 2.74,
+      "end": 3.06,
+      "probability": 0.9629084467887878
+    },
+    {
+      "word": " couldn't",
+      "start": 3.06,
+      "end": 3.46,
+      "probability": 0.9950197041034698
+    },
+    {
+      "word": " get",
+      "start": 3.46,
+      "end": 3.56,
+      "probability": 0.9923413991928101
+    },
+    {
+      "word": " manufacturing",
+      "start": 3.56,
+      "end": 4.14,
+      "probability": 0.9889923334121704
+    },
+    {
+      "word": " or",
+      "start": 4.14,
+      "end": 4.34,
+      "probability": 0.9877201914787292
+    },
+    {
+      "word": " trade",
+      "start": 4.34,
+      "end": 4.56,
+      "probability": 0.9545117616653442
+    },
+    {
+      "word": " work",
+      "start": 4.56,
+      "end": 4.78,
+      "probability": 0.8357681035995483
+    },
+    {
+      "word": " which",
+      "start": 4.78,
+      "end": 5.0,
+      "probability": 0.5055874586105347
+    },
+    {
+      "word": " paid",
+      "start": 5.0,
+      "end": 5.24,
+      "probability": 0.9740864038467407
+    },
+    {
+      "word": " much",
+      "start": 5.24,
+      "end": 5.5,
+      "probability": 0.9949658513069153
+    },
+    {
+      "word": " better",
+      "start": 5.5,
+      "end": 5.78,
+      "probability": 0.9977578520774841
+    },
+    {
+      "word": " than",
+      "start": 5.78,
+      "end": 5.96,
+      "probability": 0.9827805757522583
+    },
+    {
+      "word": " service",
+      "start": 5.96,
+      "end": 6.22,
+      "probability": 0.9771819710731506
+    },
+    {
+      "word": " work",
+      "start": 6.22,
+      "end": 6.44,
+      "probability": 0.9849136471748352
+    },
+    {
+      "word": " and",
+      "start": 6.44,
+      "end": 6.6,
+      "probability": 0.08322515338659286
+    },
+    {
+      "word": " because...",
+      "start": 6.6,
+      "end": 7.0,
+      "probability": 0.6913073807954788
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.14,
+      "text": " to join. And because they couldn't join unions, many black workers couldn't get manufacturing",
+      "avg_logprob": -0.2791829655567805,
+      "compression_ratio": 1.3697478991596639,
+      "no_speech_prob": 0.11031533777713776,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " to",
+          "start": 0.0,
+          "end": 0.4,
+          "probability": 0.5987874269485474
+        },
+        {
+          "word": " join.",
+          "start": 0.4,
+          "end": 0.64,
+          "probability": 0.988149106502533
+        },
+        {
+          "word": " And",
+          "start": 0.8,
+          "end": 0.86,
+          "probability": 0.9497671127319336
+        },
+        {
+          "word": " because",
+          "start": 0.86,
+          "end": 1.1,
+          "probability": 0.9449809193611145
+        },
+        {
+          "word": " they",
+          "start": 1.1,
+          "end": 1.3,
+          "probability": 0.9976508021354675
+        },
+        {
+          "word": " couldn't",
+          "start": 1.3,
+          "end": 1.56,
+          "probability": 0.981094628572464
+        },
+        {
+          "word": " join",
+          "start": 1.56,
+          "end": 1.74,
+          "probability": 0.9963144659996033
+        },
+        {
+          "word": " unions,",
+          "start": 1.74,
+          "end": 2.14,
+          "probability": 0.977206826210022
+        },
+        {
+          "word": " many",
+          "start": 2.42,
+          "end": 2.54,
+          "probability": 0.9889786839485168
+        },
+        {
+          "word": " black",
+          "start": 2.54,
+          "end": 2.74,
+          "probability": 0.7628673911094666
+        },
+        {
+          "word": " workers",
+          "start": 2.74,
+          "end": 3.06,
+          "probability": 0.9629084467887878
+        },
+        {
+          "word": " couldn't",
+          "start": 3.06,
+          "end": 3.46,
+          "probability": 0.9950197041034698
+        },
+        {
+          "word": " get",
+          "start": 3.46,
+          "end": 3.56,
+          "probability": 0.9923413991928101
+        },
+        {
+          "word": " manufacturing",
+          "start": 3.56,
+          "end": 4.14,
+          "probability": 0.9889923334121704
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.14,
+      "end": 7.0,
+      "text": " or trade work which paid much better than service work and because...",
+      "avg_logprob": -0.2791829655567805,
+      "compression_ratio": 1.3697478991596639,
+      "no_speech_prob": 0.11031533777713776,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " or",
+          "start": 4.14,
+          "end": 4.34,
+          "probability": 0.9877201914787292
+        },
+        {
+          "word": " trade",
+          "start": 4.34,
+          "end": 4.56,
+          "probability": 0.9545117616653442
+        },
+        {
+          "word": " work",
+          "start": 4.56,
+          "end": 4.78,
+          "probability": 0.8357681035995483
+        },
+        {
+          "word": " which",
+          "start": 4.78,
+          "end": 5.0,
+          "probability": 0.5055874586105347
+        },
+        {
+          "word": " paid",
+          "start": 5.0,
+          "end": 5.24,
+          "probability": 0.9740864038467407
+        },
+        {
+          "word": " much",
+          "start": 5.24,
+          "end": 5.5,
+          "probability": 0.9949658513069153
+        },
+        {
+          "word": " better",
+          "start": 5.5,
+          "end": 5.78,
+          "probability": 0.9977578520774841
+        },
+        {
+          "word": " than",
+          "start": 5.78,
+          "end": 5.96,
+          "probability": 0.9827805757522583
+        },
+        {
+          "word": " service",
+          "start": 5.96,
+          "end": 6.22,
+          "probability": 0.9771819710731506
+        },
+        {
+          "word": " work",
+          "start": 6.22,
+          "end": 6.44,
+          "probability": 0.9849136471748352
+        },
+        {
+          "word": " and",
+          "start": 6.44,
+          "end": 6.6,
+          "probability": 0.08322515338659286
+        },
+        {
+          "word": " because...",
+          "start": 6.6,
+          "end": 7.0,
+          "probability": 0.6913073807954788
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 26,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.3697478991596639
+  },
+  "text": "to join. And because they couldn't join unions, many black workers couldn't get manufacturing or trade work which paid much better than service work and because...",
+  "language_probability": 0.9949920773506165,
+  "vad_intervals": [
+    {
+      "start": 5152,
+      "end": 112416
+    }
+  ],
+  "speech_sec": 6.704,
+  "elapsed_sec": 2.10326,
+  "completed_at": "2026-09-25T14:16:52.181665+00:00"
+}

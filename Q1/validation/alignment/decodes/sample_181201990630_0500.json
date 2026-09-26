@@ -1,0 +1,223 @@
+{
+  "signature": {
+    "sample_id": "-UuX1xuaiiE$_$3",
+    "audio_sha256": "04ed369d22bc7240b9b6c579fafd6450ab6a8551e5100efe96e55b628f22674f",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_181201990630",
+  "started_at": "2026-09-25T14:13:58.346655+00:00",
+  "input_samples": 64608,
+  "transformed_samples": 72608,
+  "transformed_pcm_sha256": "b38a723e002102aa0c80458e27d0aa15a5e15460a1c60a15f72924b0ad8e8b8d",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " My",
+      "start": 0.0,
+      "end": 1.12,
+      "probability": 0.1802813559770584
+    },
+    {
+      "word": " goal",
+      "start": 1.12,
+      "end": 1.34,
+      "probability": 0.9795312881469727
+    },
+    {
+      "word": " is",
+      "start": 1.34,
+      "end": 1.78,
+      "probability": 0.9848524928092957
+    },
+    {
+      "word": " to",
+      "start": 1.78,
+      "end": 2.08,
+      "probability": 0.9895737767219543
+    },
+    {
+      "word": " become",
+      "start": 2.08,
+      "end": 2.44,
+      "probability": 0.9962730407714844
+    },
+    {
+      "word": " a",
+      "start": 2.44,
+      "end": 3.14,
+      "probability": 0.9697703719139099
+    },
+    {
+      "word": " human",
+      "start": 3.14,
+      "end": 3.34,
+      "probability": 0.964368999004364
+    },
+    {
+      "word": " rights",
+      "start": 3.34,
+      "end": 3.62,
+      "probability": 0.9725023508071899
+    },
+    {
+      "word": " lawyer.",
+      "start": 3.62,
+      "end": 3.96,
+      "probability": 0.9969249367713928
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 3.96,
+      "text": " My goal is to become a human rights lawyer.",
+      "avg_logprob": -0.35844810192401594,
+      "compression_ratio": 0.8431372549019608,
+      "no_speech_prob": 0.17081202566623688,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " My",
+          "start": 0.0,
+          "end": 1.12,
+          "probability": 0.1802813559770584
+        },
+        {
+          "word": " goal",
+          "start": 1.12,
+          "end": 1.34,
+          "probability": 0.9795312881469727
+        },
+        {
+          "word": " is",
+          "start": 1.34,
+          "end": 1.78,
+          "probability": 0.9848524928092957
+        },
+        {
+          "word": " to",
+          "start": 1.78,
+          "end": 2.08,
+          "probability": 0.9895737767219543
+        },
+        {
+          "word": " become",
+          "start": 2.08,
+          "end": 2.44,
+          "probability": 0.9962730407714844
+        },
+        {
+          "word": " a",
+          "start": 2.44,
+          "end": 3.14,
+          "probability": 0.9697703719139099
+        },
+        {
+          "word": " human",
+          "start": 3.14,
+          "end": 3.34,
+          "probability": 0.964368999004364
+        },
+        {
+          "word": " rights",
+          "start": 3.34,
+          "end": 3.62,
+          "probability": 0.9725023508071899
+        },
+        {
+          "word": " lawyer.",
+          "start": 3.62,
+          "end": 3.96,
+          "probability": 0.9969249367713928
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 9,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 0.8431372549019608
+  },
+  "text": "My goal is to become a human rights lawyer.",
+  "language_probability": 0.9570960402488708,
+  "vad_intervals": [
+    {
+      "start": 10272,
+      "end": 44512
+    },
+    {
+      "start": 48672,
+      "end": 72608
+    }
+  ],
+  "speech_sec": 3.636,
+  "elapsed_sec": 1.46149,
+  "completed_at": "2026-09-25T14:13:59.807888+00:00"
+}

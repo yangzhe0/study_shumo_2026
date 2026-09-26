@@ -1,0 +1,52 @@
+{
+  "问题1官方提交版.pdf": {
+    "pages": 31,
+    "sha256": "ca94c8cbd2e57664834190891bec47d9fd7e1c2e083fbe02bd97a205440056a3",
+    "relevant_pages": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      31
+    ],
+    "no_replacement_characters": true,
+    "no_unresolved_placeholders": true,
+    "author": null,
+    "visually_inspected_pages": [
+      24,
+      25,
+      26,
+      27,
+      31
+    ]
+  },
+  "问题1正式章节.pdf": {
+    "pages": 39,
+    "sha256": "2b378a302847d3b3cdda2e7418a3996c89b0eca0bfc0e2b61d0c5151fb199ad6",
+    "relevant_pages": [
+      4,
+      30,
+      31,
+      32,
+      33,
+      34,
+      39
+    ],
+    "no_replacement_characters": true,
+    "no_unresolved_placeholders": true,
+    "author": null,
+    "visually_inspected_pages": [
+      4,
+      31
+    ]
+  },
+  "validation": {
+    "status": "passed",
+    "latex_overfull_boxes": 0,
+    "missing_glyphs": 0,
+    "undefined_references": 0,
+    "short_shift_table_kept_on_one_page": true,
+    "scope": "All-page text/log checks; rendered new figures/tables and appendix, plus working-paper table and directory."
+  }
+}

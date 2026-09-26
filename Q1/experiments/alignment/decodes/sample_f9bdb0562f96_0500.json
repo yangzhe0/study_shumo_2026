@@ -1,0 +1,267 @@
+{
+  "signature": {
+    "sample_id": "-s9qJ7ATP7w$_$4",
+    "audio_sha256": "021ffe1eb21f8bad914cd6b122c469ef8f29978e49651a5f32c16d2ab93a3c25",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_f9bdb0562f96",
+  "started_at": "2026-09-25T14:19:33.813874+00:00",
+  "input_samples": 67950,
+  "transformed_samples": 75950,
+  "transformed_pcm_sha256": "ca2740892219ad29e81b324a598c06392797f8731e5c84a4fa0ec7294bdb42d8",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " Keep",
+      "start": 0.0,
+      "end": 0.62,
+      "probability": 0.553548276424408
+    },
+    {
+      "word": " going",
+      "start": 0.62,
+      "end": 0.88,
+      "probability": 0.9874645471572876
+    },
+    {
+      "word": " I",
+      "start": 0.88,
+      "end": 1.16,
+      "probability": 0.15384574234485626
+    },
+    {
+      "word": " have",
+      "start": 1.16,
+      "end": 1.32,
+      "probability": 0.989098310470581
+    },
+    {
+      "word": " lost",
+      "start": 1.32,
+      "end": 1.6,
+      "probability": 0.9956617951393127
+    },
+    {
+      "word": " that",
+      "start": 1.6,
+      "end": 1.88,
+      "probability": 0.6644473671913147
+    },
+    {
+      "word": " everything",
+      "start": 1.88,
+      "end": 2.46,
+      "probability": 0.9867700338363647
+    },
+    {
+      "word": " you",
+      "start": 2.46,
+      "end": 2.74,
+      "probability": 0.985395610332489
+    },
+    {
+      "word": " can",
+      "start": 2.74,
+      "end": 2.88,
+      "probability": 0.9966907501220703
+    },
+    {
+      "word": " imagine",
+      "start": 2.88,
+      "end": 3.26,
+      "probability": 0.9952793121337891
+    },
+    {
+      "word": " seriously",
+      "start": 3.26,
+      "end": 3.78,
+      "probability": 0.6442644596099854
+    },
+    {
+      "word": " we",
+      "start": 3.78,
+      "end": 4.16,
+      "probability": 0.7130473852157593
+    },
+    {
+      "word": " have",
+      "start": 4.16,
+      "end": 4.46,
+      "probability": 0.9954203963279724
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.46,
+      "text": " Keep going I have lost that everything you can imagine seriously we have",
+      "avg_logprob": -0.31902498565614223,
+      "compression_ratio": 1.0434782608695652,
+      "no_speech_prob": 0.2366868257522583,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Keep",
+          "start": 0.0,
+          "end": 0.62,
+          "probability": 0.553548276424408
+        },
+        {
+          "word": " going",
+          "start": 0.62,
+          "end": 0.88,
+          "probability": 0.9874645471572876
+        },
+        {
+          "word": " I",
+          "start": 0.88,
+          "end": 1.16,
+          "probability": 0.15384574234485626
+        },
+        {
+          "word": " have",
+          "start": 1.16,
+          "end": 1.32,
+          "probability": 0.989098310470581
+        },
+        {
+          "word": " lost",
+          "start": 1.32,
+          "end": 1.6,
+          "probability": 0.9956617951393127
+        },
+        {
+          "word": " that",
+          "start": 1.6,
+          "end": 1.88,
+          "probability": 0.6644473671913147
+        },
+        {
+          "word": " everything",
+          "start": 1.88,
+          "end": 2.46,
+          "probability": 0.9867700338363647
+        },
+        {
+          "word": " you",
+          "start": 2.46,
+          "end": 2.74,
+          "probability": 0.985395610332489
+        },
+        {
+          "word": " can",
+          "start": 2.74,
+          "end": 2.88,
+          "probability": 0.9966907501220703
+        },
+        {
+          "word": " imagine",
+          "start": 2.88,
+          "end": 3.26,
+          "probability": 0.9952793121337891
+        },
+        {
+          "word": " seriously",
+          "start": 3.26,
+          "end": 3.78,
+          "probability": 0.6442644596099854
+        },
+        {
+          "word": " we",
+          "start": 3.78,
+          "end": 4.16,
+          "probability": 0.7130473852157593
+        },
+        {
+          "word": " have",
+          "start": 4.16,
+          "end": 4.46,
+          "probability": 0.9954203963279724
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 13,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.0434782608695652
+  },
+  "text": "Keep going I have lost that everything you can imagine seriously we have",
+  "language_probability": 0.975038468837738,
+  "vad_intervals": [
+    {
+      "start": 8736,
+      "end": 75950
+    }
+  ],
+  "speech_sec": 4.200875,
+  "elapsed_sec": 1.88881,
+  "completed_at": "2026-09-25T14:19:35.702450+00:00"
+}

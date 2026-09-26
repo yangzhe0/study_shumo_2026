@@ -1,0 +1,34 @@
+{
+  "run_comparison.py": {
+    "original_path": "/home/yz/数学建模比赛/Q3/run_comparison.py",
+    "sha256": "170192759ace604368a41d1bb8edda563173113dceae024ab5cd0a39a2315056"
+  },
+  "infer_attachment4_final.py": {
+    "original_path": "/home/yz/数学建模比赛/Q3/infer_attachment4_final.py",
+    "sha256": "485833e099d4f11a2e9670cdbcdd8190113c22f5f03f7a7816001689204185ef"
+  },
+  "map_attachment4_final.py": {
+    "original_path": "/home/yz/数学建模比赛/Q3/map_attachment4_final.py",
+    "sha256": "7ef9cff2c5bd880533766ad1fd92ce1797ff3e6f04fc5a4222cb1e975945defc"
+  },
+  "why_pipeline.py": {
+    "original_path": "/home/yz/数学建模比赛/why/pipeline.py",
+    "sha256": "9dd9c82d782d8a03c8ed50c97a0e533fb98f54aac83e07b5bc3e6c5901af9f66"
+  },
+  "why_alignment.py": {
+    "original_path": "/home/yz/数学建模比赛/why/alignment.py",
+    "sha256": "22de4e12619135010b18755cb8bad292209d9ddc53817a0d8e73be196481e129"
+  },
+  "why_GUIDE.md": {
+    "original_path": "/home/yz/数学建模比赛/why/GUIDE.md",
+    "sha256": "8fb05b7d14b836f0af4e092f7f5e95cd7fcd323f8dfa4a37e631b735825a656b"
+  },
+  "mmsa_single.py": {
+    "original_path": "/home/yz/数学建模比赛/Q1/q1_final/reproduction/qyq/tools/MMSA-FET/src/MSA_FET/single.py",
+    "sha256": "098dd08b84d20b33437523300116b5a217205ae3d628a22e2a78b89930f82eb3"
+  },
+  "mmsa_bert.py": {
+    "original_path": "/home/yz/数学建模比赛/Q1/q1_final/reproduction/qyq/tools/MMSA-FET/src/MSA_FET/extractors/text/bert.py",
+    "sha256": "1d11fe79cf301c098948fe8cc3243e4f29a32bee090dcb363d3021399af95ae5"
+  }
+}

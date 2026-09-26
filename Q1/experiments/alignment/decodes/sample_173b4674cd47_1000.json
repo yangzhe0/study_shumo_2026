@@ -1,0 +1,283 @@
+{
+  "signature": {
+    "sample_id": "-tPCytz4rww$_$16",
+    "audio_sha256": "7dfdfa63fdacca02f94f608751bd173ddc2b7f8707120dfb5e23aa434060413b",
+    "shift_sec": 1.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_173b4674cd47",
+  "started_at": "2026-09-25T14:16:35.086068+00:00",
+  "input_samples": 114224,
+  "transformed_samples": 130224,
+  "transformed_pcm_sha256": "2394d1d2b38cb69981cb0845d029ab9273e1e69fb7d9b8716fee8dcc1e8a9a11",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " So",
+      "start": 0.9999999999999996,
+      "end": 1.7,
+      "probability": 0.6345208287239075
+    },
+    {
+      "word": " make",
+      "start": 1.7,
+      "end": 2.04,
+      "probability": 0.7359066009521484
+    },
+    {
+      "word": " sure",
+      "start": 2.04,
+      "end": 2.3,
+      "probability": 0.9986074566841125
+    },
+    {
+      "word": " to",
+      "start": 2.3,
+      "end": 2.66,
+      "probability": 0.9862297773361206
+    },
+    {
+      "word": " do",
+      "start": 2.66,
+      "end": 5.44,
+      "probability": 0.24305236339569092
+    },
+    {
+      "word": " a",
+      "start": 5.44,
+      "end": 5.7,
+      "probability": 0.9736321568489075
+    },
+    {
+      "word": " thorough",
+      "start": 5.7,
+      "end": 5.98,
+      "probability": 0.9952232241630554
+    },
+    {
+      "word": " cleaning",
+      "start": 5.98,
+      "end": 6.44,
+      "probability": 0.9940741658210754
+    },
+    {
+      "word": " of",
+      "start": 6.44,
+      "end": 6.86,
+      "probability": 0.986855149269104
+    },
+    {
+      "word": " the",
+      "start": 6.86,
+      "end": 7.06,
+      "probability": 0.9922479391098022
+    },
+    {
+      "word": " property",
+      "start": 7.06,
+      "end": 7.42,
+      "probability": 0.9925209283828735
+    },
+    {
+      "word": " if",
+      "start": 7.42,
+      "end": 7.92,
+      "probability": 0.2493264079093933
+    },
+    {
+      "word": " you",
+      "start": 7.92,
+      "end": 8.0,
+      "probability": 0.9886634945869446
+    },
+    {
+      "word": " need",
+      "start": 8.0,
+      "end": 8.1,
+      "probability": 0.969707190990448
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.9999999999999996,
+      "end": 8.1,
+      "text": " So make sure to do a thorough cleaning of the property if you need",
+      "avg_logprob": -0.3543697805965648,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.07956725358963013,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " So",
+          "start": 0.9999999999999996,
+          "end": 1.7,
+          "probability": 0.6345208287239075
+        },
+        {
+          "word": " make",
+          "start": 1.7,
+          "end": 2.04,
+          "probability": 0.7359066009521484
+        },
+        {
+          "word": " sure",
+          "start": 2.04,
+          "end": 2.3,
+          "probability": 0.9986074566841125
+        },
+        {
+          "word": " to",
+          "start": 2.3,
+          "end": 2.66,
+          "probability": 0.9862297773361206
+        },
+        {
+          "word": " do",
+          "start": 2.66,
+          "end": 5.44,
+          "probability": 0.24305236339569092
+        },
+        {
+          "word": " a",
+          "start": 5.44,
+          "end": 5.7,
+          "probability": 0.9736321568489075
+        },
+        {
+          "word": " thorough",
+          "start": 5.7,
+          "end": 5.98,
+          "probability": 0.9952232241630554
+        },
+        {
+          "word": " cleaning",
+          "start": 5.98,
+          "end": 6.44,
+          "probability": 0.9940741658210754
+        },
+        {
+          "word": " of",
+          "start": 6.44,
+          "end": 6.86,
+          "probability": 0.986855149269104
+        },
+        {
+          "word": " the",
+          "start": 6.86,
+          "end": 7.06,
+          "probability": 0.9922479391098022
+        },
+        {
+          "word": " property",
+          "start": 7.06,
+          "end": 7.42,
+          "probability": 0.9925209283828735
+        },
+        {
+          "word": " if",
+          "start": 7.42,
+          "end": 7.92,
+          "probability": 0.2493264079093933
+        },
+        {
+          "word": " you",
+          "start": 7.92,
+          "end": 8.0,
+          "probability": 0.9886634945869446
+        },
+        {
+          "word": " need",
+          "start": 8.0,
+          "end": 8.1,
+          "probability": 0.969707190990448
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 14,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.0
+  },
+  "text": "So make sure to do a thorough cleaning of the property if you need",
+  "language_probability": 0.9982069730758667,
+  "vad_intervals": [
+    {
+      "start": 15392,
+      "end": 71648
+    },
+    {
+      "start": 76832,
+      "end": 130224
+    }
+  ],
+  "speech_sec": 6.853,
+  "elapsed_sec": 1.86998,
+  "completed_at": "2026-09-25T14:16:36.955252+00:00"
+}

@@ -1,0 +1,363 @@
+{
+  "signature": {
+    "sample_id": "-wny0OAz3g8$_$9",
+    "audio_sha256": "de9766239e6988d20ecf4484434b17fec00ef620da1a820bc4f351af731b4832",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_4f275272762c",
+  "started_at": "2026-09-25T14:17:20.076014+00:00",
+  "input_samples": 96688,
+  "transformed_samples": 104688,
+  "transformed_pcm_sha256": "a1dd9d316d6c5273c3280b18c2333b5251f961186204d3fd40e2489986e30445",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " Wilson.",
+      "start": 0.0,
+      "end": 0.84,
+      "probability": 0.7390256524085999
+    },
+    {
+      "word": " He",
+      "start": 1.02,
+      "end": 1.12,
+      "probability": 0.933714747428894
+    },
+    {
+      "word": " explores",
+      "start": 1.12,
+      "end": 1.42,
+      "probability": 0.9726043939590454
+    },
+    {
+      "word": " why",
+      "start": 1.42,
+      "end": 1.6,
+      "probability": 0.9849796891212463
+    },
+    {
+      "word": " black",
+      "start": 1.6,
+      "end": 1.8,
+      "probability": 0.6629254221916199
+    },
+    {
+      "word": " and",
+      "start": 1.8,
+      "end": 1.94,
+      "probability": 0.9734768867492676
+    },
+    {
+      "word": " white",
+      "start": 1.94,
+      "end": 2.06,
+      "probability": 0.997361958026886
+    },
+    {
+      "word": " Americans",
+      "start": 2.06,
+      "end": 2.42,
+      "probability": 0.983295738697052
+    },
+    {
+      "word": " tend",
+      "start": 2.42,
+      "end": 2.7,
+      "probability": 0.9962953925132751
+    },
+    {
+      "word": " to",
+      "start": 2.7,
+      "end": 2.86,
+      "probability": 0.9980965256690979
+    },
+    {
+      "word": " have",
+      "start": 2.86,
+      "end": 2.98,
+      "probability": 0.9989816546440125
+    },
+    {
+      "word": " such",
+      "start": 2.98,
+      "end": 3.24,
+      "probability": 0.9881630539894104
+    },
+    {
+      "word": " different",
+      "start": 3.24,
+      "end": 3.54,
+      "probability": 0.9892493486404419
+    },
+    {
+      "word": " outcomes",
+      "start": 3.54,
+      "end": 3.96,
+      "probability": 0.9941788911819458
+    },
+    {
+      "word": " in",
+      "start": 3.96,
+      "end": 4.26,
+      "probability": 0.9542808532714844
+    },
+    {
+      "word": " terms",
+      "start": 4.26,
+      "end": 4.38,
+      "probability": 0.9977705478668213
+    },
+    {
+      "word": " of",
+      "start": 4.38,
+      "end": 4.54,
+      "probability": 0.9981147050857544
+    },
+    {
+      "word": " income,",
+      "start": 4.54,
+      "end": 4.86,
+      "probability": 0.9935484528541565
+    },
+    {
+      "word": " education",
+      "start": 5.08,
+      "end": 5.54,
+      "probability": 0.9986870884895325
+    },
+    {
+      "word": " and",
+      "start": 5.54,
+      "end": 5.74,
+      "probability": 0.4361114501953125
+    },
+    {
+      "word": " more",
+      "start": 5.74,
+      "end": 5.96,
+      "probability": 0.9970108270645142
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.96,
+      "text": " Wilson. He explores why black and white Americans tend to have such different outcomes in terms of income, education and more",
+      "avg_logprob": -0.271900943838633,
+      "compression_ratio": 1.179245283018868,
+      "no_speech_prob": 0.28326255083084106,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Wilson.",
+          "start": 0.0,
+          "end": 0.84,
+          "probability": 0.7390256524085999
+        },
+        {
+          "word": " He",
+          "start": 1.02,
+          "end": 1.12,
+          "probability": 0.933714747428894
+        },
+        {
+          "word": " explores",
+          "start": 1.12,
+          "end": 1.42,
+          "probability": 0.9726043939590454
+        },
+        {
+          "word": " why",
+          "start": 1.42,
+          "end": 1.6,
+          "probability": 0.9849796891212463
+        },
+        {
+          "word": " black",
+          "start": 1.6,
+          "end": 1.8,
+          "probability": 0.6629254221916199
+        },
+        {
+          "word": " and",
+          "start": 1.8,
+          "end": 1.94,
+          "probability": 0.9734768867492676
+        },
+        {
+          "word": " white",
+          "start": 1.94,
+          "end": 2.06,
+          "probability": 0.997361958026886
+        },
+        {
+          "word": " Americans",
+          "start": 2.06,
+          "end": 2.42,
+          "probability": 0.983295738697052
+        },
+        {
+          "word": " tend",
+          "start": 2.42,
+          "end": 2.7,
+          "probability": 0.9962953925132751
+        },
+        {
+          "word": " to",
+          "start": 2.7,
+          "end": 2.86,
+          "probability": 0.9980965256690979
+        },
+        {
+          "word": " have",
+          "start": 2.86,
+          "end": 2.98,
+          "probability": 0.9989816546440125
+        },
+        {
+          "word": " such",
+          "start": 2.98,
+          "end": 3.24,
+          "probability": 0.9881630539894104
+        },
+        {
+          "word": " different",
+          "start": 3.24,
+          "end": 3.54,
+          "probability": 0.9892493486404419
+        },
+        {
+          "word": " outcomes",
+          "start": 3.54,
+          "end": 3.96,
+          "probability": 0.9941788911819458
+        },
+        {
+          "word": " in",
+          "start": 3.96,
+          "end": 4.26,
+          "probability": 0.9542808532714844
+        },
+        {
+          "word": " terms",
+          "start": 4.26,
+          "end": 4.38,
+          "probability": 0.9977705478668213
+        },
+        {
+          "word": " of",
+          "start": 4.38,
+          "end": 4.54,
+          "probability": 0.9981147050857544
+        },
+        {
+          "word": " income,",
+          "start": 4.54,
+          "end": 4.86,
+          "probability": 0.9935484528541565
+        },
+        {
+          "word": " education",
+          "start": 5.08,
+          "end": 5.54,
+          "probability": 0.9986870884895325
+        },
+        {
+          "word": " and",
+          "start": 5.54,
+          "end": 5.74,
+          "probability": 0.4361114501953125
+        },
+        {
+          "word": " more",
+          "start": 5.74,
+          "end": 5.96,
+          "probability": 0.9970108270645142
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 21,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.179245283018868
+  },
+  "text": "Wilson. He explores why black and white Americans tend to have such different outcomes in terms of income, education and more",
+  "language_probability": 0.9920679330825806,
+  "vad_intervals": [
+    {
+      "start": 9248,
+      "end": 104688
+    }
+  ],
+  "speech_sec": 5.965,
+  "elapsed_sec": 2.23067,
+  "completed_at": "2026-09-25T14:17:22.305802+00:00"
+}

@@ -1,0 +1,35 @@
+--- Q3_作者原始材料/Q3_up/figure_sources/plots/distribution_figures.py
++++ Q3/figure_sources/plots/distribution_figures.py
+@@ -1,5 +1,7 @@
+ """Read saved results only; generate the four publication figures and audit."""
+ from pathlib import Path
++import os
++OUTPUT=Path(os.environ['Q3_FIGURE_OUTPUT'])
+ import hashlib, json, re, runpy, shutil
+ import numpy as np
+ import pandas as pd
+@@ -7,8 +9,8 @@
+ from style_config import ROOT, apply_style, export, WIDTH_CM, MODALITY, CLASS, METRIC
+ 
+ apply_style()
+-out=ROOT/'results/figures'; out.mkdir(parents=True,exist_ok=True)
+-sources=[ROOT/'paper_final_unified/sections/q3.tex',ROOT/'outputs_q3_final/modality_ablation_valid.csv',ROOT/'outputs_q3_final/attribution_crosscheck/valid_attribution.csv']
++out=OUTPUT/'figures'; out.mkdir(parents=True,exist_ok=True)
++sources=[ROOT/'paper/sections/q3.tex',ROOT/'outputs_q3_final/modality_ablation_valid.csv',ROOT/'outputs_q3_final/attribution_crosscheck/valid_attribution.csv']
+ def hashes(): return {str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in sources}
+ before=hashes()
+ rows=[]
+@@ -65,11 +67,9 @@
+ for ax in axes:ax.set_xlabel('真实类别')
+ export(fig,out/'class_error_distribution');plt.close(fig)
+ 
+-runpy.run_path(str(ROOT/'plots/model_tradeoff.py'),run_name='__main__')
+-for ext in ['.png','.svg','.pdf','_preview.png']:
+-    shutil.copy2(ROOT/('picture/final/model_tradeoff'+ext),out/('model_tradeoff'+ext))
++runpy.run_path(str(ROOT/'figure_sources/plots/model_tradeoff.py'),run_name='__main__')
+ stats={n:{'n':len(v),'MAE':float(np.abs(v).mean()),'residual_mean':float(v.mean()),'residual_median':float(np.median(v)),'residual_Q1':float(np.quantile(v,.25)),'residual_Q3':float(np.quantile(v,.75))} for n,v in zip(CLASS,groups)}
+ assert before==hashes()
+-audit={'source_sha256':before,'source_files_unchanged':True,'new_training_or_inference':False,'quantile_method':'linear','jitter_seed':42,'jitter_changes_x_only':True,'all_outliers_retained_as_scatter':True,'alpha_table':rows,'class_statistics':stats,'overall_MAE':float(abs(e).mean()),'overall_Pearson':float(np.corrcoef(pred.pred_reg,pred.true_reg)[0,1]),'shapley_efficiency_max_abs_residual':float(np.max(np.abs(sum(vals)-(shap.f_reg_full-shap.f_reg_empty)))),'model_comparison':json.loads((ROOT/'picture/source_data/model_tradeoff/data_audit.json').read_text()),'unresolved_media':'No media mapping or time axes used; 05/13/14 status unchanged.'}
++audit={'source_sha256':before,'source_files_unchanged':True,'new_training_or_inference':False,'quantile_method':'linear','jitter_seed':42,'jitter_changes_x_only':True,'all_outliers_retained_as_scatter':True,'alpha_table':rows,'class_statistics':stats,'overall_MAE':float(abs(e).mean()),'overall_Pearson':float(np.corrcoef(pred.pred_reg,pred.true_reg)[0,1]),'shapley_efficiency_max_abs_residual':float(np.max(np.abs(sum(vals)-(shap.f_reg_full-shap.f_reg_empty)))),'model_comparison':json.loads((OUTPUT/'source_data/model_tradeoff/data_audit.json').read_text()),'unresolved_media':'No media mapping or time axes used; 05/13/14 status unchanged.'}
+ (out/'figure_data_audit.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2),encoding='utf-8')
+ print(json.dumps(stats,ensure_ascii=False,indent=2))

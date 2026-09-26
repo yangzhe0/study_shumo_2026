@@ -1,0 +1,267 @@
+{
+  "signature": {
+    "sample_id": "-9y-fZ3swSY$_$8",
+    "audio_sha256": "0402cb5489c9a9c0540ba87e530a0f6dc5e718af9d523f5bd2f064119d63a110",
+    "shift_sec": 0.25,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_45bac43eaacc",
+  "started_at": "2026-09-25T14:18:23.639721+00:00",
+  "input_samples": 78672,
+  "transformed_samples": 82672,
+  "transformed_pcm_sha256": "fee860e88c9c209ec936efedb42216bd4baa19426e2f126419f392cc689a4720",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " Damn,",
+      "start": 0.0,
+      "end": 0.4,
+      "probability": 0.2741837799549103
+    },
+    {
+      "word": " that's",
+      "start": 0.54,
+      "end": 0.76,
+      "probability": 0.9754756689071655
+    },
+    {
+      "word": " a",
+      "start": 0.76,
+      "end": 0.84,
+      "probability": 0.5669704079627991
+    },
+    {
+      "word": " more",
+      "start": 0.84,
+      "end": 1.36,
+      "probability": 0.9007622599601746
+    },
+    {
+      "word": " decent",
+      "start": 1.36,
+      "end": 1.94,
+      "probability": 0.9599469900131226
+    },
+    {
+      "word": " and",
+      "start": 1.94,
+      "end": 2.42,
+      "probability": 0.8554542064666748
+    },
+    {
+      "word": " more",
+      "start": 2.42,
+      "end": 2.56,
+      "probability": 0.9123440980911255
+    },
+    {
+      "word": " polite",
+      "start": 2.56,
+      "end": 2.9,
+      "probability": 0.9919074773788452
+    },
+    {
+      "word": " way",
+      "start": 2.9,
+      "end": 3.28,
+      "probability": 0.9943475127220154
+    },
+    {
+      "word": " to",
+      "start": 3.28,
+      "end": 3.5,
+      "probability": 0.9866381883621216
+    },
+    {
+      "word": " call",
+      "start": 3.5,
+      "end": 3.78,
+      "probability": 0.9959787130355835
+    },
+    {
+      "word": " a",
+      "start": 3.78,
+      "end": 4.28,
+      "probability": 0.9824790954589844
+    },
+    {
+      "word": " lady.",
+      "start": 4.28,
+      "end": 4.56,
+      "probability": 0.9680485129356384
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.56,
+      "text": " Damn, that's a more decent and more polite way to call a lady.",
+      "avg_logprob": -0.35986870840976115,
+      "compression_ratio": 0.96875,
+      "no_speech_prob": 0.026611164212226868,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " Damn,",
+          "start": 0.0,
+          "end": 0.4,
+          "probability": 0.2741837799549103
+        },
+        {
+          "word": " that's",
+          "start": 0.54,
+          "end": 0.76,
+          "probability": 0.9754756689071655
+        },
+        {
+          "word": " a",
+          "start": 0.76,
+          "end": 0.84,
+          "probability": 0.5669704079627991
+        },
+        {
+          "word": " more",
+          "start": 0.84,
+          "end": 1.36,
+          "probability": 0.9007622599601746
+        },
+        {
+          "word": " decent",
+          "start": 1.36,
+          "end": 1.94,
+          "probability": 0.9599469900131226
+        },
+        {
+          "word": " and",
+          "start": 1.94,
+          "end": 2.42,
+          "probability": 0.8554542064666748
+        },
+        {
+          "word": " more",
+          "start": 2.42,
+          "end": 2.56,
+          "probability": 0.9123440980911255
+        },
+        {
+          "word": " polite",
+          "start": 2.56,
+          "end": 2.9,
+          "probability": 0.9919074773788452
+        },
+        {
+          "word": " way",
+          "start": 2.9,
+          "end": 3.28,
+          "probability": 0.9943475127220154
+        },
+        {
+          "word": " to",
+          "start": 3.28,
+          "end": 3.5,
+          "probability": 0.9866381883621216
+        },
+        {
+          "word": " call",
+          "start": 3.5,
+          "end": 3.78,
+          "probability": 0.9959787130355835
+        },
+        {
+          "word": " a",
+          "start": 3.78,
+          "end": 4.28,
+          "probability": 0.9824790954589844
+        },
+        {
+          "word": " lady.",
+          "start": 4.28,
+          "end": 4.56,
+          "probability": 0.9680485129356384
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 13,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 0.96875
+  },
+  "text": "Damn, that's a more decent and more polite way to call a lady.",
+  "language_probability": 0.9964388608932495,
+  "vad_intervals": [
+    {
+      "start": 5664,
+      "end": 82672
+    }
+  ],
+  "speech_sec": 4.813,
+  "elapsed_sec": 1.73433,
+  "completed_at": "2026-09-25T14:18:25.374404+00:00"
+}

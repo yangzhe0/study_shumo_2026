@@ -1,0 +1,19 @@
+{
+  "valid": {
+    "n": 728,
+    "permutation_shapley": "passed",
+    "best_windows_and_effective_iou": "passed"
+  },
+  "attachment4": {
+    "n": 20,
+    "permutation_shapley": "passed",
+    "best_windows_and_effective_iou": "passed"
+  },
+  "original_attachment4_columns_preserved": 129,
+  "unresolved_ids": [
+    "05",
+    "13",
+    "14"
+  ],
+  "status": "passed"
+}

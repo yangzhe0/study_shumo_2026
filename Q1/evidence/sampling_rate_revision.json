@@ -1,0 +1,77 @@
+{
+  "revision": "q1-sampling-rate-correction-20260926",
+  "checked_at": "2026-09-26T00:54:25.546964+08:00",
+  "status": "passed",
+  "scope": "Only correct the original-audio sample-rate wording and regenerate manuscript outputs; no inference or result changes.",
+  "source": {
+    "path": "paper/source/paper_source.md",
+    "before": "原始音轨采样率为16 kHz",
+    "after": "原始音轨采样率为44.1 kHz，特征提取前重采样为16 kHz",
+    "exact_single_replacement": true,
+    "before_sha256": "444158392eb1e72b0a9fddc9ef0108fc178fe2dfffc73795345b196f7ea35245",
+    "after_sha256": "09db525846018285b660ba20eecb00c493d6d5c77bc73837c0d8c68b88778739"
+  },
+  "evidence": {
+    "media_audit": "evidence/media_audit.json",
+    "media_audit_sha256": "3280e31f077e8854f9b242f422905cdd13a3ef8a012f5dd8be21cd25b7513bef",
+    "audited_samples": 100,
+    "all_original_audio_sample_rates_hz": 44100,
+    "sample_rate_observations": 200,
+    "extraction_config": "config/extraction.json",
+    "extraction_config_sha256": "6e6af91ebeb17c01dea2b18eedaa19d11f60cd7ad8970c10fa3d9812f5fb699a",
+    "extraction_sample_rate_hz": 16000
+  },
+  "pdfs": [
+    {
+      "name": "问题1官方提交版.pdf",
+      "pages": 32,
+      "changed_pages": [
+        2
+      ],
+      "sha256": "4c3995790a909abc638d5139a01385366ffda8d8ebfc4ac6e623b9de9a33dc78",
+      "latex_flags": [],
+      "previous_sha256": "baa0a94841319de13881520d05be6650debf10248867b1f9e94684be13b55dbc",
+      "all_other_extracted_text_unchanged": true,
+      "text_comparison_normalization": "remove whitespace and page-number footer on each page",
+      "visual_review": "passed; corrected sentence is legible, no clipping or overlap on changed pages"
+    },
+    {
+      "name": "问题1正式章节.pdf",
+      "pages": 39,
+      "changed_pages": [
+        5,
+        6
+      ],
+      "sha256": "be7ec72da0769e8a76f381ce14112101b5c9dbcc1ad001868325b2558d5e0b53",
+      "latex_flags": [],
+      "previous_sha256": "395fafc2c94dee6aebd7e10bd9670d1d906ef05ac86d7a2fe7df4cc8a7ff2175",
+      "all_other_extracted_text_unchanged": true,
+      "text_comparison_normalization": "remove whitespace and page-number footer on each page",
+      "visual_review": "passed; corrected sentence is legible, no clipping or overlap on changed pages"
+    }
+  ],
+  "unchanged_files_check": {
+    "changed": [
+      "docs/PAPER_REVISION.md",
+      "paper/latex/sections/preliminaries.tex",
+      "paper/README.md",
+      "paper/source/paper_source.md",
+      "paper/问题1官方提交版.pdf",
+      "paper/问题1排版全文.md",
+      "paper/问题1正式章节.pdf",
+      "paper/问题1正文.md",
+      "README.md",
+      "src/package_team_handoff.py"
+    ],
+    "missing": [],
+    "unchanged_count": 1731,
+    "feature_files_unchanged": 100
+  },
+  "historical_label_binary_difference_caveat": "preserved verbatim; no new attribution of cause",
+  "prose_acceptance": {
+    "new_claim_supported_by_local_audit_and_config": true,
+    "all_other_source_text_unchanged": true,
+    "no_new_contrast_phrases": true
+  },
+  "handoff_readme": "Removed resolved pending-check sentence; package validation is recorded separately in 交接/交接校验.json."
+}

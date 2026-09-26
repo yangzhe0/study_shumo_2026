@@ -1,0 +1,395 @@
+{
+  "signature": {
+    "sample_id": "-s9qJ7ATP7w$_$5",
+    "audio_sha256": "56358a33ef8c2edd7c43c1e58a72e5c3e65441ac65bcb645d87595498983a6c9",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_9b5e4e9015c1",
+  "started_at": "2026-09-25T14:19:32.757485+00:00",
+  "input_samples": 134366,
+  "transformed_samples": 142366,
+  "transformed_pcm_sha256": "91fb1f95ed9cecd568fe5bb54f44fbc9df7167e654fb1b1b581c823712a2fca9",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " So",
+      "start": 0.0,
+      "end": 0.62,
+      "probability": 0.45779359340667725
+    },
+    {
+      "word": " we",
+      "start": 0.62,
+      "end": 0.92,
+      "probability": 0.39653581380844116
+    },
+    {
+      "word": " have,",
+      "start": 0.92,
+      "end": 1.26,
+      "probability": 0.9942903518676758
+    },
+    {
+      "word": " I",
+      "start": 1.42,
+      "end": 1.76,
+      "probability": 0.9849029779434204
+    },
+    {
+      "word": " have",
+      "start": 1.76,
+      "end": 1.9,
+      "probability": 0.987927258014679
+    },
+    {
+      "word": " been",
+      "start": 1.9,
+      "end": 2.1,
+      "probability": 0.9977636337280273
+    },
+    {
+      "word": " beat",
+      "start": 2.1,
+      "end": 2.38,
+      "probability": 0.9873097538948059
+    },
+    {
+      "word": " up",
+      "start": 2.38,
+      "end": 2.88,
+      "probability": 0.9681736826896667
+    },
+    {
+      "word": " and",
+      "start": 2.88,
+      "end": 3.12,
+      "probability": 0.9154971837997437
+    },
+    {
+      "word": " put",
+      "start": 3.12,
+      "end": 3.44,
+      "probability": 0.9938305020332336
+    },
+    {
+      "word": " down",
+      "start": 3.44,
+      "end": 4.02,
+      "probability": 0.9970020651817322
+    },
+    {
+      "word": " and",
+      "start": 4.02,
+      "end": 4.54,
+      "probability": 0.8283647298812866
+    },
+    {
+      "word": " everything",
+      "start": 4.54,
+      "end": 5.62,
+      "probability": 0.7945103645324707
+    },
+    {
+      "word": " that",
+      "start": 5.62,
+      "end": 5.84,
+      "probability": 0.997204601764679
+    },
+    {
+      "word": " can",
+      "start": 5.84,
+      "end": 6.0,
+      "probability": 0.9957104921340942
+    },
+    {
+      "word": " go",
+      "start": 6.0,
+      "end": 6.2,
+      "probability": 0.9980303645133972
+    },
+    {
+      "word": " wrong",
+      "start": 6.2,
+      "end": 6.7,
+      "probability": 0.9982106685638428
+    },
+    {
+      "word": " has",
+      "start": 6.7,
+      "end": 7.26,
+      "probability": 0.9868258833885193
+    },
+    {
+      "word": " gone",
+      "start": 7.26,
+      "end": 7.48,
+      "probability": 0.9908993244171143
+    },
+    {
+      "word": " wrong",
+      "start": 7.48,
+      "end": 7.78,
+      "probability": 0.9993294477462769
+    },
+    {
+      "word": " for",
+      "start": 7.78,
+      "end": 8.1,
+      "probability": 0.9954137206077576
+    },
+    {
+      "word": " me.",
+      "start": 8.1,
+      "end": 8.32,
+      "probability": 0.9996232986450195
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.02,
+      "text": " So we have, I have been beat up and put down",
+      "avg_logprob": -0.28831888889444285,
+      "compression_ratio": 1.1627906976744187,
+      "no_speech_prob": 0.07226189970970154,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " So",
+          "start": 0.0,
+          "end": 0.62,
+          "probability": 0.45779359340667725
+        },
+        {
+          "word": " we",
+          "start": 0.62,
+          "end": 0.92,
+          "probability": 0.39653581380844116
+        },
+        {
+          "word": " have,",
+          "start": 0.92,
+          "end": 1.26,
+          "probability": 0.9942903518676758
+        },
+        {
+          "word": " I",
+          "start": 1.42,
+          "end": 1.76,
+          "probability": 0.9849029779434204
+        },
+        {
+          "word": " have",
+          "start": 1.76,
+          "end": 1.9,
+          "probability": 0.987927258014679
+        },
+        {
+          "word": " been",
+          "start": 1.9,
+          "end": 2.1,
+          "probability": 0.9977636337280273
+        },
+        {
+          "word": " beat",
+          "start": 2.1,
+          "end": 2.38,
+          "probability": 0.9873097538948059
+        },
+        {
+          "word": " up",
+          "start": 2.38,
+          "end": 2.88,
+          "probability": 0.9681736826896667
+        },
+        {
+          "word": " and",
+          "start": 2.88,
+          "end": 3.12,
+          "probability": 0.9154971837997437
+        },
+        {
+          "word": " put",
+          "start": 3.12,
+          "end": 3.44,
+          "probability": 0.9938305020332336
+        },
+        {
+          "word": " down",
+          "start": 3.44,
+          "end": 4.02,
+          "probability": 0.9970020651817322
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.02,
+      "end": 8.32,
+      "text": " and everything that can go wrong has gone wrong for me.",
+      "avg_logprob": -0.28831888889444285,
+      "compression_ratio": 1.1627906976744187,
+      "no_speech_prob": 0.07226189970970154,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " and",
+          "start": 4.02,
+          "end": 4.54,
+          "probability": 0.8283647298812866
+        },
+        {
+          "word": " everything",
+          "start": 4.54,
+          "end": 5.62,
+          "probability": 0.7945103645324707
+        },
+        {
+          "word": " that",
+          "start": 5.62,
+          "end": 5.84,
+          "probability": 0.997204601764679
+        },
+        {
+          "word": " can",
+          "start": 5.84,
+          "end": 6.0,
+          "probability": 0.9957104921340942
+        },
+        {
+          "word": " go",
+          "start": 6.0,
+          "end": 6.2,
+          "probability": 0.9980303645133972
+        },
+        {
+          "word": " wrong",
+          "start": 6.2,
+          "end": 6.7,
+          "probability": 0.9982106685638428
+        },
+        {
+          "word": " has",
+          "start": 6.7,
+          "end": 7.26,
+          "probability": 0.9868258833885193
+        },
+        {
+          "word": " gone",
+          "start": 7.26,
+          "end": 7.48,
+          "probability": 0.9908993244171143
+        },
+        {
+          "word": " wrong",
+          "start": 7.48,
+          "end": 7.78,
+          "probability": 0.9993294477462769
+        },
+        {
+          "word": " for",
+          "start": 7.78,
+          "end": 8.1,
+          "probability": 0.9954137206077576
+        },
+        {
+          "word": " me.",
+          "start": 8.1,
+          "end": 8.32,
+          "probability": 0.9996232986450195
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 22,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.1627906976744187
+  },
+  "text": "So we have, I have been beat up and put down and everything that can go wrong has gone wrong for me.",
+  "language_probability": 0.9878528118133545,
+  "vad_intervals": [
+    {
+      "start": 8224,
+      "end": 78304
+    },
+    {
+      "start": 85024,
+      "end": 111072
+    },
+    {
+      "start": 114720,
+      "end": 142366
+    }
+  ],
+  "speech_sec": 7.735875,
+  "elapsed_sec": 2.12778,
+  "completed_at": "2026-09-25T14:19:34.884746+00:00"
+}

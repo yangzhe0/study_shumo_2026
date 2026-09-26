@@ -1,0 +1,25 @@
+\begingroup
+\fontsize{12bp}{14.4bp}\selectfont
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{longtable}{@{}p{1.9cm}p{4.1cm}p{3.6cm}p{5.0cm}@{}}
+\caption{正常样本窗口[0.5,1.0)的三模态特征对应（窗口索引1；各索引从0开始）}\label{tab:q1:typical_window}\\
+\toprule
+\textbf{模态/维度} & \textbf{来源与时间/s} & \textbf{聚合规则} & \textbf{输出分量示例} \\
+\midrule
+\endfirsthead
+\multicolumn{4}{c}{表\thetable\quad 续表}\\
+\toprule
+\textbf{模态/维度} & \textbf{来源与时间/s} & \textbf{聚合规则} & \textbf{输出分量示例} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{续下页}\\
+\endfoot
+\bottomrule
+\endlastfoot
+文本/768 & 词位1 goal：[0.64,0.84)；词位2 is：[0.84,1.28) & 交叠0.20/0.16秒；权重5/9、4/9 & d0=0.159813；d1=0.383741；d2=0.047636 \\
+语音/25 & 行49—98，共50行；中心0.50—0.99 & 有效声学行均值 & 响度=0.870339；基频半音=26.537746；HNR=7.733896 \\
+视觉/1404 & 原帧15—29，共15帧；PTS 0.500000—0.966667 & 逐帧归一化后均值 & d0=0.101895；d1=0.564529；d2=-0.372701 \\
+\end{longtable}
+\endgroup

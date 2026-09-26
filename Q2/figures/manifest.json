@@ -1,0 +1,286 @@
+{
+  "renderer": "figures/src/render_q2.py",
+  "dpi": 600,
+  "font": "Noto Sans CJK SC / STIX",
+  "figures": [
+    {
+      "figure": "latex/figures/Q2/01_data_portrait.png",
+      "sha256": "1ff24c4d9037ce4dab210b7c5e6753b68925929f947f9b111648534a168a8fa6",
+      "bytes": 311768,
+      "caption": "附件2 train/valid 的类别数量与 valid 原始强度分布；强度 0 与分类编号 0 不混同。"
+    },
+    {
+      "figure": "latex/figures/Q2/02_mask_semantics.png",
+      "sha256": "f1757d78a6390eeaaf01079708733a5685f30bb5e16dbba7ac242e10ebcfe888",
+      "bytes": 243889,
+      "caption": "保存的 valid 状态与中段 30% 人工缺失掩码；按对齐位置绘制，不表示秒。"
+    },
+    {
+      "figure": "latex/figures/Q2/03_a3_mask_atlas.png",
+      "sha256": "c6a9f399e7d288b77fe351343911a0f3daf478c9b4760626f4d53613dcd079fb",
+      "bytes": 360449,
+      "caption": "附件3原始对齐输入按共同 [UNK]+Audio/Vision 零向量规则识别；27/30 条有共同哨兵，24/30 条有至少两段离散哨兵。绿点不归入已知缺失。"
+    },
+    {
+      "figure": "latex/figures/Q2/04_model_flow.png",
+      "sha256": "a724e80756b7bdfd7816d1d3c6f8413fd4e1ad39c27d90551893725e005da3f8",
+      "bytes": 480874,
+      "caption": "与正式 LocalFusion 源码相符的计算路径。门控为样本级，不含补全重构或随时间变化的权重。"
+    },
+    {
+      "figure": "latex/figures/Q2/05_training_curves.png",
+      "sha256": "81199e46f31bcf077efa495120c03450bae7bd8540ef11f27fee007862384a77",
+      "bytes": 495923,
+      "caption": "三种子 25 轮原始训练记录；Valid 标记分别为第 5、6、4 轮，体现固定选轮过程。"
+    },
+    {
+      "figure": "latex/figures/Q2/06_missing_fraction.png",
+      "sha256": "622e7bf992aaa444047c05832696790e176a445d83e844df8eaa029b45544c1b",
+      "bytes": 479397,
+      "caption": "63种 valid 模拟遮挡按比例平均；两模型使用相同场景。MAE 越低越好。"
+    },
+    {
+      "figure": "latex/figures/Q2/07_modality_fraction.png",
+      "sha256": "9f4c8db0bfdffe758e2a8f585c7953f5e3f344678f617093e2709206762399a0",
+      "bytes": 358968,
+      "caption": "LocalFusion 按缺失模态组合与比例归并，三个起点取算术平均。T/A/V为文本/语音/视觉。"
+    },
+    {
+      "figure": "latex/figures/Q2/08_missing_position.png",
+      "sha256": "8cac86976f9fe14100c93b1060bbf7eb8094172e1ef44b01d66b05121d06fbfb",
+      "bytes": 167413,
+      "caption": "LocalFusion 的三个遮挡起点；每根柱在10/30/50%比例上取平均。纵轴未从零开始。"
+    },
+    {
+      "figure": "latex/figures/Q2/09_ablation.png",
+      "sha256": "f0453829628b4a1a960752c806c63f491271529b31360e6182032a01c96785d3",
+      "bytes": 303717,
+      "caption": "Valid 五种已训练变体的 ensemble 对照。No cross 同时去掉残差 LayerNorm，不能解释为纯跨模态注意力独立效应。"
+    },
+    {
+      "figure": "latex/figures/Q2/10_multispan.png",
+      "sha256": "f5dc1ead8f8ebc3d8d211aef1948cbf036db8a32da3c57a3224b8df5fdf67dda",
+      "bytes": 214264,
+      "caption": "Valid 八个等量遮挡条件，连接同条件单段和多段 Accuracy；多段平均下降约1.00个百分点，配对区间跨零。"
+    },
+    {
+      "figure": "latex/figures/Q2/11_valid_errors.png",
+      "sha256": "340278adcd3929a4c5ec3e83724aa54403634d28d3990e86f0ac041c7ab43d0e",
+      "bytes": 272076,
+      "caption": "Valid 完整输入 728 条，错 255 条；真实中性错误108、弱非中性错误71，两组互斥合计179/255。"
+    },
+    {
+      "figure": "latex/figures/Q2/12_valid_regression.png",
+      "sha256": "e80af788c964436e69345d1b25dd0d23d5cf057763cfb0fe1343480cff423a27",
+      "bytes": 494001,
+      "caption": "Valid 完整输入 728 条真实/预测强度；B仅展示样本数至少5的分箱，曲线无置信区间。"
+    },
+    {
+      "figure": "latex/figures/Q2/13_a3_predictions.png",
+      "sha256": "afaa70743b0fae4f7c3420381901c017c2a3371d964be919f4848a1e300d7e50",
+      "bytes": 328830,
+      "caption": "附件3全部30条无标签预测：概率和回归强度为两个独立输出。编号08分类Positive而强度为负，保留原始模型结果；此图不表示准确率。"
+    },
+    {
+      "figure": "latex/figures/Q2/14_paired_mask_example.png",
+      "sha256": "ed1c2c9c1901a54c618e8ffe389013ae0d6393c08875e79d65359f83476be220",
+      "bytes": 394518,
+      "caption": "Valid样本序号352（ID K8gp7ncdUl8$_$5）；从有效内容至少20位置、完整输入正确、TAV中段30%遮挡后错误的41条中，按真实类概率下降的中位数选取。仅展示个例，不作总体效应。"
+    },
+    {
+      "figure": "latex/figures/Q2/15_information_transfer.png",
+      "sha256": "e5493a43425cae7d107507bb36b98e6fd5bc3b995d98a3c746eaad608285cd41",
+      "bytes": 463790,
+      "caption": "结构示意：文本位置t缺失、声画位置t可观测时，文本缺口表示与相邻位置进入局部卷积，跨模态交互只以可观测声画为key；之后才池化并作样本级门控。箭头不表示实际注意力权重。"
+    }
+  ],
+  "sources": [
+    {
+      "path": "Q2/model/outputs/local_fusion/20260925T125343675756Z/valid_states.npz",
+      "sha256": "b312b1d7b9ddaf2fe312732c9f19b8e863b0d41e8d2fda126eedcf46cd639537"
+    },
+    {
+      "path": "Q2/model/outputs/ensemble_valid/20260925T140356568988Z/per_scenario.csv",
+      "sha256": "1ea69d61d16db79c7d610a94840c921a2029b7c73f7b002b73dd72d3c9c5c1d7"
+    },
+    {
+      "path": "Q2/model/outputs/ensemble_valid/20260925T140356568988Z/result.json",
+      "sha256": "4dc6537e5b774b9575ad907c1e54081f1f739a93ca9471fdd1d49646f13d06b8"
+    },
+    {
+      "path": "Q2/model/outputs/final_delivery/20260925T143008492352Z/valid_clean_predictions.csv",
+      "sha256": "bf077b4cc199d2d79aa404a038644fdafe03f1e49aa5ff28c194885885192f0d"
+    },
+    {
+      "path": "Q2/model/outputs/final_delivery/20260925T143008492352Z/attachment3_predictions.csv",
+      "sha256": "168f19d3370ed3e97176656bcb04d76dfb5ec4342bbecc71500b427569d076de"
+    },
+    {
+      "path": "Q2/model/outputs/new_multispan_valid/20260925T140236273299Z/result.json",
+      "sha256": "4c6bab782fe2048a96def98f79f27ede2ccf544dddc7faeb4cf87d7e3f6ad84d"
+    },
+    {
+      "path": "Q2/model/outputs/local_fusion_summary/20260925T135650038244Z/result.json",
+      "sha256": "5d569e9d114e25ef1c1819be0bca2b9823446ee9e117e3be9c62b91ae89c6d4b"
+    },
+    {
+      "path": "Q2/model/outputs/ensemble_valid/20260925T140356568988Z/full_ensemble_valid.npz",
+      "sha256": "fb3ffe9b7a48f00627883329dbcba2ca97fa7b119620f81874cd246241ae255f"
+    },
+    {
+      "path": "Q2/model/scripts/run_local_fusion.py",
+      "sha256": "bb3dd1689dd21c8728ddec1f791da3ee32272ea81b5a9b6e93b517a8bad6d146"
+    },
+    {
+      "path": "Q2/figures/src/render_q2.py",
+      "sha256": "604b6c6e6a8367552600bb498f27030a4cfec09781147f39d543b4fe0fdf340d"
+    },
+    {
+      "path": "Q2/figures/source_data/train_states.npz",
+      "sha256": "f3143e656f4bbcf55a4812298e9edfedaed1aedd5fd8f7bad1a1299d341738cc"
+    },
+    {
+      "path": "Q2/model/attachment3_input_hashes.json",
+      "sha256": "3b090ee8b4cd47f87b85fa391082dc4af4f93814c5f747082282a442e1c9e5f9"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_01.pkl",
+      "sha256": "b45b89a7eea55278abb130d44a6ee21128df5aa3239e68c968f9ac7743cfa0ea"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_02.pkl",
+      "sha256": "6a628897c4b8c5e94e37f23bce680aad500fa8545414234f3564a58577c1023b"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_03.pkl",
+      "sha256": "52bb6e11f4bba301e1bd90916dc9ad3a0d2d0885fec4598e3e737e2c4d100b6f"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_04.pkl",
+      "sha256": "ee1f4781ee7b7bc37e71a13e4bc53eedc8327d96a69c246964d0e84a8aa99f72"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_05.pkl",
+      "sha256": "9f8e5bae8488d8ee1576b1686864b7d8fc9970cfa720758fb040b9293b7e3619"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_06.pkl",
+      "sha256": "9e973621f141b1af24fc3686ac329a10b66ba2b84d18c21918e86bf0429f790d"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_07.pkl",
+      "sha256": "62dd394e23c80af2898e039d7eb6f47556d747887331fa2853dad72e13bb223b"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_08.pkl",
+      "sha256": "e668faea97f9a338051c19ee66383df799b2e461d6d079df8c5f92b32bd6437e"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_09.pkl",
+      "sha256": "ef57769eaa05f53a7d588948d565876356898658d9945202058ca763e53748b2"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_10.pkl",
+      "sha256": "7c87d84d69e0e68b9252c9839747558d07a91fd2d079a9a0850683d0d197241e"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_11.pkl",
+      "sha256": "10e9d5443cecf2de9170deaa56995de0cf9c52580a74cd334de8fea0e4a735f2"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_12.pkl",
+      "sha256": "d0342f4931a05e40fb0a3220010f1ac801a2f06d123bc4d9a7dc5355794347ba"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_13.pkl",
+      "sha256": "9e2144ab4385636b259d9e358c7e511be5242c89340f894473317b7757f218b7"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_14.pkl",
+      "sha256": "f6d45e8fa882062f70fd48ee1f7584b0a75ea0ed1c85a9eb218684e954dc1b82"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_15.pkl",
+      "sha256": "263b960d4d66b25a3db447fb7a16aee7b7d735e8bee3fe55c7869ad3103bf9d4"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_16.pkl",
+      "sha256": "df8b4c881e3fc971d532988bbd161d8d9bf8c5d16c3e7a559bb7a4045e96547f"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_17.pkl",
+      "sha256": "b6c64a55fb8050cb9fda15b0245df8f16b20d2a25d9368485dd1229e213fdba5"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_18.pkl",
+      "sha256": "dc8eb37586b93bdd4debe895041275fdabb94c3392bde667b4e0ccdc6429fab1"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_19.pkl",
+      "sha256": "d3a912bc3c70b60c1021babc521f28a6a34f9e916c164ad0191182e587c2385a"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_20.pkl",
+      "sha256": "bf24c7189bba3904e911dd452266078d8ff15768438a9069e6596ff73a4b925e"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_21.pkl",
+      "sha256": "c0605bd5757ff0c5dea345c96236ed7168ff976d37843572143efe11d6454600"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_22.pkl",
+      "sha256": "6f9dc33f9d3e5680ee3a3b2b0c53b1bac51fb98f1d75375a2cb1224cd7bd4d43"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_23.pkl",
+      "sha256": "5200bd05e2611777875eb1d88826bb56bb71dee4c708fec9d9f851222d243aae"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_24.pkl",
+      "sha256": "76b1c126e2043f90afd5af00d51299bc8f5bf1bee8148f5ff904ccbeb931a5e5"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_25.pkl",
+      "sha256": "88d52e2d0b0229ad6ec638e6e7463f6852f127ae9308fbee1cbc2405d8ebc4c8"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_26.pkl",
+      "sha256": "e483daa1391987552f9ee7f21bffec918dd61267af36885a9ae3073813193234"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_27.pkl",
+      "sha256": "27f16bbd4541196bb33f4caa36e038b2ff66fa72649f1b22f2328a5630de37ad"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_28.pkl",
+      "sha256": "81def781fa8fa5aebb555631b59ce48ee71a10c9e4226f1a5b6d91a2078f8f32"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_29.pkl",
+      "sha256": "8caf12e71117bd7334be12aba5af6322fb02a2397f8e2402e75391f4f9ef3686"
+    },
+    {
+      "path": "题目/E题数据/附件3-模态缺失特征样本/对齐版本/附件3_30.pkl",
+      "sha256": "a6b272abb5d083804b6902054d4180d55d3c1d5822c483967e70e6a9657546d3"
+    },
+    {
+      "path": "Q2/figures/source_data/epoch_curves.csv",
+      "sha256": "cdbb2cfb28ec85dee15adab729f34f30283262a79f181658b60e63c1769e406f"
+    }
+  ],
+  "derived_data": [
+    {
+      "path": "figures/source_data/a3_masks.npz",
+      "sha256": "93a0019b4dc024c820e37c7db607e0a0cddfd9ee27046681a292f8007c401d00"
+    },
+    {
+      "path": "figures/source_data/epoch_curves.csv",
+      "sha256": "cdbb2cfb28ec85dee15adab729f34f30283262a79f181658b60e63c1769e406f"
+    },
+    {
+      "path": "figures/source_data/train_states.npz",
+      "sha256": "f3143e656f4bbcf55a4812298e9edfedaed1aedd5fd8f7bad1a1299d341738cc"
+    }
+  ],
+  "scope": "Frozen Q2 model and existing valid evidence; no training or model selection; Attachment 3 input/prediction has no labels."
+}

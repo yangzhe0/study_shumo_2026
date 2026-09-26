@@ -1,0 +1,153 @@
+{
+  "sample_id": "-UuX1xuaiiE$_$3",
+  "key": "sample_181201990630",
+  "window": 1,
+  "start_us": 500000,
+  "end_us": 1000000,
+  "result_file": "results/sample_181201990630/features.npz",
+  "native_file": "native/sample_181201990630/features.npz",
+  "text_words": [
+    {
+      "index": 1,
+      "word": "goal",
+      "start": 0.64,
+      "end": 0.84,
+      "overlap_us": 200000,
+      "normalized_weight": 0.5555555555555556,
+      "first_component": 0.07864979654550552
+    },
+    {
+      "index": 2,
+      "word": "is",
+      "start": 0.84,
+      "end": 1.28,
+      "overlap_us": 160000,
+      "normalized_weight": 0.4444444444444444,
+      "first_component": 0.26126718521118164
+    }
+  ],
+  "audio_indices": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98
+  ],
+  "vision_indices": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "frame_indices": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "feature_dimensions": {
+    "text": 768,
+    "audio": 25,
+    "vision": 1404
+  },
+  "masks": {
+    "text": 1,
+    "audio": 1,
+    "vision": 1
+  },
+  "values": {
+    "text": [
+      0.1598130762577057,
+      0.38374093174934387,
+      0.047636453062295914
+    ],
+    "audio": [
+      0.8703392148017883,
+      -16.955848693847656,
+      28.305055618286133
+    ],
+    "vision": [
+      0.10189545154571533,
+      0.56452876329422,
+      -0.372700959444046
+    ]
+  },
+  "audio_feature_names": [
+    "Loudness_sma3",
+    "alphaRatio_sma3",
+    "hammarbergIndex_sma3"
+  ],
+  "aggregation_check": {
+    "text_first": 0.15981308039691713,
+    "audio_first": 0.8703393340110779,
+    "vision_first": 0.10189545154571533
+  },
+  "note": "Vector components demonstrate exact storage and aggregation; they are not sentiment scores."
+}

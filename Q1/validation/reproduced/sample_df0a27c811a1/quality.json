@@ -1,0 +1,33 @@
+{
+  "sample_id": "-UuX1xuaiiE$_$1",
+  "key": "sample_df0a27c811a1",
+  "quality_flag": "Q0",
+  "quality_flags": [
+    "Q0"
+  ],
+  "reasons": [
+    "automatically_consistent_candidate"
+  ],
+  "metrics": {
+    "official_match_ratio": 0.9629629629629629,
+    "official_normalized_units": 27,
+    "asr_normalized_units": 26,
+    "ordered_matched_units": 26,
+    "extra_asr_units": 0,
+    "mean_asr_word_probability": 0.9181351203184861,
+    "mean_segment_logprob": -0.2450551813648593,
+    "max_compression_ratio": 1.3238095238095238,
+    "language": "en",
+    "language_probability": 0.9817931056022644,
+    "vad_speech_sec": 9.817,
+    "vad_speech_ratio": 0.9561702542125257,
+    "audio_rms": 0.0532553419804981,
+    "audio_peak": 0.645111083984375,
+    "clipped_fraction": 0.0,
+    "invalid_asr_word_timestamps": 0,
+    "confident_nonenglish_windows": 0
+  },
+  "manual_status": "pending",
+  "evidence_status": "model_only",
+  "visual_flags": []
+}

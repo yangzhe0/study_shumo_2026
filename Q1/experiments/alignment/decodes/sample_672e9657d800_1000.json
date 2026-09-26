@@ -1,0 +1,371 @@
+{
+  "signature": {
+    "sample_id": "-UacrmKiTn4$_$10",
+    "audio_sha256": "41ea08868c9c3222c2948f8b7afd89ac0b2774b6a85e5f34773d48a22dfeb9aa",
+    "shift_sec": 1.0,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_672e9657d800",
+  "started_at": "2026-09-25T14:17:44.654115+00:00",
+  "input_samples": 115872,
+  "transformed_samples": 131872,
+  "transformed_pcm_sha256": "3e36541e41abda7620d29ba0c4d58813cf65df73a59009941e4c2fedffadfcbb",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " reading",
+      "start": 0.6800000000000002,
+      "end": 1.26,
+      "probability": 0.6271775364875793
+    },
+    {
+      "word": " it",
+      "start": 1.26,
+      "end": 1.44,
+      "probability": 0.9885071516036987
+    },
+    {
+      "word": " because",
+      "start": 1.44,
+      "end": 1.72,
+      "probability": 0.652052104473114
+    },
+    {
+      "word": " if",
+      "start": 1.72,
+      "end": 1.94,
+      "probability": 0.9690248966217041
+    },
+    {
+      "word": " they",
+      "start": 1.94,
+      "end": 2.14,
+      "probability": 0.9942639470100403
+    },
+    {
+      "word": " are",
+      "start": 2.14,
+      "end": 2.28,
+      "probability": 0.9774972796440125
+    },
+    {
+      "word": " not",
+      "start": 2.28,
+      "end": 2.54,
+      "probability": 0.9963884353637695
+    },
+    {
+      "word": " in",
+      "start": 2.54,
+      "end": 3.26,
+      "probability": 0.9617041945457458
+    },
+    {
+      "word": " any",
+      "start": 3.26,
+      "end": 3.56,
+      "probability": 0.978766143321991
+    },
+    {
+      "word": " way",
+      "start": 3.56,
+      "end": 3.78,
+      "probability": 0.9951196908950806
+    },
+    {
+      "word": " held",
+      "start": 3.78,
+      "end": 4.04,
+      "probability": 0.8505843281745911
+    },
+    {
+      "word": " accountable",
+      "start": 4.04,
+      "end": 4.7,
+      "probability": 0.9986810088157654
+    },
+    {
+      "word": " for",
+      "start": 4.7,
+      "end": 5.1,
+      "probability": 0.9974710941314697
+    },
+    {
+      "word": " reading",
+      "start": 5.1,
+      "end": 5.48,
+      "probability": 0.9959360361099243
+    },
+    {
+      "word": " the",
+      "start": 5.48,
+      "end": 5.66,
+      "probability": 0.987869918346405
+    },
+    {
+      "word": " material,",
+      "start": 5.66,
+      "end": 6.2,
+      "probability": 0.992723286151886
+    },
+    {
+      "word": " they",
+      "start": 6.52,
+      "end": 7.08,
+      "probability": 0.9880004525184631
+    },
+    {
+      "word": " won't",
+      "start": 7.08,
+      "end": 7.38,
+      "probability": 0.9951110780239105
+    },
+    {
+      "word": " do",
+      "start": 7.38,
+      "end": 7.5,
+      "probability": 0.9984357953071594
+    },
+    {
+      "word": " it.",
+      "start": 7.5,
+      "end": 7.7,
+      "probability": 0.9985365867614746
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.6800000000000002,
+      "end": 5.66,
+      "text": " reading it because if they are not in any way held accountable for reading the",
+      "avg_logprob": -0.29857403359242846,
+      "compression_ratio": 1.2183908045977012,
+      "no_speech_prob": 0.14000746607780457,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " reading",
+          "start": 0.6800000000000002,
+          "end": 1.26,
+          "probability": 0.6271775364875793
+        },
+        {
+          "word": " it",
+          "start": 1.26,
+          "end": 1.44,
+          "probability": 0.9885071516036987
+        },
+        {
+          "word": " because",
+          "start": 1.44,
+          "end": 1.72,
+          "probability": 0.652052104473114
+        },
+        {
+          "word": " if",
+          "start": 1.72,
+          "end": 1.94,
+          "probability": 0.9690248966217041
+        },
+        {
+          "word": " they",
+          "start": 1.94,
+          "end": 2.14,
+          "probability": 0.9942639470100403
+        },
+        {
+          "word": " are",
+          "start": 2.14,
+          "end": 2.28,
+          "probability": 0.9774972796440125
+        },
+        {
+          "word": " not",
+          "start": 2.28,
+          "end": 2.54,
+          "probability": 0.9963884353637695
+        },
+        {
+          "word": " in",
+          "start": 2.54,
+          "end": 3.26,
+          "probability": 0.9617041945457458
+        },
+        {
+          "word": " any",
+          "start": 3.26,
+          "end": 3.56,
+          "probability": 0.978766143321991
+        },
+        {
+          "word": " way",
+          "start": 3.56,
+          "end": 3.78,
+          "probability": 0.9951196908950806
+        },
+        {
+          "word": " held",
+          "start": 3.78,
+          "end": 4.04,
+          "probability": 0.8505843281745911
+        },
+        {
+          "word": " accountable",
+          "start": 4.04,
+          "end": 4.7,
+          "probability": 0.9986810088157654
+        },
+        {
+          "word": " for",
+          "start": 4.7,
+          "end": 5.1,
+          "probability": 0.9974710941314697
+        },
+        {
+          "word": " reading",
+          "start": 5.1,
+          "end": 5.48,
+          "probability": 0.9959360361099243
+        },
+        {
+          "word": " the",
+          "start": 5.48,
+          "end": 5.66,
+          "probability": 0.987869918346405
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.66,
+      "end": 7.7,
+      "text": " material, they won't do it.",
+      "avg_logprob": -0.29857403359242846,
+      "compression_ratio": 1.2183908045977012,
+      "no_speech_prob": 0.14000746607780457,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " material,",
+          "start": 5.66,
+          "end": 6.2,
+          "probability": 0.992723286151886
+        },
+        {
+          "word": " they",
+          "start": 6.52,
+          "end": 7.08,
+          "probability": 0.9880004525184631
+        },
+        {
+          "word": " won't",
+          "start": 7.08,
+          "end": 7.38,
+          "probability": 0.9951110780239105
+        },
+        {
+          "word": " do",
+          "start": 7.38,
+          "end": 7.5,
+          "probability": 0.9984357953071594
+        },
+        {
+          "word": " it.",
+          "start": 7.5,
+          "end": 7.7,
+          "probability": 0.9985365867614746
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 20,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.2183908045977012
+  },
+  "text": "reading it because if they are not in any way held accountable for reading the material, they won't do it.",
+  "language_probability": 0.9935078620910645,
+  "vad_intervals": [
+    {
+      "start": 15392,
+      "end": 46048
+    },
+    {
+      "start": 50208,
+      "end": 104416
+    },
+    {
+      "start": 110112,
+      "end": 125408
+    }
+  ],
+  "speech_sec": 6.26,
+  "elapsed_sec": 2.11068,
+  "completed_at": "2026-09-25T14:17:46.764064+00:00"
+}

@@ -1,0 +1,387 @@
+{
+  "signature": {
+    "sample_id": "-wny0OAz3g8$_$2",
+    "audio_sha256": "37e248fca2051fc6bb5d629bf95d4c40a58c289560f85bb29154ddd14a675cf3",
+    "shift_sec": 0.5,
+    "protocol": {
+      "schema": "q1-time-shift/1.0",
+      "shifts_sec": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "sample_rate": 16000,
+      "model_revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "options": {
+        "language": null,
+        "task": "transcribe",
+        "beam_size": 5,
+        "best_of": 1,
+        "temperature": 0.0,
+        "condition_on_previous_text": false,
+        "initial_prompt": null,
+        "hotwords": null,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "multilingual": true,
+        "no_speech_threshold": 0.6,
+        "log_prob_threshold": -1.0,
+        "compression_ratio_threshold": 2.4,
+        "repetition_penalty": 1.05,
+        "no_repeat_ngram_size": 0
+      },
+      "vad": {
+        "threshold": 0.5,
+        "neg_threshold": 0.35,
+        "min_speech_duration_ms": 100,
+        "min_silence_duration_ms": 200,
+        "speech_pad_ms": 30
+      },
+      "guard": {
+        "max_compression_ratio": 2.4,
+        "min_segment_logprob": -1.0,
+        "max_invalid_word_fraction": 0.1,
+        "invalid_word_tolerance": 2,
+        "consecutive_phrase_repetitions": 3,
+        "phrase_min_words": 3,
+        "phrase_max_words": 12,
+        "min_speech_sec_for_nonempty_text": 0.3
+      },
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads_per_worker": 4,
+      "workers": 2,
+      "pairing": "fresh unshifted decode versus fresh shifted decode; no reuse of historical ASR as control",
+      "eligibility": "decode every nonzero WAV; preserve zero-audio status and all failed/rejected attempts",
+      "scoring": "raw lexical pairing and accepted-pair subset both reported; never hide dropped words",
+      "software": {
+        "numpy": "1.26.4",
+        "faster-whisper": "1.1.1",
+        "ctranslate2": "4.6.0",
+        "onnxruntime": "1.20.1"
+      }
+    }
+  },
+  "key": "sample_8678cc135d4d",
+  "started_at": "2026-09-25T14:17:07.559413+00:00",
+  "input_samples": 104363,
+  "transformed_samples": 112363,
+  "transformed_pcm_sha256": "303161bfa6b61aadb4de36e6218eaa00ca7b6bedb81161beef521855624dc096",
+  "implementation_sha256": "83e2de9e01fbb078bf12747fe4f67b0548500d475d8810ae7bbc617329ac300d",
+  "words": [
+    {
+      "word": " And",
+      "start": 0.6599999999999999,
+      "end": 1.08,
+      "probability": 0.20041096210479736
+    },
+    {
+      "word": " because",
+      "start": 1.08,
+      "end": 1.36,
+      "probability": 0.8936136960983276
+    },
+    {
+      "word": " they",
+      "start": 1.36,
+      "end": 1.58,
+      "probability": 0.9949957132339478
+    },
+    {
+      "word": " couldn't",
+      "start": 1.58,
+      "end": 1.84,
+      "probability": 0.9912985563278198
+    },
+    {
+      "word": " get",
+      "start": 1.84,
+      "end": 1.92,
+      "probability": 0.9975814819335938
+    },
+    {
+      "word": " these",
+      "start": 1.92,
+      "end": 2.08,
+      "probability": 0.9819526076316833
+    },
+    {
+      "word": " jobs,",
+      "start": 2.08,
+      "end": 2.38,
+      "probability": 0.9940418601036072
+    },
+    {
+      "word": " black",
+      "start": 2.76,
+      "end": 2.84,
+      "probability": 0.813344419002533
+    },
+    {
+      "word": " communities",
+      "start": 2.84,
+      "end": 3.2,
+      "probability": 0.983753502368927
+    },
+    {
+      "word": " had",
+      "start": 3.2,
+      "end": 3.38,
+      "probability": 0.9901803731918335
+    },
+    {
+      "word": " more",
+      "start": 3.38,
+      "end": 3.58,
+      "probability": 0.9978329539299011
+    },
+    {
+      "word": " men",
+      "start": 3.58,
+      "end": 3.74,
+      "probability": 0.9922582507133484
+    },
+    {
+      "word": " out",
+      "start": 3.74,
+      "end": 3.86,
+      "probability": 0.9941458702087402
+    },
+    {
+      "word": " of",
+      "start": 3.86,
+      "end": 3.96,
+      "probability": 0.9817699790000916
+    },
+    {
+      "word": " work,",
+      "start": 3.96,
+      "end": 4.2,
+      "probability": 0.9978917241096497
+    },
+    {
+      "word": " higher",
+      "start": 4.48,
+      "end": 4.64,
+      "probability": 0.9867697954177856
+    },
+    {
+      "word": " rates",
+      "start": 4.64,
+      "end": 4.84,
+      "probability": 0.9737188220024109
+    },
+    {
+      "word": " of",
+      "start": 4.84,
+      "end": 4.94,
+      "probability": 0.9984095692634583
+    },
+    {
+      "word": " poverty",
+      "start": 4.94,
+      "end": 5.26,
+      "probability": 0.9990956783294678
+    },
+    {
+      "word": " and",
+      "start": 5.26,
+      "end": 5.52,
+      "probability": 0.22549055516719818
+    },
+    {
+      "word": " more",
+      "start": 5.52,
+      "end": 5.68,
+      "probability": 0.9975878000259399
+    },
+    {
+      "word": " criminal",
+      "start": 5.68,
+      "end": 5.96,
+      "probability": 0.998156726360321
+    },
+    {
+      "word": " behavior.",
+      "start": 5.96,
+      "end": 6.48,
+      "probability": 0.9636477828025818
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.6599999999999999,
+      "end": 6.48,
+      "text": " And because they couldn't get these jobs, black communities had more men out of work, higher rates of poverty and more criminal behavior.",
+      "avg_logprob": -0.2305155724287033,
+      "compression_ratio": 1.2232142857142858,
+      "no_speech_prob": 0.1075994074344635,
+      "temperature": 0.0,
+      "words": [
+        {
+          "word": " And",
+          "start": 0.6599999999999999,
+          "end": 1.08,
+          "probability": 0.20041096210479736
+        },
+        {
+          "word": " because",
+          "start": 1.08,
+          "end": 1.36,
+          "probability": 0.8936136960983276
+        },
+        {
+          "word": " they",
+          "start": 1.36,
+          "end": 1.58,
+          "probability": 0.9949957132339478
+        },
+        {
+          "word": " couldn't",
+          "start": 1.58,
+          "end": 1.84,
+          "probability": 0.9912985563278198
+        },
+        {
+          "word": " get",
+          "start": 1.84,
+          "end": 1.92,
+          "probability": 0.9975814819335938
+        },
+        {
+          "word": " these",
+          "start": 1.92,
+          "end": 2.08,
+          "probability": 0.9819526076316833
+        },
+        {
+          "word": " jobs,",
+          "start": 2.08,
+          "end": 2.38,
+          "probability": 0.9940418601036072
+        },
+        {
+          "word": " black",
+          "start": 2.76,
+          "end": 2.84,
+          "probability": 0.813344419002533
+        },
+        {
+          "word": " communities",
+          "start": 2.84,
+          "end": 3.2,
+          "probability": 0.983753502368927
+        },
+        {
+          "word": " had",
+          "start": 3.2,
+          "end": 3.38,
+          "probability": 0.9901803731918335
+        },
+        {
+          "word": " more",
+          "start": 3.38,
+          "end": 3.58,
+          "probability": 0.9978329539299011
+        },
+        {
+          "word": " men",
+          "start": 3.58,
+          "end": 3.74,
+          "probability": 0.9922582507133484
+        },
+        {
+          "word": " out",
+          "start": 3.74,
+          "end": 3.86,
+          "probability": 0.9941458702087402
+        },
+        {
+          "word": " of",
+          "start": 3.86,
+          "end": 3.96,
+          "probability": 0.9817699790000916
+        },
+        {
+          "word": " work,",
+          "start": 3.96,
+          "end": 4.2,
+          "probability": 0.9978917241096497
+        },
+        {
+          "word": " higher",
+          "start": 4.48,
+          "end": 4.64,
+          "probability": 0.9867697954177856
+        },
+        {
+          "word": " rates",
+          "start": 4.64,
+          "end": 4.84,
+          "probability": 0.9737188220024109
+        },
+        {
+          "word": " of",
+          "start": 4.84,
+          "end": 4.94,
+          "probability": 0.9984095692634583
+        },
+        {
+          "word": " poverty",
+          "start": 4.94,
+          "end": 5.26,
+          "probability": 0.9990956783294678
+        },
+        {
+          "word": " and",
+          "start": 5.26,
+          "end": 5.52,
+          "probability": 0.22549055516719818
+        },
+        {
+          "word": " more",
+          "start": 5.52,
+          "end": 5.68,
+          "probability": 0.9975878000259399
+        },
+        {
+          "word": " criminal",
+          "start": 5.68,
+          "end": 5.96,
+          "probability": 0.998156726360321
+        },
+        {
+          "word": " behavior.",
+          "start": 5.96,
+          "end": 6.48,
+          "probability": 0.9636477828025818
+        }
+      ]
+    }
+  ],
+  "language": "en",
+  "status": "completed",
+  "accepted": true,
+  "quality": {
+    "accepted": true,
+    "reasons": [],
+    "repetition": null,
+    "word_count": 23,
+    "invalid_word_timestamps": 0,
+    "max_compression_ratio": 1.2232142857142858
+  },
+  "text": "And because they couldn't get these jobs, black communities had more men out of work, higher rates of poverty and more criminal behavior.",
+  "language_probability": 0.9985633492469788,
+  "vad_intervals": [
+    {
+      "start": 8224,
+      "end": 112363
+    }
+  ],
+  "speech_sec": 6.5086875,
+  "elapsed_sec": 2.26247,
+  "completed_at": "2026-09-25T14:17:09.822020+00:00"
+}

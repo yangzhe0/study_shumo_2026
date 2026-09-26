@@ -1,0 +1,35 @@
+{
+  "sample_id": "-UuX1xuaiiE$_$3",
+  "focus_window_index": 1,
+  "audio_fields": [
+    "Loudness_sma3",
+    "F0semitoneFrom27.5Hz_sma3nz",
+    "HNRdBACF_sma3nz"
+  ],
+  "text_dimensions": [
+    0,
+    1,
+    2
+  ],
+  "vision_dimensions": [
+    0,
+    1,
+    2
+  ],
+  "frames": [
+    {
+      "source_frame_index": 15,
+      "pts_sec": 0.5
+    },
+    {
+      "source_frame_index": 19,
+      "pts_sec": 0.633333
+    },
+    {
+      "source_frame_index": 29,
+      "pts_sec": 0.966667
+    }
+  ],
+  "numerical_scaling": "No numerical rescaling; heatmap uses a common color scale for displayed values",
+  "note": "Dashed feature lines are saved window means; candidate times remain automatic estimates."
+}
