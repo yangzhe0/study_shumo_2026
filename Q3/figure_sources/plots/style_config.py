@@ -21,5 +21,7 @@ def apply_style():
  return common_style()
 def export(fig,path):
  path=Path(path);path.parent.mkdir(parents=True,exist_ok=True)
- for ext in ['png','pdf','svg']:fig.savefig(path.with_suffix('.'+ext),dpi=DPI,facecolor='white')
+ # The manuscript delivery uses raster images only.  Keep one deterministic
+ # export path so regenerated figures cannot reintroduce vector assets.
+ fig.savefig(path.with_suffix('.png'),dpi=DPI,facecolor='white')
  fig.savefig(path.parent/(path.name+'_preview.png'),dpi=180,facecolor='white')

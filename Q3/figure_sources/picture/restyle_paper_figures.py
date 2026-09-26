@@ -37,8 +37,9 @@ def export(fig,name):
   for text in ax.findobj(Text):
    if text.get_fontsize()<8:text.set_fontsize(8)
  fig.set_facecolor('white');fig.tight_layout(pad=1.1,h_pad=1.5,w_pad=1.4)
- for ext in ['png','pdf']:
-  fig.savefig(FINAL/(name+'.'+ext),dpi=600,facecolor='white')
+ # The manuscript delivery uses raster images only.  Keep one deterministic
+ # export path so regenerated figures cannot reintroduce vector assets.
+ fig.savefig(FINAL/(name+'.png'),dpi=600,facecolor='white')
 
  fig.savefig(FINAL/(name+'_preview.png'),dpi=150,facecolor='white')
  manifest.append({'figure':name,'width_cm':fig.get_figwidth()*2.54,'height_cm':fig.get_figheight()*2.54})

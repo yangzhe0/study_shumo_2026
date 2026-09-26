@@ -1,0 +1,244 @@
+\section{特征聚合与检验的关键实现}\label{app:q1}
+
+本节给出 Q1 特征生成、时间聚合与对齐检验中实际执行的关键代码片段。片段均从正式源文件连续截取；为便于阅读，导入、输入枚举、模型初始化以及结果写出等上下游代码不在此重复。每一段都注明所需的输入前提和边界处理，故这些片段不能脱离其所在程序独立运行，也不应将省略的上下游代码理解为新的算法步骤。源码行号和片段哈希记录在内部来源映射中。
+
+\subsection{WordPiece 特征到原文词位}\label{app:q1-wordpiece}
+
+该段以已经由特征提取器得到的 BERT token 特征、原始文本和词位映射为输入。特殊 token 的映射值为 $-1$；两个断言分别约束 token 数量和按词切分与原始文本切分的一致性。对每个强制对齐得到的词，`mean(axis=0)` 是其所含 WordPiece 向量的算术平均；若某个词没有对应 token，堆叠操作会失败，而不会静默填零。
+
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={原文词位映射与 WordPiece 均值（第123--128行）}]
+    word_ids = np.array([-1 if x is None else x for x in fet.text_extractor.get_word_ids(record["text"])])
+    assert len(word_ids) == len(text)
+    token_ids = features["text_bert"][0].astype(np.int64)
+    split_token_ids = fet.text_extractor.tokenizer(record["text"].split(), is_split_into_words=True)["input_ids"]
+    assert token_ids.tolist() == split_token_ids, "Raw-text and word-split tokenization disagree."
+    assert set(word_ids) - {-1} == set(range(len(record["text"].split())))
+\end{lstlisting}
+
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={按词汇聚合文本向量（第135--136行）}]
+    words, greedy, time_step = forced_align(processor, align_model, waveform, record["text"], audio_offset)
+    word_text = np.stack([text[word_ids == i].mean(axis=0) for i in range(len(words))])
+\end{lstlisting}
+
+\subsection{面部几何归一化}\label{app:q1-face}
+
+输入 `raw` 为每帧 468 个三维面部点展平后的数组，`width`、`height` 为视频源尺寸，`valid` 是上游检测有效性掩码。代码先把 $y$ 坐标换算到图像宽度单位，再做逐帧质心平移和均方根尺度归一化。尺度过小、存在非有限值或上游无效的帧统一输出零向量并从返回掩码中排除；其余帧保留为 468\,$\times$\,3 的展平表示。
+
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={面部关键点中心化与尺度归一化（第240--248行）}]
+def normalized_face(raw, width, height, valid):
+    points = raw.reshape(-1, 468, 3).astype(np.float32).copy()
+    points[:, :, 1] *= height / width  # x and y in the same image-width units.
+    points -= points.mean(axis=1, keepdims=True)
+    scale = np.sqrt(np.mean(np.sum(points[:, :, :2]**2, axis=2), axis=1))
+    good = valid & (scale > 1e-8) & np.isfinite(points).all(axis=(1, 2))
+    points[good] /= scale[good, None, None]
+    points[~good] = 0
+    return points.reshape(-1, 1404), good
+\end{lstlisting}
+
+\subsection{帧级质量代理}\label{app:q1-quality}
+
+质量代理以 `features.npz` 中的原生视频时间戳和配置中的代理分辨率为输入。ffmpeg 以逐帧方式解码灰度图，帧数与原生时间戳不一致时直接报错；拉普拉斯方差和平均亮度分别与配置阈值比较，边界采用大于等于和小于等于。该掩码表示全帧图像质量代理，不等同于人脸置信度、身份或遮挡真值。
+
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={灰度帧质量掩码（第44--61行）}]
+        with np.load(p.parent / "features.npz", allow_pickle=False) as arrays:
+            pts = arrays["source_video_pts"].copy()
+        w, h = config["quality_proxy_resolution"]
+        command = [str(media_tool('ffmpeg')), "-v", "error", "-threads", "2",
+                   "-i", str(ROOT / source["video_path"]), "-map", "0:v:0",
+                   "-vf", f"scale={w}:{h}", "-fps_mode", "passthrough", "-pix_fmt", "gray",
+                   "-f", "rawvideo", "pipe:1"]
+        result = subprocess.run(command, capture_output=True, check=True)
+        frames = np.frombuffer(result.stdout, dtype=np.uint8).reshape(-1, h, w)
+        if len(frames) != len(pts):
+            raise ValueError(f"Native-frame mismatch: {source['sample_id']} {len(frames)} != {len(pts)}")
+        blur = np.array([cv2.Laplacian(f, cv2.CV_32F).var() for f in frames], dtype=np.float32)
+        brightness = frames.mean(axis=(1, 2)).astype(np.float32)
+        good = ((blur >= config["blur_laplacian_variance_min"])
+                & (brightness >= config["brightness_min"])
+                & (brightness <= config["brightness_max"]))
+        np.savez_compressed(dst, source_pts=pts, laplacian_variance=blur,
+                            brightness=brightness, image_quality_mask=good)
+\end{lstlisting}
+
+\subsection{词位规范化与有序匹配}\label{app:q1-lcs}
+
+词位诊断的输入是官方词位文本、辅助识别结果和质量配置。`units` 统一大小写、数字读法和标点；空字符串在分词后被丢弃。\texttt{ordered\_matches} 使用动态规划求最长公共子序列，并在相等分数时优先推进官方序列，从而形成确定性的最早辅助识别匹配。两个输入之一为空时，循环不进入，返回空匹配集合。
+
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={词位规范化（第47--50行）}]
+def units(text):
+    raw = text.strip().replace("’", "'").upper().strip('.,;:!?()[]"')
+    raw = NUMBER_READINGS.get(raw, raw)
+    return [re.sub("[^A-Z0-9]", "", w) for w in raw.split() if re.sub("[^A-Z0-9]", "", w)]
+\end{lstlisting}
+
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={最长公共子序列及确定性回溯（第53--70行）}]
+def ordered_matches(a, b):
+    """Longest common subsequence with deterministic earliest-ASR tie breaking."""
+    n, m = len(a), len(b)
+    score = np.zeros((n + 1, m + 1), dtype=np.int32)
+    for i in range(n - 1, -1, -1):
+        for j in range(m - 1, -1, -1):
+            score[i, j] = (1 + score[i + 1, j + 1] if a[i] == b[j]
+                           else max(score[i + 1, j], score[i, j + 1]))
+    result = []
+    i = j = 0
+    while i < n and j < m:
+        if a[i] == b[j]:
+            result.append((i, j)); i += 1; j += 1
+        elif score[i + 1, j] >= score[i, j + 1]:
+            i += 1
+        else:
+            j += 1
+    return result
+\end{lstlisting}
+
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={匹配率与质量候选量（第96--99行）}]
+    pairs = ordered_matches(official, recognized)
+    ratio = len(pairs) / max(1, len(official))
+    probs = [float(w.get("probability", 0)) for w in audit.get("words", [])]
+    mean_prob = float(np.mean(probs)) if probs else 0.0
+\end{lstlisting}
+
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={匹配质量门控的边界分支（第136--146行）}]
+        if not flags and english and recognizable:
+            if ratio < q["official_match_mismatch"]:
+                flags.append("Q2"); reasons.append("low_official_asr_ordered_match")
+            elif ratio >= q["official_match_normal"]:
+                extra = len(recognized) - len(pairs)
+                if extra >= q["min_extra_words"] and extra / max(1, len(recognized)) >= q["extra_word_fraction"]:
+                    flags.append("Q1"); reasons.append("recognized_speech_not_covered_by_official_text")
+                else:
+                    flags.append("Q0"); reasons.append("automatically_consistent_candidate")
+            else:
+                flags.append("Q6"); reasons.append("intermediate_match_requires_review")
+\end{lstlisting}
+
+\subsection{时间网格、组装与模态池化}\label{app:q1-pooling}
+
+时间输入以秒表示，先通过 `us` 转换为整数微秒；网格使用左闭右开区间，最后一个区间的右端点被截到总时长。\texttt{pool\_centers} 的输入是按原生时间戳排列的特征、区间和有效性掩码；空区间返回全零向量和假掩码，非空区间对选中样本逐维取均值。
+
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={整数微秒网格与中心池化（第220--237行）}]
+def grid(duration, step):
+    stop = int(us(duration)); step = int(us(step))
+    starts = np.arange(0, stop, step, dtype=np.int64)
+    return np.stack([starts, np.minimum(starts+step, stop)], axis=1)
+
+
+def pool_centers(features, times, intervals, valid):
+    values = np.zeros((len(intervals), features.shape[1]), dtype=np.float32)
+    mask = np.zeros(len(intervals), dtype=bool)
+    indexes = []
+    ticks = us(times)
+    for k, (start, end) in enumerate(intervals):
+        selected = np.flatnonzero((ticks >= start) & (ticks < end) & valid)
+        indexes.append(selected.tolist())
+        if len(selected):
+            values[k] = features[selected].mean(axis=0)
+            mask[k] = True
+    return values, mask, indexes
+\end{lstlisting}
+
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={词位时间重叠加权的文本组装（第257--269行）}]
+    for k, (left, right) in enumerate(intervals):
+        weights, indices = [], []
+        for word in alignment:
+            if not word["alignment_valid"]:
+                continue
+            a, b = us([word["start_sec"], word["end_sec"]])
+            weight = max(0, min(right, b)-max(left, a))
+            if weight:
+                weights.append(weight); indices.append(word["word_index"])
+        text_indexes.append(indices)
+        if indices:
+            text[k] = np.average(raw["word_text"][indices], axis=0, weights=weights)
+            text_mask[k] = True
+\end{lstlisting}
+
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={语音掩码、视觉归一化和模态池化（第270--283行）}]
+    audio_times = raw["audio_timestamps"]
+    speech = np.zeros(len(audio_times), dtype=bool)
+    audio_us = us(audio_times)
+    for a, b in vad:
+        speech |= (audio_us >= us(a)) & (audio_us < us(b))
+    observed = np.isfinite(raw["audio"]).all(axis=1)
+    audio, audio_mask, audio_indexes = pool_centers(raw["audio"], audio_times, intervals, observed & speech)
+    observed_audio, observed_mask, observed_indexes = pool_centers(raw["audio"], audio_times, intervals, observed)
+    normalized, geometric = normalized_face(raw["vision"], source["width"], source["height"], raw["vision_valid"])
+    native_index = raw["vision_sample_indices"]
+    if not np.array_equal(us(visual["source_pts"]), us(raw["source_video_pts"])):
+        raise AssertionError("Quality and source PTS differ")
+    face_valid = geometric & visual["image_quality_mask"][native_index]
+    vision, vision_mask, vision_indexes = pool_centers(normalized, raw["vision_timestamps"], intervals, face_valid)
+\end{lstlisting}
+
+\subsection{平移、分歧、覆盖率与失真诊断}\label{app:q1-diagnostics}
+
+诊断程序接收原生特征、聚合特征、窗口索引、词位时间以及不同配置的有效性掩码。失真度量仅在存在有效观测且至少有一个非退化通道时计算，并按通道方差归一化；没有有效观测或所有通道方差均不超过阈值时返回空值。边界分歧只对词法匹配完整、候选时间合法且两端点可比较的词计算，否则保留空值。
+
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={按通道方差归一化的池化失真（第60--67行）}]
+def distortion(native,pooled,indices):
+    idx=np.array([j for group in indices for j in group],dtype=int)
+    if not len(idx):return None
+    win=np.concatenate([np.full(len(group),k,dtype=int) for k,group in enumerate(indices)])
+    x=native[idx].astype(np.float64);var=x.var(axis=0);active=var>1e-12
+    if not active.any():return None
+    error=x-pooled[win].astype(np.float64)
+    return float(np.sqrt(np.mean(error[:,active]**2/var[active])))
+\end{lstlisting}
+
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={CTC 与辅助识别的边界分歧（第68--84行）}]
+def comparable(words,audit,alignment):
+    out=[]
+    for original,w in zip(words,alignment):
+        indices=w['asr_word_indices'];candidate=[audit['words'][j] for j in indices]
+        ctc_valid=original.get('alignment_valid',bool(original.get('normalized')) and original['end_sec']>original['start_sec'])
+        valid=bool(w['lexical_match_complete'] and candidate and ctc_valid and
+                   all(0<=x['start']<x['end']<=audit['audio_stats']['duration_sec'] for x in candidate))
+        if valid:
+            s=min(x['start'] for x in candidate);e=max(x['end'] for x in candidate)
+            ds=abs(s-original['start_sec']);de=abs(e-original['end_sec'])
+        else:s=e=ds=de=None
+        out.append(dict(word_index=w['word_index'],word=w['word'],lexically_comparable=valid,
+            retained=w['alignment_valid'],rejection='|'.join(w['reasons']),
+            asr_start=s,asr_end=e,ctc_start=original['start_sec'],ctc_end=original['end_sec'],
+            asr_probability=min((x.get('probability',0) for x in candidate),default=None),
+            start_disagreement_sec=ds,end_disagreement_sec=de,max_disagreement_sec=max(ds,de) if valid else None))
+    return out
+\end{lstlisting}
+
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={平移后的匹配残差与保留率（第232--244行）}]
+        for delta in [.25,.5,1.]:
+            changed=read(OUT/'decodes'/f'{key}_{int(delta*1000):04d}.json')
+            pairs,ba,ca=pair_words(base['words'],changed['words']);validpairs=[];mappingpairs=dict(pairs)
+            for i,j in pairs:
+                x=base['words'][i];y=changed['words'][j]
+                if valid_time(x,base['transformed_samples']/16000) and valid_time(y,changed['transformed_samples']/16000):
+                    rs=abs(y['start']-x['start']-delta);re_=abs(y['end']-x['end']-delta)
+                    validpairs.append((rs,re_))
+                    word_rows.append(dict(sample_id=sid,shift_sec=delta,status='matched',base_index=i,shifted_index=j,word=x['word'],
+                        baseline_start=x['start'],baseline_end=x['end'],shifted_start=y['start'],shifted_end=y['end'],
+                        start_residual_sec=rs,end_residual_sec=re_,max_residual_sec=max(rs,re_),
+                        both_accepted=base['accepted'] and changed['accepted']))
+                else:word_rows.append(dict(sample_id=sid,shift_sec=delta,status='invalid_time',base_index=i,shifted_index=j,word=x['word']))
+\end{lstlisting}
+
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={平移音频的零填充边界（第52--55行）}]
+        t=time.perf_counter(); pad=int(round(delta*16000))
+        changed=np.concatenate([np.zeros(pad,dtype=np.float32),audio])
+        transformed_pcm=np.concatenate([np.zeros(pad,dtype='<i2'),raw])
+        assert np.array_equal(changed[pad:],audio) and np.all(changed[:pad]==0)
+\end{lstlisting}
+
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={联合有效窗口与模态覆盖量（第114--123行）}]
+            dt=np.diff(a['time_index_us'],axis=1).ravel()/1e6
+            joint=a['text_mask']&a['audio_mask']&a['vision_mask']
+            counts={mod:np.array([len(v) for v in m[f'{mod}_native_feature_indices']]) for mod in ['audio','vision']}
+            record=dict(configuration=name,sample_id=sid,key=r['key'],quality=flags[0],duration_sec=float(dt.sum()),
+                windows=len(dt),timed_words=len(selected),common_words=len(selected&baseline),
+                added_words=len(selected-baseline),removed_words=len(baseline-selected),
+                joint_sec=float(dt[joint].sum()),joint_windows=int(joint.sum()),
+                audio_nrmse=distortion(raw['audio'],a['audio_feature'],m['audio_native_feature_indices']),
+                vision_nrmse=distortion(normalized,a['vision_feature'],m['vision_native_feature_indices']))
+            for mod in ['text','audio','vision']:record[mod+'_sec']=float(dt[a[mod+'_mask']].sum())
+\end{lstlisting}

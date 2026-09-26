@@ -8,9 +8,18 @@
 \usepackage{xurl}
 \setcitestyle{numbers,super,square,sort&compress}
 \pdfstringdefDisableCommands{\def\thinskip{}\def\quad{ }}
-\hypersetup{hypertexnames=false,hidelinks,pdftitle={E题数学建模论文},pdfauthor={},pdfsubject={统一论文工作稿}}
+\hypersetup{hypertexnames=false,hidelinks,pdftitle={面向局部缺失的多模态情感预测与可解释性分析},pdfauthor={},pdfsubject={统一论文工作稿}}
 \setmonofont{Latin Modern Mono}[Scale=0.88]
-\lstset{basicstyle=\small\ttfamily}
+\lstset{basicstyle=\small\ttfamily,breaklines=true,columns=fullflexible}
+% listings does not ship a JSON lexer; the appendix uses a small neutral definition.
+\lstdefinelanguage{json}{
+  basicstyle=\small\ttfamily,
+  showstringspaces=false,
+  breaklines=true,
+  literate={"}{{\char34}}1 {:}{{\char58}}1 {,}{{\char44}}1
+           {[}{{\char91}}1 {]}{{\char93}}1
+}
+\lstset{breaklines=true,breakatwhitespace=false}
 \setlength{\emergencystretch}{2em}
 \setlength{\LTpre}{8pt}
 \setlength{\LTpost}{10pt}
@@ -44,6 +53,21 @@
 \input{sections/q2}
 \input{sections/q3}
 \input{sections/discussion}
+\clearpage
+\appendix
+% 附录采用独立的 A.1、A.2 编号，避免沿用正文的表/式计数。
+\setcounter{table}{0}
+\setcounter{figure}{0}
+\setcounter{equation}{0}
+\renewcommand{\thesubsection}{\Alph{section}.\arabic{subsection}}
+\renewcommand{\thetable}{\Alph{section}.\arabic{table}}
+\renewcommand{\thefigure}{\Alph{section}.\arabic{figure}}
+\renewcommand{\theequation}{\Alph{section}.\arabic{equation}}
+\input{sections/appendix_q1}
+\clearpage
+\input{sections/appendix_q2}
+\clearpage
+\input{sections/appendix_q3}
 \clearpage
 \bibliographystyle{gmcm}
 \bibliography{references}

@@ -1,80 +1,318 @@
-@inproceedings{devlin2019bert,
- title={BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding},
- author={Devlin, Jacob and Chang, Ming-Wei and Lee, Kenton and Toutanova, Kristina},
- booktitle={Proceedings of NAACL-HLT},year={2019},pages={4171--4186},
- doi={10.18653/v1/N19-1423},url={https://aclanthology.org/N19-1423/}}
-@misc{opensmile_doc,
- author={{audEERING}},title={openSMILE Python Documentation: Feature Sets},
- url={https://audeering.github.io/opensmile-python/},urldate={2026-09-26}}
-@misc{mediapipe_face,
- author={{Google MediaPipe}},title={Face Mesh Solution Documentation},
- url={https://github.com/google-ai-edge/mediapipe/blob/master/docs/solutions/face_mesh.md},urldate={2026-09-26}}
-@inproceedings{radford2023whisper,
- author={Radford, Alec and Kim, Jong Wook and Xu, Tao and Brockman, Greg and McLeavey, Christine and Sutskever, Ilya},
- title={Robust Speech Recognition via Large-Scale Weak Supervision},
- booktitle={Proceedings of the 40th International Conference on Machine Learning},
- series={Proceedings of Machine Learning Research},volume={202},year={2023},pages={28492--28518},
- url={https://proceedings.mlr.press/v202/radford23a.html}}
-@misc{ffmpeg_formats,
- author={{FFmpeg Developers}},title={FFmpeg Formats Documentation},
- url={https://ffmpeg.org/ffmpeg-formats.html},urldate={2026-09-26}}
+% CMU-MOSEI data source cited in the shared front matter.
 @inproceedings{zadeh2018mosei,
  author={Bagher Zadeh, AmirAli and Liang, Paul Pu and Poria, Soujanya and Cambria, Erik and Morency, Louis-Philippe},
  title={Multimodal Language Analysis in the Wild: CMU-MOSEI Dataset and Interpretable Dynamic Fusion Graph},
  booktitle={Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics},
  year={2018},pages={2236--2246},doi={10.18653/v1/P18-1208},url={https://aclanthology.org/P18-1208/}}
-@article{eyben2016gemaps,
- author={Eyben, Florian and Scherer, Klaus R. and Schuller, Bjorn W. and Sundberg, Johan and Andre, Elisabeth and Busso, Carlos and Devillers, Laurence Y. and Epps, Julien and Laukka, Petri and Narayanan, Shrikanth S. and Truong, Khiet P.},
- title={The Geneva Minimalistic Acoustic Parameter Set (GeMAPS) for Voice Research and Affective Computing},
- journal={IEEE Transactions on Affective Computing},year={2016},volume={7},number={2},pages={190--202},
- doi={10.1109/TAFFC.2015.2457417},url={https://doi.org/10.1109/TAFFC.2015.2457417}}
-@inproceedings{tsai2019mult,
- author={Tsai, Yao-Hung Hubert and Bai, Shaojie and Liang, Paul Pu and Kolter, J. Zico and Morency, Louis-Philippe and Salakhutdinov, Ruslan},
- title={Multimodal Transformer for Unaligned Multimodal Language Sequences},
- booktitle={Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics},
- year={2019},pages={6558--6569},doi={10.18653/v1/P19-1656},url={https://aclanthology.org/P19-1656/}}
-@inproceedings{mcauliffe2017mfa,
- author={McAuliffe, Michael and Socolof, Michaela and Mihuc, Sarah and Wagner, Michael and Sonderegger, Morgan},
- title={Montreal Forced Aligner: Trainable Text-Speech Alignment Using Kaldi},
- booktitle={Proceedings of Interspeech},year={2017},pages={498--502},
- doi={10.21437/Interspeech.2017-1386},url={https://doi.org/10.21437/Interspeech.2017-1386}}
-@inproceedings{mao2022msena,
- author={Mao, Huisheng and Yuan, Ziqi and Xu, Hua and Yu, Wenmeng and Liu, Yihe and Gao, Kai},
- title={M-SENA: An Integrated Platform for Multimodal Sentiment Analysis},
- booktitle={Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics: System Demonstrations},
- year={2022},pages={204--213},doi={10.18653/v1/2022.acl-demo.20},url={https://aclanthology.org/2022.acl-demo.20/}}
 
-% Entries migrated from the existing Q3 bibliography.
+% Q1/Q2/Q3 sources. Listed by planned first citation; gmcm.bst determines printed order.
+@article{wu2024multimodal_emotion,
+  author  = {吴晓 and 牟璇 and 刘银华 and 刘晓瑞},
+  title   = {一种基于语音、文本和表情的多模态情感识别算法},
+  journal = {西北大学学报（自然科学版）},
+  year    = {2024},
+  volume  = {54},
+  number  = {2},
+  pages   = {177--187},
+  doi     = {10.16152/j.cnki.xdxbzr.2024-02-004},
+  url     = {https://doi.org/10.16152/j.cnki.xdxbzr.2024-02-004}
+}
+
+@article{lin2022bert_aspect,
+  author  = {林孟达 and 李书豪},
+  title   = {融合BERT嵌入与注意力机制的方面情感分析},
+  journal = {现代电子技术},
+  year    = {2022},
+  volume  = {45},
+  number  = {12},
+  pages   = {130--136},
+  doi     = {10.16652/j.issn.1004-373x.2022.12.024},
+  url     = {https://doi.org/10.16652/j.issn.1004-373x.2022.12.024}
+}
+
+@inproceedings{devlin2019bert,
+  author    = {Devlin, Jacob and Chang, Ming-Wei and Lee, Kenton and Toutanova, Kristina},
+  title     = {BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding},
+  booktitle = {Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies},
+  year      = {2019},
+  pages     = {4171--4186},
+  doi       = {10.18653/v1/N19-1423},
+  url       = {https://aclanthology.org/N19-1423/}
+}
+
+@article{guo2024_speech_emotion_review,
+  author  = {郭丽丽 and 王龙标 and 党建武 and 丁世飞},
+  title   = {离散语音情感识别研究进展},
+  journal = {软件学报},
+  year    = {2024},
+  volume  = {35},
+  number  = {12},
+  pages   = {5487--5508},
+  doi     = {10.13328/j.cnki.jos.007232},
+  url     = {https://doi.org/10.13328/j.cnki.jos.007232}
+}
+
+@misc{opensmile_doc,
+  author  = {{audEERING}},
+  title   = {openSMILE Python — Documentation},
+  url     = {https://audeering.github.io/opensmile-python/},
+  urldate = {访问时间：2026年9月26日},
+  note    = {访问时间：2026年9月26日}
+}
+
+@article{zhao2026_face_keypoints,
+  author  = {赵藤 and 曹亚茹 and 闫厚儒 and 陈荥 and 肖湘 and 范蕊 and 杨慕 and 朱红},
+  title   = {图卷积和关键点特征融合的D-GFK网络级联人脸表情识别},
+  journal = {数据采集与处理},
+  year    = {2026},
+  number  = {3},
+  pages   = {841--853},
+  doi     = {10.16337/j.1004-9037.2026.03.016},
+  url     = {https://doi.org/10.16337/j.1004-9037.2026.03.016}
+}
+
+@misc{mediapipe_face,
+  author  = {{Google MediaPipe}},
+  title   = {Face Mesh Solution Documentation},
+  url     = {https://github.com/google-ai-edge/mediapipe/blob/master/docs/solutions/face_mesh.md},
+  urldate = {访问时间：2026年9月26日},
+  note    = {访问时间：2026年9月26日}
+}
+
+@misc{ffmpeg_formats,
+  author  = {{FFmpeg Developers}},
+  title   = {FFmpeg Formats Documentation},
+  url     = {https://ffmpeg.org/ffmpeg-formats.html},
+  urldate = {访问时间：2026年9月26日},
+  note    = {访问时间：2026年9月26日}
+}
+
+@inproceedings{radford2023whisper,
+  author    = {Radford, Alec and Kim, Jong Wook and Xu, Tao and Brockman, Greg and McLeavey, Christine and Sutskever, Ilya},
+  title     = {Robust Speech Recognition via Large-Scale Weak Supervision},
+  booktitle = {Proceedings of the 40th International Conference on Machine Learning},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {202},
+  year      = {2023},
+  pages     = {28492--28518},
+  url       = {https://proceedings.mlr.press/v202/radford23a.html}
+}
+
+@article{bao2026_missing_msa,
+  author  = {包景也 and 何利力 and 郑军红},
+  title   = {基于解耦对齐的多模态缺失数据情感分析},
+  journal = {现代电子技术},
+  year    = {2026},
+  volume  = {49},
+  number  = {16},
+  pages   = {69--75},
+  doi     = {10.16652/j.issn.1004-373X.2026.16.011},
+  url     = {https://doi.org/10.16652/j.issn.1004-373X.2026.16.011}
+}
+
+@article{feng2026_missing_reconstruct,
+  author  = {冯广 and 周科栋 and 伍文燕 and 黄俊辉 and 林忆宝 and 刘馨婷 and 赵志文 and 苏旭},
+  title   = {模态缺失场景下基于生成重构和交互式自挖掘的多模态情感分析},
+  journal = {计算机应用研究},
+  year    = {2026},
+  volume  = {43},
+  number  = {3},
+  pages   = {664--671},
+  doi     = {10.19734/j.issn.1001-3695.2025.07.0269},
+  url     = {https://doi.org/10.19734/j.issn.1001-3695.2025.07.0269}
+}
+
+@article{zheng2026_prompt_missing_msa,
+  author  = {郑明洲 and 缪裕青 and 刘同来 and 张万桢 and 蔡国永},
+  title   = {模态缺失下基于提示学习的多模态情感分析},
+  journal = {计算机应用研究},
+  year    = {2026},
+  volume  = {43},
+  number  = {6},
+  pages   = {1618--1627},
+  doi     = {10.19734/j.issn.1001-3695.2025.10.0430},
+  url     = {https://doi.org/10.19734/j.issn.1001-3695.2025.10.0430}
+}
+
+@article{zhong2025_cross_attention_gating,
+  author  = {仲兆满 and 樊继冬 and 张渝 and 王晨 and 吕慧慧 and 张丽玲},
+  title   = {基于卷积交叉注意力与跨模态动态门控的多模态情感分析模型},
+  journal = {智能系统学报},
+  year    = {2025},
+  volume  = {20},
+  number  = {4},
+  pages   = {999--1009},
+  doi     = {10.11992/tis.202409012},
+  url     = {https://doi.org/10.11992/tis.202409012}
+}
+
+@article{chen2023_stacked_crossmodal_transformer,
+  author  = {陈巧红 and 孙佳锦 and 漏杨波 and 方志坚},
+  title   = {基于多任务学习与层叠Transformer的多模态情感分析模型},
+  journal = {浙江大学学报（工学版）},
+  year    = {2023},
+  volume  = {57},
+  number  = {12},
+  pages   = {2421--2429},
+  doi     = {10.3785/j.issn.1008-973X.2023.12.009},
+  url     = {https://doi.org/10.3785/j.issn.1008-973X.2023.12.009}
+}
+
+@article{lu2023_text_guided_hierarchical,
+  author  = {卢婵 and 郭军军 and 谭凯文 and 相艳 and 余正涛},
+  title   = {基于文本指导的层级自适应融合的多模态情感分析},
+  journal = {山东大学学报（理学版）},
+  year    = {2023},
+  volume  = {58},
+  number  = {12},
+  pages   = {31--40, 51},
+  doi     = {10.6040/j.issn.1671-9352.1.2022.421},
+  url     = {https://doi.org/10.6040/j.issn.1671-9352.1.2022.421}
+}
+
+@article{wei2024_gated_fusion,
+  author  = {魏金龙 and 邵新慧},
+  title   = {基于非文本模态强化和门控融合方法的多模态情感分析},
+  journal = {计算机应用研究},
+  year    = {2024},
+  volume  = {41},
+  number  = {1},
+  pages   = {39--44},
+  doi     = {10.19734/j.issn.1001-3695.2023.04.0213},
+  url     = {https://doi.org/10.19734/j.issn.1001-3695.2023.04.0213}
+}
+
+@article{miao2023_crossmodal_gate,
+  author  = {缪裕青 and 杨爽 and 刘同来 and 张万桢 and 朱林 and 周明},
+  title   = {基于跨模态门控机制和改进融合方法的多模态情感分析},
+  journal = {计算机应用研究},
+  year    = {2023},
+  volume  = {40},
+  number  = {7},
+  pages   = {2025--2030, 2038},
+  doi     = {10.19734/j.issn.1001-3695.2022.12.0766},
+  url     = {https://doi.org/10.19734/j.issn.1001-3695.2022.12.0766}
+}
+
+@article{li2025_adaptive_gated_decoupling,
+  author  = {李烽源 and 蔺素珍 and 王彦博 and 李大威 and 顾梦瑶},
+  title   = {自适应门控解耦特征融合的多模态情感分析},
+  journal = {中北大学学报（自然科学版）},
+  year    = {2025},
+  volume  = {46},
+  number  = {1},
+  pages   = {1--9},
+  doi     = {10.62756/jnuc.issn.1673-3193.2024.07.0005},
+  url     = {https://doi.org/10.62756/jnuc.issn.1673-3193.2024.07.0005}
+}
+
+@article{liao2026_xai_review,
+  author  = {廖勇 and 韩小金 and 刘金林 and 汪浩},
+  title   = {可解释人工智能研究进展},
+  journal = {计算机工程},
+  year    = {2026},
+  volume  = {52},
+  number  = {3},
+  pages   = {41--61},
+  doi     = {10.19678/j.issn.1000-3428.0069925},
+  url     = {https://doi.org/10.19678/j.issn.1000-3428.0069925}
+}
+
+@article{li2022_xai_evaluation,
+  author  = {李瑶 and 左兴权 and 王春露 and 黄海 and 张修建},
+  title   = {人工智能可解释性评估研究综述},
+  journal = {导航定位与授时},
+  year    = {2022},
+  volume  = {9},
+  number  = {6},
+  pages   = {13--24},
+  doi     = {10.19306/j.cnki.2095-8110.2022.06.003},
+  url     = {https://doi.org/10.19306/j.cnki.2095-8110.2022.06.003}
+}
+
 @inproceedings{fang2025emoe,
- author={Fang, Y. and Huang, W. and Wan, G. and others},
- title={{EMOE}: Modality-Specific Enhanced Dynamic Emotion Experts},
- booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
- year={2025}, pages={14314--14324},
- url={https://openaccess.thecvf.com/content/CVPR2025/html/Fang_EMOE_Modality-Specific_Enhanced_Dynamic_Emotion_Experts_CVPR_2025_paper.html}}
+  author    = {Fang, Yiyang and Huang, Wenke and Wan, Guancheng and Su, Kehua and Ye, Mang},
+  title     = {{EMOE}: Modality-Specific Enhanced Dynamic Emotion Experts},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
+  year      = {2025},
+  pages     = {14314--14324},
+  doi       = {10.1109/CVPR52734.2025.01335},
+  url       = {https://openaccess.thecvf.com/content/CVPR2025/html/Fang_EMOE_Modality-Specific_Enhanced_Dynamic_Emotion_Experts_CVPR_2025_paper.html}
+}
+
 @inproceedings{chen2025mma,
- author={Chen, K. and Wang, S. and Ben, H. and others},
- title={Mixture of Multimodal Adapters for Sentiment Analysis},
- booktitle={Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)},
- year={2025}, pages={1822--1833}, doi={10.18653/v1/2025.naacl-long.90}}
-@incollection{shapley1953,
- author={Shapley, L. S.}, title={A Value for n-Person Games},
- editor={Kuhn, H. W. and Tucker, A. W.},
- booktitle={Contributions to the Theory of Games II},
- address={Princeton}, publisher={Princeton University Press}, year={1953}, pages={307--317}}
-@inproceedings{sundararajan2017ig,
- author={Sundararajan, M. and Taly, A. and Yan, Q.},
- title={Axiomatic Attribution for Deep Networks},
- booktitle={Proceedings of the 34th International Conference on Machine Learning},
- series={PMLR}, volume={70}, year={2017}, pages={3319--3328}}
-@inproceedings{deyoung2020eraser,
- author={DeYoung, J. and Jain, S. and Rajani, N. F. and others},
- title={{ERASER}: A Benchmark to Evaluate Rationalized {NLP} Models},
- booktitle={Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics},
- year={2020}, pages={4443--4458}}
+  author    = {Chen, Kezhou and Wang, Shuo and Ben, Huixia and Tang, Shengeng and Hao, Yanbin},
+  title     = {Mixture of Multimodal Adapters for Sentiment Analysis},
+  booktitle = {Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)},
+  year      = {2025},
+  pages     = {1822--1833},
+  doi       = {10.18653/v1/2025.naacl-long.90},
+  url       = {https://aclanthology.org/2025.naacl-long.90/}
+}
+
 @inproceedings{jain2019attention,
- author={Jain, S. and Wallace, B. C.}, title={Attention is not Explanation},
- booktitle={Proceedings of NAACL-HLT}, year={2019}, pages={3543--3556}}
-@misc{zhang2024lnln,
- author={Zhang, H. and Wang, W. and Yu, T.},
- title={Towards Robust Multimodal Sentiment Analysis with Incomplete Data},
- year={2024}, note={arXiv:2409.20012}, url={https://arxiv.org/abs/2409.20012}}
+  author    = {Jain, Sarthak and Wallace, Byron C.},
+  title     = {Attention is not Explanation},
+  booktitle = {Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies},
+  year      = {2019},
+  pages     = {3543--3556},
+  doi       = {10.18653/v1/N19-1357},
+  url       = {https://aclanthology.org/N19-1357/}
+}
+
+@article{guo2023_semantic_enhanced_msa,
+  author  = {郭嘉梁 and 靳婷},
+  title   = {基于语义增强的多模态情感分析},
+  journal = {广西师范大学学报（自然科学版）},
+  year    = {2023},
+  volume  = {41},
+  number  = {5},
+  pages   = {14--25},
+  doi     = {10.16088/j.issn.1001-6600.2023022302},
+  url     = {https://doi.org/10.16088/j.issn.1001-6600.2023022302}
+}
+
+@incollection{shapley1953,
+  author    = {Shapley, Lloyd S.},
+  title     = {A Value for n-Person Games},
+  editor    = {Kuhn, Harold W. and Tucker, Albert W.},
+  booktitle = {Contributions to the Theory of Games II},
+  address   = {Princeton},
+  publisher = {Princeton University Press},
+  year      = {1953},
+  pages     = {307--317},
+  url       = {https://www.degruyterbrill.com/document/doi/10.1515/9781400881970-018/html}
+}
+
+@article{liu2026_transshap,
+  author  = {刘彤 and 杨雅萱 and 倪维健},
+  title   = {ALU-TransSHAP：基于主动学习的无偏TransSHAP可解释模型},
+  journal = {计算机应用研究},
+  year    = {2026},
+  volume  = {43},
+  number  = {8},
+  pages   = {2270--2277},
+  doi     = {10.19734/j.issn.1001-3695.2025.12.0507},
+  url     = {https://doi.org/10.19734/j.issn.1001-3695.2025.12.0507}
+}
+
+@inproceedings{sundararajan2017ig,
+  author    = {Sundararajan, Mukund and Taly, Ankur and Yan, Qiqi},
+  title     = {Axiomatic Attribution for Deep Networks},
+  booktitle = {Proceedings of the 34th International Conference on Machine Learning},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {70},
+  year      = {2017},
+  pages     = {3319--3328},
+  url       = {https://proceedings.mlr.press/v70/sundararajan17a.html}
+}
+
+@inproceedings{deyoung2020eraser,
+  author    = {DeYoung, Jay and Jain, Sarthak and Rajani, Nazneen Fatema and Lehman, Eric and Xiong, Caiming and Socher, Richard and Wallace, Byron C.},
+  title     = {{ERASER}: A Benchmark to Evaluate Rationalized {NLP} Models},
+  booktitle = {Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics},
+  year      = {2020},
+  pages     = {4443--4458},
+  doi       = {10.18653/v1/2020.acl-main.408},
+  url       = {https://aclanthology.org/2020.acl-main.408/}
+}

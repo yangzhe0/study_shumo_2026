@@ -192,3 +192,58 @@
 - `/home/yz/数学建模比赛/latex/figures/Q3/case_local_importance.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q3/case_local_importance.png`。
 - `/home/yz/数学建模比赛/latex/figures/Q3/figure_C_validation_consistency.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q3/figure_C_validation_consistency.png`。
 - `/home/yz/数学建模比赛/latex/figures/Q3/figure_A_modality_dual_preview.png` → `/home/yz/temp/latex_推送前整理_20260926T151525Z/latex/figures/Q3/figure_A_modality_dual_preview.png`。
+
+- 参考文献插入任务文件执行完毕后移出论文工作目录；原文件内容保留供追溯。
+- `/home/yz/数学建模比赛/latex/Codex_参考文献插入任务_28篇.md` → `/home/yz/temp/latex_bib28_20260926/Codex_参考文献插入任务_28篇.md`。
+- 旧的单体公式/AI附录 `latex/sections/appendix.tex` → `/home/yz/temp/appendix_monolithic_20260926/appendix.tex`；主入口已改用按问题拆分的 `latex/sections/appendix_q1.tex`、`appendix_q2.tex`、`appendix_q3.tex`，旧文件不再参与编译。
+- 用户澄清前的误操作记录：曾将 `latex/sections/appendix_q1.tex`、`appendix_q2.tex`、`appendix_q3.tex` 移至 `/home/yz/temp/appendix_removed_20260926/`，当时误以为要撤回全部附录；该历史副本保留，当前技术附录已恢复。
+
+- 前一条“公式/AI附录已移入 `appendix_removed_20260926`”记录的是用户澄清前的误操作；按用户最新口径，撤回的仅是AI使用说明附录/段落。Q1/Q2/Q3技术附录已恢复到 `latex/sections/appendix_q1.tex`、`appendix_q2.tex`、`appendix_q3.tex` 并重新编译；误操作产生的旧82页PDF仍保留在 `/home/yz/temp/no_appendix_build_20260926_v1/`，不作为当前稿。
+
+- 按用户 PNG-only 要求整理 Q3 正式论文图；以下原始文件保留至 `/home/yz/temp/latex_q3_vectors_20260926T160000Z/latex/figures/Q3/`：
+- `/home/yz/数学建模比赛/latex/figures/Q3/alpha_sensitivity.pdf` → `/home/yz/temp/latex_q3_vectors_20260926T160000Z/latex/figures/Q3/alpha_sensitivity.pdf`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/class_error_distribution.pdf` → `/home/yz/temp/latex_q3_vectors_20260926T160000Z/latex/figures/Q3/class_error_distribution.pdf`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/figure_A_modality_dual.pdf` → `/home/yz/temp/latex_q3_vectors_20260926T160000Z/latex/figures/Q3/figure_A_modality_dual.pdf`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/figure_A_modality_dual.svg` → `/home/yz/temp/latex_q3_vectors_20260926T160000Z/latex/figures/Q3/figure_A_modality_dual.svg`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/figure_B_local_dual.pdf` → `/home/yz/temp/latex_q3_vectors_20260926T160000Z/latex/figures/Q3/figure_B_local_dual.pdf`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/figure_B_local_dual.svg` → `/home/yz/temp/latex_q3_vectors_20260926T160000Z/latex/figures/Q3/figure_B_local_dual.svg`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/figure_C_validation_consistency.pdf` → `/home/yz/temp/latex_q3_vectors_20260926T160000Z/latex/figures/Q3/figure_C_validation_consistency.pdf`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/figure_C_validation_consistency.svg` → `/home/yz/temp/latex_q3_vectors_20260926T160000Z/latex/figures/Q3/figure_C_validation_consistency.svg`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/modality_effects.pdf` → `/home/yz/temp/latex_q3_vectors_20260926T160000Z/latex/figures/Q3/modality_effects.pdf`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/model_tradeoff.pdf` → `/home/yz/temp/latex_q3_vectors_20260926T160000Z/latex/figures/Q3/model_tradeoff.pdf`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/q3_m3_architecture_v2.pdf` → `/home/yz/temp/latex_q3_vectors_20260926T160000Z/latex/figures/Q3/q3_m3_architecture_v2.pdf`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/q3_m3_architecture_v2.svg` → `/home/yz/temp/latex_q3_vectors_20260926T160000Z/latex/figures/Q3/q3_m3_architecture_v2.svg`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/q3_method_overview_v2.pdf` → `/home/yz/temp/latex_q3_vectors_20260926T160000Z/latex/figures/Q3/q3_method_overview_v2.pdf`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/q3_method_overview_v2.svg` → `/home/yz/temp/latex_q3_vectors_20260926T160000Z/latex/figures/Q3/q3_method_overview_v2.svg`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/representative_local_strips.svg` → `/home/yz/temp/latex_q3_vectors_20260926T160000Z/latex/figures/Q3/representative_local_strips.svg`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/signed_shapley_distribution.pdf` → `/home/yz/temp/latex_q3_vectors_20260926T160000Z/latex/figures/Q3/signed_shapley_distribution.pdf`。
+- `/home/yz/数学建模比赛/latex/figures/Q3/validation_performance_triptych.svg` → `/home/yz/temp/latex_q3_vectors_20260926T160000Z/latex/figures/Q3/validation_performance_triptych.svg`。
+- 被新 600 dpi PNG 覆盖的旧 `representative_local_strips.png`（SHA256 `e5041f51e87e1de6e4618b742618f7cc876a520662bda84c37549076290cef7a`）保留于 `/home/yz/temp/latex_q3_vectors_20260926T160000Z/representative_local_strips_before.png`。
+- 被新 600 dpi PNG 覆盖的旧 `validation_performance_triptych.png`（SHA256 `8e465619f453d49e85653e1d0460dc0ff149bbf4318931b0bf56067906cf9529`）保留于 `/home/yz/temp/latex_q3_vectors_20260926T160000Z/validation_performance_triptych_before.png`。
+- `/home/yz/数学建模比赛/latex/figures/Q3` 当前位置仅保留对应的 12 张 PNG；当前共享正文 `latex/sections/q3.tex` 的图引用已统一改为 `.png`。已归档的旧 `sections copy` 不属于共享编译入口。
+
+
+## 2026-09-26 当前入口清理
+
+按用户要求，将不再作为当前论文或交付入口的过程材料移至 `/home/yz/temp/入口清理_20260926T203122Z`；原文件未删除。当前主入口不引用这些路径。
+
+- `/home/yz/数学建模比赛/latex/sections copy` → `/home/yz/temp/入口清理_20260926T203122Z/latex/sections copy`
+- `/home/yz/数学建模比赛/latex/大纲` → `/home/yz/temp/入口清理_20260926T203122Z/latex/大纲`
+- `/home/yz/数学建模比赛/交付前的清单.md` → `/home/yz/temp/入口清理_20260926T203122Z/交付前的清单.md`
+- `/home/yz/数学建模比赛/两台机器协同台账.md` → `/home/yz/temp/入口清理_20260926T203122Z/两台机器协同台账.md`
+- `/home/yz/数学建模比赛/latex/figures/common/candidate_review` → `/home/yz/temp/入口清理_20260926T203122Z/latex/figures/common/candidate_review`
+- `/home/yz/数学建模比赛/latex/figures/common/selected` → `/home/yz/temp/入口清理_20260926T203122Z/latex/figures/common/selected`
+- `/home/yz/数学建模比赛/latex/figures/common/score_manuscript_candidates.py` → `/home/yz/temp/入口清理_20260926T203122Z/latex/figures/common/score_manuscript_candidates.py`
+- `/home/yz/数学建模比赛/latex/figures/example.png` → `/home/yz/temp/入口清理_20260926T203122Z/latex/figures/example.png`
+- `/home/yz/数学建模比赛/Q3/README.md` → `/home/yz/temp/入口清理_20260926T203122Z/Q3/README.md`
+- `/home/yz/数学建模比赛/Q3/runs/release_20260926` → `/home/yz/temp/入口清理_20260926T203122Z/Q3/runs/release_20260926`
+- 文件名扫描未发现当前工作区内的 `comment`、`comments` 或 `overleaf` 测试文件，因此没有虚构迁移记录。
+- `weights/asr/README.md`、`数论坛/README.md` 和 `.agents/skills/**/README*` 是模型卡、来源工具或技能包文件，按用途保留；根目录新增的 `README.md` 是当前项目唯一的交接说明。
+
+
+## 2026-09-26 提交前临时文件清理
+
+提交前扫描发现的未跟踪渲染临时目录和旧占位备份已移至 `/home/yz/temp/提交前临时整理_20260926T204507Z`，原文件未删除。
+
+- `/home/yz/数学建模比赛/tmp` → `/home/yz/temp/提交前临时整理_20260926T204507Z/tmp`
+- `/home/yz/数学建模比赛/Q1/validation/preinstall_backup` → `/home/yz/temp/提交前临时整理_20260926T204507Z/Q1/validation/preinstall_backup`

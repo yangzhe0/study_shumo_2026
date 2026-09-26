@@ -26,14 +26,6 @@ Thumbs.db
 /weights/**/*.pth
 /weights/**/.cache/
 
-# 独立复验运行、协作临时目录、交付暂存及本机环境
-/复核报告/
-/Q3_temp/
-/final_release/
-/Q2/runtime/
-/environment/local/
-/environment/cache/
-
 # 共享论文编译缓存；正文、参考副本、正式图件及PDF保留
 /latex/**/*.aux
 /latex/**/*.log
@@ -50,6 +42,3 @@ Thumbs.db
 
 # 论坛抓取运行日志（题面答复及抓取源码保留）
 /数论坛/整理日志.log
-
-# Q1/Q2/Q3代码、配置、正式模型、结果和冻结证据均纳入管理。
-# 不全局忽略pt、npz、csv、json或log，以免漏掉正式模型与证据。

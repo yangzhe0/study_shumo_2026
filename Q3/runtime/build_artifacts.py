@@ -12,10 +12,14 @@ def figures(out):
     for script in scripts:
         with (out/(Path(script).stem+'.log')).open('w') as log:
             subprocess.run([sys.executable,'-B',str(ROOT/'figure_sources'/script)],cwd=ROOT,env=env,stdout=log,stderr=subprocess.STDOUT,check=True)
-    used=re.findall(r'\\includegraphics(?:\[[^\]]*\])?\{figures/([^}]+)\}',(ROOT/'paper/sections/q3.tex').read_text('utf-8'))
+    paper_refs=re.findall(r'\\includegraphics(?:\[[^\]]*\])?\{figures/([^}]+)\}',(ROOT/'paper/sections/q3.tex').read_text('utf-8'))
+    # The historical Q3 TeX source names the original vector assets.  The
+    # regenerated delivery is intentionally raster-only, so resolve those
+    # references to the same basename with a PNG suffix for the build check.
+    used=[str(Path(name).with_suffix('.png')) for name in paper_refs]
     assert len(used)==12 and all((out/'figures'/name).is_file() for name in used)
     assert all(sha(ROOT/p)==digest for p,digest in before.items())
-    report={'status':'passed','paper_figures':used,'all_12_regenerated':True,'frozen_sources_unchanged':True,
+    report={'status':'passed','paper_figures':paper_refs,'raster_figures':used,'all_12_regenerated':True,'frozen_sources_unchanged':True,
             'source_sha256':before,'output_sha256':{p.name:sha(p) for p in (out/'figures').iterdir() if p.is_file()},
             'scope':'New render in Noto Sans CJK SC/STIX, not byte-identical to historical image files; no model or attribution recomputation.'}
     (out/'figure_build.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),'utf-8')

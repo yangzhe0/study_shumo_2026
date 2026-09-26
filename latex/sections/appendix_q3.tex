@@ -1,0 +1,209 @@
+% 问题三附录：正式冻结模型与归因实现的原始代码摘录。
+\section{双任务预测与归因的关键实现}\label{app:q3}
+
+本附录给出正式冻结模型、损失函数和归因计算的原始实现摘录，用于与正文中的数学表达逐项对照。摘录保留实现中的变量名和控制流，依赖完整程序已经定义的张量、配置、模型及数据对象，不能单独运行；省略的仅是导入、数据读取、批处理和文件输出封装，不改变所展示的计算。代码摘录中的配置值取最终冻结模型记录，归因摘录不包含训练或参数更新。
+
+\subsection{M3编码、模态专家与路由融合}\label{app:q3-model}
+
+三路输入的有效长度由文本掩码给出。下列编码器先投影到128维，再以每个方向64维的单层BiGRU编码，并只对有效位置做均值池化；`Encoder`依赖PyTorch的打包序列接口、`DIMS`和有效长度张量。
+
+\begin{lstlisting}[language=Python,breaklines=true,caption={M3编码器与残差Expert的原始实现摘录},label={lst:app-q3-model-encoder}]
+class Encoder(nn.Module):
+    def __init__(self, dim, cfg):
+        super().__init__()
+        self.projection = nn.Linear(dim, 128)
+        self.gru = nn.GRU(128, 64, batch_first=True, bidirectional=True)
+
+    def forward(self, x, lengths):
+        x = self.projection(x)
+        packed = pack_padded_sequence(x, lengths.cpu(), batch_first=True, enforce_sorted=False)
+        encoded, _ = self.gru(packed)
+        seq, _ = pad_packed_sequence(encoded, batch_first=True, total_length=x.shape[1])
+        mask = torch.arange(x.shape[1], device=x.device)[None] < lengths.to(x.device)[:, None]
+        return (seq * mask[..., None]).sum(1) / lengths.to(x.device)[:, None]
+
+
+class ResidualExpert(nn.Module):
+    def __init__(self, width, dropout):
+        super().__init__()
+        self.net = nn.Sequential(nn.Linear(128, width), nn.ReLU(), nn.Dropout(dropout), nn.Linear(width, 128))
+
+    def forward(self, x):
+        return x + self.net(x)
+\end{lstlisting}
+
+M3实例化三套独立Expert，Router使用三路池化表示的拼接，经过$384\rightarrow64\rightarrow3$并以softmax得到样本级权重。最终冻结配置中的投影维度为128、Expert瓶颈为16、Dropout为0.2、Router隐藏宽度为64；分类头先输出logits，回归头再用$3\tanh$限制范围。下面的摘录依赖`DIMS`、`nn`以及配置字典`cfg`，`xs`是三路输入列表，`lengths`是有效长度。
+
+\begin{lstlisting}[language=Python,breaklines=true,caption={M3的Expert、Router和双任务前向原始实现摘录},label={lst:app-q3-model-forward}]
+class Candidate(nn.Module):
+    def __init__(self, name, cfg):
+        super().__init__()
+        self.name = name
+        self.encoders = nn.ModuleList([Encoder(d, cfg) for d in DIMS])
+        if name == "M1":
+            self.fusion = nn.Sequential(nn.Linear(384, 128), nn.ReLU(), nn.Dropout(cfg["dropout"]))
+        else:
+            self.router = nn.Sequential(nn.Linear(384, cfg["router_hidden"]), nn.ReLU(),
+                                        nn.Linear(cfg["router_hidden"], 3))
+            if name == "M2":
+                self.shared = ResidualExpert(cfg["m2_shared_bottleneck"], cfg["dropout"])
+            elif name == "M3":
+                self.experts = nn.ModuleList([ResidualExpert(cfg["m3_expert_bottleneck"], cfg["dropout"]) for _ in DIMS])
+            else:
+                raise ValueError(name)
+        self.classification_head = nn.Linear(128, 3)
+        self.regression_head = nn.Linear(128, 1)
+
+    def forward(self, xs, lengths):
+        hs = [enc(x, lengths) for enc, x in zip(self.encoders, xs)]
+        concat = torch.cat(hs, dim=1)
+        alpha = None
+        if self.name == "M1":
+            h = self.fusion(concat)
+        else:
+            alpha = self.router(concat).softmax(dim=1)
+            expert_h = hs if self.name == "M2" else [e(x) for e, x in zip(self.experts, hs)]
+            h = (torch.stack(expert_h, dim=1) * alpha[..., None]).sum(1)
+            if self.name == "M2":
+                h = self.shared(h)
+        return self.classification_head(h), 3 * torch.tanh(self.regression_head(h).squeeze(1)), alpha
+\end{lstlisting}
+
+为使配置口径可核对，冻结记录中的结构字段摘录如下；这是配置数据而非另一套模型实现。
+
+\begin{lstlisting}[language=Python,breaklines=true,caption={M3冻结结构配置摘录},label={lst:app-q3-model-config}]
+  "model": "M3",
+  "projection_dimension": 128,
+  "bigru_hidden_size_per_direction": 64,
+  "expert_structure": {
+    "count": 3,
+    "independent_parameters": true,
+    "residual": true,
+    "layers": "Linear(128,16) -> ReLU -> Dropout(0.2) -> Linear(16,128) + input"
+  },
+  "router_structure": "Concat(3*128) -> Linear(384,64) -> ReLU -> Linear(64,3) -> softmax; weighted sum of expert outputs",
+  "classification_head": "Linear(128,3)",
+  "regression_head": "Linear(128,1) -> 3*tanh",
+  "lambda_reg": 1.0
+\end{lstlisting}
+
+\subsection{加权分类--回归损失}\label{app:q3-loss}
+
+最终M3使用训练集类别频数生成的\texttt{class\_weights}。\texttt{weighted\_loss}依赖logits、回归输出、标签和配置字典；PyTorch的加权交叉熵采用批次内目标类别权重之和归一化，下面的\texttt{test\_loss}又以显式手算式核对该约定。候选结构比较阶段调用未加权的基准损失，最终冻结阶段才传入类别权重。
+
+\begin{lstlisting}[language=Python,breaklines=true,caption={最终加权损失与归一化核对的原始实现摘录},label={lst:app-q3-loss-code}]
+def weighted_loss(logits, strength, y, c, cfg):
+    weights = logits.new_tensor(cfg["class_weights"])
+    cls = torch.nn.functional.cross_entropy(logits, c, weight=weights)
+    reg = torch.nn.functional.smooth_l1_loss(strength, y, beta=1.0)
+    return cls + cfg["lambda_reg"] * reg
+
+
+def test_loss(weights):
+    logits = torch.tensor([[1.0, 0.2, -0.4], [0.1, 1.2, 0.3], [0.0, 0.4, 0.8], [0.3, 0.7, 0.1]])
+    labels = torch.tensor([0, 1, 2, 1])
+    y = torch.tensor([-1., 0., 1., 0.])
+    r = torch.tensor([-.5, .2, .8, -.1])
+    w = torch.tensor(weights, dtype=logits.dtype)
+    manual = (-logits.log_softmax(1)[torch.arange(4), labels] * w[labels]).sum() / w[labels].sum()
+    expected = manual + torch.nn.functional.smooth_l1_loss(r, y)
+    assert torch.allclose(weighted_loss(logits, r, y, labels, {"class_weights": weights, "lambda_reg": 1.}), expected)
+    assert torch.allclose(weighted_loss(logits, r, y, labels, {"class_weights": [1., 1., 1.], "lambda_reg": 1.}),
+                          base.loss_fn(logits, r, y, labels, {"lambda_reg": 1.}))
+\end{lstlisting}
+
+\subsection{三模态精确Shapley}\label{app:q3-shapley}
+
+三个模态的子集由三位二进制掩码表示，未加入的模态用与模态删除相同的标准化全零基线替代。下列原始实现对每个模态枚举不含该模态的四个子集，合计覆盖八个子集；`game`的列顺序是八个子集的模型输出。分类归因在生成`targetprob`时固定完整输入的预测类别概率，因而与回归Shapley的标量输出目标不同。效率恒等式在实际计算后逐样本断言。
+
+\begin{lstlisting}[language=Python,breaklines=true,caption={Shapley基线、精确枚举与效率核对的原始实现摘录},label={lst:app-q3-shapley-code}]
+def baseline(x, kind):
+    if kind!='standardized_zero':raise ValueError('Only standardized_zero audited in this run; train mean must be explicitly added and audited separately')
+    return torch.zeros_like(x)
+
+def exact(game):
+    phi=np.zeros((len(game),3))
+    for m in range(3):
+        for subset in range(8):
+            if subset&(1<<m):continue
+            size=subset.bit_count();w=math.factorial(size)*math.factorial(2-size)/6
+            phi[:,m]+=w*(game[:,subset|(1<<m)]-game[:,subset])
+    return phi
+
+additive=np.array([[2+sum([1,-2,3][m] for m in range(3) if subset&(1<<m)) for subset in range(8)]])
+assert np.allclose(exact(additive),[[1,-2,3]])
+pure=np.zeros((1,8));pure[0,7]=3;assert np.allclose(exact(pure),[[1,1,1]])
+
+for subset in range(8):
+    with torch.no_grad():
+        for lo in range(0,n,32):
+            batch=[x[lo:lo+32] if subset&(1<<m) else baseline(x[lo:lo+32],args.baseline) for m,x in enumerate(tensors)]
+            logits,y,_=model(batch,lens[lo:lo+32]);subreg[lo:lo+32,subset]=y.cpu().numpy();subprob[lo:lo+32,subset]=logits.softmax(1).cpu().numpy();sublogit[lo:lo+32,subset]=logits.cpu().numpy()
+pred=subprob[:,7].argmax(1);targetprob=subprob[np.arange(n)[:,None],np.arange(8)[None,:],pred[:,None]]
+phir=exact(subreg);phic=exact(targetprob)
+assert np.max(abs(phir.sum(1)-(subreg[:,7]-subreg[:,0])))<1e-10
+assert np.max(abs(phic.sum(1)-(targetprob[:,7]-targetprob[:,0])))<1e-10
+\end{lstlisting}
+
+上述代码段的`batch`、`tensors`、`lens`、`model`和输出数组由完整冻结推理上下文提供；摘录中的循环保留了真实的八子集逻辑，未以伪代码替换。
+
+\subsection{条件Integrated Gradients}\label{app:q3-ig}
+
+IG在选定主要模态上计算，另外两路保持完整；基线是标准化输入中的全零张量。Gauss--Legendre节点原始区间为$[-1,1]$，代码将节点和权重共同变换到$[0,1]$；最终冻结运行使用50个节点。分类IG对完整输入预测类别的logit求梯度，而上一节的分类Shapley使用该类别的概率。
+
+下面的片段依赖已冻结并处于`eval`状态的`model`、输入差值`delta`、有效长度`lens`、完整预测类别`pred[i]`以及由节点变换得到的`nodes`、`weights`。
+
+\begin{lstlisting}[language=Python,breaklines=true,caption={条件IG的数值积分、分类目标和位置聚合原始实现摘录},label={lst:app-q3-ig-code}]
+nodes,weights=np.polynomial.legendre.leggauss(args.n_steps);nodes=(nodes+1)/2;weights=weights/2
+
+with torch.backends.cudnn.flags(enabled=False):
+    for lo in range(0,args.n_steps,10):
+        aa=torch.as_tensor(nodes[lo:lo+10],dtype=delta.dtype,device='cuda')[:,None,None]
+        weight=torch.as_tensor(weights[lo:lo+10],dtype=delta.dtype,device='cuda')[:,None,None]
+        z=(aa*delta).detach().requires_grad_(True);batch=[x.expand(len(aa),-1,-1) for x in real];batch[primary]=z
+        logits,y,_=model(batch,lens[i:i+1].repeat(len(aa)))
+        gr=torch.autograd.grad(y.sum(),z,retain_graph=True)[0]
+        gc=torch.autograd.grad(logits[:,pred[i]].sum(),z)[0]
+        attrs['reg']+=(gr*weight).sum(0,keepdim=True);attrs['cls']+=(gc*weight).sum(0,keepdim=True)
+
+attr=delta*attrs[task];assert torch.isfinite(attr).all()
+pos=attr.abs().mean(-1).detach().cpu().numpy()[0,:length] # mean abs features, internal ranking only
+scores=[float(pos[np.array(p)-1].mean()) for _,_,p in ww];best=int(np.argmax(scores));start,end,positions=ww[best]
+\end{lstlisting}
+
+\texttt{args.n\_steps=50}是冻结归因运行的配置；积分仅对输入求梯度，参数不更新。`pos`是每个有效位置的特征维平均绝对归因，用于窗口排序，不把分类logit归因与Shapley概率归因混作同一目标。
+
+\subsection{条件Comprehensiveness与Sufficiency}\label{app:q3-faithfulness}
+
+局部窗口评价依赖已保存的关键窗口计划、主导模态索引、标准化输入张量和有效长度。`keep=False`时只将关键位置置零；`keep=True`时先将主导模态的有效位置全部置零，再恢复关键位置。其他模态始终保持原张量。代码随后固定完整输入的预测类别，在回归输出或该类别概率上分别计算绝对差；这些是我们的条件化干预定义，不是单模态独立充分性的证明。
+
+\begin{lstlisting}[language=Python,breaklines=true,caption={条件Comp/Suff干预及固定类别指标的原始实现摘录},label={lst:app-q3-faithfulness-code}]
+                    for j,i in enumerate(idx):
+                        key=(plans[i]['randoms'] if random else plans[i]['keys'])[task]
+                        positions=torch.tensor([p-1 for p in key],device='cuda')
+                        original=batch[primary[i]][j].clone()
+                        if keep:
+                            batch[primary[i]][j,:int(lengths[i])]=0
+                            batch[primary[i]][j,positions]=original[positions]
+                        else:batch[primary[i]][j,positions]=0
+                        expected=original.clone()
+                        if keep:
+                            expected[:int(lengths[i])]=0;expected[positions]=original[positions]
+                        else:expected[positions]=0
+                        assert torch.equal(batch[primary[i]][j],expected)
+                        for m in range(3):
+                            if m!=primary[i]:assert torch.equal(batch[m][j],tensors[m][i])
+                logits,reg,_=model(batch,ln[ix.cpu()])
+                rr[idx]=reg.cpu().numpy();pp[idx]=logits.softmax(1).cpu().numpy()
+
+    full_y,full_p=infer();pred=full_p.argmax(1);ix=np.arange(728);pstar=full_p[ix,pred]
+    for task in ['reg','cls']:
+        for random in [False,True]:
+            prefix='random_' if random else ''
+            for measure,mode in [('Comp','without'),('Suff','only')]:
+                rr,pp=scenario[prefix+task+'_'+mode]
+                yr=float(rr[i]);pc=float(pp[i,pred[i]])
+                z[prefix+measure+'_'+task]=abs((full_y[i]-yr) if task=='reg' else (pstar[i]-pc))
+\end{lstlisting}
+
+在完整实现中，`mode`分别调用`without`和`only`场景，回归与分类场景分开计算；上段最后几行展示固定类别概率的实际取法，完整结果中的Suff使用对应`only`输出而非删除输出。

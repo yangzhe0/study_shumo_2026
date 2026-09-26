@@ -1,0 +1,179 @@
+% 问题二局部缺失模型的正式实现摘录；摘录保留算法边界，省略工程读写。
+\section{局部缺失模型的关键实现}\label{app:q2}
+
+本节给出正文公式对应的正式实现摘录。摘录保留原程序中的张量操作和边界处理；成员初始化、输入准备和训练循环之间存在调用关系，因此代码片段不能脱离随文代码单独运行。我们只用本节作为公式与实现的核对入口；摘录之外的工程封装不属于正文引用范围。
+
+\subsection{屏蔽、来源不明状态与局部编码}
+\label{app:q2-encoding}
+
+输入准备先把人工缺口从来源不明状态中移除，再把掩码、文本表示和声画输入交给模型。下面保留训练/验证批次构造函数中的原始摘录；其中\texttt{self.unknown}在更早的输入检查中由原始\texttt{[UNK]}和整行零值生成。
+
+\begin{lstlisting}[language=Python,breaklines=true,caption={输入批次中缺口与来源不明状态的处理摘录},label={lst:app-q2-input-state}]
+    def get(self,idx,scenario_indices,scenarios):
+        # Build from masks after token encoding. Unknown under an artificial gap is not exposed.
+        n=len(idx); missing=np.zeros((n,50,3),bool); views=np.zeros(n,np.int64)
+        for j,sindex in enumerate(scenario_indices):
+            sc=scenarios[int(sindex)]
+            if sc['view']:
+                for k,m in enumerate('TAV'):
+                    if m in sc['modalities']: missing[j,:,k]=self.masks[sc['view']-1,idx[j]]
+                if 'T' in sc['modalities']:views[j]=sc['view']
+        text=np.asarray(self.text[views,idx],dtype=np.float32)
+        av=[x[idx].copy() for x in self.av]
+        for k in range(2):av[k][missing[:,:,k+1]]=0
+        unknown=self.unknown[idx]&~missing
+        return [torch.as_tensor(x,device=self.cfg['device']) for x in [text,*av,self.content[idx],missing,unknown]]
+\end{lstlisting}
+
+局部编码的三个投影、状态嵌入、逐通道卷积以及后续池化和门控都来自同一模型类。\texttt{nn.Linear}未关闭偏置，因此交互输出层也含有偏置；下列摘录保留其成员初始化和\texttt{encode}原文。
+
+\begin{lstlisting}[language=Python,breaklines=true,caption={LocalFusion成员与局部编码摘录},label={lst:app-q2-encoding}]
+        self.proj = nn.ModuleList(nn.Sequential(nn.LayerNorm(n), nn.Linear(n, dim), nn.GELU())
+                                  for n in (768, 74, 35))
+        self.missing_token = nn.Parameter(torch.zeros(3, dim))
+        self.modality = nn.Parameter(torch.randn(3, dim) * .02)
+        self.unknown_token = nn.Parameter(torch.zeros(3, dim))
+        self.position = nn.Parameter(torch.randn(50, dim) * .02)
+        self.temporal = nn.ModuleList(nn.Conv1d(dim, dim, kernel_size=3, padding=1, groups=dim)
+                                      for _ in range(3))
+        self.q = nn.Linear(dim, dim)
+        self.k = nn.Linear(dim, dim)
+        self.v = nn.Linear(dim, dim)
+        self.cross_out = nn.Linear(dim, dim)
+        self.cross_norm = nn.LayerNorm(dim)
+        self.evidence = nn.Linear(dim, 1)
+        self.gate = nn.Sequential(nn.Linear(dim + 2, 32), nn.GELU(), nn.Linear(32, 1))
+        self.head = nn.Sequential(nn.LayerNorm(dim + 6), nn.Linear(dim + 6, 64),
+                                  nn.GELU(), nn.Dropout(.3))
+        self.cls = nn.Linear(64, 3)
+        self.reg = nn.Linear(64, 1)
+
+    def encode(self, text, audio, vision, content, missing, unknown):
+        if content.dtype != torch.bool or missing.dtype != torch.bool or unknown.dtype != torch.bool:
+            raise ValueError('Masks must be boolean')
+        b, length = content.shape
+        if length != 50 or missing.shape != (b, length, 3):
+            raise ValueError('Bad input shapes')
+        observed = content.unsqueeze(-1) & ~missing
+        pieces = []
+        for m, x in enumerate((text, audio, vision)):
+            # Values at masked/padded positions never enter projection or temporal convolution.
+            safe = torch.where(observed[:, :, m, None], x, torch.zeros_like(x))
+            raw = self.proj[m](safe)
+            h = torch.where(observed[:, :, m, None], raw, self.missing_token[m])
+            h = h + self.modality[m] + self.position[None, :length]
+            h = h + unknown[:, :, m, None].to(h.dtype) * self.unknown_token[m]
+            h = h * content[:, :, None]
+            local = self.temporal[m](h.transpose(1, 2)).transpose(1, 2)
+            pieces.append((h + local) * content[:, :, None])
+        h = torch.stack(pieces, dim=2)  # [B,L,M,D]
+\end{lstlisting}
+
+编码之后，正文位置池化、覆盖率与来源不明比例、样本级门控和双任务输出仍由同一个\texttt{forward}实现。这里保留后置的正文掩码，避免把填充位置纳入池化。
+
+\begin{lstlisting}[language=Python,breaklines=true,caption={正文池化、样本级门控与双任务输出摘录},label={lst:app-q2-forward}]
+    def forward(self, text, audio, vision, content, missing, unknown):
+        h = self.encode(text, audio, vision, content, missing, unknown)
+        visible = content.unsqueeze(-1) & ~missing
+        scores = self.evidence(h).squeeze(-1).masked_fill(~content.unsqueeze(-1), -1e4)
+        attn = scores.softmax(1) * content.unsqueeze(-1)
+        attn = attn / attn.sum(1, keepdim=True).clamp_min(1e-8)
+        pooled = (attn.unsqueeze(-1) * h).sum(1)
+        count = content.sum(1).clamp_min(1).unsqueeze(-1)
+        coverage = visible.sum(1) / count
+        unknown_rate = (unknown & visible).sum(1) / count
+        if self.use_gate:
+            gate_input = torch.cat((pooled, coverage.unsqueeze(-1), unknown_rate.unsqueeze(-1)), -1)
+            gates = self.gate(gate_input).squeeze(-1).softmax(-1)
+        else:
+            gates = torch.full_like(coverage, 1 / 3)
+        fused = (gates.unsqueeze(-1) * pooled).sum(1)
+        z = self.head(torch.cat((fused, coverage, unknown_rate), -1))
+        return self.cls(z), 3 * self.reg(z).squeeze(-1).tanh(), gates[:, None, :].expand(-1, content.shape[1], -1)
+\end{lstlisting}
+
+\subsection{同位置跨模态注意力与全缺口边界}
+\label{app:q2-attention}
+
+同位置交互只把可观测模态作为键和值。掩码后的softmax再按可观测键归一；当一个位置三路均不可观测时，权重与加权值为零，\texttt{cross\_out}的线性偏置仍经过残差和LayerNorm，最后再次施加正文掩码。以下为\texttt{encode}中的原始摘录。
+
+\begin{lstlisting}[language=Python,breaklines=true,caption={同位置可观测键掩码、全缺口处理与后置正文掩码摘录},label={lst:app-q2-attention}]
+        if self.use_cross:
+            q, k, v = self.q(h), self.k(h), self.v(h)
+            scores = torch.einsum('blmd,blnd->blmn', q, k) / self.dim ** .5
+            keys = observed[:, :, None, :]
+            scores = scores.masked_fill(~keys, -1e4)
+            weights = scores.softmax(-1) * keys.to(scores.dtype)
+            weights = weights / weights.sum(-1, keepdim=True).clamp_min(1e-8)
+            received = torch.einsum('blmn,blnd->blmd', weights, v)
+            h = self.cross_norm(h + self.cross_out(received))
+            h = h * content[:, :, None, None]
+        return h
+\end{lstlisting}
+
+全缺口情形也在正式自检中显式检查输出有限性；这不是另一个模型分支，而是上述掩码、零加权和数值下限共同产生的边界行为。
+
+\begin{lstlisting}[language=Python,breaklines=true,caption={全缺口输出有限性自检摘录},label={lst:app-q2-all-missing}]
+            all_missing = missing.clone()
+            all_missing[content] = True
+            z = model(*x, content, all_missing, unknown)
+            assert torch.isfinite(z[0]).all() and torch.isfinite(z[1]).all()
+\end{lstlisting}
+
+\subsection{联合损失}
+\label{app:q2-loss}
+
+训练循环使用未加类别权重的交叉熵，并按配置以$1/3$加权\texttt{SmoothL1}。\texttt{smooth\_l1\_loss}采用运行环境默认的$\beta=1$；下面同时保留优化器和批次损失的原始代码。
+
+\begin{lstlisting}[language=Python,breaklines=true,caption={Q2训练优化器与双任务损失摘录},label={lst:app-q2-loss}]
+            opt=torch.optim.AdamW(model.parameters(),lr=cfg['lr'],weight_decay=cfg['weight_decay'])
+            history=[]; best=float('inf'); chosen=0
+            for epoch in range(cfg['epochs']):
+                seed_all(seed*100+epoch); model.train(); total=0.
+                order=orders[epoch]
+                for start in range(0,len(order),cfg['batch']):
+                    idx=order[start:start+cfg['batch']]; x=train.get(idx,np.zeros(len(idx),dtype=np.int64) if variant=='clean' else schedules[epoch][idx],scenarios)
+                    logits,r,_=model(*x); y=torch.tensor(train.y[idx],device=cfg['device']); target=torch.tensor(train.r[idx],device=cfg['device'])
+                    loss=F.cross_entropy(logits,y)+F.smooth_l1_loss(r,target)*cfg['regression_weight']
+                    opt.zero_grad(); loss.backward(); nn.utils.clip_grad_norm_(model.parameters(),1.); opt.step(); total+=float(loss.detach())*len(idx)
+\end{lstlisting}
+
+配置中的回归系数和默认$\beta=1$共同对应正文的联合目标；该系数是本题训练协议，不是从外部文献直接移植的结论。
+
+\begin{lstlisting}[language=Python,breaklines=true,caption={回归权重配置摘录},label={lst:app-q2-loss-config}]
+  "regression_weight": 0.3333333333333333,
+\end{lstlisting}
+
+\subsection{选轮与三种子集成}
+\label{app:q2-selection}
+
+每个验证场景的联合损失先按样本数归一，再以完整输入和63个固定缺失场景的等权目标选轮。严格小于比较使并列最小值保留最早轮次。
+
+\begin{lstlisting}[language=Python,breaklines=true,caption={验证目标与选轮准则摘录},label={lst:app-q2-selection}]
+        p=np.concatenate(pp); r=np.concatenate(ss); row=metrics(data.y,data.r,p,r)
+        row.update(scenario=sc['name'],objective=loss/len(data.y)); rows.append(row); probs.append(p); strengths.append(r)
+        if gn:gates.append({'mean_weights':(gw/gn).tolist(),'entropy':entropy/gn,'fraction_max_over_095':extreme/gn})
+    selection=.5*rows[0]['objective']+.5*np.mean([r['objective'] for r in rows[1:]])
+    return float(selection),rows,np.stack(probs),np.stack(strengths),gates
+
+                if selection<best:
+                    best=selection; chosen=epoch; torch.save(checkpoint,run/'best.pt')
+\end{lstlisting}
+
+冻结推理对每个检查点先作softmax，再分别平均三种子的概率和回归输出；因此正文使用的是概率平均而不是logit平均。
+
+\begin{lstlisting}[language=Python,breaklines=true,caption={三种子概率与回归输出集成摘录},label={lst:app-q2-ensemble}]
+def predict(models, prepared, device, batch_size):
+    n = len(prepared[0]); probabilities=[]; strengths=[]; by_seed=[]
+    for model in models:
+        pp=[]; ss=[]
+        for start in range(0, n, batch_size):
+            sl=slice(start, min(start+batch_size,n))
+            x=[torch.as_tensor(a[sl].astype(np.float32) if i < 3 else a[sl],device=device)
+               for i,a in enumerate(prepared)]
+            logit, strength, _ = model(*x)
+            pp.append(logit.softmax(-1).cpu().numpy()); ss.append(strength.cpu().numpy())
+        p=np.concatenate(pp); s=np.concatenate(ss)
+        probabilities.append(p); strengths.append(s); by_seed.append((p,s))
+    return np.mean(probabilities,axis=0),np.mean(strengths,axis=0),by_seed
+\end{lstlisting}

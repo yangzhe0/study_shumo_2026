@@ -1,3 +1,0 @@
-Some weights of Wav2Vec2ForCTC were not initialized from the model checkpoint at /home/yz/数学建模比赛/weights/wav2vec2 and are newly initialized: ['wav2vec2.masked_spec_embed']
-You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
-{'status': 'PASS', 'refined': [{'id': '13', 'target': 'cls', 'interval': [4.6025, 5.665], 'start_range': [4.6025, 4.665], 'end_range': [5.422499999999999, 5.665]}], 'automatic_accuracy_not_measured': True, 'ctc_paths_not_independent': True}

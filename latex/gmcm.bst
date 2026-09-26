@@ -1334,6 +1334,7 @@ FUNCTION {incollection}
   format.address.publisher output
   format.pages output
   format.year "year" output.check
+  format.url output
   fin.entry
 }
 
