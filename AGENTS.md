@@ -188,3 +188,19 @@ MS补装8个工具包：seaborn、graphviz、SciencePlots、adjustText、tslearn
 ## 当前版本重新建库（2026-09-26，最新Git约定）
 
 用户要求以当前工程作为新仓库首次提交。旧.git完整移至`/home/yz/temp/数学建模比赛_旧Git_20260926T112231Z/.git`，回查去向见temp.md；当前目录重新git init，初始分支main，不继承旧历史、不配置远端。重新编写.gitignore，取消Q1/Q3整目录忽略，将三问代码、配置、正式模型、结果、冻结证据及论文工作稿/sections copy纳入版本管理。Q1现有工程内原视频亦保留，以维持冻结材料的完整性；题目/E题数据下官方大数据、公共预训练大权重、复核报告运行产物、Q3_temp、final_release、本机环境及共享LaTeX编译缓存不纳入新提交，均原地保留。公共权重来源、哈希、配置和词表纳入提交。新仓库是工程版本基线，不是完整数据镜像，也不是最终上传包；新位置运行仍需准备忽略的外部数据和公共权重。此前“只暂存、Q1/Q3忽略”的约定被本条替代。
+
+## 项目级论文技能（2026-09-26）
+
+按用户明确要求将第三方技能安装于`.agents/skills/`，仅用于本项目的科学写作、配图及PDF检查。此目录内SKILL.md、上游参考文档、示例与许可证属于用户授权安装的技能包，作为说明文件管理规则的限定例外；不得借此新增项目操作报告。安装未改MS依赖、正式论文或sections copy。技能从下一轮可发现；按任务选择，不要求每次全部使用。
+
+- `pdf`：来源 https://github.com/openai/skills/tree/main/skills/.curated/pdf；安装时SKILL.md SHA256 `d108cf2b36355ab37eb5962933f4d09785ec002f3105c506129320209306b9d2`。
+- `scientific-writing`：来源 https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/scientific-writing；安装时SKILL.md SHA256 `f6026e7d79cd3133e9343a7d6e6c5e06f4ad061888efb6a73fcb95e073eebf67`。
+- `scientific-visualization`：来源 https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/scientific-visualization；安装时SKILL.md SHA256 `f7c7f9a2350ea02db2db55cd28921a54c74b089f6762f1b0b63a13b8f6eeec33`。
+
+适用边界：项目题面、用户约定和本文件优先，保留gmcmthesis/XeLaTeX/BibTeX工作流；技能的期刊模板、临床报告指引不直接套用于数模竞赛。继续使用既有代码、正式结果及核验记录支撑正文，不凭技能填造结果、引用或完成状态。技能自带示例不代表本项目实测。环境安装统一经requirement.md和MS处理，不运行示例中的uv隔离环境或版本升级；无需为安装技能预装可选依赖。中间文件写/home/yz/temp/，不永久删除；不另建claims/README等重复工程记录，不将正文上传外部服务。技能工具检查不替代科学核验与PDF目视检查；上游自引建议不自动写入论文，文献仍按实际支撑关系在全文审查时核实。
+
+## 前置两章与三张表完善（2026-09-26）
+
+按用户授权采用子代理撰写、独立内容审阅和主代理编译目视检查。仅完善latex/sections/frontmatter.tex：背景及三问任务、总体思路、附件用途、输入接口、符号及评价口径。三处表占位替换为可编辑LaTeX表：数据用途、主要符号、评价指标。两个图占位仍明确标为待绘制。数据划分3395/728/727核对Q2接口审计与正文；区分Q2重算BERT且声画标准化、Q3预计算text且三模态标准化，区分Q1物理时间及自建维度和官方对齐位置；专项集不报告无标签指标，Q2 test非完全盲测。未宣称Q3媒体定位已完成。
+
+独立审阅未发现必须修正的科学矛盾；主代理检查前4页和Q1起始第5页，表格和图注无遮挡溢出。XeLaTeX/BibTeX编译70页，最终日志无未定义引用、重复标签或Overfull，已同步latex/main.pdf；构建与渲染页位于/home/yz/temp/frontmatter_review_build。三问正文及sections copy全部SHA256保持编辑前一致。本轮为前置稿完善，尚非整篇最终验收；剩余两幅示意图、摘要、全文评价、Q1/Q2逐节润色及文献审查继续待办。

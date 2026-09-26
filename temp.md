@@ -115,3 +115,7 @@
 ## Git历史归档与重新初始化 20260926T112231Z
 
 - `/home/yz/数学建模比赛/.git` → `/home/yz/temp/数学建模比赛_旧Git_20260926T112231Z/.git`（完整移动旧对象库、提交历史、索引和配置；未永久删除）。旧HEAD：`f008d32602816413e65a661c2b23ad925c75fabb`。
+
+- `latex/sections/frontmatter.tex` → `/home/yz/temp/前置正文完善_20260926T121356Z/frontmatter.tex`（前置正文完善前备份，当前文件继续使用）。
+
+- `latex/main.pdf` → `/home/yz/temp/前置正文完善_20260926T121356Z/main.pdf`（前置正文完善前备份，当前文件继续使用）。
