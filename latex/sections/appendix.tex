@@ -1,0 +1,212 @@
+% 三问共用附录：只保留正文公式所需的最小实现摘录。
+\section*{附录：关键实现摘录}
+\addcontentsline{toc}{section}{附录：关键实现摘录}
+以下摘录对应正文中需要复核的聚合、融合和归因步骤。
+
+\subsection*{问题一：特征聚合与时间对齐}
+
+\subsubsection*{词位聚合}
+WordPiece 向量按原文词位取均值；特殊 token 不参与聚合。
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={WordPiece 词位聚合}]
+word_ids = np.array([-1 if x is None else x
+                     for x in fet.text_extractor.get_word_ids(record["text"])])
+token_ids = features["text_bert"][0].astype(np.int64)
+split_ids = fet.text_extractor.tokenizer(
+    record["text"].split(), is_split_into_words=True)["input_ids"]
+assert token_ids.tolist() == split_ids
+word_text = np.stack([text[word_ids == i].mean(axis=0)
+                      for i in range(len(record["text"].split()))])
+\end{lstlisting}
+
+\subsubsection*{面部归一化}
+每帧先中心化，再按二维坐标的 RMS 尺度归一化；无效帧置零并从掩码中排除。
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={面部几何归一化}]
+def normalized_face(raw, width, height, valid):
+    points = raw.reshape(-1, 468, 3).astype(np.float32).copy()
+    points[:, :, 1] *= height / width
+    points -= points.mean(axis=1, keepdims=True)
+    scale = np.sqrt(np.mean(np.sum(points[:, :, :2]**2, axis=2), axis=1))
+    good = valid & (scale > 1e-8) & np.isfinite(points).all(axis=(1, 2))
+    points[good] /= scale[good, None, None]
+    points[~good] = 0
+    return points.reshape(-1, 1404), good
+\end{lstlisting}
+\subsubsection*{帧级质量掩码}
+质量掩码仅表示全帧清晰度和亮度是否通过阈值。
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={帧质量掩码}]
+blur = np.array([cv2.Laplacian(f, cv2.CV_32F).var() for f in frames])
+brightness = frames.mean(axis=(1, 2))
+good = ((blur >= config["blur_laplacian_variance_min"])
+        & (brightness >= config["brightness_min"])
+        & (brightness <= config["brightness_max"]))
+\end{lstlisting}
+
+\subsubsection*{词位匹配与时间网格}
+词位诊断使用确定性最长公共子序列；秒先按实现中的\texttt{rint}偶数舍入转为整数微秒，窗口为左闭右开区间。
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={确定性有序匹配}]
+def ordered_matches(a, b):
+    n, m = len(a), len(b)
+    score = np.zeros((n + 1, m + 1), dtype=np.int32)
+    for i in range(n - 1, -1, -1):
+        for j in range(m - 1, -1, -1):
+            score[i, j] = (1 + score[i + 1, j + 1] if a[i] == b[j]
+                           else max(score[i + 1, j], score[i, j + 1]))
+    result = []; i = j = 0
+    while i < n and j < m:
+        if a[i] == b[j]: result.append((i, j)); i += 1; j += 1
+        elif score[i + 1, j] >= score[i, j + 1]: i += 1
+        else: j += 1
+    return result
+\end{lstlisting}
+
+\subsubsection*{窗口聚合}
+原生观测按照时间戳落入窗口后逐维取均值；无观测窗口保留零向量和假掩码。
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={左闭右开窗口与均值聚合}]
+def pool_centers(features, times, intervals, valid):
+    values = np.zeros((len(intervals), features.shape[1]), dtype=np.float32)
+    mask = np.zeros(len(intervals), dtype=bool)
+    ticks = us(times)
+    for k, (start, end) in enumerate(intervals):
+        selected = np.flatnonzero((ticks >= start) & (ticks < end) & valid)
+        if len(selected):
+            values[k] = features[selected].mean(axis=0)
+            mask[k] = True
+    return values, mask
+\end{lstlisting}
+
+\subsubsection*{对齐诊断}
+平移检验、覆盖率和池化失真均只在存在有效观测时计算；不可比较的词位保留为空值，不当作准确率。
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={池化失真诊断}]
+def distortion(native, pooled, indices):
+    idx = np.array([j for group in indices for j in group], dtype=int)
+    if not len(idx): return None
+    win = np.concatenate([np.full(len(g), k, dtype=int)
+                          for k, g in enumerate(indices)])
+    x = native[idx].astype(np.float64)
+    var = x.var(axis=0); active = var > 1e-12
+    if not active.any(): return None
+    error = x - pooled[win].astype(np.float64)
+    return float(np.sqrt(np.mean(error[:, active]**2 / var[active])))
+\end{lstlisting}
+
+\subsection*{问题二：局部缺失下的融合}
+
+\subsubsection*{缺口与局部编码}
+人工缺口先从来源不明状态中移除，再由缺口向量和模态状态嵌入表示。
+\begin{lstlisting}[language=Python,breaklines=true,caption={缺口掩码与局部编码}]
+unknown = self.unknown[idx] & ~missing
+text = np.asarray(self.text[views, idx], dtype=np.float32)
+for k in range(2):
+    av[k][missing[:, :, k + 1]] = 0
+return [torch.as_tensor(x, device=self.cfg['device'])
+        for x in [text, *av, self.content[idx], missing, unknown]]
+
+self.proj = nn.ModuleList(nn.Sequential(nn.LayerNorm(n), nn.Linear(n, dim), nn.GELU())
+                          for n in (768, 74, 35))
+self.missing_token = nn.Parameter(torch.zeros(3, dim))
+self.unknown_token = nn.Parameter(torch.zeros(3, dim))
+\end{lstlisting}
+
+\subsubsection*{同位置跨模态注意力}
+只有可观测模态参与键和值；三路均缺失时加权值为零，输出层偏置仍按正式实现保留。
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={可观测键掩码}]
+q, k, v = self.q(h), self.k(h), self.v(h)
+scores = torch.einsum('blmd,blnd->blmn', q, k) / self.dim ** .5
+keys = observed[:, :, None, :]
+scores = scores.masked_fill(~keys, -1e4)
+weights = scores.softmax(-1) * keys.to(scores.dtype)
+weights = weights / weights.sum(-1, keepdim=True).clamp_min(1e-8)
+received = torch.einsum('blmn,blnd->blmd', weights, v)
+h = self.cross_norm(h + self.cross_out(received))
+h = h * content[:, :, None, None]
+\end{lstlisting}
+
+\subsubsection*{联合损失与选轮}
+训练使用未加权交叉熵和系数为$1/3$的SmoothL1；验证目标对完整输入和63种缺失场景等权。
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={双任务损失与验证选轮}]
+loss = F.cross_entropy(logits, y) + F.smooth_l1_loss(r, target) / 3
+selection = .5 * rows[0]['objective'] + .5 * np.mean(
+    [row['objective'] for row in rows[1:]])
+if selection < best:
+    best = selection; chosen = epoch
+    torch.save(checkpoint, run / 'best.pt')
+\end{lstlisting}
+\subsubsection*{三种子集成}
+冻结推理先对每个模型取 softmax，再平均概率和回归输出。
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={三种子概率集成}]
+probabilities.append(logit.softmax(-1).cpu().numpy())
+strengths.append(strength.cpu().numpy())
+return np.mean(probabilities, axis=0), np.mean(strengths, axis=0)
+\end{lstlisting}
+
+\subsection*{问题三：双任务预测与归因}
+
+\subsubsection*{M3结构与双任务输出}
+三路编码器先得到128维表示，再由独立Expert和Router融合；回归头用$3\tanh$限制输出范围。
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={M3前向结构}]
+self.encoders = nn.ModuleList([Encoder(d, cfg) for d in DIMS])
+self.experts = nn.ModuleList([ResidualExpert(cfg['m3_expert_bottleneck'], cfg['dropout'])
+                              for _ in DIMS])
+self.router = nn.Sequential(nn.Linear(384, cfg['router_hidden']), nn.ReLU(),
+                            nn.Linear(cfg['router_hidden'], 3))
+hs = [enc(x, lengths) for enc, x in zip(self.encoders, xs)]
+alpha = self.router(torch.cat(hs, dim=1)).softmax(dim=1)
+h = (torch.stack([e(x) for e, x in zip(self.experts, hs)], dim=1)
+     * alpha[..., None]).sum(1)
+return self.classification_head(h), 3 * torch.tanh(self.regression_head(h).squeeze(1)), alpha
+\end{lstlisting}
+
+\subsubsection*{联合损失}
+最终模型使用训练集类别权重；候选结构比较阶段使用未加权交叉熵。
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={加权分类--回归损失}]
+def weighted_loss(logits, strength, y, c, cfg):
+    weights = logits.new_tensor(cfg['class_weights'])
+    cls = torch.nn.functional.cross_entropy(logits, c, weight=weights)
+    reg = torch.nn.functional.smooth_l1_loss(strength, y, beta=1.0)
+    return cls + cfg['lambda_reg'] * reg
+\end{lstlisting}
+
+\subsubsection*{三模态 Shapley}
+对八个模态子集逐一推理，未加入的模态替换为标准化全零基线，并用效率恒等式核对归因。
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={精确 Shapley 枚举}]
+def exact(game):
+    phi = np.zeros((len(game), 3))
+    for m in range(3):
+        for subset in range(8):
+            if subset & (1 << m): continue
+            size = subset.bit_count()
+            w = math.factorial(size) * math.factorial(2-size) / 6
+            phi[:, m] += w * (game[:, subset | (1 << m)] - game[:, subset])
+    return phi
+\end{lstlisting}
+
+\subsubsection*{局部归因与干预}
+IG使用50个Gauss--Legendre节点，基线为标准化零向量；关键窗口再用条件删除和保留进行检验。
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={条件 IG}]
+nodes, weights = np.polynomial.legendre.leggauss(args.n_steps)
+nodes, weights = (nodes + 1) / 2, weights / 2
+for lo in range(0, args.n_steps, 10):
+    aa = torch.as_tensor(nodes[lo:lo + 10], dtype=delta.dtype,
+                        device=delta.device)[:, None, None]
+    ww = torch.as_tensor(weights[lo:lo + 10], dtype=delta.dtype,
+                         device=delta.device)[:, None, None]
+    z = (aa * delta).detach().requires_grad_(True)
+    batch[primary] = z
+    logits, y, _ = model(batch, lens.repeat(len(aa)))
+    grad = torch.autograd.grad(logits[:, pred[i]].sum(), z)[0]
+    attrs += (grad * ww).sum(0, keepdim=True)
+attr = delta * attrs
+\end{lstlisting}
+\subsubsection*{条件干预}
+关键窗口使用条件删除和保留计算输出差。
+\begin{lstlisting}[language=Python,breaklines=true,columns=fullflexible,caption={条件删除与保留}]
+pmod = primary[i]
+if keep:
+    batch[pmod][j, :int(lengths[i])] = 0
+    batch[pmod][j, positions] = original[positions]
+else:
+    batch[pmod][j, positions] = 0
+logits, reg, _ = model(batch, lengths)
+comp = abs(full_reg - reg)       # 回归输出
+suff = abs(full_prob - logits.softmax(1)[:, pred])
+\end{lstlisting}

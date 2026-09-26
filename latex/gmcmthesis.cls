@@ -341,7 +341,7 @@ Just choose `xelatex', no `pdflatex' or `latex' and so on.}
  \renewcommand*{\floatpagefraction}{0.85}
 % 关于图片 graphicx
  % 如果图片没有指定后缀, 依次按下列顺序搜索
-\DeclareGraphicsExtensions{.pdf,.eps,.jpg,.png}
+\DeclareGraphicsExtensions{.png}
  % 设置图表搜索路径, 可以给图表文件夹取如下名字
 \graphicspath{{figures/}{figure/}{pictures/}%
   {picture/}{pic/}{pics/}{image/}{images/}}
@@ -435,7 +435,7 @@ Just choose `xelatex', no `pdflatex' or `latex' and so on.}
   %\def\thepage{0}
 
  \begin{center}
- {\includegraphics{figures/template/logo2026.pdf}}
+ {\includegraphics{figures/template/logo2026.png}}
 
   \vskip1.5cm
  {\zihao{2} \gmcm@ges@string@contents \par}
@@ -584,7 +584,7 @@ Just choose `xelatex', no `pdflatex' or `latex' and so on.}
 % 常量
 
 %\newcommand\gmcm@ges@string@contents{“华为杯”第十五届全国研究生\par 数学建模竞赛}
-\newcommand\gmcm@ges@string@contents{\includegraphics{figures/template/title2026.pdf}}
+\newcommand\gmcm@ges@string@contents{\includegraphics{figures/template/title2026.png}}
 
 \renewcommand{\thetable}{\arabic{section}.\arabic{table}}
 \renewcommand{\theequation}{\arabic{section}.\arabic{equation}}

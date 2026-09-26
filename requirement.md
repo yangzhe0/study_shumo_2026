@@ -286,6 +286,7 @@ pyee==13.0.1
 pypandoc_binary==1.16.2
 pyparsing==3.3.3
 pypdf==6.9.1
+PyMuPDF==1.26.7
 PySocks==1.7.1
 python-dateutil==2.9.0.post0
 pytorch-transformers==1.2.0
@@ -389,3 +390,60 @@ cp /home/yz/temp/latex_2026_template_build/E26108560180.pdf E26108560180.pdf
 
 
 2026模板的“题目／摘要／关键词”标签使用中文隶书LiSu（18pt）。当前服务器字体位于`/usr/local/share/fonts/chinese/LiSu.ttf`，项目另保留`latex/LiSu.ttf`；新机器编译前需要安装此字体并刷新字体缓存。可用 `fc-match LiSu` 确认命中真正的LiSu。
+
+## 本轮待接入论文的配图
+
+交付为 600 dpi PNG，图片不附说明性图注。绘图沿用 MS，中文使用服务器现有 Droid Sans Fallback，拉丁字符使用 DejaVu Sans；Q1 方法图沿用原浏览器字体与渲染链。PyMuPDF 1.26.7 已纳入上方固定版本，仅用于内部 QA。以下命令只写交接目录，不修改正式论文图片；内部 QA PDF 不属于交付图片。
+
+```bash
+python /home/yz/temp/figure_finalization_pre_q3_20260926/source/draw_final_figures.py N01 N02 N03 N04 N05 R01 R02 R03 R05 R06 R07
+python /home/yz/temp/figure_finalization_pre_q3_20260926/source/draw_method_browser.py
+python /home/yz/temp/figure_finalization_pre_q3_20260926/source/finalize_drawings.py
+python /home/yz/temp/figure_finalization_pre_q3_20260926/source/check_pack.py
+```
+
+## 共享论文 PNG 排版修订图复绘
+
+沿用已激活的 MS；以下两条命令将 PNG、源数据核对和内部 QA 写入 temp。正式图片只从输出根目录选取同名 PNG 接入 `latex/figures/`，QA 子目录及媒体缓存不接入论文。
+
+```bash
+cd /home/yz/数学建模比赛
+python latex/figures/Q3/draw_layout_fixes.py --output /home/yz/temp/png_layout_fix_20260926/rendered
+python latex/figures/Q1/draw_case_without_notes.py --output /home/yz/temp/png_layout_fix_20260926/q1_rendered
+```
+
+公共图出口 `latex/figures/common/draw_overview.py` 已改为仅输出 PNG；共享模板也只引用 PNG。冻结 Q1/Q3 的历史绘图入口保留原状，论文排版修订图采用上述共享图源。
+
+## 图1.1与2.2机制化审核稿复绘
+
+沿用MS和已有字体，不安装新依赖。命令仅更新temp内候选图及核查产物，PNG位于该目录的figures，内部QA PDF不属于图片交付；不会替换正式论文图片。
+
+```bash
+/home/yz/.conda/envs/MS/bin/python /home/yz/temp/overview_pair_review_20260926/source/draw_pair_v3.py
+for figure_name in task_overview_review data_roles_review; do
+  /home/yz/.conda/envs/MS/bin/python .agents/skills/nature-figure/scripts/audit_figure_collisions.py "/home/yz/temp/overview_pair_review_20260926/qa/${figure_name}.pdf" --json-out "/home/yz/temp/overview_pair_review_20260926/qa/${figure_name}.collision.json"
+  /home/yz/.conda/envs/MS/bin/python .agents/skills/nature-figure/scripts/audit_pdf_text.py "/home/yz/temp/overview_pair_review_20260926/qa/${figure_name}.pdf" --min-pt 5 --json > "/home/yz/temp/overview_pair_review_20260926/qa/${figure_name}.font.json"
+done
+/home/yz/.conda/envs/MS/bin/python /home/yz/temp/overview_pair_review_20260926/source/check_pair_v3.py
+```
+
+
+## 匿名附件封包工具（2026-09-27）
+
+本次使用Ubuntu仓库RAR 6.23，仅解包到临时工具目录，无系统安装或MS依赖变更。最终包的运行环境说明随包保留。以下为本轮封包命令（暂存目录仅用于构建，最终上传文件在final_release）。
+
+```bash
+# 使用本轮已准备的RAR工具与匿名暂存副本；重建时使用新的归档文件名。
+cd /home/yz/temp/anonymous_attachment_20260927
+./tooling/rar-root/usr/bin/rar a -r -m5 -idq -ma5 -ts- rebuilt_attachment.rar attachment
+./tooling/rar-root/usr/bin/rar t rebuilt_attachment.rar
+# 安装工具来源：Ubuntu rar=2:6.23-1~22.04.1，apt-get download下载后dpkg-deb -x解包。
+```
+
+## 已接受公共图的仓库内复绘入口
+
+公共图1.1/2.2现由仓库内源码生成；显式指定输出目录，产物在figures子目录，qa仅供内部检查。沿用MS及服务器项目nature-figure检查工具。旧temp审核源码保留作历史依据。
+
+```bash
+python latex/figures/common/draw_overview.py --output /home/yz/temp/accepted_common_redraw
+```

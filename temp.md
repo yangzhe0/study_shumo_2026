@@ -247,3 +247,110 @@
 
 - `/home/yz/数学建模比赛/tmp` → `/home/yz/temp/提交前临时整理_20260926T204507Z/tmp`
 - `/home/yz/数学建模比赛/Q1/validation/preinstall_backup` → `/home/yz/temp/提交前临时整理_20260926T204507Z/Q1/validation/preinstall_backup`
+
+- 本轮按竞赛论文口径将过长的三份技术附录合并压缩为一个附录；三份旧稿的留档副本在 `/home/yz/temp/appendix_verbose_20260926/`，当前入口改为 `latex/sections/appendix.tex`，保留正文公式所需的最小实现摘录。旧稿原文件暂留工作区但不再由主入口引用。
+
+## 配图图注撤下（2026-09-26）
+
+按用户要求，图注改由正文撰写；本轮已生成的独立图注源归档。
+
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/rendered/R02.caption.tex` → `/home/yz/temp/figure_captions_withdrawn_20260926/R02.caption.tex`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/rendered/N04.caption.tex` → `/home/yz/temp/figure_captions_withdrawn_20260926/N04.caption.tex`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/rendered/R01.caption.tex` → `/home/yz/temp/figure_captions_withdrawn_20260926/R01.caption.tex`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/rendered/N02.caption.tex` → `/home/yz/temp/figure_captions_withdrawn_20260926/N02.caption.tex`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/rendered/N03.caption.tex` → `/home/yz/temp/figure_captions_withdrawn_20260926/N03.caption.tex`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/rendered/N01.caption.tex` → `/home/yz/temp/figure_captions_withdrawn_20260926/N01.caption.tex`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/rendered/R03.caption.tex` → `/home/yz/temp/figure_captions_withdrawn_20260926/R03.caption.tex`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/rendered/N05.caption.tex` → `/home/yz/temp/figure_captions_withdrawn_20260926/N05.caption.tex`
+
+## 配图改为 PNG 交付（2026-09-26）
+
+用户不需要 PDF；交付目录只保留 PNG。旧导出归档，QA 内部中间文件不作为交付图。
+
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/03_必须重画/figures/Q2/07_modality_fraction.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/03_必须重画/figures/Q2/07_modality_fraction.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/03_必须重画/figures/Q2/06_missing_fraction.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/03_必须重画/figures/Q2/06_missing_fraction.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/03_必须重画/figures/Q2/09_ablation.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/03_必须重画/figures/Q2/09_ablation.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/03_必须重画/figures/Q2/15_information_transfer.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/03_必须重画/figures/Q2/15_information_transfer.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/03_必须重画/figures/Q2/11_valid_errors.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/03_必须重画/figures/Q2/11_valid_errors.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/03_必须重画/figures/Q2/10_multispan.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/03_必须重画/figures/Q2/10_multispan.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/03_必须重画/figures/Q1/01_method.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/03_必须重画/figures/Q1/01_method.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/01_必须新增/figures/Q2/08_missing_position.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/01_必须新增/figures/Q2/08_missing_position.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/01_必须新增/figures/Q2/16_missingness_design.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/01_必须新增/figures/Q2/16_missingness_design.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/01_必须新增/figures/Q1/12_presentation_timeline.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/01_必须新增/figures/Q1/12_presentation_timeline.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/01_必须新增/figures/Q1/14_word_matching_gates.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/01_必须新增/figures/Q1/14_word_matching_gates.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/01_必须新增/figures/Q1/13_masks_padding.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/01_必须新增/figures/Q1/13_masks_padding.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/03_必须重画/figures/Q2/09_ablation.svg` → `/home/yz/temp/figure_non_png_exports_20260926/03_必须重画/figures/Q2/09_ablation.svg`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/03_必须重画/figures/Q2/11_valid_errors.svg` → `/home/yz/temp/figure_non_png_exports_20260926/03_必须重画/figures/Q2/11_valid_errors.svg`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/03_必须重画/figures/Q2/10_multispan.svg` → `/home/yz/temp/figure_non_png_exports_20260926/03_必须重画/figures/Q2/10_multispan.svg`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/03_必须重画/figures/Q2/07_modality_fraction.svg` → `/home/yz/temp/figure_non_png_exports_20260926/03_必须重画/figures/Q2/07_modality_fraction.svg`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/03_必须重画/figures/Q2/15_information_transfer.svg` → `/home/yz/temp/figure_non_png_exports_20260926/03_必须重画/figures/Q2/15_information_transfer.svg`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/03_必须重画/figures/Q2/06_missing_fraction.svg` → `/home/yz/temp/figure_non_png_exports_20260926/03_必须重画/figures/Q2/06_missing_fraction.svg`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/01_必须新增/figures/Q2/16_missingness_design.svg` → `/home/yz/temp/figure_non_png_exports_20260926/01_必须新增/figures/Q2/16_missingness_design.svg`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/01_必须新增/figures/Q2/08_missing_position.svg` → `/home/yz/temp/figure_non_png_exports_20260926/01_必须新增/figures/Q2/08_missing_position.svg`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/01_必须新增/figures/Q1/12_presentation_timeline.svg` → `/home/yz/temp/figure_non_png_exports_20260926/01_必须新增/figures/Q1/12_presentation_timeline.svg`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/01_必须新增/figures/Q1/14_word_matching_gates.svg` → `/home/yz/temp/figure_non_png_exports_20260926/01_必须新增/figures/Q1/14_word_matching_gates.svg`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/01_必须新增/figures/Q1/13_masks_padding.svg` → `/home/yz/temp/figure_non_png_exports_20260926/01_必须新增/figures/Q1/13_masks_padding.svg`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/rendered/N01.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/rendered/N01.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/rendered/R06.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/rendered/R06.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/rendered/R02.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/rendered/R02.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/rendered/R03.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/rendered/R03.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/rendered/R01.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/rendered/R01.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/rendered/N05.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/rendered/N05.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/rendered/N02.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/rendered/N02.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/rendered/N03.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/rendered/N03.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/rendered/R05.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/rendered/R05.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/rendered/R07.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/rendered/R07.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/rendered/R04.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/rendered/R04.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/rendered/N04.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/rendered/N04.pdf`
+- `/home/yz/temp/figure_finalization_pre_q3_20260926/配图预览_无图注.pdf` → `/home/yz/temp/figure_non_png_exports_20260926/配图预览_无图注.pdf`
+
+## 已接受配图接入：原图归档（2026-09-26）
+
+- `/home/yz/数学建模比赛/latex/figures/Q2/15_information_transfer.png` → `/home/yz/temp/accepted_figures_integration_20260926T223014Z/replaced/latex/figures/Q2/15_information_transfer.png`
+- `/home/yz/数学建模比赛/latex/figures/Q2/09_ablation.png` → `/home/yz/temp/accepted_figures_integration_20260926T223014Z/replaced/latex/figures/Q2/09_ablation.png`
+- `/home/yz/数学建模比赛/latex/figures/Q2/11_valid_errors.png` → `/home/yz/temp/accepted_figures_integration_20260926T223014Z/replaced/latex/figures/Q2/11_valid_errors.png`
+- `/home/yz/数学建模比赛/latex/figures/Q1/01_method.png` → `/home/yz/temp/accepted_figures_integration_20260926T223014Z/replaced/latex/figures/Q1/01_method.png`
+- `/home/yz/数学建模比赛/latex/figures/Q2/10_multispan.png` → `/home/yz/temp/accepted_figures_integration_20260926T223014Z/replaced/latex/figures/Q2/10_multispan.png`
+- `/home/yz/数学建模比赛/latex/figures/Q2/06_missing_fraction.png` → `/home/yz/temp/accepted_figures_integration_20260926T223014Z/replaced/latex/figures/Q2/06_missing_fraction.png`
+- `/home/yz/数学建模比赛/latex/figures/Q2/07_modality_fraction.png` → `/home/yz/temp/accepted_figures_integration_20260926T223014Z/replaced/latex/figures/Q2/07_modality_fraction.png`
+
+## 已接受配图替换（20260926T223242Z）
+
+- `/home/yz/数学建模比赛/latex/E26108560180.pdf` → `/home/yz/temp/accepted_figures_integration_20260926T223242Z/previous_main.pdf`（更新主稿前版本）
+
+## 论文图片统一 PNG（2026-09-26）
+
+- `/home/yz/数学建模比赛/latex/figures/common/data_roles.svg` → `/home/yz/temp/png_layout_fix_20260926/archived_non_png/latex/figures/common/data_roles.svg`
+- `/home/yz/数学建模比赛/latex/figures/common/data_roles.pdf` → `/home/yz/temp/png_layout_fix_20260926/archived_non_png/latex/figures/common/data_roles.pdf`
+- `/home/yz/数学建模比赛/latex/figures/common/task_overview.pdf` → `/home/yz/temp/png_layout_fix_20260926/archived_non_png/latex/figures/common/task_overview.pdf`
+- `/home/yz/数学建模比赛/latex/figures/common/task_overview.svg` → `/home/yz/temp/png_layout_fix_20260926/archived_non_png/latex/figures/common/task_overview.svg`
+- `/home/yz/数学建模比赛/latex/figures/template/title2026.pdf` → `/home/yz/temp/png_layout_fix_20260926/archived_non_png/latex/figures/template/title2026.pdf`
+- `/home/yz/数学建模比赛/latex/figures/template/logo2026.pdf` → `/home/yz/temp/png_layout_fix_20260926/archived_non_png/latex/figures/template/logo2026.pdf`
+- `/home/yz/数学建模比赛/latex/figures/Q3/q3_method_overview_v2.png` → `/home/yz/temp/png_layout_fix_20260926/replaced_png/Q3/q3_method_overview_v2.png`（排版修改前版本；原位接入新 PNG）
+- `/home/yz/数学建模比赛/latex/figures/Q3/validation_performance_triptych.png` → `/home/yz/temp/png_layout_fix_20260926/replaced_png/Q3/validation_performance_triptych.png`（排版修改前版本；原位接入新 PNG）
+- `/home/yz/数学建模比赛/latex/figures/Q3/representative_local_strips.png` → `/home/yz/temp/png_layout_fix_20260926/replaced_png/Q3/representative_local_strips.png`（排版修改前版本；原位接入新 PNG）
+- `/home/yz/数学建模比赛/latex/figures/Q3/q3_m3_architecture_v2.png` → `/home/yz/temp/png_layout_fix_20260926/replaced_png/Q3/q3_m3_architecture_v2.png`（排版修改前版本；原位接入新 PNG）
+- `/home/yz/数学建模比赛/latex/figures/Q3/model_tradeoff.png` → `/home/yz/temp/png_layout_fix_20260926/replaced_png/Q3/model_tradeoff.png`（排版修改前版本；原位接入新 PNG）
+- `/home/yz/数学建模比赛/latex/figures/Q1/05_mismatch_case_paper.png` → `/home/yz/temp/png_layout_fix_20260926/replaced_png/Q1/05_mismatch_case_paper.png`（排版修改前版本；原位接入新 PNG）
+- `/home/yz/数学建模比赛/latex/figures/Q1/04_normal_correspondence_paper.png` → `/home/yz/temp/png_layout_fix_20260926/replaced_png/Q1/04_normal_correspondence_paper.png`（排版修改前版本；原位接入新 PNG）
+- `/home/yz/数学建模比赛/latex/E26108560180.pdf` → `/home/yz/temp/png_layout_fix_20260926/previous_manuscript/E26108560180.pdf`（PNG与图内排版修正前主稿；原位接入新编译PDF）
+
+## 图1.1与2.2接受稿接入基线（overview_pair_integration_20260926T232033Z）
+
+- `/home/yz/数学建模比赛/latex/sections/frontmatter.tex` → `/home/yz/temp/overview_pair_integration_20260926T232033Z/baseline/latex/sections/frontmatter.tex`（替换前备份，正文与主入口保留现用文件）
+- `/home/yz/数学建模比赛/latex/E26108560180.tex` → `/home/yz/temp/overview_pair_integration_20260926T232033Z/baseline/latex/E26108560180.tex`（替换前备份，正文与主入口保留现用文件）
+- `/home/yz/数学建模比赛/latex/E26108560180.pdf` → `/home/yz/temp/overview_pair_integration_20260926T232033Z/baseline/latex/E26108560180.pdf`（替换前备份，正文与主入口保留现用文件）
+- `/home/yz/数学建模比赛/latex/figures/common/task_overview.png` → `/home/yz/temp/overview_pair_integration_20260926T232033Z/baseline/latex/figures/common/task_overview.png`（替换前备份，正文与主入口保留现用文件）
+- `/home/yz/数学建模比赛/latex/figures/common/data_roles.png` → `/home/yz/temp/overview_pair_integration_20260926T232033Z/baseline/latex/figures/common/data_roles.png`（替换前备份，正文与主入口保留现用文件）
+
+## 最终PDF完整核验基线（final_pdf_audit_20260926T232353Z）
+
+- `/home/yz/数学建模比赛/latex` 内当前主入口、主PDF、references.bib及sections/*.tex → `/home/yz/temp/final_pdf_audit_20260926T232353Z/baseline/latex`（编辑前完整备份，原文件保留）。
+
+- 本轮误写的 `latex/AGENTS.md` → `/home/yz/temp/final_pdf_audit_20260926T232353Z/misplaced_AGENTS.md`；内容已并入根AGENTS.md，不保留子目录说明入口。
+
+- 2026-09-27：`final_release/E26108560180.rar`（AI说明精简前版本）→ `/home/yz/temp/anonymous_attachment_20260927/E26108560180_before_short_note.rar`；原位置换为一句话AI说明的新包。
+
+## 提交前公共绘图源码同步
+
+- `/home/yz/数学建模比赛/latex/figures/common/draw_overview.py` 的旧框图源码 → `/home/yz/temp/git_review_20260926T233209Z/draw_overview_legacy.py`；原路径改为已接受PNG对应的绘图源码，必须显式指定输出目录。

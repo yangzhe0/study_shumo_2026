@@ -28,7 +28,7 @@
 
 设第\(i\)条样本的原文为\(S_i\)，\(\tau(S_i)\)为模型分词器生成的WordPiece序列，\(M_i\)为包含特殊词元的序列长度。固定预训练参数\(\theta\)，取编码器最后一层输出\(H_i=E_\theta(\tau(S_i))\in\mathbb R^{M_i\times768}\)，其第\(j\)行\(H_{ij}\)为对应词元的上下文表示。提取时模型处于评估模式，不更新参数，也不使用样本情感标签；原文及字符位置另行保存，不以ASR文本替换编码输入。
 
-一个原文词可能对应多个WordPiece。我们按空白把\(S_i\)分成\(W_i\)个词位，用\(\pi_i(j)\)记录词元\(j\)所属词位，并定义\(P_{ir}=\{j:\pi_i(j)=r\}\)。同一词位的子词向量取均值，得到\footnote{均值聚合是本项目对WordPiece到原文词位的实现定义；固定BERT编码及词位映射的核对摘录见\ref{app:q1-wordpiece}，BERT来源见文中\cite{devlin2019bert}。}
+一个原文词可能对应多个WordPiece。我们按空白把\(S_i\)分成\(W_i\)个词位，用\(\pi_i(j)\)记录词元\(j\)所属词位，并定义\(P_{ir}=\{j:\pi_i(j)=r\}\)。同一词位的子词向量取均值，得到\footnote{均值聚合是本项目对WordPiece到原文词位的实现定义；固定BERT编码及词位映射的核对摘录见附录相应摘录，BERT来源见文中\cite{devlin2019bert}。}
 
 \begin{equation}
 h_{ir}=\frac{1}{|P_{ir}|}\sum_{j\in P_{ir}}H_{ij}\in\mathbb R^{768},\qquad
@@ -55,7 +55,7 @@ Silero VAD给出语音区间，并保留采样点和秒边界。主语音行的�
 \FloatBarrier
 \subsubsection{人脸几何表示}\label{q1:ux4ebaux8138ux51e0ux4f55ux8868ux793a}
 
-视觉分支以人脸几何变化描述局部表情线索\cite{zhao2026_face_keypoints}。我们用MediaPipe FaceMesh在每个原生解码帧中提取单张人脸的468个三维关键点，并保留实际呈现时间戳（PTS），避免固定重采样改变帧与时间的对应。由于画面中人脸的位置和大小会随拍摄条件变化，聚合前先对每帧作中心化与尺度归一化。设第\(j\)帧第\(\ell\)个原坐标为\((x_{ij\ell},y_{ij\ell},z_{ij\ell})\)，图像宽高为\(w_i,h_i\)，定义\footnote{这里的中心化与二维RMS尺度是本项目的几何归一化实现，不把FaceMesh的相对$z$坐标解释为物理距离；实现边界见\ref{app:q1-face}。}
+视觉分支以人脸几何变化描述局部表情线索\cite{zhao2026_face_keypoints}。我们用MediaPipe FaceMesh在每个原生解码帧中提取单张人脸的468个三维关键点，并保留实际呈现时间戳（PTS），避免固定重采样改变帧与时间的对应。由于画面中人脸的位置和大小会随拍摄条件变化，聚合前先对每帧作中心化与尺度归一化。设第\(j\)帧第\(\ell\)个原坐标为\((x_{ij\ell},y_{ij\ell},z_{ij\ell})\)，图像宽高为\(w_i,h_i\)，定义\footnote{这里的中心化与二维RMS尺度是本项目的几何归一化实现，不把FaceMesh的相对$z$坐标解释为物理距离；实现边界见附录相应摘录。}
 
 \begin{equation}
 q_{ij\ell}=\left(x_{ij\ell},\frac{h_i}{w_i}y_{ij\ell},z_{ij\ell}\right),\qquad
@@ -67,7 +67,7 @@ f^V_{ij}=\operatorname{vec}\left[\frac{q_{ij\ell}-\bar q_{ij}}{s_{ij}}\right]_{\
 \end{equation}
 FaceMesh的深度为相对坐标，不能解释为真实物理距离\cite{mediapipe_face}。上式将纵向坐标换为图像宽度尺度，并以人脸质心和二维均方根半径消除平移与尺度影响，最终维度为\(468\times3=1404\)。只有检测到人脸、坐标有限且\(s_{ij}>10^{-8}\)时执行归一化，否则该帧几何表示填零并置为无效。
 
-为标记可参与计算的人脸帧，令\(F_{ij}\)表示第\(j\)帧是否检测到人脸且几何坐标均有限，\(G_{ij}\)为该帧缩放至160×90后的灰度图，定义清晰度指标\(\ell_{ij}=\operatorname{Var}(\nabla^2G_{ij})\)和平均亮度\(b_{ij}=\operatorname{mean}(G_{ij})\)。帧级人脸有效掩码为\footnote{清晰度和亮度是全帧质量代理，并非人脸检测置信度；缩放、Laplacian方差及8--247阈值的适用边界见\ref{app:q1-quality}。}
+为标记可参与计算的人脸帧，令\(F_{ij}\)表示第\(j\)帧是否检测到人脸且几何坐标均有限，\(G_{ij}\)为该帧缩放至160×90后的灰度图，定义清晰度指标\(\ell_{ij}=\operatorname{Var}(\nabla^2G_{ij})\)和平均亮度\(b_{ij}=\operatorname{mean}(G_{ij})\)。帧级人脸有效掩码为\footnote{清晰度和亮度是全帧质量代理，并非人脸检测置信度；缩放、Laplacian方差及8--247阈值的适用边界见附录相应摘录。}
 
 \begin{equation}
 v^V_{ij}=\mathbf1\!\left(F_{ij}=1,\ s_{ij}>10^{-8},\ \ell_{ij}\ge4,\ 8\le b_{ij}\le247\right).
@@ -87,9 +87,9 @@ r_i^V=\frac{\sum_{j=0}^{N_i^V-1}v^V_{ij}}{\max(1,N_i^V)}.
 
 % 配图决策 F01：不画；规则保留在正文和已有公式/表中。
 
-\subsubsection{实现参数}\label{q1:ux5b9eux73b0ux53c2ux6570}
+\subsubsection{参数设置}\label{q1:ux5b9eux73b0ux53c2ux6570}
 
-表\ref{q1:tab:parameters}汇总我们当前的提取、辅助检查及聚合配置。编码器冻结使用，质量阈值属于工程设定，各样本实际生效的ASR参数另行保留。
+表\ref{q1:tab:parameters}汇总提取、检查和聚合所用的参数。编码器冻结使用，质量阈值属于工程设定，各样本实际生效的ASR参数另行保留。
 
 \FloatBarrier
 \begingroup
@@ -134,16 +134,14 @@ ASR修正记录 & 1条定向重识别；best\_of=3；温度回退0至1、步长0
 \FloatBarrier
 \subsubsection{共同呈现时间基准}\label{q1:ux5171ux540cux5448ux73b0ux65f6ux95f4ux57faux51c6}
 
-同一MP4文件中的存储媒体范围与播放器实际呈现范围可能不同。我们以FFmpeg默认解码遵循的编辑列表（edit list）为准，使音轨、语音活动检测、语音识别和视频帧PTS均对应用户实际看到的片段\cite{ffmpeg_formats}。原帧序号、PTS及媒体包位置共同保存，用于核查观测来源；忽略编辑列表的解码结果仅用于解释媒体结构差异。
-
-窗口上限\(D_i\)取样本清单的默认呈现时长\texttt{duration\_sec}。声音和视频按实际时刻入窗，呈现尾部没有观测时不补造数据；内部媒体更长也不延长样本。例如\texttt{-iRBcNs9oI8\$\_\$6}的呈现范围约2.903秒、85帧，而内部媒体可解码223帧。我们分别保存呈现终点和解码终点，避免混用两种时间口径；媒体结构的差异本身不足以说明文本错配原因。
+同一视频的存储范围与播放器呈现范围可能不同。我们按播放器的编辑列表确定样本时间轴，使音轨、语音识别和视频帧都对应实际呈现片段\cite{ffmpeg_formats}。窗口上限取样本的呈现时长；声音和视频按实际时刻入窗，尾部没有观测时不补造数据。
 
 \FloatBarrier
 \subsubsection{独立识别与有序词匹配}\label{q1:ux72ecux7acbux8bc6ux522bux4e0eux6709ux5e8fux8bcdux5339ux914d}
 
 我们用多语言Whisper base进行独立ASR，不以官方原文作prompt或hotwords，不强制英语，也不将识别结果替换为文本特征输入\cite{radford2023whisper}。VAD和语言检测用于判断语音证据是否足够。语言局部检查以6秒为窗口，当前仅对窗口总长和VAD语音时长均不少于1秒的窗口执行；下游非英语证据规则还检查其语音时长不少于0.5秒。词分数和语言概率均按模型原始输出使用，未经独立概率校准。
 
-我们只在比较时规范化官方词和ASR词大小写、标点及已记录的数字读法，保存规范化单元与原词的归属关系。令两组规范化序列为\(U_i,B_i\)，采用确定性最长公共子序列匹配，要求匹配单元顺序同时递增。动态规划同分时按代码的固定分支选择，不用词集合的交集替代顺序关系。若匹配对数为\(C_i\)，则\footnote{$\rho$和$\eta$是本项目的有序匹配诊断量，不是ASR准确率；LCS及质量类别门控见\ref{app:q1-lcs}。}
+我们只在比较时统一官方词和ASR词的大小写、标点及已记录的数字读法，并保留规范化单元与原词的对应关系。令两组规范化序列为\(U_i,B_i\)，采用保持顺序的最长公共子序列匹配。若匹配对数为\(C_i\)，则\footnote{$\rho$和$\eta$是有序匹配诊断量，不是ASR准确率；判定规则见正文。}
 
 \begin{equation}
 \rho_i=\frac{C_i}{\max(1,|U_i|)},\qquad
@@ -158,7 +156,7 @@ ASR修正记录 & 1条定向重识别；best\_of=3；温度回退0至1、步长0
 
 词内容匹配还不够。静音中的偶然识别、孤立常用词都可能造成错配。我们先在样本级判断语音和识别是否可用，再在词级检查内容和时间条件。
 
-样本级综合音轨、VAD、语言与ASR输出，形成表\ref{q1:tab:quality}中的质量类别。识别可用要求规范化文本非空、平均词分数不低于0.6、段平均对数概率不低于\(-1\)、最大压缩比不超过2.4。英语候选概率不低于0.5且识别可用时，才依据\(\rho_i\)区分质量类别Q0、Q1、Q2及中间不确定区；非英语强证据阈值为0.8。Q0---Q6是这一问内部质量代码，不是问题编号。程序保留全部触发标签，表内以100条样本为分母，按规则优先顺序为每条样本统计一个主类别。质量类别Q0/Q1仅开放后续词级检查，不表示该类中的所有词都有可用时间。
+样本级综合音轨、VAD、语言与ASR输出，形成表\ref{q1:tab:quality}中的质量类别。识别可用要求文本非空、平均词分数不低于0.6、段平均对数概率不低于\(-1\)、最大压缩比不超过2.4；英语候选概率阈值为0.5，非英语强证据阈值为0.8。Q0---Q6是这一问内部质量代码，不是问题编号。表内按固定优先顺序统计主类别；Q0/Q1仅开放词级检查，不保证每个词都有可用时间。
 
 \FloatBarrier
 \begingroup
@@ -202,7 +200,7 @@ Q6 & 辅助失败、VAD/ASR冲突、0.5≤匹配比例<0.8或其他证据不足 
 
 \subsubsection{时间网格与有效长度}\label{q1:ux65f6ux95f4ux7f51ux683cux4e0eux6709ux6548ux957fux5ea6}
 
-我们令量化算子\(u(t)=\operatorname{rint}(10^6t)\)将秒转换为最接近的整数微秒，\footnote{这里的\texttt{rint}采用实现环境的偶数舍入规则；整数微秒、左闭右开窗口和末尾短窗见\ref{app:q1-pooling}。}\(d_i=u(D_i)\)，\(\Delta_\mu=500000\)。实际执行的网格为
+我们令量化算子\(u(t)=\operatorname{rint}(10^6t)\)将秒转换为最接近的整数微秒，\footnote{这里的\texttt{rint}采用实现环境的偶数舍入规则；整数微秒、左闭右开窗口和末尾短窗见附录相应摘录。}\(d_i=u(D_i)\)，\(\Delta_\mu=500000\)。实际执行的网格为
 
 \begin{equation}
 L_i=\left\lceil\frac{d_i}{\Delta_\mu}\right\rceil,\qquad
@@ -213,7 +211,7 @@ I_{ik}^{\mu}=[k\Delta_\mu,\min\{(k+1)\Delta_\mu,d_i\}),\quad 0\le k<L_i.
 \FloatBarrier
 \subsubsection{文本交叠加权}\label{q1:ux6587ux672cux4ea4ux53e0ux52a0ux6743}
 
-我们把有效词区间量化为\(J_{ir}^{\mu}=[u(a_{ir}),u(b_{ir}))\)，定义\footnote{文本特征按有效词与窗口的整数微秒交叠时长加权，空交叠窗口置零并置掩码为0；实现摘录见\ref{app:q1-pooling}。}
+我们把有效词区间量化为\(J_{ir}^{\mu}=[u(a_{ir}),u(b_{ir}))\)，定义\footnote{文本特征按有效词与窗口的整数微秒交叠时长加权，空交叠窗口置零并置掩码为0；实现摘录见附录相应摘录。}
 
 \begin{equation}
 \omega_{ikr}=g_{ir}\max\!\left(0,\min\{I_{ik,R}^{\mu},u(b_{ir})\}-\max\{I_{ik,L}^{\mu},u(a_{ir})\}\right),
@@ -230,7 +228,7 @@ x_{ik}^{T}=\begin{cases}\displaystyle\frac{\sum_r\omega_{ikr}h_{ir}}{Z_{ik}^{T}}
 \FloatBarrier
 \subsubsection{音频和视觉的有效观测均值}\label{q1:ux97f3ux9891ux548cux89c6ux89c9ux7684ux6709ux6548ux89c2ux6d4bux5747ux503c}
 
-对\(m\in\{A,V\}\)，设\(f^m_{ij}\)为原生声学行或归一化人脸表示，\footnote{声学中心时刻和视频PTS分别按同一整数微秒网格入窗；有效观测均值、缺失掩码与来源索引见\ref{app:q1-pooling}。}\(t^m_{ij}\)为其中心时刻或帧PTS，\(v^m_{ij}\in\{0,1\}\)为前述有效性条件。令
+对\(m\in\{A,V\}\)，设\(f^m_{ij}\)为原生声学行或归一化人脸表示，\footnote{声学中心时刻和视频PTS分别按同一整数微秒网格入窗；有效观测均值、缺失掩码与来源索引见附录相应摘录。}\(t^m_{ij}\)为其中心时刻或帧PTS，\(v^m_{ij}\in\{0,1\}\)为前述有效性条件。令
 
 \begin{equation}
 \mathcal S^m_{ik}=\{j:I_{ik,L}^{\mu}\le u(t^m_{ij})<I_{ik,R}^{\mu},\ v^m_{ij}=1\},\qquad n^m_{ik}=|\mathcal S^m_{ik}|,
@@ -243,9 +241,9 @@ x^m_{ik}=\begin{cases}\displaystyle\frac1{n^m_{ik}}\sum_{j\in\mathcal S^m_{ik}}f
 
 \FloatBarrier
 
-\subsection{特征组织与计算实现}\label{q1:ux6807ux51c6ux5316ux8f93ux51fa}
+\subsection{特征组织与输出}\label{q1:ux6807ux51c6ux5316ux8f93ux51fa}
 
-窗口特征的长度不同，模态也可能局部缺失。我们用统一张量接口保存时间位置和各模态是否有观测。这里的“标准化输出”只指组织格式，不是零均值、单位方差变换。
+窗口特征的长度不同，模态也可能局部缺失。我们用统一张量接口保存时间位置和各模态是否有观测。这一接口统一组织窗口化特征与掩码，不进行零均值、单位方差变换。
 
 \FloatBarrier
 \subsubsection{独立掩码与批量填充}\label{q1:ux72ecux7acbux63a9ux7801ux4e0eux6279ux91cfux586bux5145}
@@ -265,63 +263,25 @@ x^m_{ik}=\begin{cases}\displaystyle\frac1{n^m_{ik}}\sum_{j\in\mathcal S^m_{ik}}f
 
 \FloatBarrier
 
-% 配图决策 F04：不画；规则保留在正文和已有公式/表中。
+图\ref{q1:fig:masks_padding}把上述区别落实到实际结果。上图展示样本\texttt{-HwX2H8Z4hY\$\_\$6}的前12列：前7列是真实窗口，后续位置为填充；文本和视觉的有效性在真实窗口内也会变化。Time标记窗口是否存在，Text、Audio、Vision分别标记模态是否有效，Audio observed则只标记是否获得音频数值观测，因此不能用它代替有效语音掩码。下图按真实窗口数将全部100条样本升序排列，颜色表示T/A/V中有效模态的数量。70个三路均无效的真实窗口与4273个填充位置分别显示；横轴是各样本自己的窗口索引，不表示跨样本的同一物理时刻。
 
-\subsubsection{特征文件与来源追溯}\label{q1:ux7279ux5f81ux6587ux4ef6ux4e0eux6765ux6e90ux8ffdux6eaf}
-
-三组张量共享样本轴与时间轴，特征轴分别保留文本、声学和人脸几何的定义。视觉已按前述规则归一化，文本与声学特征保持提取时的数值尺度。保存格式统一规定字段名称、数据类型与缺失编码，以便下游读取时同时取得特征及其有效性。
-
-文本分支保存子词表示、字符偏移、词元编号及词元到原文词位的映射。附件省去可重建的词级与全局向量：词级向量由对应子词取均值恢复，全局向量直接取首个\texttt{{[}CLS{]}}表示，且不参与词级时间聚合。全部100条样本的重建结果与原数组逐元素一致，计算流程与窗口特征不变。
-
-表\ref{q1:tab:output_schema}列出当前批量文件的核心接口，字段名中的T/A/V依次对应文本、语音和视觉。单样本NPZ保存未填充窗口、子词表示及映射，批量NPZ用于按固定长度读取。两者按样本ID和真实长度对应，重建时不调用模型、不补造观测。JSON保存文本、候选时间、质量判断和来源索引，CSV保存全量汇总、文本异常指标及有效帧统计。
-
-\FloatBarrier
-\begingroup
-\fontsize{12bp}{14.4bp}\selectfont
-\setlength{\tabcolsep}{4pt}
-\renewcommand{\arraystretch}{1.18}
-\begin{longtable}{@{}p{5.0cm}p{4.3cm}p{5.4cm}@{}}
-\caption{批量特征文件字段}\label{q1:tab:output_schema}\\
-\toprule
-\textbf{字段} & \textbf{批量形状／类型} & \textbf{含义与缺失约定} \\
-\midrule
-\endfirsthead
-\multicolumn{3}{c}{表\thetable\quad 续表}\\
-\toprule
-\textbf{字段} & \textbf{批量形状／类型} & \textbf{含义与缺失约定} \\
-\midrule
-\endhead
-\midrule
-\multicolumn{3}{r}{续下页}\\
-\endfoot
-\bottomrule
-\endlastfoot
-\raggedright\arraybackslash \mbox{\texttt{sample\_id}} / \mbox{\texttt{valid\_length}} & (100,)；字符串／int32 & 样本键和真实窗口数；样本位置不因缺失而删除 \\
-\raggedright\arraybackslash \mbox{\texttt{text\_feature}} & (100,59,768)；float32 & 文本窗口表示；无有效词或padding时填零 \\
-\raggedright\arraybackslash \mbox{\texttt{audio\_feature}} & (100,59,25)；float32 & 有效语音窗口表示；无有效语音或padding时填零 \\
-\raggedright\arraybackslash \mbox{\texttt{vision\_feature}} & (100,59,1404)；float32 & 人脸几何窗口表示；无有效人脸或padding时填零 \\
-\raggedright\arraybackslash \mbox{\texttt{time\_mask}} & (100,59)；bool & 真实时间窗为1；padding为0 \\
-\raggedright\arraybackslash \mbox{\texttt{text\_mask}} / \mbox{\texttt{audio\_mask}} / \mbox{\texttt{vision\_mask}} & 各(100,59)；bool & 各模态独立标记；真实窗口内也允许为0 \\
-\raggedright\arraybackslash \mbox{\texttt{time\_index\_us}} & (100,59,2)；int64 & 左闭右开边界，单位微秒；padding为[-1,-1] \\
-\raggedright\arraybackslash \mbox{\texttt{audio\_observed\_feature}} / \mbox{\texttt{audio\_observed\_mask}} & (100,59,25)／(100,59) & 完整音频观测及布尔掩码；不要求处于VAD语音区间 \\
-\raggedright\arraybackslash \mbox{\texttt{official\_label}} & (100,)；float64 & 保留原标签；不参与质量门控 \\
-\end{longtable}
-\endgroup
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.62\textheight,keepaspectratio]{figures/Q1/13_masks_padding.png}
+\caption{独立掩码与批量填充。}\label{q1:fig:masks_padding}
+\end{figure}
 \FloatBarrier
 
-输出以样本键关联原文件及哈希，再通过呈现窗口关联参与聚合的词位、声学行和视频帧，并保留原PTS与包位置，形成来源追溯链。单样本\texttt{alignment.json}保存每窗实际使用的来源索引，NPZ保存真实窗口、模态掩码、全部子词表示、词位映射及候选时间掩码，媒体审计保存原始时间与内部媒体对应关系。图中正常和异常案例另提供逐窗CSV及帧来源JSON，可以从图表反查实际数据行。100条特征、全量汇总表和自动检测统计均来自同一锁定输出版本。
+\textbf{来源与复核。}
 
-\FloatBarrier
-\subsubsection{实现环境与复现约定}\label{q1:ux5b9eux73b0ux73afux5883ux4e0eux590dux73b0ux7ea6ux5b9a}
+三组特征共享样本轴和时间轴，输出同时保存样本标识、真实窗口长度、模态掩码和来源索引。这样既能区分窗口中的模态缺失与尾部填充，也能按样本键回到原始词位、声学行和视频帧。
 
-计算依次完成原始媒体解码、原生特征提取、媒体与质量检查、门控聚合和批量组织。原生特征可以缓存复用，每次聚合均核对源文件、缓存与配置哈希；单样本NPZ生成后再组装批量NPZ。我们在服务器的MS环境中运行：Python 3.11.16、PyTorch 2.7.1+cu128、NumPy 1.26.4、Transformers 4.48.3、openSMILE 2.6.0、MediaPipe 0.10.21、faster-whisper 1.1.1、CTranslate2 4.6.0，FFmpeg/ffprobe为9.0.2。编码器与ASR的模型版本及文件哈希随工程保存。
-
-复现实验区分锁定输入重聚合与原视频完整重跑。前者从原生特征、ASR和媒体检查记录重新计算特征与掩码；在MS环境下，100条样本的2600个正式数组通过数据类型及逐元素一致检查，另有200个派生数组通过重建校验。后者从原视频重新提取并执行逐样本ASR协议，既有两次服务器运行的2800个最终数组相同。我们以服务器当前正式版本为基准；最近一次代码复核执行了前一种检查，未再次运行全部原视频推理。文本异常、有效帧与有效窗口统计分别从对应层级的匹配记录和掩码复算。
+我们在统一的MS环境中完成媒体解码、特征提取、质量检查和窗口聚合。锁定输入重聚合后，100条样本的2600个正式数组逐元素一致；既有两次原视频完整重跑得到相同的2800个最终数组。
 
 \FloatBarrier
 \subsection{全量结果与一致性验证}\label{q1:ux5168ux91cfux7ed3ux679cux4e0eux53efux6838ux9a8cux6027ux5206ux6790}
 
-我们先检查是否覆盖全部原始样本，再统计质量门控后留下的观测。逐样本汇总和独立重算用于核对时间组织与特征定义。下面的数字都来自服务器正式结果。
+我们先检查样本覆盖，再统计质量门控后的观测。下面的数字均来自正式结果。
 
 \FloatBarrier
 \subsubsection{构建规模与时间覆盖}\label{q1:ux6784ux5efaux89c4ux6a21ux4e0eux65f6ux95f4ux8986ux76d6}
@@ -341,12 +301,12 @@ x^m_{ik}=\begin{cases}\displaystyle\frac1{n^m_{ik}}\sum_{j\in\mathcal S^m_{ik}}f
 
 原文共有1932个空白分隔位置，其中9个为注释或标点。通过两级门控后，1395个位置获得自动候选时间，占全部原文位置的72.20\%；537个位置保留原文及表示，但不进入窗口文本。该比例描述时间关联的输出覆盖，分母包含非发音位置，不能作为逐词对齐准确率。
 
-537个未获时间的位置中，398个因样本质量门控关闭；其余涉及完整词匹配不足68个、词分数不足50个、孤立匹配7个、空或越界区间2个、VAD交叠不足3个，以及9个注释或标点位置。各词只按判定顺序记录首个拒绝原因。结果显示，文本覆盖的主要损失发生在样本级语音与内容检查，而非窗口聚合阶段；保留这些拒绝原因，可以将后续改进定位到识别、内容匹配或时间条件，而不是直接放宽所有阈值。
+537个未获时间的位置中，398个因样本质量门控关闭，其余由词匹配、词分数、孤立匹配、时间区间或VAD交叠条件触发。文本覆盖的主要损失发生在样本级语音与内容检查，而非窗口聚合阶段。
 
 \FloatBarrier
 \subsubsection{全100条样本汇总}\label{q1:ux5168100ux6761ux6837ux672cux6c47ux603b}
 
-表\ref{q1:tab:all100}列出全部100条样本结果。\texttt{T/A/V}为各模态有效窗口数，分母均为同一行\(L_i\)；三数中出现0表示该模态无有效窗口，不能解释为情感强度为0。每行维度依次为文本/语音/视觉，粒度为秒；时长显示至小数点后三位，构建仍使用原始微秒边界。Q列为自动主质量类别代码。完整样本键与显示编号、特征文件夹及哈希的一一关系同时写入CSV。
+表\ref{q1:tab:all100}列出全部100条样本结果。\texttt{T/A/V}为各模态有效窗口数，分母为该行的真实窗口数；0表示该模态没有有效窗口。时长以秒显示，Q列为自动主质量类别代码。
 
 \FloatBarrier
 \begingroup
@@ -474,13 +434,12 @@ x^m_{ik}=\begin{cases}\displaystyle\frac1{n^m_{ik}}\sum_{j\in\mathcal S^m_{ik}}f
 \FloatBarrier
 
 \FloatBarrier
-\subsubsection{输出一致性检查}\label{q1:ux8f93ux51faux4e00ux81f4ux6027ux68c0ux67e5}
+\textbf{输出一致性。}
 
-我们从样本、词位和窗口三个层级检查输出一致性。样本层核对100条视频的身份及源文件哈希，比较单样本与批量数组，并检查样本表关键字段；词位层核对分词映射和词表示；窗口层独立重算交叠权重、观测均值和掩码。检查直接比较正式输入和输出的数值。
+我们从样本、词位和窗口三个层级检查输出：核对样本覆盖和分词映射，并独立重算交叠权重、观测均值和掩码。
 
-文本专项检查覆盖全部1932个原文位置，各位置均有至少一个WordPiece对应，重算子词均值与保存词向量的最大绝对差不超过\(10^{-6}\)，且数值均有限。原文直接分词与按原词预切分后的词元编号一致；含\texttt{{[}CLS{]}}与\texttt{{[}SEP{]}}的最大编码长度为84，低于模型512个位置的容量，当前100条未发生截断。这些检查确认了词位映射完整，聚合结果与编码器输入一致。
+文本检查覆盖全部1932个原文位置，各位置均有WordPiece对应；重算子词均值与保存向量的最大绝对差不超过\(10^{-6}\)，且没有截断。窗口层复算声学行、视觉帧和各级掩码，确认原始观测到窗口特征的转换符合定义。
 
-窗口层进一步核对声学行及视觉帧来源索引，并复算文本有序匹配率、ASR额外词比例和人脸有效帧比例。帧级掩码与窗口级掩码分别统计，检查“原始观测有效”到“窗口特征可用”的转换是否符合模型定义。
 
 \FloatBarrier
 \subsection{典型样本对齐与异常分析}\label{q1:ux81eaux52a8ux5f02ux5e38ux68c0ux6d4bux7ed3ux679cux4e0eux6848ux4f8bux5206ux6790}
@@ -595,9 +554,7 @@ x^V_1=\frac1{15}\sum_{j=15}^{29}\widetilde v_j,
 
 跨窗词用于检查时间分配，缺失窗口用于检查掩码含义。``is''在\(I_1\)和\(I_2=[1.0,1.5)\)中的交叠时长为0.16秒和0.28秒，总和0.44秒，等于其候选区间长度；各窗再分别按本窗全部有效词的交叠总量归一化。首窗\(I_0=[0,0.5)\)没有通过门控的文本词，故文本向量为零、文本掩码为0，而语音、视觉及时间掩码均为1。这是一个真实窗口内的文本缺失，不是padding，也不表示该时段没有声音。
 
-独立核验程序从原生特征、锁定ASR的VAD区间与帧质量记录重建来源集合，从子词重建词向量，并逐帧重算视觉归一化；未调用生产聚合函数。对该样本全部9个窗口的\(9\times(768+25+1404)=19773\)个数值进行比较，文本、语音、视觉的最大绝对差均为0，满足预设\(10^{-6}\)容差；时间边界、来源索引和掩码完全一致，输入文件哈希保持不变。该实验核验来源关系与计算实现，不测量候选词边界相对于真实发音的误差。
-
-典型窗口实验保留逐窗来源索引、交叠权重、特征分量和误差记录，正文图表均由这些记录生成。独立重算数组与正式数组分别保存，便于检查计算过程而不覆盖原结果。
+我们从原生特征、语音区间和帧质量记录独立重建该样本，并逐帧重算视觉归一化。9个窗口共19773个数值的最大绝对差均为0，时间边界、来源索引和掩码也一致。该实验核验计算过程，不测量候选词边界相对于真实发音的误差。
 
 \FloatBarrier
 \subsubsection{局部文本差异}\label{q1:ux5c40ux90e8ux6587ux672cux5deeux5f02}
@@ -624,7 +581,7 @@ x^V_1=\frac1{15}\sum_{j=15}^{29}\widetilde v_j,
 
 样本\texttt{-yRb-Jum7EQ\$\_\$1}的语言识别结果为希伯来语，概率为0.9494，超过非英语证据阈值0.8，且有5个局部窗口提供相同类型的非英语证据，因此归入质量类别Q4。该样本关闭官方英语文本的时间关联，同时保留53个有效语音窗口。我们当前的规范化只保留拉丁字母和数字，非英语结果必须先经语言分流，不能仅凭规范化后的零匹配率判定文本错误。
 
-这些结果只描述输入差异和模态可用性。ASR、VAD、人脸检测都可能出错，固定阈值也未经独立标定，所以我们只报告异常候选、观测覆盖和处理规则，不由此推算词识别准确率、边界误差或情感预测收益。
+这些结果用于标记输入差异和模态可用性；我们不据此推算词识别准确率、边界误差或情感预测收益。
 
 \FloatBarrier
 \subsection{自动时序检验与参数敏感性实验}\label{q1:ux81eaux52a8ux65f6ux5e8fux68c0ux9a8cux4e0eux53c2ux6570ux654fux611fux6027ux5b9eux9a8c}
@@ -632,16 +589,16 @@ x^V_1=\frac1{15}\sum_{j=15}^{29}\widetilde v_j,
 \FloatBarrier
 \subsubsection{实验设计与证据范围}\label{q1:ux5b9eux9a8cux8bbeux8ba1ux4e0eux8bc1ux636eux8303ux56f4}
 
-单个窗口的例子还不能说明全量稳定性。我们做三组检查：给音轨前补已知时长的静音，观察候选边界是否同步移动；比较Whisper和CTC的时间差异；改变窗宽和质量门槛，观察覆盖与短时变化的取舍。实验覆盖100条样本，不读情感标签，也不训练预测器；504个输入和结果文件的哈希保持不变。这些指标只检验稳定性、方法差异和聚合平滑，不把自动边界当人工真值。
+单个窗口的例子还不能说明全量稳定性。我们做三组检查：给音轨前补已知时长的静音，观察候选边界是否同步移动；比较Whisper和CTC的时间差异；改变窗宽和质量门槛，观察覆盖与短时变化的取舍。实验覆盖100条样本，不读情感标签，也不训练预测器。这些指标只检验稳定性、方法差异和聚合平滑，不把自动边界当人工真值。
 
-输入平移实验对16 kHz PCM音轨实际前补0.25、0.5、1秒全零采样，原声内容逐采样保持不变，并重新运行VAD与Whisper。原音轨也在同一协议下重新解码，不将历史ASR与新解码直接混作对照。我们固定Whisper base、CPU int8、beam=5、temperature=0、best\_of=1，不提供官方文本提示，不启用VAD裁切或温度回退；模型哈希和软件版本写入协议。400条记录中392条完成，8条因两条源音轨全零而跳过，无运行错误。跳过状态仍保留样本身份和输入哈希。
+输入平移实验对16 kHz PCM音轨实际前补0.25、0.5、1秒全零采样，原声内容逐采样保持不变，并按同一协议重新运行VAD与Whisper。400条记录中392条完成，8条因源音轨全零而跳过；跳过样本不计入残差统计。
 
 \FloatBarrier
 \subsubsection{已知输入平移的稳定性}\label{q1:ux5df2ux77e5ux8f93ux5165ux5e73ux79fbux7684ux7a33ux5b9aux6027}
 
 分别对原音轨和平移音轨的识别词做Unicode规范化、大小写归一化和标点移除，再以确定性的最长公共子序列建立有序词对。重复词可能存在匹配歧义，因此同时报告词保留、丢失、新增及无效时间对。对已匹配且两侧时间有效的词，设原候选区间为\([s_j,e_j)\)，平移后为\([s'_j,e'_j)\)，定义
 
-\footnote{该残差只检验已知输入平移后的边界稳定性，不是人工词时间真值；实验范围和失败边界见\ref{app:q1-diagnostics}。}
+\footnote{该残差只检验已知输入平移后的边界稳定性，不是人工词时间真值；实验范围和失败边界见附录相应摘录。}
 \begin{equation}
 r_j^{(\delta)}=\max\{|s'_j-s_j-\delta|,\ |e'_j-e_j-\delta|\}.
 \end{equation}
@@ -689,7 +646,7 @@ r_j^{(\delta)}=\max\{|s'_j-s_j-\delta|,\ |e'_j-e_j-\delta|\}.
 \FloatBarrier
 \subsubsection{跨模型差异与词门槛对照}\label{q1:ux8de8ux6a21ux578bux5deeux5f02ux4e0eux8bcdux95e8ux69dbux5bf9ux7167}
 
-将锁定Whisper词区间与原生缓存中的Wav2Vec2 CTC候选区间按官方词位关联。仅在词内容完整对应且两侧时间有效时比较，定义\footnote{$d_j$是两种自动方法的边界分歧量，不是任一方法的准确率；比较范围见\ref{app:q1-diagnostics}。}
+将锁定Whisper词区间与原生缓存中的Wav2Vec2 CTC候选区间按官方词位关联。仅在词内容完整对应且两侧时间有效时比较，定义\footnote{$d_j$是两种自动方法的边界分歧量，不是任一方法的准确率；比较范围见附录相应摘录。}
 
 \begin{equation}
 d_j=\max\{|s_j^{\rm ASR}-s_j^{\rm CTC}|,\ |e_j^{\rm ASR}-e_j^{\rm CTC}|\}.
@@ -738,14 +695,14 @@ VAD 0.2 & 1381 & 59.81 & 172.86 & 31.58 \\
 \FloatBarrier
 \subsubsection{窗宽与短时变化保留}\label{q1:ux7a97ux5bbdux4e0eux77edux65f6ux53d8ux5316ux4fddux7559}
 
-不同窗宽会产生不同数量的末尾短窗。我们按实际窗口时长加权，保证覆盖指标可比。令\(M^\cap_{ik}=M^T_{ik}M^A_{ik}M^V_{ik}\)，定义\footnote{联合覆盖按实际窗口时长及三模态掩码交集计算，是本项目的工程评价定义；分母和权重边界见\ref{app:q1-diagnostics}。}
+不同窗宽会产生不同数量的末尾短窗。我们按实际窗口时长加权，保证覆盖指标可比。令\(M^\cap_{ik}=M^T_{ik}M^A_{ik}M^V_{ik}\)，定义\footnote{联合覆盖按实际窗口时长及三模态掩码交集计算，是本项目的工程评价定义；分母和权重边界见附录相应摘录。}
 
 \begin{equation}
 C_\cap=\frac{\sum_i\sum_k |I_{ik}|M^\cap_{ik}}{\sum_i D_i}.
 \end{equation}
 分母为787.498018秒。该量表示具有三模态有效观测的窗口所覆盖的时间范围，不表示窗口每个时刻都存在三模态内容。基线\(C_\cap=60.06\%\)；按真实窗口计数的\(946/1627=58.14\%\)使用另一分母，二者不应混用。
 
-为测量均值聚合对原生变化的平滑，令\(\mathcal O_i^m\)为样本\(i\)被有效窗口接纳的模态\(m\)原生观测，\(k(j)\)为其窗口，\(\sigma_{id}^2\)为该集合内第\(d\)维的总体方差。只保留方差大于\(10^{-12}\)的维度集合\(\mathcal D_i^m\)，定义\footnote{该量是窗口均值相对原生观测的标准化平滑损失；总体方差、逐样本等权平均和不可计算样本处理见\ref{app:q1-diagnostics}。}
+为测量均值聚合对原生变化的平滑，令\(\mathcal O_i^m\)为样本\(i\)被有效窗口接纳的模态\(m\)原生观测，\(k(j)\)为其窗口，\(\sigma_{id}^2\)为该集合内第\(d\)维的总体方差。只保留方差大于\(10^{-12}\)的维度集合\(\mathcal D_i^m\)，定义\footnote{该量是窗口均值相对原生观测的标准化平滑损失；总体方差、逐样本等权平均和不可计算样本处理见附录相应摘录。}
 
 \begin{equation}
 E_i^m=\sqrt{\frac{1}{|\mathcal O_i^m||\mathcal D_i^m|}
@@ -799,7 +756,7 @@ E_i^m=\sqrt{\frac{1}{|\mathcal O_i^m||\mathcal D_i^m|}
 
 图\ref{q1:fig:alignment_curves}叠加同一样本的原生观测与三种窗宽均值：上排为响度，下排为逐帧归一化后关键点13与14的纵坐标差；灰点是有效原生观测，彩线是窗口均值。随着窗宽增大，局部响度峰值及唇点几何变化趋于平滑；唇点差值仅是几何分量，不作为动作单元或情感强度。综合时间分辨率、覆盖和观测数量，我们保留0.5秒窗宽，并留下全部原生索引，供后续尝试更细的时间划分。文本格式清洗实验保留在补充材料：三组处理全部100条文本，修改0/1/4条、共同正文2051个Token均可回溯；该实验只反映表示敏感性，不替代本节的时序检验。
 
-独立核验程序复算5558对平移残差、逐窗时长覆盖、逐样本损失汇总及跨模型端点差异，重建400个实际PCM变换哈希；精确平移构造例得到零残差，篡改单个端点可触发失败。基线在100条样本的800个关键数组上与正式结果逐值相同。逐样本状态、配对损失、九组明细、协议及图件源数据均随结果保存。
+独立核验与正式数组逐值一致，逐样本状态和图件源数据均可回查。
 
 \FloatBarrier
 \subsection{本问小结}\label{q1:ux672cux95eeux5c0fux7ed3}

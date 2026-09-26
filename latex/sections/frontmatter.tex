@@ -15,10 +15,12 @@
 
 三问共同关心输入是否有效、位置是否对得上，但不共用模型参数。问题一生成的时序特征只在本问中验证；问题二、三都从附件2读取对齐特征，各自训练并冻结模型。问题三还会回到原始媒体，检查解释对应的词句和画面。整体关系见图\ref{fig:planned-overview}。
 
+图\ref{fig:planned-overview}a以跨窗词说明时间分配：同一个词可按交叠时长进入相邻窗口，词时间无效与尾部填充则由不同掩码区分。图b以文本缺口示意左右邻域和同位声画的信息路径，箭头不表示实测权重。图c采用附件4样本16的实际干预结果，两条曲线分别追踪强度与原预测类别概率的变化，因此分类和回归可选出不同的关键窗口；右侧删去或仅保留窗口$R$时，其余两路模态保持完整。
+
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.88\linewidth]{figures/common/task_overview.pdf}
-\caption{三问流程}
+\includegraphics[width=\linewidth]{figures/common/task_overview.png}
+\caption{三问总体研究框架}
 \label{fig:planned-overview}
 \end{figure}
 \FloatBarrier
@@ -48,20 +50,20 @@
 \end{table}
 \FloatBarrier
 
-附件1用视频标识和片段标识确定样本，附件2至4用样本标识关联三种模态。我们保留原始样本和标签，并用掩码记录异常观测。两问的训练集分别拟合预处理和模型，验证集用于选方案；模型冻结后才处理无标签附件3、4。附件2测试集只作为问题二冻结后的补充核对。数据流见图\ref{fig:planned-dataflow}。
+附件1用视频标识和片段标识确定样本，附件2至4用样本标识关联三种模态。我们保留原始样本和标签，并用掩码记录异常观测。两问的训练集分别拟合预处理和模型，验证集用于选方案；模型冻结后才处理无标签附件3、4。附件2测试集只作为问题二冻结后的补充核对。数据流见图\ref{fig:planned-dataflow}。图中的训练与验证箭头分别表示参数学习和方案选择，锁形标记表示模型已冻结。问题二冻结三个种子的模型后集成预测，问题三固定单个M3模型后进行干预；两问分别拟合预处理统计量，不共享模型参数。附件4的对齐特征进入预测模型，原文、声音和画面则与选出的关键位置共同用于证据回溯。
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.88\linewidth]{figures/common/data_roles.pdf}
-\caption{问题二、三的数据流}
+\includegraphics[width=\linewidth]{figures/common/data_roles.png}
+\caption{数据用途与模型流程}
 \label{fig:planned-dataflow}
 \end{figure}
 \FloatBarrier
 
 \subsection{特征接口与符号约定}
-问题二、三都使用对齐版输入：文本、语音、视觉维度分别为768、74和35，最多存储50个对应位置。我们根据\texttt{text\_bert}的attention mask排除\texttt{[CLS]}、\texttt{[SEP]}和padding，每条样本最多保留48个WordPiece内容位置。位置编号只是对齐索引，不能直接换算成秒数。问题一另用物理时间的0.5秒窗口，维度为768、25和1404。
+问题二、三都使用对齐版输入：文本、语音、视觉维度分别为768、74和35，最多存储50个对应位置。我们用文本掩码去掉特殊词元和padding，每条样本最多保留48个内容位置。位置编号只是对齐索引，不能直接换算成秒数。问题一另用物理时间的0.5秒窗口，维度为768、25和1404。
 
-两问的文本入口不同。问题二从\texttt{text\_bert}经冻结BERT得到表示，训练和附件3推理使用同一接口；问题三读取官方预计算的\texttt{text}表示，同时用\texttt{text\_bert}确定内容位置。这两个字段都属于文本模态。主要记号见表\ref{tab:planned-symbols}，模型参数在各节首次出现时定义。
+问题二从冻结BERT得到文本表示，问题三读取官方预计算的文本表示；两问都用同一套内容位置规则。主要记号见表\ref{tab:planned-symbols}，模型参数在各节首次出现时定义。
 
 \begin{table}[htbp]
 \centering\small
