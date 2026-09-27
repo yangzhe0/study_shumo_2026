@@ -241,12 +241,12 @@ x^m_{ik}=\begin{cases}\displaystyle\frac1{n^m_{ik}}\sum_{j\in\mathcal S^m_{ik}}f
 
 \FloatBarrier
 
-\subsection{特征组织与输出}\label{q1:ux6807ux51c6ux5316ux8f93ux51fa}
+\subsection{特征组织、掩码与批量填充}\label{q1:ux6807ux51c6ux5316ux8f93ux51fa}
 
 窗口特征的长度不同，模态也可能局部缺失。我们用统一张量接口保存时间位置和各模态是否有观测。这一接口统一组织窗口化特征与掩码，不进行零均值、单位方差变换。
 
 \FloatBarrier
-\subsubsection{独立掩码与批量填充}\label{q1:ux72ecux7acbux63a9ux7801ux4e0eux6279ux91cfux586bux5145}
+
 
 令\(L_{\max}=\max_iL_i\)，批量时间掩码\(M^{\mathrm{time}}_{ik}=\mathbf1(k<L_i)\)。当\(k\ge L_i\)时，三模态特征填零，三模态掩码与时间掩码均为0，时间边界置为\([-1,-1]\)；当\(k<L_i\)而某模态缺失时，时间掩码为1，仅相应模态掩码为0。真实窗口中的全模态缺失与序列尾部padding由此可区分。
 
@@ -557,12 +557,12 @@ x^V_1=\frac1{15}\sum_{j=15}^{29}\widetilde v_j,
 我们从原生特征、语音区间和帧质量记录独立重建该样本，并逐帧重算视觉归一化。9个窗口共19773个数值的最大绝对差均为0，时间边界、来源索引和掩码也一致。该实验核验计算过程，不测量候选词边界相对于真实发音的误差。
 
 \FloatBarrier
-\subsubsection{局部文本差异}\label{q1:ux5c40ux90e8ux6587ux672cux5deeux5f02}
+\subsubsection{异常样本分析}\label{q1:ux5c40ux90e8ux6587ux672cux5deeux5f02}
 
 局部差异样本\texttt{-I\_e4mIh0yE\$\_\$3}的原文含``carreer''，ASR对应为``career''，还存在``you have''与``you've''的表达差异。原文规范化单元22个、ASR单元21个、有序匹配19个，故\(\rho_i=19/22=0.8636\)、\(\eta_i=2/21=0.0952\)。其匹配率达到0.8，额外词比例低于0.15，归为质量类别Q0。Q0仍有局部差异，不能给全部原文词分配时间；``carreer''等未完整匹配的词保留原文及词向量，但不进入文本时间聚合。
 
 \FloatBarrier
-\subsubsection{明显文本不一致与人脸缺失}\label{q1:ux660eux663eux6587ux672cux4e0dux4e00ux81f4ux4e0eux4ebaux8138ux7f3aux5931}
+
 
 图\ref{q1:fig:mismatch}中\texttt{-iRBcNs9oI8\$\_\$6}的原文为``What is a power pose''，ASR为``help you if you have an English job interview.''。前者有5个规范化单元，后者有9个，最长公共子序列长度为0，因此\(\rho_i=0\)、\(\eta_i=1\)。该样本ASR平均词分数为0.9122、段平均对数概率为\(-0.3911\)、最大压缩比为0.92、英语概率为0.9951，满足前置可用性条件；由于\(\rho_i<0.5\)，被标记为质量类别Q2并关闭原文词时间关联。6个真实窗口的文本掩码均为0，语音掩码均为1。ASR只用于检测和时间参照，不替换BERT的原文输入。
 
@@ -575,7 +575,7 @@ x^V_1=\frac1{15}\sum_{j=15}^{29}\widetilde v_j,
 \end{figure}
 
 \FloatBarrier
-\subsubsection{语音证据缺失与语言不一致}\label{q1:ux8bedux97f3ux8bc1ux636eux7f3aux5931ux4e0eux8bedux8a00ux4e0dux4e00ux81f4}
+
 
 样本\texttt{-mJ2ud6oKI8\$\_\$1}、\texttt{-mJ2ud6oKI8\$\_\$2}的音轨峰值及RMS均为0，VAD语音时长为0，ASR为空，按规则归入质量类别Q3，关闭原文词时间关联及主语音掩码。这里\(\rho_i=0\)源于缺少可比较语音，不能按质量类别Q2解释为已检测到原文内容错误；两条样本仍保存原文与完整音频观测字段。
 
@@ -759,7 +759,7 @@ E_i^m=\sqrt{\frac{1}{|\mathcal O_i^m||\mathcal D_i^m|}
 独立核验与正式数组逐值一致，逐样本状态和图件源数据均可回查。
 
 \FloatBarrier
-\subsection{本问小结}\label{q1:ux672cux95eeux5c0fux7ed3}
+\par\medskip
 
 我们用质量门控和时间窗口聚合来构建三模态特征。文本通过原文与独立ASR的有序匹配获得候选时间，语音与视频采用实际观测时间；三类序列据此聚合到0.5秒窗口，形成768、25、1404维表示。全部100条样本均保留，共生成1627个真实窗口，最长59窗；独立掩码区分模态缺失与批量填充，来源索引支持从窗口特征回查原始内容。
 

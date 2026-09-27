@@ -16,7 +16,7 @@
 \label{fig:q3_overview}
 \end{figure}\FloatBarrier
 
-\subsection{候选融合结构比较与基础模型确定}
+\subsection{候选模型比较与结构选择}
 
 我们比较四种融合结构：M1直接拼接三路表示，M2使用样本级门控和共享残差适配器，M3使用模态专家和路由器，M4\_MulT使用紧凑的跨模态注意力。各结构的输入输出保持一致，便于比较。
 
@@ -51,7 +51,7 @@ M4的macro-F1最高，但MAE最高、Pearson最低；M1--M3的指标接近。我
 \label{fig:q3_tradeoff}
 \end{figure}\FloatBarrier
 
-\subsection{可解释性多模态预测模型的建立与训练}
+\subsection{多模态预测模型与训练方法}
 
 M3的计算顺序是独立编码、模态专家、动态融合，再由两个输出头分别预测情感类别和连续强度。这样三种模态先各自保留时序信息，再在样本层面合并。
 
@@ -283,7 +283,7 @@ Dropout / 梯度裁剪 & 0.2 / 范数上限1.0 \\
 后面的模态干预、局部定位和可信性检验都使用这个冻结模型，因此方法差异只来自干预和归因定义。
 
 
-\subsection{验证集预测性能与误差分析}
+\subsection{预测性能与误差分析}
 
 冻结模型在728条验证样本中分对462条、分错266条。表~\ref{tab:q3_perclass}按真实类别给出Precision、Recall和F1，三类样本数206、184、338合计728。图~\ref{fig:q3_error}同时展示分类混淆、强度拟合和残差；普通交叉熵与加权阶段都用seed=42并按验证集联合损失选检查点。
 
@@ -323,7 +323,7 @@ Positive & 338 & 71.73 & 69.82 & 70.76 \\
 \label{fig:q3_class_error_distribution}
 \end{figure}\FloatBarrier
 
-\subsection{模态作用量化与主要参考模态判定}
+\subsection{模态作用与主要参考模态判定}
 
 Router权重是模型内部系数，不能直接当作模态贡献\cite{jain2019attention}。我们把一条模态的有效位置置零，保留另外两路，重新前向并比较输出。置零后仍经过完整分支和Router，分支输出也不一定为零；所得数值表示模型对这种零值替代的敏感程度，并用来确定每条样本的主要参考模态。
 
@@ -436,7 +436,9 @@ Shapley平均不同模态组合的边际变化，单模态删除只比较另外�
 \label{fig:q3_signed_shapley_distribution}
 \end{figure}\FloatBarrier
 
-\subsection{局部关键证据定位}
+\subsection{局部关键证据定位与可信性检验}
+
+\subsubsection{滑窗遮挡与关键窗口选择}
 
 确定主要参考模态后，我们在该模态内用长度5、步长1的滑窗逐段遮挡，另外两路保持完整。回归选强度变化最大的窗口，分类选原预测类别概率变化最大的窗口，两个任务分别选窗；分类窗口只是在回归主导模态内的局部结果，不是三模态全局分类搜索。
 
@@ -484,7 +486,7 @@ R_{\mathrm{cls}}^{*}
 窗口在原50个位置上枚举，再与有效位置取交集；边界窗口可能少于5个有效位置。文本沿用模型掩码，语音和视觉的全零行仍保留位置；空窗口不选，并列时取最早起点。这样遮挡前后长度和位置关系不变。
 
 
-\subsubsection{辅助局部归因：条件Integrated Gradients}
+\subsubsection{条件积分梯度辅助归因}
 滑窗遮挡改变输入后直接看输出，Integrated Gradients（IG）\cite{sundararajan2017ig}沿零基线到原输入的路径累积梯度。我们在同一主要参考模态内计算条件IG，另外两路保持完整，用来和遮挡定位作比较。
 
 对标准化模型输入$x$和全零基线$x_0$，定义（零基线为标准化输入。）
@@ -502,11 +504,11 @@ R_{\mathrm{cls}}^{*}
 
 IG也以长度5、步长1的窗口汇总，并按有效位置集合与遮挡窗口计算IoU。两种方法依据不同，IoU用于观察结果差异；分类IG对应logit，分类遮挡对应概率。
 
-\subsection{局部解释的可信性检验}
+\subsubsection{删除影响与条件充分性}
 
 关键窗口按最大遮挡影响选出，再比较删除影响会有选窗偏差。我们补充条件Sufficiency，并用同长度随机窗口作对照\cite{deyoung2020eraser}。Sufficiency只保留主导模态的窗口，另外两路仍完整，因此是条件充分性。
 
-\subsubsection{删除影响与条件充分性指标}
+
 
 对于关键区域 $R$，将其从主要参考模态中删除，其余输入保持不变，定义回归删除影响指标（Comp，comprehensiveness）。Comp和Suff均在另外两路完整的条件下计算绝对输出差。
 \begin{equation}
@@ -580,7 +582,7 @@ $\mathrm{Suff}_{cls}$ & 710 & 0.1448 & 0.1880 & 636 & 89.58 \\
 \end{table}\FloatBarrier
 表~\ref{tab:q3_faithfulness}逐样本比较关键窗口和本次抽取的随机窗口，Comp越大、Suff越小越有利。回归有662/712（92.98\%）、分类有636/710（89.58\%）的关键窗口Sufficiency更好。Comp的100\%优势部分来自选窗规则，不能作为独立证据；我们也没有做显著性检验或遍历所有随机窗口。
 
-\subsubsection{跨方法一致性及其局限}
+\subsubsection{跨方法一致性分析}
 Shapley与模态删除在728条验证样本中有707条主导模态一致（97.12\%）；文本、语音、视觉组内一致率分别为99.66\%、85.71\%和86.73\%。这些比例只适用于当前验证集、零基线和两种归因定义。
 
 \begin{table}[!htbp]
@@ -601,7 +603,16 @@ $\mathrm{Suff}_{cls}$严格优于随机 & 89.58\% & 636/710 \\
 \end{table}\FloatBarrier
 局部一致性较弱：728条样本的窗口IoU平均为0.2189、中位数为0，IoU$\geq0.5$占18.13\%。这说明关键位置会随解释方法改变。
 
-\subsection{关键证据的原始内容回溯}
+\begin{figure}[!htbp]
+\centering\includegraphics[width=0.99\linewidth]{figures/Q3/figure_C_validation_consistency.png}
+\caption{验证集的多方法解释诊断}\label{fig:q3_crosscheck}
+\end{figure}\FloatBarrier
+
+图~\ref{fig:q3_crosscheck}并列给出模态主导一致率、局部IoU和条件Sufficiency对照。模态级一致率较高，局部窗口重合较低；Sufficiency只统计可配对样本（回归712条、分类710条），沿用表~\ref{tab:q3_faithfulness}的单次随机窗口，不是新增实验。
+
+\subsection{原始内容回溯与附件4结果分析}
+
+\subsubsection{原始内容回溯方法}
 
 文本可以直接回到原文。我们用同一BERT分词器\cite{devlin2019bert}重新编码，并核对token id、attention mask和offset mapping；728条验证样本的整数通道全部匹配，另抽取20条文本主导样本复算特征，误差均在$\mathrm{atol}=2\times10^{-5}$内。
 
@@ -610,7 +621,7 @@ $\mathrm{Suff}_{cls}$严格优于随机 & 89.58\% & 636/710 \\
 我们沿用问题一的语音定位工具，先核对文本位置与原始字符，再通过识别、对齐和局部回放寻找对应短语。音频加静音后的重复检查用于观察定位稳定性；短语可回放仍不代表逐词边界已确定。两种对齐方法共用声学模型，不能当作彼此独立的证据。视频帧按实际呈现时间戳提取。
 
 
-\subsection{附件4预测结果与典型案例分析}
+\subsubsection{20条样本预测结果}
 
 固定模型后，我们对附件4的20条样本给出类别、强度和关键位置，并逐样本检查主要参考模态。附件4不参与选模。
 
@@ -665,6 +676,8 @@ ID & 类别 & 强度 & 主模态 & 窗口 & T/\% & A/\% & V/\% & 证据状态 \\
 \end{tabular}
 \end{table}\FloatBarrier
 \Needspace{14\baselineskip}
+\subsubsection{典型案例与辅助归因对照}
+
 \textbf{样本16（文本）。}
 
 样本16预测为Negative，强度为-2.180。文本作用占99.08\%，语音和视觉为0.40\%和0.51\%。回归窗口[3,8)对应原文片段“s a terrible, this”；展示时可补全为“It’s a terrible, this”，但模型仍按[3,8)遮挡。分类窗口为[4,9)，对应“a terrible, this is”。
@@ -712,15 +725,9 @@ ID & 类别 & 强度 & 主模态 & 窗口 & T/\% & A/\% & V/\% & 证据状态 \\
 \centering\includegraphics[width=0.99\linewidth]{figures/Q3/figure_B_local_dual.png}
 \caption{典型样本的IG与遮挡窗口对照}\label{fig:q3_dual_local}
 \end{figure}\FloatBarrier
-\begin{figure}[!htbp]
-\centering\includegraphics[width=0.99\linewidth]{figures/Q3/figure_C_validation_consistency.png}
-\caption{验证集的多方法解释诊断}\label{fig:q3_crosscheck}
-\end{figure}\FloatBarrier
 
-图~\ref{fig:q3_crosscheck}并列给出模态主导一致率、局部IoU和条件Sufficiency对照。模态级一致率较高，局部窗口重合较低；Sufficiency只统计可配对样本（回归712条、分类710条），沿用表~\ref{tab:q3_faithfulness}的单次随机窗口，不是新增实验。
 
-\Needspace{16\baselineskip}
-\subsection{这一问小结}
+\par\medskip
 我们用固定$\alpha=0.75$、seed=42的M3完成预测和解释。模态层面以删除干预为主，Shapley作交叉检查；局部层面用滑窗遮挡，IG作补充，再用条件Sufficiency和同长度随机窗口检查。
 
 验证集上，Shapley与模态删除主导模态一致707/728（97.12\%）；IG与Occlusion平均IoU为0.2189，中位数为0，说明局部结论依赖方法。条件Sufficiency优于一次同长度随机窗口的比例为回归662/712（92.98\%）、分类636/710（89.58\%），不等同显著性检验。附件4有17/20（85\%）样本由文本主导，05、13、14的六个非文本目标有短语回放和实际帧；时间是自动重建估计，没有人工时间真值精度。

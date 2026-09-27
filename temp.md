@@ -354,3 +354,5 @@
 ## 提交前公共绘图源码同步
 
 - `/home/yz/数学建模比赛/latex/figures/common/draw_overview.py` 的旧框图源码 → `/home/yz/temp/git_review_20260926T233209Z/draw_overview_legacy.py`；原路径改为已接受PNG对应的绘图源码，必须显式指定输出目录。
+
+- 2026-09-27：`final_release/E26108560180.rar`（缺少第5条元数据的一句话版本）→ `/home/yz/temp/anonymous_attachment_20260927/E26108560180_before_clause5.rar`；原位置换为第5条完整信息的一句话版本。
