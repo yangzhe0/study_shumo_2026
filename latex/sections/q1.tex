@@ -96,7 +96,7 @@ r_i^V=\frac{\sum_{j=0}^{N_i^V-1}v^V_{ij}}{\max(1,N_i^V)}.
 \fontsize{12bp}{14.4bp}\selectfont
 \setlength{\tabcolsep}{4pt}
 \renewcommand{\arraystretch}{1.18}
-\begin{longtable}{@{}p{2.5cm}p{13cm}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{2.5cm}>{\raggedright\arraybackslash}p{13cm}@{}}
 \caption{关键提取与聚合参数}\label{q1:tab:parameters}\\
 \toprule
 \textbf{环节} & \textbf{表示与关键参数} \\
@@ -163,7 +163,7 @@ ASR修正记录 & 1条定向重识别；best\_of=3；温度回退0至1、步长0
 \fontsize{12bp}{14.4bp}\selectfont
 \setlength{\tabcolsep}{4pt}
 \renewcommand{\arraystretch}{1.18}
-\begin{longtable}{@{}p{1.4cm}p{12.9cm}r@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{1.4cm}>{\raggedright\arraybackslash}p{12.9cm}r@{}}
 \caption{100条样本的主质量类别}\label{q1:tab:quality}\\
 \toprule
 \textbf{主类别} & \textbf{自动判定含义及主要条件} & \textbf{条数} \\
@@ -271,8 +271,6 @@ x^m_{ik}=\begin{cases}\displaystyle\frac1{n^m_{ik}}\sum_{j\in\mathcal S^m_{ik}}f
 \caption{独立掩码与批量填充。}\label{q1:fig:masks_padding}
 \end{figure}
 \FloatBarrier
-
-\textbf{来源与复核。}
 
 三组特征共享样本轴和时间轴，输出同时保存样本标识、真实窗口长度、模态掩码和来源索引。这样既能区分窗口中的模态缺失与尾部填充，也能按样本键回到原始词位、声学行和视频帧。
 
@@ -433,10 +431,8 @@ x^m_{ik}=\begin{cases}\displaystyle\frac1{n^m_{ik}}\sum_{j\in\mathcal S^m_{ik}}f
 \endgroup
 \FloatBarrier
 
-\FloatBarrier
-\textbf{输出一致性。}
-
-我们从样本、词位和窗口三个层级检查输出：核对样本覆盖和分词映射，并独立重算交叠权重、观测均值和掩码。
+\Needspace{4\baselineskip}
+在输出层面，我们从样本、词位和窗口三个层级检查结果：核对样本覆盖和分词映射，并独立重算交叠权重、观测均值和掩码。
 
 文本检查覆盖全部1932个原文位置，各位置均有WordPiece对应；重算子词均值与保存向量的最大绝对差不超过\(10^{-6}\)，且没有截断。窗口层复算声学行、视觉帧和各级掩码，确认原始观测到窗口特征的转换符合定义。
 
@@ -464,7 +460,7 @@ x^m_{ik}=\begin{cases}\displaystyle\frac1{n^m_{ik}}\sum_{j\in\mathcal S^m_{ik}}f
 \fontsize{12bp}{14.4bp}\selectfont
 \setlength{\tabcolsep}{4pt}
 \renewcommand{\arraystretch}{1.18}
-\begin{longtable}{@{}p{4.2cm}p{3.0cm}p{1.5cm}p{2.2cm}p{.7cm}p{2.2cm}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{4.2cm}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{1.5cm}>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{.7cm}>{\raggedright\arraybackslash}p{2.2cm}@{}}
 \caption{三个典型样本的文本与人脸指标}\label{q1:tab:diagnostic_cases}\\
 \toprule
 \textbf{样本ID} & \textbf{原文/ASR/匹配单元} & \textbf{匹配率} & \textbf{额外词比例} & \textbf{Q} & \textbf{有效人脸帧} \\
@@ -508,25 +504,25 @@ x^m_{ik}=\begin{cases}\displaystyle\frac1{n^m_{ik}}\sum_{j\in\mathcal S^m_{ik}}f
 \fontsize{12bp}{14.4bp}\selectfont
 \setlength{\tabcolsep}{4pt}
 \renewcommand{\arraystretch}{1.18}
-\begin{longtable}{@{}p{1.9cm}p{4.1cm}p{3.6cm}p{5.0cm}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{1.9cm}>{\raggedright\arraybackslash}p{7.2cm}>{\raggedright\arraybackslash}p{5.5cm}@{}}
 \caption{窗口[0.5,1.0)的三模态特征}\label{q1:tab:typical_window}\\
 \toprule
-\textbf{模态/维度} & \textbf{来源与时间/s} & \textbf{聚合规则} & \textbf{输出分量示例} \\
+\textbf{模态/维度} & \textbf{来源与聚合} & \textbf{输出分量示例} \\
 \midrule
 \endfirsthead
-\multicolumn{4}{c}{表\thetable\quad 续表}\\
+\multicolumn{3}{c}{表\thetable\quad 续表}\\
 \toprule
-\textbf{模态/维度} & \textbf{来源与时间/s} & \textbf{聚合规则} & \textbf{输出分量示例} \\
+\textbf{模态/维度} & \textbf{来源与聚合} & \textbf{输出分量示例} \\
 \midrule
 \endhead
 \midrule
-\multicolumn{4}{r}{续下页}\\
+\multicolumn{3}{r}{续下页}\\
 \endfoot
 \bottomrule
 \endlastfoot
-文本/768 & 词位1 goal：[0.64,0.84)；词位2 is：[0.84,1.28) & 交叠0.20/0.16秒；权重5/9、4/9 & d0=0.159813；d1=0.383741；d2=0.047636 \\
-语音/25 & 行49—98，共50行；中心0.50—0.99 & 有效声学行均值 & 响度=0.870339；基频半音=26.537746；HNR=7.733896 \\
-视觉/1404 & 原帧15—29，共15帧；PTS 0.500000—0.966667 & 逐帧归一化后均值 & d0=0.101895；d1=0.564529；d2=-0.372701 \\
+文本/768 & 词位1：goal [0.64,0.84)；词位2：is [0.84,1.28)；按交叠0.20/0.16秒加权，权重为5/9、4/9 & d0=0.159813；d1=0.383741；d2=0.047636 \\
+语音/25 & 行49--98（50行），中心时刻0.50--0.99秒；对有效声学行取均值 & 响度=0.870339；基频半音=26.537746；HNR=7.733896 \\
+视觉/1404 & 原帧15--29（15帧），PTS为0.500000--0.966667秒；逐帧归一化后取均值 & d0=0.101895；d1=0.564529；d2=-0.372701 \\
 \end{longtable}
 \endgroup
 \FloatBarrier
